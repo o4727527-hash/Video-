@@ -11,7 +11,7 @@ permissions:
 jobs:
   make-short:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +33,7 @@ jobs:
       - name: Python packages
         run: |
           pip install --upgrade pip
-          pip install google-genai "kokoro>=0.9.4" soundfile faster-whisper cairosvg pillow numpy
+          pip install google-genai "kokoro>=0.9.4" soundfile faster-whisper cairosvg cairocffi pillow numpy
 
       - name: Generate the Short
         env:
@@ -44,6 +44,9 @@ jobs:
         run: |
           git config user.name "history-bot"
           git config user.email "history-bot@users.noreply.github.com"
-          git add videos used_topics.json
-          git commit -m "New Short $(date -u +%F)" || echo "nothing to commit"
+          STATUS=$(cat status.txt 2>/dev/null || echo REJECTED)
+          git add videos rejected used_topics.json 2>/dev/null || true
+          if [ "$STATUS" = "OK" ]; then MSG="New Short $(date -u +%F)"; else MSG="Rejected Short $(date -u +%F)"; fi
+          git commit -m "$MSG" || echo "nothing to commit"
+          git pull --rebase || true
           git push
