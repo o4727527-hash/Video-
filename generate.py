@@ -250,10 +250,17 @@ sf.write(tmp / "bed.wav", bed, sr)
 final = out_dir / "video.mp4"
 vf = (f"noise=alls=10:allf=t,vignette=PI/5,"
       f"subtitles={tmp / 'captions.ass'}:fontsdir={ROOT / 'fonts'}")
-run(["ffmpeg", "-y", "-i", str(tmp / "silent.mp4"), "-i", str(voice), "-i", str(tmp / "bed.wav"),
-     "-filter_complex", "[1:a]volume=1.0[v];[2:a]volume=1.0[m];[v][m]amix=inputs=2:duration=first:normalize=0[a]",
-     "-vf", vf, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p",
-     "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.2f}", str(final)])
+MAX_BYTES = 90 * 1024 * 1024  # GitHub rejects files over 100 MB
+for crf in (26, 30, 34, 38):
+    run(["ffmpeg", "-y", "-i", str(tmp / "silent.mp4"), "-i", str(voice), "-i", str(tmp / "bed.wav"),
+         "-filter_complex", "[1:a]volume=1.0[v];[2:a]volume=1.0[m];[v][m]amix=inputs=2:duration=first:normalize=0[a]",
+         "-vf", vf, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
+         "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p",
+         "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-t", f"{dur:.2f}", str(final)])
+    size_mb = final.stat().st_size / 1024 / 1024
+    print(f"video size at crf {crf}: {size_mb:.1f} MB")
+    if final.stat().st_size < MAX_BYTES:
+        break
 
 # ---------- 9) thumbnail ----------
 meta = ask(
