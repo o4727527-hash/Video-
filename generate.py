@@ -13,7 +13,11 @@ from google.genai import types
 
 W, H, FPS = 1080, 1920, 30
 MODEL = os.getenv("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
-client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+_KEY = os.environ["GEMINI_API_KEY"].strip()
+# Keys that start with "AQ." are Vertex AI express-mode keys; "AIza..." keys are Gemini Developer API keys
+_VERTEX = _KEY.startswith("AQ.")
+print("API mode:", "vertex-express" if _VERTEX else "developer")
+client = genai.Client(vertexai=True, api_key=_KEY) if _VERTEX else genai.Client(api_key=_KEY)
 ROOT = pathlib.Path(__file__).parent
 TODAY = datetime.date.today().isoformat()
 FONT = ROOT / "fonts" / "LilitaOne-Regular.ttf"
