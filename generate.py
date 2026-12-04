@@ -3,7 +3,7 @@ Style 7: Zelva Studio Retro Cartoons - daily generator.
 Idea -> script -> Kokoro voice -> SVG scenes -> FFmpeg video -> thumbnail -> meta.json
 Output: videos/<date>_<slug>/{video.mp4, thumbnail.jpg, meta.json, script.txt}
 """
-import os, re, json, subprocess, datetime, pathlib
+import os, re, json, time, subprocess, datetime, pathlib
 import numpy as np
 import soundfile as sf
 import cairosvg
@@ -12,12 +12,8 @@ from google import genai
 from google.genai import types
 
 W, H, FPS = 1080, 1920, 30
-MODEL = os.getenv("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
-_KEY = os.environ["GEMINI_API_KEY"].strip()
-# Keys that start with "AQ." are Vertex AI express-mode keys; "AIza..." keys are Gemini Developer API keys
-_VERTEX = _KEY.startswith("AQ.")
-print("API mode:", "vertex-express" if _VERTEX else "developer")
-client = genai.Client(vertexai=True, api_key=_KEY) if _VERTEX else genai.Client(api_key=_KEY)
+MODELS = [os.getenv("GEMINI_TEXT_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+client = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip())
 ROOT = pathlib.Path(__file__).parent
 TODAY = datetime.date.today().isoformat()
 FONT = ROOT / "fonts" / "LilitaOne-Regular.ttf"
@@ -38,11 +34,23 @@ windows. Full-screen vertical scene, no text or letters in the picture."""
 def ask(prompt, as_json=False, images=None):
     contents = [prompt] + (images or [])
     cfg = types.GenerateContentConfig(response_mime_type="application/json") if as_json else None
-    text = client.models.generate_content(model=MODEL, contents=contents, config=cfg).text.strip()
-    if as_json:
-        text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
-        return json.loads(text)
-    return text
+    last = None
+    for model in MODELS:
+        for attempt in range(2):
+            try:
+                text = client.models.generate_content(model=model, contents=contents, config=cfg).text.strip()
+                if as_json:
+                    text = re.sub(r"^```(?:json)?|```$", "", text, flags=re.M).strip()
+                    return json.loads(text)
+                return text
+            except Exception as e:
+                last = e
+                msg = str(e)
+                print(f"[{model}] {msg[:160]}")
+                if "NOT_FOUND" in msg or "404" in msg:
+                    break  # model not available -> try the next model
+                time.sleep(5 * (attempt + 1))
+    raise last
 
 
 def run(cmd):
