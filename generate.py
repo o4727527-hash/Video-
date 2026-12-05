@@ -9,7 +9,8 @@ Idea -> script -> FACT-CHECK (Google Search grounding) -> Kokoro voice -> word t
 Output: videos/<date>_<slug>/{video.mp4, thumbnail.jpg, meta.json, script.txt}   (status.txt = OK / REJECTED)
 Rejected videos go to rejected/<date>_<slug>/ and are never published.
 """
-import os, re, json, time, subprocess, datetime, pathlib, shutil, random
+import os, re, json, time, subprocess, datetime, pathlib, shutil, random, base64
+import urllib.request, urllib.error
 import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
@@ -19,7 +20,7 @@ TEST_MODE = os.getenv("TEST_MODE") == "1"          # offline test: stub model + 
 TODAY = datetime.date.today().isoformat()
 MODELS = [os.getenv("GEMINI_TEXT_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
 MAX_VISUAL_ATTEMPTS = 3
-MIN_QA_SCORE = 6
+MIN_QA_SCORE = 7
 FONT = ROOT / "fonts" / "LilitaOne-Regular.ttf"
 FONT_PATH = str(FONT) if FONT.exists() else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_NAME = "Lilita One" if FONT.exists() else "DejaVu Sans"
@@ -103,6 +104,51 @@ def _generate(contents, cfg):
     raise last or RuntimeError("no model available")
 
 
+GH_MODELS = [os.getenv("GH_MODEL", "openai/gpt-4.1"), "openai/gpt-4.1-mini"]
+
+
+def _gh_chat(prompt, as_json=False, images=None):
+    """Free fallback: GitHub Models (OpenAI-compatible API), authenticated by the workflow's GITHUB_TOKEN."""
+    tok = os.getenv("GITHUB_TOKEN")
+    if not tok:
+        raise RuntimeError("GITHUB_TOKEN not available for GitHub Models")
+    content = [{"type": "text", "text": prompt}]
+    for im in images or []:
+        b64 = base64.b64encode(im.inline_data.data).decode()
+        content.append({"type": "image_url", "image_url": {"url": f"data:{im.inline_data.mime_type};base64,{b64}"}})
+    last = None
+    for model in GH_MODELS:
+        for attempt in range(3):
+            body = {"model": model, "messages": [{"role": "user", "content": content}], "max_tokens": 4000}
+            if as_json:
+                body["response_format"] = {"type": "json_object"}
+            req = urllib.request.Request(
+                "https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
+                headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json",
+                         "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"})
+            try:
+                with urllib.request.urlopen(req, timeout=240) as r:
+                    return json.loads(r.read())["choices"][0]["message"]["content"].strip()
+            except urllib.error.HTTPError as e:
+                last = e
+                msg = e.read().decode(errors="ignore")[:200]
+                log(f"[github {model}] {e.code} {msg[:150]}")
+                if e.code == 429:
+                    try:
+                        time.sleep(min(float(e.headers.get("Retry-After", 30)), 90))
+                    except Exception:
+                        time.sleep(30)
+                    continue
+                if e.code in (400, 404, 413):
+                    break                                   # next model
+                time.sleep(10 * (attempt + 1))
+            except Exception as e:
+                last = e
+                log(f"[github {model}] {repr(e)[:150]}")
+                time.sleep(10)
+    raise last or RuntimeError("GitHub Models unavailable")
+
+
 def ask(prompt, as_json=False, images=None, grounded=False):
     if TEST_MODE:
         return STUB(prompt, as_json)
@@ -110,8 +156,11 @@ def ask(prompt, as_json=False, images=None, grounded=False):
     if as_json and not grounded:
         kw["response_mime_type"] = "application/json"
     cfg = types.GenerateContentConfig(**kw) if kw else None
-    r = _generate([prompt] + (images or []), cfg)
-    text = r.text.strip()
+    try:
+        text = _generate([prompt] + (images or []), cfg).text.strip()
+    except Exception as e:
+        log(f"Gemini unavailable ({str(e)[:80]}): switching to GitHub Models")
+        text = _gh_chat(prompt, as_json, images)
     return _parse_json(text) if as_json else text
 
 
@@ -158,8 +207,8 @@ def pick_and_write(used):
             '{"chosen":{"title":"","line":""}}', as_json=True)["chosen"]
         topic = f'{idea["title"]} - {idea["line"]}'
         script = ask(
-            f"Write the voiceover script for a 50-second animated history Short about: {topic}. Present tense, a "
-            "dramatic hook in the first line, short punchy sentences, about 125 words, ONLY facts you are certain "
+            f"Write the voiceover script for an 85 to 95 second animated history Short about: {topic}. Present tense, a "
+            "dramatic hook in the first line, short punchy sentences, about 230 words in a clear 3-part arc (hook, escalation, twist), ONLY facts you are certain "
             "are true and documented (real names, dates, numbers), end on the twist. Give me only the words to read "
             "out loud.")
         script = re.sub(r"\s+", " ", script).strip()
@@ -168,7 +217,7 @@ def pick_and_write(used):
         RUNLOG["ideas"].append({"title": idea["title"], "verdict": fc.get("verdict"), "method": fc.get("method"),
                                 "issues": [str(i)[:200] for i in (fc.get("issues") or [])][:5]})
         if fc.get("verdict") in ("VERIFIED", "FIXED"):
-            if fc["verdict"] == "FIXED" and 70 <= len(fc.get("corrected_script", "").split()) <= 170:
+            if fc["verdict"] == "FIXED" and 120 <= len(fc.get("corrected_script", "").split()) <= 300:
                 script = re.sub(r"\s+", " ", fc["corrected_script"]).strip()
             return topic, idea["title"], script, fc
         rejected.append(idea["title"])
@@ -177,7 +226,7 @@ def pick_and_write(used):
 
 FC_RULES = ("Rules: if the whole story is real and every detail is supported, verdict VERIFIED. If some details are "
             "wrong or unsupported but the core story is real, verdict FIXED and write corrected_script: same dramatic "
-            "style and length (about 120 words), keeping ONLY details you verified. If the core story cannot be verified "
+            "style and length (about 230 words), keeping ONLY details you verified. If the core story cannot be verified "
             "or seems invented, verdict UNVERIFIED. Return ONLY JSON: "
             '{"verdict":"VERIFIED|FIXED|UNVERIFIED","issues":["..."],"corrected_script":"","sources":["urls"]}')
 
@@ -265,7 +314,7 @@ EFFECTS = {"explosion", "smoke", "sparks", "splinters", "fire", "splash", "dust"
 PROPS = {"none", "cannonball", "torch", "sword", "flag", "scroll"}
 
 
-def scene_cuts(words, dur, target=1.8):
+def scene_cuts(words, dur, target=2.0):
     cuts = [0.0]
     for _, s, _e in words:
         if s - cuts[-1] >= target:
@@ -276,30 +325,55 @@ def scene_cuts(words, dur, target=1.8):
     return list(zip(cuts[:-1], cuts[1:]))
 
 
+SB_SCENE_SCHEMA = (
+    '"scenes":[{"location":"deck","shot":"wide|medium|closeup","focus":[0.5,0.7],'
+    '"camera":"push_in|pull_out|pan_left|pan_right|tilt_up|tilt_down|orbit|shake|drift",'
+    '"characters":[{"id":"cap","x":0.4,"y":0.8,"scale":1.0,"action":"idle|walk|run|panic|point|gesture|carry|cheer|shock|laugh|flung|talk",'
+    '"expression":"neutral|happy|grin|laugh|angry|scared|shock|smug|sad|worried","prop":"none|cannonball|torch|sword|flag|scroll",'
+    '"facing":1,"move_to":[0.6,0.8]}],'
+    '"effects":[{"type":"explosion|smoke|sparks|splinters|fire|splash|dust|confetti","x":0.6,"y":0.6,"at":0.3}]}]')
+SB_RULES = ("Characters stand on the ground: y between 0.65 and 0.9; x between 0.15 and 0.85. Mix wide, medium and "
+            "closeup shots; vary camera moves; every scene has at least one character (at most 2 scenes in the whole "
+            "film may be only an object/effect); use effects in about a third of the scenes; facing is 1 (right) or -1 "
+            "(left); move_to is optional.")
+SB_INTRO = ("You are the director of a viral animated history Short in the style of 3D stick-figure story channels: "
+            "characters have big round white heads, tiny expressive faces, thin black limbs and simple coloured bodies "
+            "with hats; the camera is always moving; scenes cut every ~2 seconds; every narrated event is ACTED OUT "
+            "literally by the characters with effects (explosions, smoke, fire, splinters, splashes).\n\n")
+CHUNK = 12                  # scenes per model call (keeps every answer short enough for any provider)
+
+
 def get_storyboard(script, texts, feedback=""):
-    return ask(
-        "You are the director of a viral animated history Short in the style of 3D stick-figure story channels: "
-        "characters have big round white heads, tiny expressive faces, thin black limbs and simple coloured bodies "
-        "with hats; the camera is always moving; scenes cut every ~2 seconds; every narrated event is ACTED OUT "
-        "literally by the characters with effects (explosions, smoke, fire, splinters, splashes).\n\n"
-        "SCRIPT:\n" + script + "\n\nNARRATION PER SCENE (in order):\n" + json.dumps(texts) + "\n\n"
-        "Return ONLY JSON:\n"
+    fb = f"\n\nFix these problems from the previous attempt: {feedback}" if feedback else ""
+    first_n = min(CHUNK, len(texts))
+    first = ask(
+        SB_INTRO + "SCRIPT:\n" + script + "\n\nNARRATION FOR THE FIRST " + str(first_n) + " SCENES (in order):\n" +
+        json.dumps(texts[:first_n]) + "\n\nReturn ONLY JSON:\n"
         '{"characters":[{"id":"cap","hat":"bandana|tricorn|cap|helmet|top_hat|crown|none","hat_color":"#hex",'
         '"body_color":"#hex","stripe_color":"#hex or null","skin":"#ffffff"}],'
         '"locations":[{"id":"deck","kind":"sea|sunset|night|town","description":"empty place, no people"}],'
-        '"scenes":[{"location":"deck","shot":"wide|medium|closeup","focus":[0.5,0.7],'
-        '"camera":"push_in|pull_out|pan_left|pan_right|tilt_up|tilt_down|orbit|shake|drift",'
-        '"characters":[{"id":"cap","x":0.4,"y":0.8,"scale":1.0,"action":"idle|walk|run|panic|point|gesture|carry|cheer|shock|laugh|flung|talk",'
-        '"expression":"neutral|happy|grin|laugh|angry|scared|shock|smug|sad|worried","prop":"none|cannonball|torch|sword|flag|scroll",'
-        '"facing":1,"move_to":[0.6,0.8]}],'
-        '"effects":[{"type":"explosion|smoke|sparks|splinters|fire|splash|dust|confetti","x":0.6,"y":0.6,"at":0.3}]}]}\n\n'
-        f"Rules: exactly {len(texts)} scenes (one per narration chunk). 2 to 4 recurring characters with distinct "
-        "colours, historically fitting hats. 3 to 5 locations only (reused across scenes, each shown from different "
-        "shots/focus points). Characters stand on the ground: y between 0.65 and 0.9; x between 0.15 and 0.85. "
-        "Mix wide, medium and closeup shots; vary camera moves; the first scene must be the most dramatic. "
-        "Every scene has at least one character (at most 2 scenes may be only an object/effect). Use effects in at "
-        "least 5 scenes. Facing is 1 (right) or -1 (left). move_to is optional." + (f"\n\nFix these problems from the previous attempt: {feedback}" if feedback else ""),
+        + SB_SCENE_SCHEMA + "}\n\n"
+        f"Rules: exactly {first_n} scenes (one per narration chunk). 2 to 4 recurring characters with distinct colours, "
+        "historically fitting hats. 4 to 6 locations only (reused across scenes, shown from different shots/focus "
+        "points) that cover the whole story. The first scene must be the most dramatic. " + SB_RULES + fb,
         as_json=True)
+    chars, locs = first.get("characters", []), first.get("locations", [])
+    scenes = list(first.get("scenes", []))
+    for start in range(first_n, len(texts), CHUNK):
+        part_texts = texts[start:start + CHUNK]
+        try:
+            part = ask(
+                SB_INTRO + "SCRIPT:\n" + script + "\n\nCHARACTERS (reuse these ids): " + json.dumps(chars) +
+                "\nLOCATIONS (reuse these ids): " + json.dumps(locs) +
+                f"\n\nNARRATION FOR SCENES {start + 1} TO {start + len(part_texts)} (in order):\n" + json.dumps(part_texts) +
+                "\n\nReturn ONLY JSON: {" + SB_SCENE_SCHEMA + "}\n\n"
+                f"Rules: exactly {len(part_texts)} scenes (one per narration chunk). Use only the character and location "
+                "ids above. " + SB_RULES + fb, as_json=True)
+            scenes += list(part.get("scenes", []))
+        except Exception as e:
+            log(f"storyboard chunk {start} failed: {str(e)[:150]}")
+            scenes += [{}] * len(part_texts)          # sanitize() fills gaps with safe defaults
+    return {"characters": chars, "locations": locs, "scenes": scenes}
 
 
 def sanitize(sb, scenes):
