@@ -7,11 +7,12 @@ on:
 
 permissions:
   contents: write          # lets the job push the video to this repo
+  models: read             # free GitHub Models fallback when Gemini quota runs out
 
 jobs:
   make-short:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
 
@@ -38,6 +39,7 @@ jobs:
       - name: Generate the Short
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python generate.py
 
       - name: Commit result to the repo
