@@ -1,0 +1,38 @@
+{
+  "title": "The Man Who Ate an Entire Airplane",
+  "thumb_text": "He Ate A Plane!",
+  "description": "French entertainer Michel Lotito astonished audiences by consuming metal, glass, and rubber, including an entire Cessna 150 airplane. X-rays baffled medical observers as he processed these toxic materials without suffering fatal internal injuries.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#MichelLotito",
+    "#BizarreHistory"
+  ],
+  "topic": "The Prisoner Who Ate an Airplane - In 1978, French entertainer Michel Lotito began a lifelong feast of consuming metal, glass, and rubber—including an entire Cessna 150 airplane—with the twist that his bizarre digestive disorder actually allowed him to process these toxic materials without harm.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 72.8,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.guinnessworldrecords.com"
+    ],
+    "issues": [
+      "Michel Lotito was an entertainer, but his condition was pica, not a 'digestive disorder' that made his tract twice as thick in a medically proven sense usually cited this way; specific anatomical measurements like 'twice as thick' are medically dubious or unverified.",
+      "The daily amount of 900 grams is often cited, but exact medical corroboration of daily intake is anecdotal.",
+      "The Cessna 150 ingestion took about two years (1978-1980), which is generally accepted in lore, but the exact medical mechanisms (acid strength) are exaggerated."
+    ]
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Captions are rendered in black or dark text instead of the required single white caption word, making them hard to read.",
+    "Character design and clothing suddenly change in frame 5 (blue shirt instead of red-and-white stripes).",
+    "Some frames feature characters that are too small and distant within the frame, lacking dynamic close-up action.",
+    "Inconsistent background styles and camera angles across the sequence."
+  ],
+  "publish_ok": false
+}

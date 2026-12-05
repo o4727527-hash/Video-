@@ -1,10 +1,6 @@
 {
   "errors": [
     "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
@@ -17,19 +13,22 @@
     "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-2.5-flash-lite] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
     "grounded fact-check failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   ],
   "ideas": [
     {
-      "title": "The One-Man Liberator",
+      "title": "The Prisoner Who Ate an Airplane",
       "verdict": "FIXED",
       "method": "model-only",
-      "issues": []
+      "issues": [
+        "Michel Lotito was an entertainer, but his condition was pica, not a 'digestive disorder' that made his tract twice as thick in a medically proven sense usually cited this way; specific anatomical meas",
+        "The daily amount of 900 grams is often cited, but exact medical corroboration of daily intake is anecdotal.",
+        "The Cessna 150 ingestion took about two years (1978-1980), which is generally accepted in lore, but the exact medical mechanisms (acid strength) are exaggerated."
+      ]
     }
   ],
   "date": "2026-12-05",
   "status": "rejected-by-quality-gate",
-  "topic": "The One-Man Liberator - When Canadian scout Leo Major stormed a Nazi-occupied city alone to avenge his fallen friend, he unleashed such chaotic night attacks that hundreds of German troops surrendered, believing an entire army battalion had invaded.",
-  "time_utc": "2026-12-05T17:21:41"
+  "topic": "The Prisoner Who Ate an Airplane - In 1978, French entertainer Michel Lotito began a lifelong feast of consuming metal, glass, and rubber—including an entire Cessna 150 airplane—with the twist that his bizarre digestive disorder actually allowed him to process these toxic materials without harm.",
+  "time_utc": "2026-12-05T18:19:28"
 }
