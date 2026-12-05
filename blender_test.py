@@ -11,7 +11,8 @@ W = int(argv[0]) if len(argv) > 0 else 540
 H = int(argv[1]) if len(argv) > 1 else 960
 SAMPLES = int(argv[2]) if len(argv) > 2 else 16
 OUT = argv[3] if len(argv) > 3 else "logs/b_test.png"
-result = {"width": W, "height": H, "samples": SAMPLES, "blender": bpy.app.version_string, "ok": False}
+ENGINE = argv[4] if len(argv) > 4 else "CYCLES"      # CYCLES or EEVEE
+result = {"engine": ENGINE, "width": W, "height": H, "samples": SAMPLES, "blender": bpy.app.version_string, "ok": False}
 
 
 def mat(name, color, rough=0.7):
@@ -73,14 +74,30 @@ def stickman(x, y, body_col, hat_col, facing=1, pose=0.0):
 try:
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene
-    sc.render.engine = "CYCLES"
-    sc.cycles.device = "CPU"
-    sc.cycles.samples = SAMPLES
+    if ENGINE == "EEVEE":
+        sc.render.engine = "BLENDER_EEVEE"
+        try:
+            sc.eevee.taa_render_samples = SAMPLES
+        except Exception as e:
+            result["eevee_error"] = str(e)[:100]
+    else:
+        sc.render.engine = "CYCLES"
+        sc.cycles.device = "CPU"
+        sc.cycles.samples = SAMPLES
+        try:
+            sc.cycles.use_denoising = True
+            sc.cycles.denoiser = "OPENIMAGEDENOISE"
+        except Exception as e:
+            result["denoise_error"] = str(e)[:100]
+            try:
+                sc.cycles.use_denoising = False
+            except Exception:
+                pass
     try:
-        sc.cycles.use_denoising = True
-        sc.cycles.denoiser = "OPENIMAGEDENOISE"
+        sc.view_settings.view_transform = "Standard"     # punchy cartoon colours (the default AgX looks washed out)
+        sc.view_settings.look = "None"
     except Exception as e:
-        result["denoise_error"] = str(e)[:100]
+        result["view_error"] = str(e)[:100]
     sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = W, H, 100
     sc.render.image_settings.file_format = "PNG"
     sc.render.filepath = OUT
@@ -125,7 +142,9 @@ try:
         vl.use_freestyle = True
         ls = vl.freestyle_settings.linesets[0] if vl.freestyle_settings.linesets else vl.freestyle_settings.linesets.new("ink")
         ls.select_silhouette = ls.select_border = ls.select_crease = True
-        ls.linestyle.thickness = max(2.0, W / 270)
+        if ls.linestyle is None:
+            ls.linestyle = bpy.data.linestyles.new("ink")
+        ls.linestyle.thickness = max(2.0, W / 200)
         ls.linestyle.color = (0, 0, 0)
         result["freestyle"] = True
     except Exception as e:
