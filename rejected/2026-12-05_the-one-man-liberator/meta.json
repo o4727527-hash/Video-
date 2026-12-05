@@ -1,0 +1,37 @@
+{
+  "title": "One Canadian Soldier Liberated a City Entirely Alone",
+  "thumb_text": "One-Man Nazi Invasion",
+  "description": "On April 13, 1945, Canadian scout Léo Major single-handedly liberated the Nazi-occupied city of Zwolle to avenge his fallen friend. Through relentless night attacks and sheer bluff, he convinced the entire German garrison that an army had invaded, freeing 50,000 people by sunrise.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WW2",
+    "#Canada",
+    "#MilitaryHistory"
+  ],
+  "topic": "The One-Man Liberator - When Canadian scout Leo Major stormed a Nazi-occupied city alone to avenge his fallen friend, he unleashed such chaotic night attacks that hundreds of German troops surrendered, believing an entire army battalion had invaded.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 83.2,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/cmd-citations/major-leo.html",
+      "https://www.thecanadianencyclopedia.ca/en/article/leo-major"
+    ],
+    "issues": []
+  },
+  "qa_score": 4.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Frame 1: Character's head is completely cut off by the top edge.",
+    "Frame 2: Messy composition with overlapping characters and objects, and caption is placed awkwardly over art.",
+    "Frame 6: Extreme close-up cuts off the entire head and upper body, leaving only legs visible.",
+    "Frame 8: Completely empty background scene with no characters present.",
+    "General: Backgrounds are very flat and lack the requested 3D depth and detail."
+  ],
+  "publish_ok": false
+}
