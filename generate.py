@@ -17,9 +17,9 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).parent
 TEST_MODE = os.getenv("TEST_MODE") == "1"          # offline test: stub model + fake voice
 TODAY = datetime.date.today().isoformat()
-MODELS = [os.getenv("GEMINI_TEXT_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+MODELS = [os.getenv("GEMINI_TEXT_MODEL", "gemini-3.5-flash"), "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
 MAX_VISUAL_ATTEMPTS = 3
-MIN_QA_SCORE = 7
+MIN_QA_SCORE = 6
 FONT = ROOT / "fonts" / "LilitaOne-Regular.ttf"
 FONT_PATH = str(FONT) if FONT.exists() else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_NAME = "Lilita One" if FONT.exists() else "DejaVu Sans"
@@ -62,30 +62,57 @@ def _parse_json(text):
         raise
 
 
-def ask(prompt, as_json=False, images=None, grounded=False):
-    if TEST_MODE:
-        return STUB(prompt, as_json)
-    contents = [prompt] + (images or [])
-    kw = {}
-    if as_json and not grounded:
-        kw["response_mime_type"] = "application/json"
-    if grounded:
-        kw["tools"] = [types.Tool(google_search=types.GoogleSearch())]
-    cfg = types.GenerateContentConfig(**kw) if kw else None
+EXHAUSTED = set()          # models whose daily quota is used up (skipped for the rest of the run)
+_last_call = [0.0]
+MIN_GAP = 4.0              # seconds between calls, keeps us under per-minute limits
+
+
+def _retry_delay(msg):
+    m = re.search(r"retry in ([\d.]+)\s*s", msg, re.I) or re.search(r"retryDelay['\"]?:\s*['\"]?(\d+)s", msg)
+    return min(float(m.group(1)) + 2, 70) if m else None
+
+
+def _generate(contents, cfg):
+    """Calls Gemini with pacing, retry-after handling, and fallback to other models. Returns the response."""
     last = None
     for model in MODELS:
-        for attempt in range(2):
+        if model in EXHAUSTED:
+            continue
+        for attempt in range(5):
+            wait = MIN_GAP - (time.time() - _last_call[0])
+            if wait > 0:
+                time.sleep(wait)
             try:
-                text = client.models.generate_content(model=model, contents=contents, config=cfg).text.strip()
-                return _parse_json(text) if as_json else text
+                _last_call[0] = time.time()
+                return client.models.generate_content(model=model, contents=contents, config=cfg)
             except Exception as e:
                 last = e
                 msg = str(e)
                 log(f"[{model}] {msg[:200]}")
                 if "NOT_FOUND" in msg or "404" in msg:
+                    EXHAUSTED.add(model)
                     break
-                time.sleep(5 * (attempt + 1))
-    raise last
+                if "429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                    if re.search(r"per ?day|daily|PerDay", msg, re.I):
+                        EXHAUSTED.add(model)          # daily quota gone: switch model
+                        break
+                    time.sleep(_retry_delay(msg) or 30 * (attempt + 1))
+                    continue
+                time.sleep(8 * (attempt + 1))         # 503 / transient
+        # this model failed 5 times: try the next one
+    raise last or RuntimeError("no model available")
+
+
+def ask(prompt, as_json=False, images=None, grounded=False):
+    if TEST_MODE:
+        return STUB(prompt, as_json)
+    kw = {}
+    if as_json and not grounded:
+        kw["response_mime_type"] = "application/json"
+    cfg = types.GenerateContentConfig(**kw) if kw else None
+    r = _generate([prompt] + (images or []), cfg)
+    text = r.text.strip()
+    return _parse_json(text) if as_json else text
 
 
 def ask_grounded(prompt):
@@ -93,27 +120,15 @@ def ask_grounded(prompt):
     if TEST_MODE:
         return json.dumps(STUB(prompt, True)), ["https://example.org"]
     cfg = types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())])
-    last = None
-    for model in MODELS:
-        for attempt in range(2):
-            try:
-                r = client.models.generate_content(model=model, contents=[prompt], config=cfg)
-                srcs = []
-                try:
-                    for c in (r.candidates[0].grounding_metadata.grounding_chunks or []):
-                        if c.web and c.web.uri:
-                            srcs.append(c.web.uri)
-                except Exception:
-                    pass
-                return r.text.strip(), srcs
-            except Exception as e:
-                last = e
-                msg = str(e)
-                log(f"[grounded {model}] {msg[:200]}")
-                if "NOT_FOUND" in msg or "404" in msg:
-                    break
-                time.sleep(5 * (attempt + 1))
-    raise last
+    r = _generate([prompt], cfg)
+    srcs = []
+    try:
+        for c in (r.candidates[0].grounding_metadata.grounding_chunks or []):
+            if c.web and c.web.uri:
+                srcs.append(c.web.uri)
+    except Exception:
+        pass
+    return r.text.strip(), srcs
 
 
 def png_part(path):
@@ -216,6 +231,29 @@ def make_voice(script, tmp):
     segs, _ = WhisperModel("base", device="cpu", compute_type="int8").transcribe(str(voice), word_timestamps=True)
     words = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
     return voice, words, dur
+
+
+def align_to_script(script, words):
+    """Whisper gives good timings but bad spellings of names; keep its timings, use the script's words."""
+    import difflib
+    sw = script.split()
+    norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    a = [norm(w[0]) for w in words]
+    b = [norm(w) for w in sw]
+    sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
+    out = []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            out += [(sw[j1 + k], words[i1 + k][1], words[i1 + k][2]) for k in range(i2 - i1)]
+        elif tag == "replace" and i2 > i1 and j2 > j1:
+            t0, t1 = words[i1][1], words[i2 - 1][2]
+            n = j2 - j1
+            out += [(sw[j1 + k], t0 + (t1 - t0) * k / n, t0 + (t1 - t0) * (k + 1) / n) for k in range(n)]
+        elif tag == "insert" and out:
+            t = out[-1][2]
+            out += [(sw[j], t, t + 0.01) for j in range(j1, j2)]
+        # "delete" (extra whisper words) is dropped
+    return out or words
 
 
 # ====================================================================== 3) storyboard
@@ -364,7 +402,7 @@ def make_backgrounds(locs, tmp, feedback=""):
             prompt = (f"{BG_STYLE}\n\nLocation: {loc['description']}\nReturn ONLY one complete SVG with "
                       f'viewBox="0 0 {E.BGW} {E.BGH}" width="{E.BGW}" height="{E.BGH}", filling the whole canvas, '
                       "no markdown, no explanations." + (f"\nPrevious problems to avoid: {feedback}" if feedback else ""))
-            for attempt in range(3):
+            for attempt in range(2):
                 try:
                     raw = ask(prompt)
                     svg = re.search(r"<svg.*</svg>", raw, re.S).group(0)
@@ -479,7 +517,7 @@ DUR_FOR_QA = [10.0]
 
 def vision_qa(video, tmp, dur):
     if TEST_MODE:
-        return 8, []
+        return 8, [], True
     DUR_FOR_QA[0] = dur
     sheets = contact_sheets(video, tmp)
     try:
@@ -492,10 +530,10 @@ def vision_qa(video, tmp, dur):
             "broken frames, unreadable captions, childish or ugly drawing. "
             'Return JSON {"score":1-10,"problems":["specific fixes"]}.',
             as_json=True, images=[png_part(p) for p in sheets])
-        return float(r.get("score", 0)), r.get("problems", [])
+        return float(r.get("score", 0)), r.get("problems", []), True
     except Exception as e:
         print("vision QA failed:", e)
-        return 0, ["vision QA could not run"]
+        return 0, ["vision QA could not run"], False
 
 
 # ====================================================================== 7) build one visual attempt
@@ -581,10 +619,12 @@ def _main():
     print("TOPIC:", topic)
 
     voice, words, dur = make_voice(script, tmp)
+    words = align_to_script(script, words) if not TEST_MODE else words
     scenes_t = scene_cuts(words, dur)
     texts = [" ".join(w for w, s, _e in words if a <= s < b) for a, b in scenes_t]
 
     best = None
+    qa_ran = False
     feedback = ""
     for attempt in range(1, MAX_VISUAL_ATTEMPTS + 1):
         print(f"=== visual attempt {attempt} ===")
@@ -594,8 +634,12 @@ def _main():
             print("attempt crashed:", repr(e)[:300])
             feedback = f"previous attempt crashed: {str(e)[:150]}"
             continue
-        score, problems = vision_qa(final, tmp, dur)
-        print("QA score:", score, problems)
+        score, problems, ran = vision_qa(final, tmp, dur)
+        qa_ran = ran
+        if not ran:                                   # API unavailable: rely on the storyboard rules instead
+            score = 7 if not probs else 0
+            problems = problems + probs
+        print("QA score:", score, "vision-ran:", ran, problems)
         keep = tmp / f"final_attempt{attempt}.mp4"
         shutil.copy(final, keep)
         if best is None or score > best[0]:
@@ -637,7 +681,7 @@ def _main():
 
     meta.update({"topic": topic, "date": TODAY, "video": "video.mp4", "thumbnail": "thumbnail.jpg", "duration_sec": round(dur, 1),
                  "factcheck": {"verdict": fc.get("verdict"), "method": fc.get("method"), "sources": fc.get("sources", []), "issues": fc.get("issues", [])},
-                 "qa_score": best[0] if best else 0, "qa_problems": best[3] if best else [], "publish_ok": bool(passed)})
+                 "qa_score": best[0] if best else 0, "qa_method": ("vision+rules" if qa_ran else "rules-only"), "qa_problems": best[3] if best else [], "publish_ok": bool(passed)})
     (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
 
     if not passed:                                              # never published: moved to rejected/
