@@ -26,6 +26,22 @@ FONT_NAME = "Lilita One" if FONT.exists() else "DejaVu Sans"
 
 import engine as E
 
+RUNLOG = {"errors": [], "ideas": []}
+
+
+def log(msg):
+    print(msg)
+    RUNLOG["errors"].append(str(msg)[:300])
+    RUNLOG["errors"] = RUNLOG["errors"][-40:]
+
+
+def write_run_log(status, topic=None):
+    d = ROOT / "logs"
+    d.mkdir(exist_ok=True)
+    RUNLOG.update({"date": TODAY, "status": status, "topic": topic,
+                   "time_utc": datetime.datetime.utcnow().isoformat(timespec="seconds")})
+    (d / "last_run.json").write_text(json.dumps(RUNLOG, ensure_ascii=False, indent=2))
+
 W, H, FPS = E.W, E.H, E.FPS
 
 if not TEST_MODE:
@@ -65,7 +81,35 @@ def ask(prompt, as_json=False, images=None, grounded=False):
             except Exception as e:
                 last = e
                 msg = str(e)
-                print(f"[{model}] {msg[:160]}")
+                log(f"[{model}] {msg[:200]}")
+                if "NOT_FOUND" in msg or "404" in msg:
+                    break
+                time.sleep(5 * (attempt + 1))
+    raise last
+
+
+def ask_grounded(prompt):
+    """Gemini call with Google Search grounding. Returns (text, source_urls)."""
+    if TEST_MODE:
+        return json.dumps(STUB(prompt, True)), ["https://example.org"]
+    cfg = types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())])
+    last = None
+    for model in MODELS:
+        for attempt in range(2):
+            try:
+                r = client.models.generate_content(model=model, contents=[prompt], config=cfg)
+                srcs = []
+                try:
+                    for c in (r.candidates[0].grounding_metadata.grounding_chunks or []):
+                        if c.web and c.web.uri:
+                            srcs.append(c.web.uri)
+                except Exception:
+                    pass
+                return r.text.strip(), srcs
+            except Exception as e:
+                last = e
+                msg = str(e)
+                log(f"[grounded {model}] {msg[:200]}")
                 if "NOT_FOUND" in msg or "404" in msg:
                     break
                 time.sleep(5 * (attempt + 1))
@@ -106,6 +150,8 @@ def pick_and_write(used):
         script = re.sub(r"\s+", " ", script).strip()
         fc = factcheck(topic, script)
         print("FACTCHECK:", fc.get("verdict"), fc.get("issues"))
+        RUNLOG["ideas"].append({"title": idea["title"], "verdict": fc.get("verdict"), "method": fc.get("method"),
+                                "issues": [str(i)[:200] for i in (fc.get("issues") or [])][:5]})
         if fc.get("verdict") in ("VERIFIED", "FIXED"):
             if fc["verdict"] == "FIXED" and 70 <= len(fc.get("corrected_script", "").split()) <= 170:
                 script = re.sub(r"\s+", " ", fc["corrected_script"]).strip()
@@ -114,23 +160,40 @@ def pick_and_write(used):
     return None, None, None, {"verdict": "UNVERIFIED", "issues": ["no verifiable idea after 3 attempts"], "sources": []}
 
 
+FC_RULES = ("Rules: if the whole story is real and every detail is supported, verdict VERIFIED. If some details are "
+            "wrong or unsupported but the core story is real, verdict FIXED and write corrected_script: same dramatic "
+            "style and length (about 120 words), keeping ONLY details you verified. If the core story cannot be verified "
+            "or seems invented, verdict UNVERIFIED. Return ONLY JSON: "
+            '{"verdict":"VERIFIED|FIXED|UNVERIFIED","issues":["..."],"corrected_script":"","sources":["urls"]}')
+
+
 def factcheck(topic, script):
+    head = ("You are a strict history fact-checker. Verify EVERY name, date, place, number and event in this voiceover "
+            "script about: " + topic + "\n\nSCRIPT:\n" + script + "\n\n")
+    # 1) with Google Search grounding (preferred)
     try:
-        res = ask(
-            "You are a strict history fact-checker. Use Google Search to verify EVERY name, date, place, number and "
-            "event in this voiceover script about: " + topic + "\n\nSCRIPT:\n" + script +
-            "\n\nRules: if the whole story is real and every detail is supported by reliable sources, verdict "
-            "VERIFIED. If some details are wrong or unsupported but the core story is real, verdict FIXED and write "
-            "corrected_script: same dramatic style and length, keeping ONLY details you verified. If the core story "
-            "cannot be verified or seems invented, verdict UNVERIFIED. Return ONLY JSON: "
-            '{"verdict":"VERIFIED|FIXED|UNVERIFIED","issues":["..."],"corrected_script":"","sources":["urls"]}',
-            as_json=True, grounded=True)
-        if not res.get("sources"):
-            res["verdict"] = "UNVERIFIED"          # no sources found = not verified
-            res.setdefault("issues", []).append("no sources returned")
+        text, srcs = ask_grounded(head + "Use Google Search to check each claim. " + FC_RULES)
+        res = _parse_json(text)
+        res["sources"] = sorted(set(srcs + [u for u in res.get("sources", []) if isinstance(u, str)]))
+        res["method"] = "google-search"
+        if not res["sources"] and res.get("verdict") == "VERIFIED":
+            res["verdict"] = "UNVERIFIED"
+            res.setdefault("issues", []).append("search found no sources")
         return res
     except Exception as e:
-        return {"verdict": "UNVERIFIED", "issues": [f"fact-check failed: {e}"], "sources": []}
+        log(f"grounded fact-check failed: {str(e)[:200]}")
+    # 2) fallback when search is unavailable: strict model-only check (clearly marked in meta.json)
+    try:
+        res = ask(head + "You cannot search the web now: keep ONLY facts you are highly confident are real and widely "
+                  "documented; delete or soften anything you are not sure about. " + FC_RULES, as_json=True)
+        res["method"] = "model-only"
+        res.setdefault("sources", [])
+        if res.get("verdict") == "VERIFIED":
+            res["verdict"] = "FIXED"
+            res["corrected_script"] = res.get("corrected_script") or script
+        return res
+    except Exception as e:
+        return {"verdict": "UNVERIFIED", "issues": [f"fact-check failed: {str(e)[:200]}"], "sources": [], "method": "error"}
 
 
 # ====================================================================== 2) voice
@@ -490,6 +553,16 @@ def STUB(prompt, as_json):
 
 
 def main():
+    try:
+        _main()
+    except Exception as e:
+        log(f"CRASH: {repr(e)[:250]}")
+        (ROOT / "status.txt").write_text("REJECTED")
+        write_run_log("crashed")
+        raise
+
+
+def _main():
     used_file = ROOT / "used_topics.json"
     used = json.loads(used_file.read_text()) if used_file.exists() else []
     topic, title, script, fc = pick_and_write(used)
@@ -497,6 +570,7 @@ def main():
     if not script:
         print("No verifiable story found today. Nothing produced.")
         status_file.write_text("REJECTED")
+        write_run_log("no-verifiable-story")
         return
     out_dir = ROOT / "videos" / f"{TODAY}_{slugify(title)}"
     tmp = ROOT / "_tmp"
@@ -562,7 +636,7 @@ def main():
         img.save(out_dir / "thumbnail.jpg", quality=92)
 
     meta.update({"topic": topic, "date": TODAY, "video": "video.mp4", "thumbnail": "thumbnail.jpg", "duration_sec": round(dur, 1),
-                 "factcheck": {"verdict": fc.get("verdict"), "sources": fc.get("sources", []), "issues": fc.get("issues", [])},
+                 "factcheck": {"verdict": fc.get("verdict"), "method": fc.get("method"), "sources": fc.get("sources", []), "issues": fc.get("issues", [])},
                  "qa_score": best[0] if best else 0, "qa_problems": best[3] if best else [], "publish_ok": bool(passed)})
     (out_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
 
@@ -576,6 +650,7 @@ def main():
     else:
         status_file.write_text("OK")
         print("DONE:", out_dir)
+    write_run_log("ok" if passed else "rejected-by-quality-gate", topic)
     used.append(title)
     used_file.write_text(json.dumps(used, ensure_ascii=False, indent=2))
     shutil.rmtree(tmp, ignore_errors=True)
