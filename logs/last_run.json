@@ -1,10 +1,6 @@
 {
   "errors": [
     "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
@@ -17,19 +13,21 @@
     "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
     "[gemini-2.5-flash-lite] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
     "grounded fact-check failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
-    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    "storyboard chunk 24 failed: Expecting property name enclosed in double quotes: line 1 column 1602 (char 1601)"
   ],
   "ideas": [
     {
-      "title": "The Kidnapped Roman Who Demanded a Higher Ransom",
+      "title": "The Pigeon That Saved 194 Men",
       "verdict": "FIXED",
       "method": "model-only",
-      "issues": []
+      "issues": [
+        "The pigeon G.I. Joe was a U.S. Army Pigeon Service bird during World War II (October 1943 in Italy, specifically regarding the village of Colviacco), not World War I (1918).",
+        "British forces and the 56th Brigade in WWI are incorrect; G.I. Joe served in Italy during WWII assisting the 56th London Infantry Division (British)."
+      ]
     }
   ],
   "date": "2026-12-05",
   "status": "ok",
-  "topic": "The Kidnapped Roman Who Demanded a Higher Ransom - When pirates capture young Julius Caesar, he insults their low ransom demand, acts like their commander, and promises to crucify them all—which he does weeks after his release.",
-  "time_utc": "2026-12-05T15:52:43"
+  "topic": "The Pigeon That Saved 194 Men - During WWI, a carrier pigeon named G.I. Joe flew 20 miles in just 20 minutes to deliver a stop-bombardment order just as Allied planes were about to drop payload on their own troops—only to discover the village they saved was already abandoned.",
+  "time_utc": "2026-12-05T16:41:15"
 }

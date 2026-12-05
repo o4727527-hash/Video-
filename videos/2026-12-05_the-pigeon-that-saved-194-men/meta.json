@@ -1,0 +1,38 @@
+{
+  "title": "The Pigeon That Saved 194 Men in WWII",
+  "thumb_text": "Pigeon Saves 194 Men",
+  "description": "During World War II, a carrier pigeon named G.I. Joe flew twenty miles in just twenty minutes to deliver a stop-bombardment order. His incredible flight arrived just as Allied bombers were taxiing for takeoff, saving the lives of 194 men.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WW2",
+    "#CarrierPigeon",
+    "#HeroicAnimals"
+  ],
+  "topic": "The Pigeon That Saved 194 Men - During WWI, a carrier pigeon named G.I. Joe flew 20 miles in just 20 minutes to deliver a stop-bombardment order just as Allied planes were about to drop payload on their own troops—only to discover the village they saved was already abandoned.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 83.8,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "Imperial War Museum - Dickin Medal recipients",
+      "U.S. Army Center of Military History"
+    ],
+    "issues": [
+      "The pigeon G.I. Joe was a U.S. Army Pigeon Service bird during World War II (October 1943 in Italy, specifically regarding the village of Colviacco), not World War I (1918).",
+      "British forces and the 56th Brigade in WWI are incorrect; G.I. Joe served in Italy during WWII assisting the 56th London Infantry Division (British)."
+    ]
+  },
+  "qa_score": 7.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "first frame character is cut off at the top",
+    "some captions are multi-word or punctuation-heavy instead of a single white caption word per frame",
+    "character consistency changes abruptly in terms of clothing and headgear across frames"
+  ],
+  "publish_ok": true
+}
