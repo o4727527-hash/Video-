@@ -1,0 +1,35 @@
+{
+  "title": "The Man Who Survived Two Atomic Bombs",
+  "thumb_text": "Surviving Two Nukes",
+  "description": "Tsutomu Yamaguchi survived the atomic bombing of Hiroshima and returned home to Nagasaki, only to survive the second nuclear blast just three kilometers away three days later. Miraculously, he lived to tell the unbelievable story.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WorldWar2",
+    "#Survior"
+  ],
+  "topic": "The Man Who Survived Two Atomic Bombs - Tsutomu Yamaguchi survived the Hiroshima nuclear blast, traveled home to Nagasaki, and was explaining the explosion to his boss when the second atomic bomb detonated right outside his window—and he survived that too.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 44.3,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.history.com/news/the-man-who-survived-two-atomic-bombs",
+      "https://www.nytimes.com/2010/01/07/world/asia/07yamaguchi.html",
+      "https://www.bbc.com/news/world-asia-pacific-10046642"
+    ],
+    "issues": []
+  },
+  "qa_score": 6.0,
+  "qa_problems": [
+    "Captions contain multiple words instead of a single word per frame (e.g., 'Sudamuyamaguchi').",
+    "Some captions are placed awkwardly near the bottom edge.",
+    "Character style is inconsistent in clothing and facial features between the two image sets.",
+    "Camera angles lack dynamic variety in several consecutive static frames."
+  ],
+  "publish_ok": false
+}
