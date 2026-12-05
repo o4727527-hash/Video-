@@ -1,0 +1,41 @@
+{
+  "title": "61-Year-Old Farmer Beats Elite Athletes in Gumboots",
+  "thumb_text": "Farmer Beats Elites",
+  "description": "In 1983, a 61-year-old potato farmer named Cliff Young shocked the world by winning the 544-mile Sydney to Melbourne ultramarathon. Wearing work boots and running without sleep for five days, he defeated elite athletes by ten hours.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#CliffYoung",
+    "#Ultramarathon",
+    "#Inspiration"
+  ],
+  "topic": "The 61-Year-Old Farmer Who Beat Elite Athletes - A 61-year-old potato farmer entered a 544-mile ultra-marathon wearing work boots and gumboots, shocking the world by running through five days without sleeping to win by ten hours.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 73.6,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliff_Young_(athlete)",
+      "https://www.abc.net.au/news/2013-04-26/the-legend-of-cliff-young/4651736"
+    ],
+    "issues": [
+      "Cliff Young was a sheep farmer, not a potato farmer.",
+      "He wore woollen clothes and work boots or gumboots, but 'work overalls and heavy boots' is slightly imprecise compared to his famous wool trousers and cap.",
+      "The prize money was $10,000 Australian dollars, which he distributed among the other runners, but the exact distribution details vary slightly in popular legend versus official accounts.",
+      "The sleep deprivation detail is often exaggerated in folklore; while he slept very little (perhaps an hour or two total over the race), claiming 'without a single minute of sleep' is historically debated."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "captions contain multiple hyphenated or separated words instead of a single word per frame",
+    "second frame cuts off the character's head at the top",
+    "inconsistent character styling (e.g., introduction of a different angry character in a black shirt in frame 6)",
+    "repetitive backgrounds and static character poses across multiple frames"
+  ],
+  "publish_ok": false
+}
