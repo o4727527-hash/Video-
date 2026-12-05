@@ -16,18 +16,22 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update
-          sudo apt-get install -y blender
+          sudo apt-get install -y blender xvfb libgl1-mesa-dri
           mkdir -p logs
           blender --version | head -2 | tee logs/blender_version.txt
           nproc | tee logs/cpu_count.txt
 
-      - name: Render small test frame
+      - name: Cycles 1080x1920 (32 samples, fixed colours + ink lines)
         continue-on-error: true
-        run: blender -b -P blender_test.py -- 540 960 16 logs/b_test_small.png
+        run: blender -b -P blender_test.py -- 1080 1920 32 logs/c_cycles32.png CYCLES
 
-      - name: Render full-size test frame
+      - name: Cycles 1080x1920 (96 samples, higher quality)
         continue-on-error: true
-        run: blender -b -P blender_test.py -- 1080 1920 32 logs/b_test_full.png
+        run: blender -b -P blender_test.py -- 1080 1920 96 logs/c_cycles96.png CYCLES
+
+      - name: EEVEE 1080x1920 (needs a virtual display, software OpenGL)
+        continue-on-error: true
+        run: xvfb-run -a blender -b -P blender_test.py -- 1080 1920 32 logs/c_eevee32.png EEVEE
 
       - name: Commit results
         if: always()
