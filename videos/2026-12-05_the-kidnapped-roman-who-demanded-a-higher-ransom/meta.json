@@ -1,0 +1,35 @@
+{
+  "title": "When Julius Caesar Demanded A Higher Ransom!",
+  "thumb_text": "He Demanded More Ransom",
+  "description": "In 75 BC, pirates captured a young Julius Caesar and demanded twenty talents of silver. Caesar forced them to ask for fifty talents, and after his release, he hunted them down and crucified every single one of them.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#JuliusCaesar",
+    "#RomanHistory",
+    "#History"
+  ],
+  "topic": "The Kidnapped Roman Who Demanded a Higher Ransom - When pirates capture young Julius Caesar, he insults their low ransom demand, acts like their commander, and promises to crucify them all—which he does weeks after his release.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 72.8,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/The_Caesars/Julius*.html"
+    ],
+    "issues": []
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Fix inconsistent caption formatting (some are lowercase with punctuation, others hyphenated)",
+    "Improve camera framing on the fourth frame to avoid cutting off the character's head at the top",
+    "Maintain consistent background settings between dock and beach scenes to avoid jarring jumps"
+  ],
+  "publish_ok": true
+}
