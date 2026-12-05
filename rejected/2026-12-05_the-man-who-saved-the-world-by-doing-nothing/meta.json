@@ -1,0 +1,35 @@
+{
+  "title": "The Man Who Saved The World By Doing Nothing",
+  "thumb_text": "He Refused To Launch",
+  "description": "In 1983, Soviet officer Stanislav Petrov broke military protocol and refused to launch a retaliatory nuclear strike after his system falsely detected inbound American missiles. Betting his life on a hunch, he correctly realized the system had mistaken sunlight reflecting off clouds for a real attack.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#ColdWar",
+    "#StanislavPetrov"
+  ],
+  "topic": "The Man Who Saved the World by Doing Nothing - When Soviet radar detected five incoming American nuclear missiles in 1983, officer Stanislav Petrov broke military protocol and refused to launch a retaliatory strike—betting his life on a hunch that turned out to be sunlight reflecting off clouds.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 87.1,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.bbc.com/news/world-europe-24280831",
+      "https://www.un.org/unoda/en/spotlight/stanislav-petrov"
+    ],
+    "issues": []
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Frame 1 cuts off the character's head entirely, leaving only legs and torso visible.",
+    "Frame 7 is completely empty of characters, showing only a background floor.",
+    "Captions are lowercase and inconsistent in capitalization rules.",
+    "Some captions appear tiny and lack emphasis or strong styling for high engagement shorts."
+  ],
+  "publish_ok": false
+}
