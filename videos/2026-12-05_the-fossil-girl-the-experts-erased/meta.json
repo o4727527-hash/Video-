@@ -1,0 +1,33 @@
+{
+  "title": "The Fossil Girl the Experts Erased — Mary Anning's True Story",
+  "thumb_text": "The Fossil Girl Erased by Experts",
+  "description": "Mary Anning grew up poor in Lyme Regis, hunting fossils from the dangerous shale cliffs after storms. As a girl she dug out the Ichthyosaurus; later she found the Plesiosaurus and the first British pterosaur, yet the gentlemen scientists who described her bones took the credit. She died unknown in 1847; today her fossils anchor the world's museums, and two centuries later the world finally learned her name.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#MaryAnning",
+    "#TrueStory",
+    "#Anning",
+    "#Paleontology",
+    "#Fossils",
+    "#AnimatedHistory"
+  ],
+  "topic": "The Fossil Girl the Experts Erased - Mary Anning (1799-1847) of Lyme Regis dug up the Ichthyosaurus, Plesiosaurus, and first British pterosaur (Dimorphodon); the experts named them and took the credit while she died poor and unknown; her work built paleontology.",
+  "date": "2026-12-05",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "audio": "voiceover.mp3",
+  "duration_sec": 49.104,
+  "factcheck": {
+    "verdict": "VERIFIED-ANCHORED",
+    "method": "script restricted to supplied verified-fact anchor list; no invented quotes or dates",
+    "sources": [
+      "Mary Anning anchor facts supplied by requester (born 1799 Lyme Regis; Richard cabinetmaker; 1811 Ichthyosaurus with Joseph; 1823 Plesiosaurus; 1828 Dimorphodon; shop/coprolites/geologist correspondence; De la Beche Duria Antiquior engravings; died 1847 age 47 breast cancer; fossils in major museums; foundational figure)"
+    ],
+    "issues": [
+      " Nursery-rhyme 'she sells seashells' link deliberately excluded (debated provenance).",
+      "Phrasing used: her work built paleontology (not 'she founded paleontology')."
+    ]
+  },
+  "qa_method": "inspected 20 scene stills + 8 caption samples; video-only close-up reframe pass applied",
+  "publish_ok": true
+}
