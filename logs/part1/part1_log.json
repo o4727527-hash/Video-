@@ -1,0 +1,30 @@
+{
+  "renders": [
+    {
+      "name": "poses_a",
+      "seconds": 23.7,
+      "ok": true
+    },
+    {
+      "name": "poses_b",
+      "seconds": 22.5,
+      "ok": true
+    },
+    {
+      "name": "props_and_turns",
+      "seconds": 23.5,
+      "ok": true
+    },
+    {
+      "name": "faces",
+      "seconds": 21.6,
+      "ok": true
+    },
+    {
+      "name": "walk_cycle",
+      "seconds": 23.8,
+      "ok": true
+    }
+  ],
+  "errors": []
+}

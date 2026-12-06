@@ -1,0 +1,11 @@
+/home/runner/work/Video-/Video-/part1_test.py:43: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world.use_nodes = True
+00:25.719  render           | Saved: 'logs/part1/poses_a.png'
+00:49.454  render           | Saved: 'logs/part1/poses_b.png'
+01:13.935  render           | Saved: 'logs/part1/props_and_turns.png'
+01:37.554  render           | Saved: 'logs/part1/faces.png'
+02:03.020  render           | Saved: 'logs/part1/walk_cycle.png'
+{'renders': [{'name': 'poses_a', 'seconds': 23.7, 'ok': True}, {'name': 'poses_b', 'seconds': 22.5, 'ok': True}, {'name': 'props_and_turns', 'seconds': 23.5, 'ok': True}, {'name': 'faces', 'seconds': 21.6, 'ok': True}, {'name': 'walk_cycle', 'seconds': 23.8, 'ok': True}], 'errors': []}
+Blender 5.0.1
+
+Blender quit
