@@ -121,7 +121,7 @@ try:
     sc = reset()
     period = 1 / 1.9
     for i in range(8):
-        ch = C.build_character(LOOKS["blue"], loc=((i - 3.5) * 1.15, 0, 0), yaw=90 if False else 0, name=f"w{i}", phase=0)
+        ch = C.build_character(LOOKS["blue"], loc=((i - 3.5) * 1.15, 0, 0), yaw=50, name=f"w{i}", phase=0)
         C.pose(ch, "walk", i * period / 8)
     camera(sc, (0, -9.0, 1.2), (0, 0, 0.95))
     render(sc, "walk_cycle", 1920, 1080)
