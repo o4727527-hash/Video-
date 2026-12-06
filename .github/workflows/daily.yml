@@ -1,7 +1,8 @@
 name: Daily History Short
 
 on:
-  # schedule disabled: replaced by the 3D workflow "Make Short (3D)" (3 films per day)
+  schedule:
+    - cron: "0 8 * * *"   # 08:00 UTC = 09:00 Morocco (UTC+1). In Ramadan (UTC+0) change to "0 9 * * *"
   workflow_dispatch:       # manual run button for testing
 
 permissions:
