@@ -1,0 +1,37 @@
+{
+  "title": "The Pirate Queen Who Retired Rich",
+  "thumb_text": "She Outsmarted An Empire",
+  "description": "Ching Shih commanded an 80,000-strong pirate fleet that crushed the Imperial Chinese Navy. She then forced the Emperor to grant her total immunity, let her keep her plunder, and pay her a pension until she died peacefully at age 69.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Pirates",
+    "#ChingShih",
+    "#History"
+  ],
+  "topic": "The Pirate Queen Who Retired Rich - Ching Shih built a syndicate of 80,000 pirates that crushed the Imperial Chinese Navy, then forced the Emperor to grant her total immunity, let her keep all her plunder, and pay her a pension until she died peacefully at age 69.",
+  "date": "2026-12-06",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 69.3,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.britannica.com/biography/Zheng-Yi-Sao",
+      "https://www.worldhistory.org/Zheng_Yi_Sao/"
+    ],
+    "issues": [
+      "The script states Ching Shih 'defeats them all' referring to British and Portuguese warships. While she repeatedly destroyed Qing provincial fleets, her engagements with Portuguese forces (such as the Battle of the Tiger's Mouth in 1809) ended in a stalemate/escape rather than a decisive military victory over European navies.",
+      "The 1810 amnesty negotiations were conducted primarily with Qing Governor-General Zhang Bailing representing Emperor Jiaqing, triggered partly by internal conflict between the Red Flag Fleet and Black Flag Fleet, rather than solely by Ching Shih defeating combined international navies."
+    ]
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Several frames feature repetitive background settings with minimal variation in ship positioning",
+    "Some character framing appears slightly awkward with limbs partially cut off"
+  ],
+  "publish_ok": true
+}
