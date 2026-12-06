@@ -1,0 +1,187 @@
+name: Make Short (3D)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = quick end-to-end check (tiny renders, no AI calls) | real = full quality Short"
+        type: choice
+        default: test
+        options:
+          - test
+          - real
+  # Enable the daily schedule only after a successful test and a first real run:
+  # schedule:
+  #   - cron: "0 8 * * *"
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: make-short-3d
+  cancel-in-progress: false
+
+env:
+  MODE: ${{ github.event_name == 'schedule' && 'real' || inputs.mode || 'test' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    outputs:
+      ok: ${{ steps.plan.outputs.ok }}
+      chunks: ${{ steps.plan.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng libcairo2 blender fonts-dejavu-core
+      - name: Caption font
+        run: |
+          mkdir -p fonts
+          curl -sSL -o fonts/LilitaOne-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/LilitaOne-Regular.ttf || true
+      - name: Python packages
+        run: |
+          pip install --upgrade pip
+          pip install google-genai soundfile cairosvg cairocffi pillow numpy
+          if [ "$MODE" = "real" ]; then pip install "kokoro>=0.9.4" faster-whisper; fi
+      - name: Plan (idea, script, fact-check, voice, storyboard, preview review)
+        id: plan
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python plan3d.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plan
+          path: plan/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: previews
+          path: _tmp/previews/
+          if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: runlog
+          path: logs/
+          if-no-files-found: ignore
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ok == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender and ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y blender ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: plan
+      - name: Render this chunk (frames are resumable, two passes)
+        run: |
+          mkdir -p frames
+          for try in 1 2; do
+            blender -b -P render_chunk.py -- plan=plan/plan.json mode=chunk chunk=${{ matrix.chunk }} out=frames || true
+          done
+          python3 encode_chunk.py plan/plan.json ${{ matrix.chunk }} frames chunk_${{ matrix.chunk }}.mp4
+          cp frames/errors.txt render_errors_${{ matrix.chunk }}.txt || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: |
+            chunk_${{ matrix.chunk }}.mp4
+            render_errors_${{ matrix.chunk }}.txt
+
+  assemble:
+    needs: [plan, render]
+    if: ${{ !cancelled() && needs.plan.outputs.ok == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: System packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2 fonts-dejavu-core
+      - name: Caption font
+        run: |
+          mkdir -p fonts
+          curl -sSL -o fonts/LilitaOne-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/LilitaOne-Regular.ttf || true
+      - name: Python packages
+        run: pip install google-genai soundfile cairosvg cairocffi pillow numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: chunks
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: runlog
+          path: logs
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: previews
+          path: previews
+      - name: Assemble the film
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python assemble3d.py
+      - name: Commit results
+        run: |
+          git config user.name "history-bot"
+          git config user.email "history-bot@users.noreply.github.com"
+          STATUS=$(cat status.txt 2>/dev/null || echo REJECTED)
+          if [ "$STATUS" = "TEST" ]; then
+            mkdir -p logs/e2e
+            cp chunks/render_errors_*.txt logs/e2e/ 2>/dev/null || true
+            cp -r previews logs/e2e/previews 2>/dev/null || true
+            MSG="3D end-to-end test results"
+          elif [ "$STATUS" = "OK" ]; then
+            MSG="New Short $(date -u +%F)"
+          else
+            MSG="Rejected Short $(date -u +%F)"
+          fi
+          git add videos rejected logs used_topics.json 2>/dev/null || true
+          git commit -m "$MSG" || echo "nothing to commit"
+          git pull --rebase || true
+          git push
+
+  report:
+    needs: plan
+    if: ${{ !cancelled() && needs.plan.outputs.ok != 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: runlog
+          path: logs
+      - name: Commit the run log (no video today)
+        run: |
+          git config user.name "history-bot"
+          git config user.email "history-bot@users.noreply.github.com"
+          git add logs 2>/dev/null || true
+          git commit -m "Rejected Short $(date -u +%F) (no video, see logs/last_run.json)" || echo "nothing to commit"
+          git pull --rebase || true
+          git push
