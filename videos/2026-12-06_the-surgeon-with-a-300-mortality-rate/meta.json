@@ -1,0 +1,36 @@
+{
+  "title": "The Surgeon With a 300% Mortality Rate",
+  "thumb_text": "300% Mortality Rate",
+  "description": "Victorian surgeon Robert Liston operated with terrifying speed, resulting in a single surgery that accidentally killed a patient, an assistant, and a spectator. This bizarre incident created a mathematically impossible three hundred percent death rate.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#VictorianHistory",
+    "#MedicalHistory"
+  ],
+  "topic": "The Surgeon with a 300% Mortality Rate - Victorian surgeon Robert Liston operated with such frantic speed that he accidentally amputated a patient's fingers and killed an assistant, resulting in a 300% death rate for a single surgery.",
+  "date": "2026-12-06",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 70.2,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "Historical accounts of Robert Liston and his famous 300% mortality rate operation"
+    ],
+    "issues": [
+      "The patient did not die on the operating table from post-operative infection, but rather both the patient and the assistant died later of gangrene/infection.",
+      "The spectator did not die of sheer fright instantly on the spot; rather, he thought he was stabbed, collapsed from fright, and died of shock, though this part of the tale is widely considered an apocryphal or exaggerated anecdote."
+    ]
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Ensure caption text colour is consistently pure white for better readability across all frames.",
+    "Refine the font style for captions to maintain a unified typography throughout the animation.",
+    "Fix minor overlapping artifacts in character limbs during fast action sequences."
+  ],
+  "publish_ok": true
+}

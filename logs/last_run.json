@@ -16,14 +16,17 @@
   ],
   "ideas": [
     {
-      "title": "The Man Who Saved the World by Doing Nothing",
+      "title": "The Surgeon with a 300% Mortality Rate",
       "verdict": "FIXED",
       "method": "model-only",
-      "issues": []
+      "issues": [
+        "The patient did not die on the operating table from post-operative infection, but rather both the patient and the assistant died later of gangrene/infection.",
+        "The spectator did not die of sheer fright instantly on the spot; rather, he thought he was stabbed, collapsed from fright, and died of shock, though this part of the tale is widely considered an apocr"
+      ]
     }
   ],
-  "date": "2026-12-05",
-  "status": "rejected-by-quality-gate",
-  "topic": "The Man Who Saved the World by Doing Nothing - When Soviet radar detected five incoming American nuclear missiles in 1983, officer Stanislav Petrov broke military protocol and refused to launch a retaliatory strike—betting his life on a hunch that turned out to be sunlight reflecting off clouds.",
-  "time_utc": "2026-12-05T22:43:52"
+  "date": "2026-12-06",
+  "status": "ok",
+  "topic": "The Surgeon with a 300% Mortality Rate - Victorian surgeon Robert Liston operated with such frantic speed that he accidentally amputated a patient's fingers and killed an assistant, resulting in a 300% death rate for a single surgery.",
+  "time_utc": "2026-12-06T00:23:55"
 }
