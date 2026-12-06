@@ -1,0 +1,90 @@
+{
+  "renders": [
+    {
+      "name": "deck_day_wide",
+      "seconds": 21.6,
+      "ok": true
+    },
+    {
+      "name": "deck_sunset_wide",
+      "seconds": 21.4,
+      "ok": true
+    },
+    {
+      "name": "beach_day_wide",
+      "seconds": 20.3,
+      "ok": true
+    },
+    {
+      "name": "town_sunset_wide",
+      "seconds": 26.1,
+      "ok": true
+    },
+    {
+      "name": "town_night_wide",
+      "seconds": 26.4,
+      "ok": true
+    },
+    {
+      "name": "field_day_wide",
+      "seconds": 21.2,
+      "ok": true
+    },
+    {
+      "name": "hall_day_wide",
+      "seconds": 28.9,
+      "ok": true
+    },
+    {
+      "name": "beach_dawn_wide",
+      "seconds": 20.5,
+      "ok": true
+    },
+    {
+      "name": "shot_wide",
+      "seconds": 21.8,
+      "ok": true
+    },
+    {
+      "name": "shot_medium",
+      "seconds": 24.9,
+      "ok": true
+    },
+    {
+      "name": "shot_closeup",
+      "seconds": 25.4,
+      "ok": true
+    },
+    {
+      "name": "fx_explosion_0.25",
+      "seconds": 25.9,
+      "ok": true
+    },
+    {
+      "name": "fx_explosion_0.7",
+      "seconds": 28.9,
+      "ok": true
+    },
+    {
+      "name": "fx_fire_0.5",
+      "seconds": 24.5,
+      "ok": true
+    },
+    {
+      "name": "fx_splinters_0.5",
+      "seconds": 25.0,
+      "ok": true
+    },
+    {
+      "name": "fx_splash_0.5",
+      "seconds": 26.8,
+      "ok": true
+    },
+    {
+      "name": "fx_confetti_1.0",
+      "seconds": 24.9,
+      "ok": true
+    }
+  ],
+  "errors": []
+}
