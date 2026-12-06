@@ -1,0 +1,39 @@
+name: 3D Part 1+2 test (characters, worlds, camera, effects)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Blender
+        run: sudo apt-get update && sudo apt-get install -y blender
+
+      - name: Part 1 (characters) - second round
+        continue-on-error: true
+        run: |
+          mkdir -p logs/part1
+          blender -b -P part1_test.py -- logs/part1 2>&1 | tail -30 | tee logs/part1/stdout.txt
+
+      - name: Part 2 (worlds, camera, effects)
+        continue-on-error: true
+        run: |
+          mkdir -p logs/part2
+          blender -b -P part2_test.py -- logs/part2 2>&1 | tail -40 | tee logs/part2/stdout.txt
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "history-bot"
+          git config user.email "history-bot@users.noreply.github.com"
+          git add logs
+          git commit -m "3D part 1+2 results" || echo "nothing to commit"
+          git pull --rebase || true
+          git push
