@@ -1,0 +1,2 @@
+chunk 0: rendered 120 frames in 386s
+chunk 0: rendered 0 frames in 0s

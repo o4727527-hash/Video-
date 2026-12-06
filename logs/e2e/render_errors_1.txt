@@ -1,0 +1,2 @@
+chunk 1: rendered 120 frames in 253s
+chunk 1: rendered 0 frames in 0s

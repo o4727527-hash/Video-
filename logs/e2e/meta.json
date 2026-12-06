@@ -1,0 +1,29 @@
+{
+  "title": "Test Story",
+  "thumb_text": "Test Story",
+  "description": "",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory"
+  ],
+  "topic": "Test Story - a test",
+  "date": "2026-12-06",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 14.0,
+  "engine": "blender-3d",
+  "mode": "test",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "method": "google-search",
+    "sources": [
+      "https://example.org"
+    ],
+    "issues": []
+  },
+  "qa_score": 8,
+  "qa_vision": true,
+  "qa_problems": [],
+  "preview_score": 8,
+  "publish_ok": false
+}
