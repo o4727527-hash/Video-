@@ -42,7 +42,7 @@ def material(key, color, rough=0.55, stripe=None):
         wv = nt.nodes.new("ShaderNodeTexWave")
         wv.wave_type = "BANDS"
         wv.bands_direction = "Z"
-        wv.inputs["Scale"].default_value = 7.0
+        wv.inputs["Scale"].default_value = 5.0
         wv.inputs["Distortion"].default_value = 0.0
         ramp = nt.nodes.new("ShaderNodeValToRGB")
         ramp.color_ramp.interpolation = "CONSTANT"
@@ -158,7 +158,7 @@ def build_character(look, loc=(0, 0, 0), yaw=0.0, scale=1.0, expression="neutral
     root.scale = (scale, scale, scale)
     LEG, TORSO, HR = 0.34, 0.5, 0.32
     hip = empty(name + "_hip", root, (0, 0, LEG * 2))
-    sphere(name + "_torso", hip, (0, 0, TORSO * 0.5), 0.5, body_m, (0.36, 0.3, TORSO * 0.62))
+    sphere(name + "_torso", hip, (0, 0, TORSO * 0.52), 0.5, body_m, (0.34, 0.28, TORSO * 1.12))
     chest = empty(name + "_chest", hip, (0, 0, TORSO - 0.04))
     head = empty(name + "_head", chest, (0, 0, 0.04))
     sphere(name + "_skull", head, (0, 0, HR), HR, white)
@@ -168,21 +168,20 @@ def build_character(look, loc=(0, 0, 0), yaw=0.0, scale=1.0, expression="neutral
     for s in (-1, 1):
         ex, ez = s * HR * 0.38, HR * 1.06
         ey = -math.sqrt(max(HR * HR - ex * ex - (ez - HR) ** 2, 0.001)) + 0.005
-        rad = HR * (0.17 if ek == "wide" else 0.13)
-        e = sphere(name + "_eye", head, (ex, ey, ez), rad, material("eyewhite", (1, 1, 1), 0.3), (1, 0.4, 1))
-        eyes.append(e)
-        if ek == "dot":
-            e.scale = (0.5, 0.4, 0.5)
-            e.data.materials[0] = black
+        rad = HR * {"wide": 0.21, "dot": 0.16, "half": 0.16, "arc": 0.16}.get(ek, 0.16)
+        if ek == "arc":                                                   # eyes squeezed shut (laughing)
+            e = sphere(name + "_eye", head, (ex, ey, ez), rad, black, (1.0, 0.3, 0.14))
+            eyes.append(e)
         else:
-            p = sphere(name + "_pupil", head, (ex, ey - rad * 0.3, ez), rad * 0.5, black, (1, 0.5, 1))
+            e = sphere(name + "_eye", head, (ex, ey, ez), rad, material("eyewhite", (1, 1, 1), 0.3), (1, 0.4, 1))
+            eyes.append(e)
+            p = sphere(name + "_pupil", head, (ex + s * rad * 0.1, ey - rad * 0.33, ez), rad * (0.62 if ek == "wide" else 0.5), black, (1, 0.5, 1))
             pupils.append(p)
-        br = cyl(name + "_brow", head, (ex, ey - 0.005, ez + HR * 0.2), 0.012, HR * 0.4, black,
-                 rot=(math.pi / 2 * 0, math.pi / 2, 0))
+        br = cyl(name + "_brow", head, (ex, ey - 0.005, ez + HR * 0.24), 0.012, HR * 0.42, black)
         br.rotation_euler = (0, math.pi / 2 + s * bt, 0)
         brows.append(br)
         if ek == "half":
-            lid = sphere(name + "_lid", head, (ex, ey - 0.004, ez + rad * 0.55), rad * 1.05, white, (1, 0.45, 0.55))
+            sphere(name + "_lid", head, (ex, ey - 0.004, ez + rad * 0.5), rad * 1.05, white, (1, 0.45, 0.55))
     mouth_loc = (0, -math.sqrt(max(HR * HR - (HR * 0.35) ** 2, 0.001)) + 0.004, HR * 0.55)
     mouth = None
     if mk in ("smile", "frown", "flat", "smirk"):
@@ -215,7 +214,8 @@ def build_character(look, loc=(0, 0, 0), yaw=0.0, scale=1.0, expression="neutral
         sphere(f"{name}_foot{side}", kn, (0, -0.05, -LEG + 0.03), 0.06, black, (0.9, 1.7, 0.6))
         J["hp" + side], J["kn" + side] = hp, kn
     eye_z = [e.scale.z for e in eyes]
-    ch = dict(name=name, eye_z=eye_z, root=root, hip=hip, chest=chest, head=head, j=J, mouth=mouth, mouth_kind=mk, eyes=eyes,
+    mouth_base_z = mouth.scale.z if mouth is not None else 1.0
+    ch = dict(name=name, eye_z=eye_z, mouth_base_z=mouth_base_z, root=root, hip=hip, chest=chest, head=head, j=J, mouth=mouth, mouth_kind=mk, eyes=eyes,
               phase=phase, leg=LEG, base_hip_z=LEG * 2, scale=scale, loc=Vector(loc))
     if prop and prop != "none":
         _prop(ch, prop)
@@ -249,7 +249,7 @@ def _prop(ch, kind):
 
 
 def _set(j, fwd=0.0, side=0.0, twist=0.0):
-    j.rotation_euler = (-fwd, side, twist)
+    j.rotation_euler = (-fwd, -side, twist)
 
 
 def pose(ch, action, t, extra_phase=0.0):
@@ -339,4 +339,4 @@ def pose(ch, action, t, extra_phase=0.0):
         e.scale.z = 0.05 if blink else z0
     if ch["mouth"] is not None and talk and ch["mouth_kind"] in ("smile", "flat", "smirk", "open", "grin", "o"):
         if ch["mouth_kind"] in ("open", "o", "grin"):
-            ch["mouth"].scale.z = max(0.4, 0.6 + 0.6 * abs(s(t * 14 + ph)))
+            ch["mouth"].scale.z = ch["mouth_base_z"] * (0.55 + 0.9 * abs(s(t * 14 + ph)))
