@@ -45,6 +45,7 @@ def init_render():
     sc.render.image_settings.file_format = "PNG"
     try:
         sc.view_settings.view_transform = "Standard"
+        sc.view_settings.exposure = -0.4
     except Exception:
         pass
     try:
@@ -84,7 +85,7 @@ class Stage:
                     yaw = 60 if end[0] > x else -60
             if yaw is None:
                 yaw = 35 * c.get("facing", 1)
-            ch = C.build_character(c["look"], loc=(x, y, 0), yaw=yaw, scale=c.get("scale", 1.0), expression=c.get("expression", "neutral"),
+            ch = C.build_character(c["look"], loc=(x, y, 0), yaw=yaw, scale=c.get("scale", 1.0) * 1.25, expression=c.get("expression", "neutral"),
                                    prop=c.get("prop", "none"), phase=c.get("phase", 0.0), name=f"c{k}")
             self.chars.append((ch, c, (x, y), end))
         self.fx = []
