@@ -30,6 +30,7 @@
     "[gemini-3.5-flash] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "[gemini-3.5-flash] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "attempt 1: preview score 8 (vision ran: True); rules: []",
     "attempt 1: preview score 8 (vision ran: True); rules: []"
   ],
   "ideas": [
@@ -43,5 +44,5 @@
   "date": "2026-12-06",
   "status": "ok",
   "topic": "Test Story - a test",
-  "time_utc": "2026-12-06T23:11:03+00:00"
+  "time_utc": "2026-12-06T23:27:12+00:00"
 }
