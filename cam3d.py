@@ -2,7 +2,7 @@
 import bpy, math, random
 from mathutils import Vector, Quaternion
 
-SHOTS = {"wide": (11.0, 1.9, 28), "medium": (6.6, 1.5, 35), "closeup": (3.5, 1.65, 50)}
+SHOTS = {"wide": (8.6, 1.9, 28), "medium": (5.2, 1.5, 35), "closeup": (3.0, 1.7, 50)}
 MOVES = ["push_in", "pull_out", "pan_left", "pan_right", "tilt_up", "tilt_down", "orbit", "shake", "drift"]
 
 
