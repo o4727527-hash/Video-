@@ -10,9 +10,10 @@ on:
         options:
           - test
           - real
-  # Enable the daily schedule only after a successful test and a first real run:
-  # schedule:
-  #   - cron: "0 8 * * *"
+  schedule:                 # 3 films per day (UTC): 02:00, 10:00, 18:00 = 03:00, 11:00, 19:00 Morocco (UTC+1)
+    - cron: "0 2 * * *"
+    - cron: "0 10 * * *"
+    - cron: "0 18 * * *"
 
 permissions:
   contents: write
