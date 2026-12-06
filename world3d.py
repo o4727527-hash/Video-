@@ -69,10 +69,10 @@ def plane(m, loc, size, rot=(0, 0, 0)):
 
 # ------------------------------------------------------------------ sky + lights
 TOD = {   # sun elevation, azimuth, sun colour, sun energy, sky strength, fill colour, fill energy
-    "day": (52, 35, "#fff4e0", 3.4, 1.0, "#bcd8ff", 120),
-    "sunset": (7, 70, "#ff9a4a", 4.0, 0.9, "#ffb0a0", 160),
-    "dawn": (5, -60, "#ffb8a8", 3.0, 0.85, "#c8b0ff", 140),
-    "night": (-25, 40, "#9db8ff", 1.0, 0.12, "#6a7cff", 260),
+    "day": (52, 35, "#fff4e0", 2.1, 0.55, "#bcd8ff", 45),
+    "sunset": (7, 70, "#ff9a4a", 3.0, 0.6, "#ffb0a0", 70),
+    "dawn": (5, -60, "#ffb8a8", 2.4, 0.6, "#c8b0ff", 60),
+    "night": (-25, 40, "#9db8ff", 1.3, 0.1, "#6a7cff", 160),
 }
 
 
@@ -229,7 +229,7 @@ def build_world(kind="deck", tod="day", seed=1):
         rock_pillars(rng, 38, tod)
         clouds(rng, 5, 45, tod)
     elif kind == "town":
-        tiles(rng, -14, 14, -9, 12, "#a6a29a", "#9a968e", 1.2)
+        tiles(rng, -14, 14, -9, 12, "#8d8678", "#7e776a", 1.2)
         wall_cols = ["#e8c9a0", "#d9a07a", "#c98f8f", "#a9c2d9", "#e3d48f"]
         roof = _mat("roofm", "#8e3a2b", 0.8)
         glow = _mat("windowglow", "#ffd47a", 0.4, emission=(6 if night else 0.6))
@@ -264,7 +264,7 @@ def build_world(kind="deck", tod="day", seed=1):
                 ball(leaf, (tx + rng.uniform(-0.5, 0.5), ty + rng.uniform(-0.5, 0.5), 3.8 + k * 0.7), 1.7 - k * 0.3)
         clouds(rng, 6, 45, tod)
     elif kind == "hall":
-        tiles(rng, -10, 10, -9, 14, "#cfc7b8", "#8f8878", 1.5)
+        tiles(rng, -10, 10, -9, 14, "#a89f8c", "#7a7262", 1.5)
         wall = _mat("hallwall", "#b8a58a", 0.9)
         box(wall, (0, 14, 5), (22, 0.6, 10))
         box(wall, (-10, 3, 5), (0.6, 24, 10))
