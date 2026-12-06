@@ -39,16 +39,18 @@ def log(msg):
 def write_run_log(status, topic=None):
     d = ROOT / "logs"
     d.mkdir(exist_ok=True)
+    p = d / "last_run.json"
+    try:
+        old = json.loads(p.read_text()) if p.exists() else {}
+    except Exception:
+        old = {}
+    if old.get("date") == TODAY:                        # merge with what an earlier job of the same run wrote
+        RUNLOG["errors"] = (old.get("errors", []) + RUNLOG["errors"])[-60:]
+        if not RUNLOG["ideas"]:
+            RUNLOG["ideas"] = old.get("ideas", [])
     RUNLOG.update({"date": TODAY, "status": status, "topic": topic,
-                   "time_utc": datetime.datetime.utcnow().isoformat(timespec="seconds")})
-    (d / "last_run.json").write_text(json.dumps(RUNLOG, ensure_ascii=False, indent=2))
-
-W, H, FPS = E.W, E.H, E.FPS
-
-if not TEST_MODE:
-    from google import genai
-    from google.genai import types
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip())
+                   "time_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
+    p.write_text(json.dumps(RUNLOG, ensure_ascii=False, indent=2))
 
 
 # ====================================================================== model helpers
