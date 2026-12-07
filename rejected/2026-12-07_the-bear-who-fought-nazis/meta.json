@@ -1,0 +1,41 @@
+{
+  "title": "The Bear Who Fought Nazis in WWII",
+  "thumb_text": "The Bear Soldier",
+  "description": "During the Battle of Monte Cassino, an officially enlisted Syrian brown bear named Wojtek helped Polish soldiers by carrying heavy artillery shells under fire. After the war, he retired to the Edinburgh Zoo, where he remained a beloved symbol of the Polish forces until his death in 1963.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WW2",
+    "#Wojtek",
+    "#MilitaryHistory"
+  ],
+  "topic": "The Bear Who Fought Nazis - Polish soldiers enlisted a Syrian brown bear named Wojtek as an official corporal who carried live artillery shells under heavy fire at the Battle of Monte Cassino.",
+  "date": "2026-12-07",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 74.6,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.iwm.org.uk/history/wojtek-the-bear-soldier",
+      "https://www.bbc.com/news/magazine-17184478"
+    ],
+    "issues": [
+      "Wojtek's weight as 500 pounds is an estimate, often cited around 220-500 lbs, but better left general or removed for strict accuracy.",
+      "The exact rank at Monte Cassino is often debated as Private, though he was officially on the roster; however, his promotion to Corporal happened after Monte Cassino, not necessarily during the immediate battle as implied by 'Private Wojtek enters the fight... earns a promotion to Corporal' sequence.",
+      "Wojtek carrying crates requiring two men is part of the legend, but historical records indicate he mostly carried 100-pound crates of mortar ammunition and artillery shells, though some accounts debate the exact physical feat under 'heavy fire'.",
+      "Whether he 'never dropped a single shell' is folklore difficult to fact-check with absolute historical rigor."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Captions are lowercase and use multiple words/punctuation instead of a single capitalized word per frame",
+    "Several frames suffer from poor framing where characters are cut off at the head or torso awkwardly",
+    "Backgrounds feel flat and repetitive with the same wooden floor and wall pattern reused across multiple panels",
+    "Lack of visual variety in character placement and dynamic camera angles"
+  ],
+  "publish_ok": false
+}
