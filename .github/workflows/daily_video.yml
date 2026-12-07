@@ -1,0 +1,59 @@
+name: Daily YouTube Short
+
+on:
+  # Schedule is OFF until a manual test run succeeds. Then remove the "#" below.
+  # schedule:
+  #   - cron: "0 9 * * *"
+  #   - cron: "0 21 * * *"
+  workflow_dispatch:
+
+# Lets the job push the finished video back to this repo (no personal token needed)
+permissions:
+  contents: write
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libcairo2 libcairo2-dev pkg-config fonts-dejavu
+
+      - name: Install Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/main.py
+
+      - name: Commit and push (Zapier publishes from this commit)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos
+          git commit -m "$(cat commit_msg.txt)" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push
+
+      - name: Upload debug artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-output
+          path: debug/
+          retention-days: 3
+          if-no-files-found: ignore
