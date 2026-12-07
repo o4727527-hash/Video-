@@ -91,6 +91,8 @@ def gate(event=None, now=None):
     why = cap_reason()
     if why:
         return False, why
+    if os.getenv("USE_COOLDOWN", "1") == "0":
+        return True, "ok (this workflow has no cooldown, only the daily cap)"
     m, t = last_result()
     if m:
         now = now or datetime.datetime.now(datetime.timezone.utc)
