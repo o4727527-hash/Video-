@@ -1,0 +1,36 @@
+{
+  "title": "The German Ace Who Saved His Enemy",
+  "thumb_text": "Ace Saves Enemy",
+  "description": "In 1943, German ace Franz Stigler risked a firing squad by escorting a crippled American B-17 to safety instead of shooting it down. Forty-seven years later, the two pilots reunited and became lifelong best friends.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WW2History",
+    "#FranzStigler",
+    "#B17Bomber"
+  ],
+  "topic": "The Enemy Ace Who Escorted His Target - German ace Franz Stigler risked a firing squad in WWII by escorting a crippled, defenseless American B-17 bomber out of hostile airspace—only to reunite with the American pilot 47 years later as best friends.",
+  "date": "2026-12-07",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 82.8,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.af.mil/News/Article-Display/Article/132170/charlie-brown-and-franz-stigler-an-unlikely-friendship/",
+      "https://en.wikipedia.org/wiki/Charlie_Brown_and_Franz_Stigler_incident"
+    ],
+    "issues": []
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Frame 1 has character awkwardly cropped off screen.",
+    "Background perspectives and environments feel repetitive across multiple frames.",
+    "Explosion and particle effects appear overly flat and abstract.",
+    "Character posing and grounding feel static relative to the 3D perspective lines."
+  ],
+  "publish_ok": false
+}
