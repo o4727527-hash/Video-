@@ -185,6 +185,19 @@ def set_output(**kw):
 
 
 def main():
+    if MODE == "real":
+        try:
+            import chain
+            why = chain.cap_reason()
+        except Exception as e:
+            why = None
+            G.log(f"cap check failed: {repr(e)[:120]}")
+        if why:
+            print("SKIP:", why)
+            G.log("skipped: " + why)
+            G.write_run_log("skipped-daily-cap")
+            set_output(ok="false", chunks="[]", skip="true")
+            return
     used_file = ROOT / "used_topics.json"
     used = json.loads(used_file.read_text()) if used_file.exists() else []
     tmp = ROOT / "_tmp"
