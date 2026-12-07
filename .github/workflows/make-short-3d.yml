@@ -10,16 +10,12 @@ on:
         options:
           - test
           - real
-      fails:
-        description: "internal: consecutive failed runs so far (set by the chain, leave 0)"
-        default: "0"
-  schedule:                 # watchdog: restarts the chain every 6 hours if it stopped (goal reached / paused after failures)
-    - cron: "15 */6 * * *"
+  schedule:                 # hourly check: a new video starts only if 5 hours passed since the last published one
+    - cron: "5 * * * *"
 
 permissions:
   contents: write
   models: read
-  actions: write           # lets the last job start the next run (continuous production)
 
 concurrency:
   group: make-short-3d
@@ -29,7 +25,23 @@ env:
   MODE: ${{ github.event_name == 'schedule' && 'real' || inputs.mode || 'test' }}
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+      reason: ${{ steps.gate.outputs.reason }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cooldown check (5 h after a published video, daily goal, attempt cap)
+        id: gate
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 chain.py gate
+
   plan:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     outputs:
@@ -172,7 +184,7 @@ jobs:
 
   report:
     needs: plan
-    if: ${{ !cancelled() && needs.plan.outputs.ok != 'true' && needs.plan.outputs.skip != 'true' }}
+    if: ${{ !cancelled() && needs.plan.result != 'skipped' && needs.plan.outputs.ok != 'true' && needs.plan.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -189,16 +201,3 @@ jobs:
           git commit -m "Rejected Short $(date -u +%F) (no video, see logs/last_run.json)" || echo "nothing to commit"
           git pull --rebase || true
           git push
-
-  next:
-    needs: [plan, render, assemble, report]
-    if: ${{ always() && (github.event_name == 'schedule' || inputs.mode == 'real') }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v4
-      - name: Start the next video right away (unless the daily goal is reached or failures pile up)
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          FAILS: ${{ inputs.fails || '0' }}
-        run: python3 chain.py next
