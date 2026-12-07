@@ -1,10 +1,9 @@
 name: Daily YouTube Short
 
 on:
-  # Schedule is OFF until a manual test run succeeds. Then remove the "#" below.
-  # schedule:
-  #   - cron: "0 9 * * *"
-  #   - cron: "0 21 * * *"
+  schedule:
+    - cron: "0 9 * * *"
+    - cron: "0 21 * * *"
   workflow_dispatch:
 
 # Lets the job push the finished video back to this repo (no personal token needed)
