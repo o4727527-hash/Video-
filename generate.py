@@ -10,6 +10,7 @@ Output: videos/<date>_<slug>/{video.mp4, thumbnail.jpg, meta.json, script.txt}  
 Rejected videos go to rejected/<date>_<slug>/ and are never published.
 """
 import os, re, json, time, subprocess, datetime, pathlib, shutil, random, base64
+import urllib.request, urllib.error, base64
 import urllib.request, urllib.error
 import numpy as np
 import soundfile as sf
@@ -51,6 +52,13 @@ def write_run_log(status, topic=None):
     RUNLOG.update({"date": TODAY, "status": status, "topic": topic,
                    "time_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")})
     p.write_text(json.dumps(RUNLOG, ensure_ascii=False, indent=2))
+
+W, H, FPS = E.W, E.H, E.FPS
+
+if not TEST_MODE:
+    from google import genai
+    from google.genai import types
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip())
 
 
 # ====================================================================== model helpers
