@@ -1,63 +1,71 @@
 #!/usr/bin/env python3
+"""Daily Short pipeline: Gemini script -> fact-check -> voice -> 3D stickman engine -> QA -> commit."""
 import os
+import re
 import sys
 import json
 import time
 import shutil
 import random
-import datetime
-import tempfile
 import asyncio
+import datetime
+import subprocess
+import tempfile
 from pathlib import Path
 
 import google.generativeai as genai
 import edge_tts
-from faster_whisper import WhisperModel
-from moviepy import ImageClip, CompositeVideoClip, AudioFileClip
 import numpy as np
-from PIL import Image
-from pydub import AudioSegment
+from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from generate_scene import build_svg_scene, render_svg_to_png
-from captions import build_captions_from_words
-from audio import build_final_audio, generate_ambient_music
+from render_video import render_video
+from audio import generate_ambient_music
+from engine.rasterizer import warmup
+from engine.compose import render_scene_frame
+from engine.validation import (VALID_WORLDS, VALID_ACTIONS, VALID_CAMERAS,
+                               VALID_TRANSITIONS, VALID_GRAPHICS)
 
 # Secret comes ONLY from the environment (GitHub Actions secret). Never hardcode it.
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
-if not GEMINI_KEY:
-    raise SystemExit("GEMINI_API_KEY is missing (add it in repo Settings > Secrets > Actions)")
 
 ROOT = Path(os.environ.get("GITHUB_WORKSPACE", Path.cwd()))
 VIDEOS_DIR = ROOT / "videos"
 DEBUG_DIR = ROOT / "debug"
 
-MODEL_CANDIDATES = [
-    "gemini-3.8-flash",
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
-]
-
-FPS = 30
-W, H = 1080, 1920
+MODEL_CANDIDATES = ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
 TTS_VOICE = "en-US-GuyNeural"
-WHISPER_MODEL_SIZE = "base"
+XFADE = 0.30  # must match T in render_video._compose
+HATS = ["cap", "beanie", "helmet", "tophat"]
+HAND_PROPS = ["box", "wheel", "flag", "baton"]
+HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 
-SYSTEM_PROMPT = """You are a short-form video scriptwriter for YouTube Shorts about TRUE history and real events.
-Return STRICT JSON only, no markdown, no backticks. Format:
-{
-  "title": "string (max 60 chars)",
+SYSTEM_PROMPT = f"""You are a short-form video scriptwriter AND director for YouTube Shorts about TRUE history and real events.
+The video is rendered by a 3D stickman engine, so you describe each scene with the engine's vocabulary.
+Return STRICT JSON only, no markdown. Format:
+{{
+  "title": "max 60 chars",
   "description": "1-2 sentence YouTube description",
   "hashtags": ["#history", "#facts", "#storytime"],
+  "cast": [{{"id": "hero", "color": "#FA8072", "hat": "cap", "prop": "flag"}}],
   "scenes": [
-    {"text": "exact spoken words", "visual": "detailed visual description"}
+    {{"text": "1-2 short spoken sentences",
+      "world": "harbor_night",
+      "characters": [{{"id": "hero", "action": "sneak", "from": [-1.0, 0, 1.5], "to": [1.2, 0, 0.5]}}],
+      "camera": {{"move": "push_in"}},
+      "graphics": [{{"type": "date_stamp", "text": "May 13, 1862"}}],
+      "transition": "fade"}}
   ]
-}
+}}
 Rules:
 - Only real, verifiable events. Never invent people, dates or numbers.
-- First scene = most dramatic hook.
-- 28 to 36 scenes, each scene 1-2 short sentences. Total narration about 80 to 100 seconds.
-- Visual MUST enforce: modern indie comic, detailed ink linework, adult cartoon characters with slightly exaggerated realistic proportions, long faces, strong jaws, large hands, long pointed noses, small eyes, heavy eyebrows. Skin with pink blush and freckles. No clown-round noses, no childish look. Fine black ink lines with dense hatching on skin and clothes, fabric folds, hair strands, wood grain, brick. Bold flat colors: cobalt blue, salmon pink, mustard yellow, teal green, burnt orange. Warm salmon key light one side, cool blue shadows the other. Detailed backgrounds filling the frame with depth and haze. Mix of wide, medium, close-up. Keep each character's appearance consistent across scenes.
+- 24 to 32 scenes; total narration about 80 to 100 seconds. First scene = dramatic hook.
+- cast: 1 to 4 recurring characters. Keep each id, color, hat and prop the same in every scene. Use distinct colors from: #FA8072 #2E4A9E #E0AD01 #1F7A7A #CC5500 #8E44AD. hat is one of {HATS} or null; prop is one of {HAND_PROPS} or null.
+- world is one of {sorted(VALID_WORLDS)}. harbor_night = night/water/ships, city_day = streets/trucks/buildings, camp = tents/trees/outdoors, default = open field.
+- action is one of {sorted(VALID_ACTIONS)}. Moving actions (walk, run, sneak) need from != to; all others use from == to. Positions are meters: x in [-3,3], y always 0, z in [-3,2].
+- camera.move is one of {sorted(VALID_CAMERAS)}. Vary camera moves between scenes.
+- graphics (optional, 0-2 per scene) type is one of {sorted(VALID_GRAPHICS)}; date_stamp/lower_third need "text", counter needs numeric "value". Use date_stamp for the year/place in the first scenes, lower_third to name people, counter for real numbers.
+- transition is one of {sorted(VALID_TRANSITIONS)}.
 """
 
 FACTCHECK_PROMPT = """You are a strict history fact-checker. Check every claim (people, dates, places, numbers, events) in this Short script.
@@ -70,7 +78,7 @@ Be conservative: if unsure about a key claim, REJECTED.
 """
 
 
-def _call_gemini_json(parts, check):
+def _call_gemini_json(parts, check, temperature):
     genai.configure(api_key=GEMINI_KEY)
     for model_name in MODEL_CANDIDATES:
         for attempt in range(4):
@@ -78,10 +86,8 @@ def _call_gemini_json(parts, check):
                 model = genai.GenerativeModel(model_name)
                 response = model.generate_content(
                     parts,
-                    generation_config={
-                        "response_mime_type": "application/json",
-                        "temperature": 0.9 if check is None else 0.2,
-                    },
+                    generation_config={"response_mime_type": "application/json",
+                                       "temperature": temperature},
                 )
                 raw = response.text.strip()
                 if raw.startswith("```"):
@@ -90,7 +96,7 @@ def _call_gemini_json(parts, check):
                         raw = raw[4:]
                     raw = raw.strip()
                 data = json.loads(raw)
-                if check is None or check(data):
+                if check(data):
                     print(f"[Gemini] OK avec {model_name}")
                     return data
                 print(f"[Gemini] {model_name} retour incomplet, nouvel essai.")
@@ -104,32 +110,26 @@ def _call_gemini_json(parts, check):
     raise RuntimeError("Aucun modele Gemini n'a produit un JSON valide.")
 
 
-def generate_script_json(topic_seed: int) -> dict:
-    user_prompt = (
-        f"Random seed: {topic_seed}. Pick a fresh, surprising TRUE story suitable "
-        f"for a dramatic short. Follow the JSON schema exactly."
-    )
+def generate_script_json(seed):
+    user_prompt = (f"Random seed: {seed}. Pick a fresh, surprising TRUE story suitable "
+                   f"for a dramatic short. Follow the JSON schema exactly.")
     return _call_gemini_json(
         [SYSTEM_PROMPT, user_prompt],
-        lambda d: "scenes" in d and len(d["scenes"]) >= 5 and all("text" in s and "visual" in s for s in d["scenes"]),
+        lambda d: isinstance(d.get("scenes"), list) and len(d["scenes"]) >= 5
+        and all(isinstance(s, dict) and s.get("text") for s in d["scenes"]),
+        0.9,
     )
 
 
-def fact_check(script: dict):
-    """Returns (verdict, issues). Applies corrections to script in place when FIXED."""
-    payload = json.dumps(
-        {"title": script["title"], "texts": [s["text"] for s in script["scenes"]]},
-        ensure_ascii=False,
-    )
+def fact_check(script):
+    payload = json.dumps({"title": script["title"],
+                          "texts": [s["text"] for s in script["scenes"]]}, ensure_ascii=False)
     try:
-        res = _call_gemini_json(
-            [FACTCHECK_PROMPT, payload],
-            lambda d: d.get("verdict") in ("VERIFIED", "FIXED", "REJECTED"),
-        )
+        res = _call_gemini_json([FACTCHECK_PROMPT, payload],
+                                lambda d: d.get("verdict") in ("VERIFIED", "FIXED", "REJECTED"), 0.2)
     except Exception as e:
         print(f"[FactCheck] erreur: {e}")
         return "REJECTED", ["fact-check failed to run"]
-
     verdict = res["verdict"]
     issues = [str(i) for i in res.get("issues", [])]
     if verdict == "FIXED":
@@ -143,137 +143,119 @@ def fact_check(script: dict):
     return verdict, issues
 
 
-async def _tts_async(text: str, out_path: str):
-    communicate = edge_tts.Communicate(text, TTS_VOICE)
-    await communicate.save(out_path)
+async def _tts_async(text, out_path):
+    await edge_tts.Communicate(text, TTS_VOICE).save(out_path)
 
 
-def synthesize_voice(full_text: str, out_path: str):
-    asyncio.run(_tts_async(full_text, out_path))
+def synthesize_voice(text, out_path):
+    asyncio.run(_tts_async(text, out_path))
 
 
-def transcribe_words(audio_path: str):
-    model = WhisperModel(WHISPER_MODEL_SIZE, device="cpu", compute_type="int8")
-    segments, _ = model.transcribe(audio_path, word_timestamps=True)
-    words = []
-    for seg in segments:
-        for w in seg.words:
-            words.append({"word": w.word.strip(), "start": w.start, "end": w.end})
-    return words
+def probe_duration(path):
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                   "-of", "default=noprint_wrappers=1:nokey=1", str(path)])
+    return float(out.decode().strip())
 
 
-def timings_from_voice(script: dict, voice_dur: float):
-    """Scene timings that follow the REAL voice length (not Gemini's guesses)."""
-    counts = [max(1, len(s["text"].split())) for s in script["scenes"]]
-    total = sum(counts)
+def _vec(v, default):
+    try:
+        x, y, z = [float(a) for a in v]
+        return [float(np.clip(x, -4, 4)), 0.0, float(np.clip(z, -4, 3))]
+    except Exception:
+        return list(default)
+
+
+def _clean_graphics(gfx):
+    out = []
+    for g in gfx or []:
+        if not isinstance(g, dict):
+            continue
+        g = dict(g)
+        if g.get("type") == "counter":
+            try:
+                g["value"] = float(g.get("value", 100))
+            except Exception:
+                g["value"] = 100
+        elif g.get("type") in ("date_stamp", "lower_third"):
+            g["text"] = str(g.get("text", ""))[:40]
+        out.append(g)
+    return out[:2]
+
+
+def build_scene_list(script, voice_dur):
+    """Engine scene list whose timing follows the REAL voice length.
+    Each scene except the last is extended by XFADE so cross-fades don't shorten the video."""
+    cast = {}
+    for c in script.get("cast", []) or []:
+        if isinstance(c, dict) and c.get("id"):
+            cast[str(c["id"])] = c
+
+    scenes_in = script["scenes"]
+    counts = [max(1, len(s["text"].split())) for s in scenes_in]
+    total = float(sum(counts))
+    n = len(scenes_in)
     t = 0.0
     out = []
-    for c in counts:
-        d = voice_dur * c / total
-        out.append((t, t + d))
+    for i, (sc, cnt) in enumerate(zip(scenes_in, counts)):
+        d = voice_dur * cnt / total
+        if i == n - 1:
+            d += 0.4
+        chars = []
+        for j, ch in enumerate((sc.get("characters") or [])[:3]):
+            if not isinstance(ch, dict):
+                continue
+            base = cast.get(str(ch.get("id")), {})
+            color = base.get("color", ch.get("color", "#FA8072"))
+            hat = base.get("hat", ch.get("hat"))
+            prop = base.get("prop", ch.get("prop"))
+            chars.append({
+                "id": str(ch.get("id", f"c{j}")),
+                "color": color if isinstance(color, str) and HEX.match(color) else "#FA8072",
+                "hat": hat if hat in HATS else None,
+                "prop": prop if prop in HAND_PROPS else None,
+                "action": ch.get("action", "idle"),
+                "from": _vec(ch.get("from"), [0, 0, 0]),
+                "to": _vec(ch.get("to"), ch.get("from") or [0, 0, 0]),
+            })
+        if not chars:
+            chars = [{"id": "hero", "color": "#FA8072", "hat": None, "prop": None,
+                      "action": "talk", "from": [0, 0, 0], "to": [0, 0, 0]}]
+        cam = sc.get("camera") if isinstance(sc.get("camera"), dict) else {}
+        out.append({
+            "start": t,
+            "end": t + d + (XFADE if i < n - 1 else 0.0),
+            "text": sc["text"],
+            "world": sc.get("world", "default"),
+            "characters": chars,
+            "props": [],
+            "camera": {"move": cam.get("move", "push_in")},
+            "graphics": _clean_graphics(sc.get("graphics")),
+            "transition": sc.get("transition", "fade"),
+        })
         t += d
-    out[-1] = (out[-1][0], out[-1][1] + 0.4)
     return out
 
 
-def apply_film_effects(png_in: Path, png_out: Path):
-    img = np.array(Image.open(png_in).convert("RGB")).astype(np.float32)
-    grain = np.random.normal(0, 7, img.shape)
-    img = img + grain
-    h, w = img.shape[:2]
-    yy, xx = np.ogrid[:h, :w]
-    cy, cx = h / 2, w / 2
-    dist = np.sqrt(((xx - cx) / cx) ** 2 + ((yy - cy) / cy) ** 2)
-    vignette = np.clip(1.0 - 0.28 * (dist ** 2), 0.55, 1.0)
-    img = img * vignette[..., None]
-    img[..., 0] *= 1.02
-    img[..., 2] *= 0.98
-    img = np.clip(img, 0, 255).astype(np.uint8)
-    Image.fromarray(img).save(png_out, "PNG")
-
-
-def render_all_scenes(script: dict, out_dir: Path) -> list:
-    out_dir.mkdir(parents=True, exist_ok=True)
-    character_refs = {}
-    paths = []
-    for i, sc in enumerate(script["scenes"]):
-        svg = build_svg_scene(sc["visual"], i, character_refs)
-        raw_png = out_dir / f"scene_{i:03d}_raw.png"
-        final_png = out_dir / f"scene_{i:03d}.png"
-        render_svg_to_png(svg, str(raw_png))
-        arr = np.array(Image.open(raw_png).convert("RGB"))
-        if arr.std() < 5:
-            print(f"[Scene {i}] image trop plate, regeneration.")
-            svg = build_svg_scene(
-                sc["visual"] + " (add much more contrast, details, hatching)",
-                i + 1000,
-                character_refs,
-            )
-            render_svg_to_png(svg, str(raw_png))
-        apply_film_effects(raw_png, final_png)
-        paths.append(final_png)
-    return paths
-
-
-def build_video(scene_pngs, scene_timings, words, voice_path, music_path, out_path, tmp_dir):
-    clips = []
-    for png, (t_start, t_end) in zip(scene_pngs, scene_timings):
-        dur = max(0.5, t_end - t_start)
-        clip = ImageClip(str(png)).with_duration(dur).with_start(t_start)
-        clip = clip.resized(lambda t, d=dur: 1.0 + 0.05 * (t / d))
-        clip = clip.with_position(("center", "center"))
-        clips.append(clip)
-
-    total_dur = scene_timings[-1][1]
-    base = CompositeVideoClip(clips, size=(W, H)).with_duration(total_dur)
-
-    caption_clips = build_captions_from_words(words, fps=FPS, size=(W, H))
-    if caption_clips:
-        video = CompositeVideoClip([base] + caption_clips, size=(W, H)).with_duration(total_dur)
-    else:
-        video = base
-
-    final_seg = build_final_audio(voice_path, music_path, scene_timings)
-    final_audio_path = tmp_dir / "final_audio.wav"
-    final_seg.export(str(final_audio_path), format="wav")
-    audio_clip = AudioFileClip(str(final_audio_path))
-    video = video.with_audio(audio_clip)
-
-    video.write_videofile(
-        str(out_path),
-        fps=FPS,
-        codec="libx264",
-        audio_codec="aac",
-        preset="medium",
-        threads=2,
-        logger=None,
-    )
-    return out_path
-
-
-def make_thumbnail(scene_png: Path, title: str, out_path: Path):
-    from PIL import ImageDraw, ImageFont
-
-    img = Image.open(scene_png).convert("RGB").resize((W, H))
+def make_thumbnail(scene, title, out_path):
+    frame = render_scene_frame(scene, 1.0, 720, 1280)
+    img = Image.fromarray(frame).resize((1080, 1920), Image.LANCZOS)
     draw = ImageDraw.Draw(img)
     try:
-        font = ImageFont.truetype(
-            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 96
-        )
+        font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 96)
     except Exception:
         font = ImageFont.load_default()
-
-    draw.rectangle([0, H - 340, W, H], fill=(0, 0, 0))
-    text = title[:40]
-    x, y = 60, H - 280
+    draw.rectangle([0, 1920 - 340, 1080, 1920], fill=(0, 0, 0))
+    x, y = 60, 1920 - 280
     for dx in (-3, 0, 3):
         for dy in (-3, 0, 3):
-            draw.text((x + dx, y + dy), text, font=font, fill=(0, 0, 0))
-    draw.text((x, y), text, font=font, fill="#F7D21E")
+            draw.text((x + dx, y + dy), title[:40], font=font, fill=(0, 0, 0))
+    draw.text((x, y), title[:40], font=font, fill="#F7D21E")
     img.save(out_path, "JPEG", quality=92)
 
 
 def main():
+    if not GEMINI_KEY:
+        raise SystemExit("GEMINI_API_KEY is missing (add it in repo Settings > Secrets > Actions)")
     seed = random.randint(0, 10_000_000)
     print(f"[Main] Seed = {seed}")
 
@@ -289,39 +271,31 @@ def main():
     DEBUG_DIR.mkdir(exist_ok=True)
 
     voice_path = tmp / "voice.mp3"
-    full_text = " ".join(s["text"] for s in script["scenes"])
-    synthesize_voice(full_text, str(voice_path))
-    voice_dur = len(AudioSegment.from_file(str(voice_path))) / 1000.0
+    synthesize_voice(" ".join(s["text"] for s in script["scenes"]), str(voice_path))
+    voice_dur = probe_duration(voice_path)
     print(f"[Main] Voix OK ({voice_dur:.1f}s)")
     shutil.copy(voice_path, DEBUG_DIR / "voice.mp3")
 
-    words = transcribe_words(str(voice_path))
-    print(f"[Main] {len(words)} mots transcrits")
-
-    scene_pngs = render_all_scenes(script, tmp / "scenes")
-    print(f"[Main] {len(scene_pngs)} scenes render")
-    shutil.copytree(tmp / "scenes", DEBUG_DIR / "scenes", dirs_exist_ok=True)
-
-    scene_timings = timings_from_voice(script, voice_dur)
+    scenes = build_scene_list(script, voice_dur)
+    (DEBUG_DIR / "scenes.json").write_text(json.dumps(scenes, indent=1), encoding="utf-8")
 
     music_path = tmp / "music.wav"
-    generate_ambient_music(str(music_path), duration=scene_timings[-1][1] + 1)
-    print("[Main] Musique OK")
+    generate_ambient_music(str(music_path), duration=voice_dur + 2)
 
+    warmup()
+    t0 = time.time()
     video_path = tmp / "video.mp4"
-    build_video(scene_pngs, scene_timings, words, str(voice_path),
-                str(music_path), video_path, tmp)
-    print(f"[Main] Video : {video_path}")
+    qa = render_video(scenes, str(voice_path), str(music_path), str(video_path))
+    print(f"[Main] Rendu 3D : {time.time() - t0:.0f}s, QA={qa}")
 
     thumb_path = tmp / "thumbnail.jpg"
-    make_thumbnail(scene_pngs[0], title, thumb_path)
+    make_thumbnail(scenes[0], title, thumb_path)
 
-    # Quality gate: fact-check passed + sensible length + enough words transcribed
-    publish_ok = (
-        verdict in ("VERIFIED", "FIXED")
-        and 45 <= voice_dur <= 175
-        and len(words) >= 80
-    )
+    failed_ratio = len(qa["failed_scenes"]) / max(1, len(scenes))
+    publish_ok = (verdict in ("VERIFIED", "FIXED")
+                  and 45 <= voice_dur <= 175
+                  and qa["score"] >= 70
+                  and failed_ratio <= 0.25)
 
     ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M")
     folder = VIDEOS_DIR / ts
@@ -335,15 +309,13 @@ def main():
         "description": str(script.get("description", "")).strip(),
         "hashtags": hashtags,
         "publish_ok": publish_ok,
+        "qa_score": round(qa["score"], 1),
         "factcheck": {"verdict": verdict, "issues": issues},
         "duration_seconds": round(voice_dur, 1),
     }
-    with open(folder / "meta.json", "w", encoding="utf-8") as f:
-        json.dump(meta, f, ensure_ascii=False, indent=2)
-    with open(folder / "script.json", "w", encoding="utf-8") as f:
-        json.dump(script, f, ensure_ascii=False, indent=2)
+    (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Zapier only publishes commits whose message starts with "New Short"
     prefix = "New Short" if publish_ok else "Rejected Short"
     (ROOT / "commit_msg.txt").write_text(f"{prefix}: {title}\n", encoding="utf-8")
     print(f"[Main] Termine ({prefix}).")
