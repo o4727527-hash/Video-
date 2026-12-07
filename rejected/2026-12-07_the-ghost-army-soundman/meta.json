@@ -1,0 +1,36 @@
+{
+  "title": "The Broadway Soundman Who Fooled the Nazis",
+  "thumb_text": "Broadway Soundman Fooled Nazis",
+  "description": "A Broadway sound designer used giant speakers and fake tanks in World War II to trick the German army and save thousands of lives. However, the entire operation remained classified for decades, erasing the Ghost Army from history.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#GhostArmy",
+    "#WW2History"
+  ],
+  "topic": "The Ghost Army Soundman - A Broadway sound designer uses giant speakers and fake tanks to trick the entire Nazi army, only to find out his own battalion was the biggest illusion of all.",
+  "date": "2026-12-07",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 90.3,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghost_Army",
+      "https://en.wikipedia.org/wiki/Harold_Burris-Meyer",
+      "https://www.nationalww2museum.org/war/blogs/ghost-army-23rd-headquarters-special-troops"
+    ],
+    "issues": []
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Several frames have characters partially cut off or poorly framed at the edges, such as the second-to-last frame on the bottom row.",
+    "Captions contain punctuation (commas, periods) which violates the single clean caption word rule.",
+    "Some backgrounds feel a bit flat with repetitive tiling textures instead of fully realized 3D depth.",
+    "Inconsistent character scaling across cuts, jumping abruptly from extreme close-up to wide shot without smooth transitions."
+  ],
+  "publish_ok": false
+}
