@@ -1,0 +1,37 @@
+{
+  "title": "The Slave Who Hijacked a Warship",
+  "thumb_text": "Slave Steals Warship",
+  "description": "In 1862, enslaved sailor Robert Smalls hijacked a Confederate warship, tricked enemy forts, and delivered sixteen people to freedom. He later returned to buy the very mansion where he was once enslaved as a U.S. Congressman.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#RobertSmalls",
+    "#CivilWarHistory"
+  ],
+  "topic": "The Slave Who Stole a Warship - Enslaved sailor Robert Smalls hijacked a Confederate warship under cover of night, tricked five enemy forts to deliver 16 enslaved people to freedom, and later bought his former owner's mansion as a U.S. Congressman.",
+  "date": "2026-12-07",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 77.9,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.nps.gov/people/robert-smalls.htm",
+      "https://www.battlefields.org/learn/biographies/robert-smalls",
+      "https://www.smithsonianmag.com/history/thrilling-tale-how-robert-smalls-heroically-escaped-slavery-180950548/"
+    ],
+    "issues": [
+      "Battery Glover was situated along the Stono River on James Island, not along the main Charleston Harbor channel route past Fort Sumter out to the Union blockade."
+    ]
+  },
+  "qa_score": 7.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "captions contain multiple words instead of a single word in some frames (e.g., 'Carolina.', 'destruction.', 'flag,', 'States')",
+    "backgrounds in some frames feel a bit flat and repetitive with basic geometric shapes",
+    "character scale and camera framing vary inconsistently between consecutive shots"
+  ],
+  "publish_ok": true
+}
