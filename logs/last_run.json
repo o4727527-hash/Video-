@@ -1,5 +1,6 @@
 {
   "errors": [
+    "attempt 1: preview score 8 (vision ran: True); rules: []",
     "attempt 1: preview score 8 (vision ran: True); rules: []"
   ],
   "ideas": [
@@ -13,5 +14,5 @@
   "date": "2026-12-07",
   "status": "ok",
   "topic": "Test Story - a test",
-  "time_utc": "2026-12-07T00:20:44+00:00"
+  "time_utc": "2026-12-07T06:58:20+00:00"
 }
