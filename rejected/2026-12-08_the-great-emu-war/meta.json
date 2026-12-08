@@ -1,0 +1,40 @@
+{
+  "title": "When Australia Lost A War To Emus",
+  "thumb_text": "Emus Defeat Australian Army",
+  "description": "In 1932, the Australian military used machine guns to fight a plague of emus destroying wheat crops. After wasting thousands of bullets and facing media mockery, the troops retreated, leaving the emus victorious.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#GreatEmuWar",
+    "#AustralianHistory"
+  ],
+  "topic": "The Great Emu War - In 1932, the Australian military used two machine guns and 10,000 rounds of ammunition to fight a plague of emus, and the emus completely humiliated the troops by winning.",
+  "date": "2026-12-08",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 64.8,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "Australian War Memorial archives on the Great Emu War of 1932",
+      "Historical records regarding Major G.P.W. Meredith and the 7th Heavy Battery"
+    ],
+    "issues": [
+      "The start date is usually cited as November 1932 rather than October 1932 for the military intervention.",
+      "The speed of emus is generally cited as up to about 50 km/h, but the truck-mounted gun operation actually struggled with the terrain and the truck being unable to keep up with the birds, rather than the emus outrunning it at that exact speed in a successful evasion context.",
+      "The operation lasted only about a month in late 1932 (November to December), not 'weeks of chaos' leading to an undefined extended operation."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Backgrounds are extremely flat and repetitive with very basic shapes and minimal depth",
+    "Character scale is inconsistent, with some frames featuring very small characters relative to the frame",
+    "Lighting and shading lack the polished 3D appearance requested in the style guide",
+    "Some frames feature empty sets with just a shadow where a character should be",
+    "Captions include unnecessary punctuation like periods in some frames"
+  ],
+  "publish_ok": false
+}
