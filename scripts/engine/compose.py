@@ -1,6 +1,6 @@
-import os, subprocess
+import subprocess
 import numpy as np
-from .world import build_world, PALETTE
+from .world import build_world, world_meta
 from .rig import build_pose, build_character_mesh
 from .animations import sample_action, blend
 from .camera import sample_camera
@@ -21,18 +21,9 @@ def _char_color(c):
         return (0.98, 0.50, 0.45)
 
 
-_WORLD_CACHE = {}
-
-
-def _world(name):
-    if name not in _WORLD_CACHE:
-        _WORLD_CACHE[name] = build_world(name)
-    return _WORLD_CACHE[name]
-
-
 def render_scene_frame(scene, t, W, H):
     duration = max(scene["end"] - scene["start"], 0.05)
-    world = _world(scene["world"])
+    world = build_world(scene["world"], t, extra_props=scene.get("props") or None)
 
     hero_pos = np.array([0, 0, 0], np.float32)
     chars_data = []
@@ -71,13 +62,13 @@ def render_scene_frame(scene, t, W, H):
         layers.append((fill_m, 0.0))
     layers.append((world, 0.0))
 
-    is_night = scene["world"] == "harbor_night"
-    sky_top = (0.02, 0.03, 0.08) if is_night else (0.36, 0.62, 0.86)
-    sky_bot = (0.10, 0.15, 0.28) if is_night else (0.86, 0.91, 0.94)
-    fog = (0.08, 0.11, 0.22) if is_night else (0.84, 0.88, 0.90)
+    meta = world_meta(scene["world"])
+    sky_top     = meta["sky_top"]
+    sky_bot     = meta["sky_bot"]
+    fog_color   = meta["fog"]
+    fog_density = meta["fog_density"]
 
-    frame = render_mesh(layers, camera, W, H, sky_top, sky_bot, fog,
-                        0.035 if is_night else 0.022)
+    frame = render_mesh(layers, camera, W, H, sky_top, sky_bot, fog_color, fog_density)
 
     char_screens = []
     view = look_at(camera.pos, camera.target, camera.up)
