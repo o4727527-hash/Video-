@@ -1,0 +1,951 @@
+{
+  "title": "The Man Who Volunteered for Auschwitz",
+  "description": "In 1940, Polish officer Witold Pilecki got himself deliberately captured to expose the horrors of Auschwitz to the world.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime",
+    "#ww2"
+  ],
+  "cast": [
+    {
+      "id": "pilecki",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "guard",
+      "color": "#CC5500",
+      "hat": "helmet",
+      "prop": "baton"
+    },
+    {
+      "id": "comrade",
+      "color": "#1F7A7A",
+      "hat": "beanie",
+      "prop": "box"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1940, one man walked straight into hell on purpose.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "walk",
+          "from": [
+            -2.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "Warsaw, September 1940"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "His name was Witold Pilecki, a Polish cavalry officer.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "idle",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "Witold Pilecki"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "The Polish underground needed eyes inside a mysterious new German camp.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "talk",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "slide_left"
+    },
+    {
+      "text": "Pilecki volunteered for an impossible undercover mission.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "salute",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "He stepped directly into a German street roundup in Warsaw.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "walk",
+          "from": [
+            -1.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.5,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "guard",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0.0
+          ],
+          "to": [
+            1.5,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Arrested under a fake identity, he was locked into a cattle train.",
+      "world": "train_station",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "kneel",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "guard",
+          "action": "idle",
+          "from": [
+            1.5,
+            0,
+            0.0
+          ],
+          "to": [
+            1.5,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The destination was Auschwitz, a name the world barely knew.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "look_around",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "Auschwitz, Sept 22, 1940"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "He was stripped, shaved, and assigned prisoner number 4859.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "shocked",
+          "from": [
+            -0.5,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.5,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "guard",
+          "action": "idle",
+          "from": [
+            1.0,
+            0,
+            0.0
+          ],
+          "to": [
+            1.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 4859
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "Conditions were brutal, but Pilecki went straight to work.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "carry",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tilt"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He founded the secret Military Organization Union inside the camp.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "talk",
+          "from": [
+            -0.6,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.6,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "comrade",
+          "action": "kneel",
+          "from": [
+            0.6,
+            0,
+            0.0
+          ],
+          "to": [
+            0.6,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "ZOW Underground"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "His clandestine network smuggled food, medicine, and intelligence.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "comrade",
+          "action": "walk",
+          "from": [
+            -1.5,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.2,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "pilecki",
+          "action": "idle",
+          "from": [
+            0.5,
+            0,
+            0.0
+          ],
+          "to": [
+            0.5,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "They operated in cells of five so no one could expose the whole ring.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "talk",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5
+        }
+      ],
+      "transition": "slide_left"
+    },
+    {
+      "text": "Using stolen scrap parts, prisoners built a working radio transmitter.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "kneel",
+          "from": [
+            -0.5,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.5,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "comrade",
+          "action": "look_around",
+          "from": [
+            0.7,
+            0,
+            0.0
+          ],
+          "to": [
+            0.7,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1942"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "For seven months, they broadcast details of camp atrocities to the resistance.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "talk",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "Pilecki witnessed the construction of the gas chambers and crematoria.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "shocked",
+          "from": [
+            -0.5,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.5,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "guard",
+          "action": "point",
+          "from": [
+            1.2,
+            0,
+            0.0
+          ],
+          "to": [
+            1.2,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He drafted the first detailed reports proving mass extermination.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "kneel",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "Witold's Report"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "He urged Allied forces to bomb the camp tracks or support an uprising.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "point",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "But Western leaders thought his chilling reports were an exaggeration.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "idle",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "slide_left"
+    },
+    {
+      "text": "After two and a half years inside, the Gestapo closed in on him.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "guard",
+          "action": "walk",
+          "from": [
+            2.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.5,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "pilecki",
+          "action": "look_around",
+          "from": [
+            -1.0,
+            0,
+            0.0
+          ],
+          "to": [
+            -1.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "April 1943"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "Pilecki realized he had to break out to deliver the truth himself.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "talk",
+          "from": [
+            -0.5,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.5,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "comrade",
+          "action": "idle",
+          "from": [
+            0.5,
+            0,
+            0.0
+          ],
+          "to": [
+            0.5,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "Assigned to the camp bakery outside the fence, he waited for night.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "carry",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tilt"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "On Easter Monday night, he and two comrades overpowered a door.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "sneak",
+          "from": [
+            -1.5,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "comrade",
+          "action": "sneak",
+          "from": [
+            -2.2,
+            0,
+            0.0
+          ],
+          "to": [
+            -0.8,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "April 26, 1943"
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "Guards opened fire, shooting Pilecki through his clothes.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "guard",
+          "action": "point",
+          "from": [
+            -2.0,
+            0,
+            0.0
+          ],
+          "to": [
+            -2.0,
+            0,
+            0.0
+          ]
+        },
+        {
+          "id": "pilecki",
+          "action": "run",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            2.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "whip_pan"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "Miraculously unharmed, they vanished into the surrounding forests.",
+      "world": "snow",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "run",
+          "from": [
+            -1.5,
+            0,
+            0.0
+          ],
+          "to": [
+            1.5,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He had survived nine hundred and forty-seven days in Auschwitz.",
+      "world": "snow",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "kneel",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 947
+        }
+      ],
+      "transition": "none"
+    },
+    {
+      "text": "Back in Warsaw, Pilecki wrote a comprehensive ninety-page report.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "sit",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "Raport Witolda"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "His courage provided humanity with undeniable proof of the Holocaust.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "salute",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "none"
+    },
+    {
+      "text": "Witold Pilecki remains one of history's greatest unsung heroes.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "pilecki",
+          "action": "idle",
+          "from": [
+            0.0,
+            0,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0,
+            0.0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "Hero of the Resistance"
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}

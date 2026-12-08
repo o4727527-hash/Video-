@@ -1,0 +1,22 @@
+{
+  "title": "The Man Who Volunteered for Auschwitz",
+  "description": "In 1940, Polish officer Witold Pilecki got himself deliberately captured to expose the horrors of Auschwitz to the world.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime",
+    "#ww2"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "In 1940, Auschwitz inmates were not tattooed; prisoner numbers were sewn onto uniforms (tattooing began in late 1941).",
+      "The homemade radio transmitter could not reach London directly due to limited range; it transmitted to the Polish resistance, who then relayed reports abroad."
+    ]
+  },
+  "duration_seconds": 122.9,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261208_2119/video.mp4",
+  "release_tag": "short-20261208_2119"
+}
