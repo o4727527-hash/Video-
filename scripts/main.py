@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily Short pipeline: Gemini script -> fact-check -> voice -> 3D stickman engine -> QA -> commit."""
+"""Daily Short pipeline: local LLM (Ollama) script -> fact-check -> voice -> 3D stickman engine -> QA -> commit."""
 import os
 import re
 import sys
@@ -13,7 +13,6 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-import google.generativeai as genai
 import edge_tts
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -21,127 +20,21 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from render_video import render_video
 from audio import generate_ambient_music
+from llm import generate_script, fact_check, LLM_MODEL, BASE_URL
 from engine.rasterizer import warmup
 from engine.compose import render_scene_frame
 from engine.validation import (VALID_WORLDS, VALID_ACTIONS, VALID_CAMERAS,
                                VALID_TRANSITIONS, VALID_GRAPHICS)
 
-# Secret comes ONLY from the environment (GitHub Actions secret). Never hardcode it.
-GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
-
 ROOT = Path(os.environ.get("GITHUB_WORKSPACE", Path.cwd()))
 VIDEOS_DIR = ROOT / "videos"
 DEBUG_DIR = ROOT / "debug"
 
-MODEL_CANDIDATES = ["gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
 TTS_VOICE = "en-US-GuyNeural"
 XFADE = 0.30  # must match T in render_video._compose
 HATS = ["cap", "beanie", "helmet", "tophat"]
 HAND_PROPS = ["box", "wheel", "flag", "baton"]
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
-
-SYSTEM_PROMPT = f"""You are a short-form video scriptwriter AND director for YouTube Shorts about TRUE history and real events.
-The video is rendered by a 3D stickman engine, so you describe each scene with the engine's vocabulary.
-Return STRICT JSON only, no markdown. Format:
-{{
-  "title": "max 60 chars",
-  "description": "1-2 sentence YouTube description",
-  "hashtags": ["#history", "#facts", "#storytime"],
-  "cast": [{{"id": "hero", "color": "#FA8072", "hat": "cap", "prop": "flag"}}],
-  "scenes": [
-    {{"text": "1-2 short spoken sentences",
-      "world": "harbor_night",
-      "characters": [{{"id": "hero", "action": "sneak", "from": [-1.0, 0, 1.5], "to": [1.2, 0, 0.5]}}],
-      "camera": {{"move": "push_in"}},
-      "graphics": [{{"type": "date_stamp", "text": "May 13, 1862"}}],
-      "transition": "fade"}}
-  ]
-}}
-Rules:
-- Only real, verifiable events. Never invent people, dates or numbers.
-- 24 to 32 scenes; total narration about 80 to 100 seconds. First scene = dramatic hook.
-- cast: 1 to 4 recurring characters. Keep each id, color, hat and prop the same in every scene. Use distinct colors from: #FA8072 #2E4A9E #E0AD01 #1F7A7A #CC5500 #8E44AD. hat is one of {HATS} or null; prop is one of {HAND_PROPS} or null.
-- world is one of {sorted(VALID_WORLDS)}. Pick the world that best matches each scene's location and era (e.g. battlefield/wwii_trench for wars, castle/palace/medieval_village for kings, pyramid_site/desert for Egypt, ocean_ship_deck/harbor_night for sea stories, courtroom/prison for law, lab/space_station for science). Change worlds when the story changes place.
-- action is one of {sorted(VALID_ACTIONS)}. Moving actions (walk, run, sneak) need from != to; all others use from == to. Positions are meters: x in [-3,3], y always 0, z in [-3,2].
-- camera.move is one of {sorted(VALID_CAMERAS)}. Vary camera moves between scenes.
-- graphics (optional, 0-2 per scene) type is one of {sorted(VALID_GRAPHICS)}; date_stamp/lower_third need "text", counter needs numeric "value". Use date_stamp for the year/place in the first scenes, lower_third to name people, counter for real numbers.
-- transition is one of {sorted(VALID_TRANSITIONS)}.
-"""
-
-FACTCHECK_PROMPT = """You are a strict history fact-checker. Check every claim (people, dates, places, numbers, events) in this Short script.
-Reply STRICT JSON only:
-{"verdict": "VERIFIED" | "FIXED" | "REJECTED", "issues": ["short note per problem"], "texts": ["corrected spoken text for each scene, same order and same count"]}
-- VERIFIED: everything is correct. texts = the original texts.
-- FIXED: some details were wrong and you corrected them. texts = corrected texts.
-- REJECTED: the story is invented, unverifiable or cannot be fixed.
-Be conservative: if unsure about a key claim, REJECTED.
-"""
-
-
-def _call_gemini_json(parts, check, temperature):
-    genai.configure(api_key=GEMINI_KEY)
-    for model_name in MODEL_CANDIDATES:
-        for attempt in range(4):
-            try:
-                model = genai.GenerativeModel(model_name)
-                response = model.generate_content(
-                    parts,
-                    generation_config={"response_mime_type": "application/json",
-                                       "temperature": temperature},
-                )
-                raw = response.text.strip()
-                if raw.startswith("```"):
-                    raw = raw.split("```")[1]
-                    if raw.startswith("json"):
-                        raw = raw[4:]
-                    raw = raw.strip()
-                data = json.loads(raw)
-                if check(data):
-                    print(f"[Gemini] OK avec {model_name}")
-                    return data
-                print(f"[Gemini] {model_name} retour incomplet, nouvel essai.")
-            except Exception as e:
-                err = str(e)
-                print(f"[Gemini] {model_name} echec (t{attempt+1}): {err[:200]}")
-                if "429" in err or "exhausted" in err.lower():
-                    time.sleep(min(60, 2 ** attempt * 5))
-                else:
-                    break
-    raise RuntimeError("Aucun modele Gemini n'a produit un JSON valide.")
-
-
-def generate_script_json(seed):
-    user_prompt = (f"Random seed: {seed}. Pick a fresh, surprising TRUE story suitable "
-                   f"for a dramatic short. Follow the JSON schema exactly.")
-    return _call_gemini_json(
-        [SYSTEM_PROMPT, user_prompt],
-        lambda d: isinstance(d.get("scenes"), list) and len(d["scenes"]) >= 5
-        and all(isinstance(s, dict) and s.get("text") for s in d["scenes"]),
-        0.9,
-    )
-
-
-def fact_check(script):
-    payload = json.dumps({"title": script["title"],
-                          "texts": [s["text"] for s in script["scenes"]]}, ensure_ascii=False)
-    try:
-        res = _call_gemini_json([FACTCHECK_PROMPT, payload],
-                                lambda d: d.get("verdict") in ("VERIFIED", "FIXED", "REJECTED"), 0.2)
-    except Exception as e:
-        print(f"[FactCheck] erreur: {e}")
-        return "REJECTED", ["fact-check failed to run"]
-    verdict = res["verdict"]
-    issues = [str(i) for i in res.get("issues", [])]
-    if verdict == "FIXED":
-        texts = res.get("texts", [])
-        if len(texts) == len(script["scenes"]):
-            for sc, t in zip(script["scenes"], texts):
-                sc["text"] = str(t)
-        else:
-            verdict = "REJECTED"
-            issues.append("fixed texts did not match scene count")
-    return verdict, issues
-
 
 async def _tts_async(text, out_path):
     await edge_tts.Communicate(text, TTS_VOICE).save(out_path)
@@ -273,12 +166,11 @@ def make_thumbnail(scene, title, out_path):
 
 
 def main():
-    if not GEMINI_KEY:
-        raise SystemExit("GEMINI_API_KEY is missing (add it in repo Settings > Secrets > Actions)")
+    print(f"[Main] LLM = {LLM_MODEL} @ {BASE_URL} (local Ollama, no API key)")
     seed = random.randint(0, 10_000_000)
     print(f"[Main] Seed = {seed}")
 
-    script = generate_script_json(seed)
+    script = generate_script(seed)
     title = " ".join(str(script.get("title", "History Short")).split())[:60]
     script["title"] = title
     print(f"[Main] Titre : {title}")
