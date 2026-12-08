@@ -236,6 +236,25 @@ def build_scene_list(script, voice_dur):
     return out
 
 
+MAX_VIDEO_MB = 90  # GitHub rejects files over 100 MB
+
+
+def video_mb(path):
+    return os.path.getsize(path) / 1e6
+
+
+def shrink_if_needed(path):
+    """Safety net: re-encode harder if the file is still too big for GitHub."""
+    if video_mb(path) <= MAX_VIDEO_MB:
+        return
+    tmp = str(path) + ".small.mp4"
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path),
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "30",
+                           "-maxrate", "2000k", "-bufsize", "4000k", "-c:a", "copy",
+                           "-movflags", "+faststart", tmp])
+    os.replace(tmp, str(path))
+
+
 def make_thumbnail(scene, title, out_path):
     frame = render_scene_frame(scene, 1.0, 720, 1280)
     img = Image.fromarray(frame).resize((1080, 1920), Image.LANCZOS)
@@ -287,6 +306,9 @@ def main():
     video_path = tmp / "video.mp4"
     qa = render_video(scenes, str(voice_path), str(music_path), str(video_path))
     print(f"[Main] Rendu 3D : {time.time() - t0:.0f}s, QA={qa}")
+    shrink_if_needed(video_path)
+    print(f"[Main] Taille video : {video_mb(video_path):.1f} MB")
+    shutil.copy(video_path, DEBUG_DIR / "video.mp4")
 
     thumb_path = tmp / "thumbnail.jpg"
     make_thumbnail(scenes[0], title, thumb_path)
@@ -295,7 +317,8 @@ def main():
     publish_ok = (verdict in ("VERIFIED", "FIXED")
                   and 45 <= voice_dur <= 175
                   and qa["score"] >= 70
-                  and failed_ratio <= 0.25)
+                  and failed_ratio <= 0.25
+                  and video_mb(video_path) <= MAX_VIDEO_MB)
 
     ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M")
     folder = VIDEOS_DIR / ts
