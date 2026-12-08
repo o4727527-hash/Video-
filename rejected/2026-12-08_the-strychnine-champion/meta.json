@@ -1,0 +1,35 @@
+{
+  "title": "Winning The Olympic Marathon With Rat Poison",
+  "thumb_text": "Poisoned For Gold",
+  "description": "At the chaotic 1904 Olympic marathon, American runner Thomas Hicks was repeatedly injected with rat poison and brandy to keep him moving. He collapsed after crossing the finish line and nearly died, while the actual first-place runner had cheated by riding in a car.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Olympics",
+    "#CrazyHistory"
+  ],
+  "topic": "The Strychnine Champion - Thomas Hicks won the chaotic 1904 Olympic marathon after his support team repeatedly injected him with rat poison and brandy mid-race to keep his collapsing body moving.",
+  "date": "2026-12-08",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 83.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.smithsonianmag.com/history/the-1904-st-louis-olympic-marathon-was-the-strangest-ever-14910747/",
+      "https://www.olympics.com/en/news/st-louis-1904-olympics-marathon-bizarre-story"
+    ],
+    "issues": []
+  },
+  "qa_score": 4.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "The frames are presented in two split horizontal strips rather than a clean sequence of 8 separate vertical frames.",
+    "Backgrounds feel flat and repetitive with identical interior wall patterns repeated across multiple cuts.",
+    "Lighting lacks 3D depth, appearing more like basic 2D vector art instead of polished 3D stick-figures.",
+    "Captions are inconsistent in size and placement relative to the bottom center of the frames."
+  ],
+  "publish_ok": false
+}
