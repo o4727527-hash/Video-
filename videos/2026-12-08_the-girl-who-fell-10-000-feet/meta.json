@@ -1,0 +1,37 @@
+{
+  "title": "She Fell 10,000 Feet Into the Amazon—and Survived",
+  "thumb_text": "FALLING 2 MILES",
+  "description": "Seventeen-year-old Juliane Koepcke survived a 10,000-foot plane crash into the Amazon rainforest in 1971. Despite severe injuries, she spent eleven days navigating the jungle alone to find rescue as the sole survivor of Flight 508.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#SurvivalStory",
+    "#AmazonRainforest",
+    "#Documentary"
+  ],
+  "topic": "The Girl Who Fell 10,000 Feet - 17-year-old Juliane Koepcke plummeted two miles through the sky strapped to her airplane seat, survived the crash into the Amazon rainforest, and spent 11 days trekking alone to safety.",
+  "date": "2026-12-08",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 78.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7218320/",
+      "https://www.bbc.com/news/magazine-17470161"
+    ],
+    "issues": [
+      "Chronology error: Juliane found the shelter and gasoline on day 10 (January 3) near the end of her journey, rather than mid-way before floating for 11 days.",
+      "Detail error: She discovered a small lumbermen's hut containing a boat and a fuel can, rather than an abandoned boat engine sitting directly on a riverbank."
+    ]
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Ensure consistent character scale and framing across quick cuts",
+    "Enhance dynamic lighting and shadow depth on characters to better match the 3D-like background style"
+  ],
+  "publish_ok": true
+}
