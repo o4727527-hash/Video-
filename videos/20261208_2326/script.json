@@ -1,0 +1,429 @@
+{
+  "title": "The Silent Watcher: A WWII Story of a Cat",
+  "description": "A true story of a cat that served as a wartime spy, silently keeping watch on German submarines for the Royal Navy. A real cat’s story of the unspoken language of animals and their incredible ability to navigate the murky waters of history. Dive into the forgotten story of a cat that saved lives during the most dangerous of times.",
+  "hashtags": [
+    "#history",
+    "#cats",
+    "#spy"
+  ],
+  "cast": [
+    {
+      "id": "catHero",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1945, the world was in turmoil as the War in Europe raged on.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "watch",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Royal Navy was patrolling the seas to keep the Axis powers at bay.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "watch",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "At one point, the weather conditions were so poor that the ships couldn’t navigate the waters.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "watch",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A cat named Nipper, with an extraordinary sense of purpose, decided to intervene.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "watch",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He would sit at the wheel of the small boat, keeping an eye on the horizon.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "watch",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He would watch for the silhouette of a submarine, signaling the approach of a threat.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "watch",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Nipper’s keen eyes and silent vigil were a testament to the unspoken language of animals.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "During the war, Nipper’s cat-watching skills were so accurate that he saved several lives.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Nipper’s story is a forgotten tale of a cat’s contribution to the war effort.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A true story of an animal who served as a silent sentinel in the darkest hour of the War.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "sit",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of a cat who saved lives during the most dangerous of times.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "wave",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A true story of an animal who served as a silent sentinel in the darkest hour of the War.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The forgotten story of a cat’s contribution to the war effort.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The true story of a cat who saved lives during the most dangerous of times.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The forgotten story of a cat’s contribution to the war effort.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The true story of a cat who saved lives during the most dangerous of times.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "catHero",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
