@@ -42,7 +42,7 @@ def _compose(scene_paths, scenes, out_path, fps):
     fc = ";".join(filters)
     cmd = ["ffmpeg", "-y", "-loglevel", "error"] + inputs + [
         "-filter_complex", fc, "-map", prev,
-        "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
         "-pix_fmt", "yuv420p", "-movflags", "+faststart", out_path,
     ]
     subprocess.check_call(cmd)
@@ -76,12 +76,14 @@ def _mux_audio(video, voice, music, out):
     subprocess.check_call(cmd)
 
 
-def _upscale(src, dst, W, H):
+def _upscale(src, dst, W, H, crf=25, maxrate="3500k"):
+    # Bounded bitrate: the film grain makes crf 18 explode (257 MB for ~90 s).
     subprocess.check_call([
         "ffmpeg", "-y", "-loglevel", "error", "-i", src,
         "-vf", f"scale={W}:{H}:flags=lanczos",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-        "-pix_fmt", "yuv420p", "-movflags", "+faststart", dst,
+        "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
+        "-maxrate", maxrate, "-bufsize", "7000k",
+        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", dst,
     ])
 
 
