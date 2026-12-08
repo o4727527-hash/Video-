@@ -61,7 +61,7 @@ Rules:
 - Only real, verifiable events. Never invent people, dates or numbers.
 - 24 to 32 scenes; total narration about 80 to 100 seconds. First scene = dramatic hook.
 - cast: 1 to 4 recurring characters. Keep each id, color, hat and prop the same in every scene. Use distinct colors from: #FA8072 #2E4A9E #E0AD01 #1F7A7A #CC5500 #8E44AD. hat is one of {HATS} or null; prop is one of {HAND_PROPS} or null.
-- world is one of {sorted(VALID_WORLDS)}. harbor_night = night/water/ships, city_day = streets/trucks/buildings, camp = tents/trees/outdoors, default = open field.
+- world is one of {sorted(VALID_WORLDS)}. Pick the world that best matches each scene's location and era (e.g. battlefield/wwii_trench for wars, castle/palace/medieval_village for kings, pyramid_site/desert for Egypt, ocean_ship_deck/harbor_night for sea stories, courtroom/prison for law, lab/space_station for science). Change worlds when the story changes place.
 - action is one of {sorted(VALID_ACTIONS)}. Moving actions (walk, run, sneak) need from != to; all others use from == to. Positions are meters: x in [-3,3], y always 0, z in [-3,2].
 - camera.move is one of {sorted(VALID_CAMERAS)}. Vary camera moves between scenes.
 - graphics (optional, 0-2 per scene) type is one of {sorted(VALID_GRAPHICS)}; date_stamp/lower_third need "text", counter needs numeric "value". Use date_stamp for the year/place in the first scenes, lower_third to name people, counter for real numbers.
