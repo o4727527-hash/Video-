@@ -6,7 +6,7 @@ on:
     - cron: "0 21 * * *"
   workflow_dispatch:
 
-# Lets the job push the finished video back to this repo (no personal token needed)
+# Lets the job push meta files and create releases (no personal token needed)
 permissions:
   contents: write
 
@@ -39,6 +39,17 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/main.py
 
+      - name: Upload video to a GitHub Release (keeps the repo small)
+        if: hashFiles('release_tag.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="$(cat release_tag.txt)"
+          gh release create "$TAG" release_out/video.mp4 \
+            --title "$(cat commit_msg.txt)" \
+            --notes "Automated Short" \
+            --target "$GITHUB_SHA"
+
       - name: Commit and push (Zapier publishes from this commit)
         run: |
           git config user.name "github-actions[bot]"
@@ -47,6 +58,17 @@ jobs:
           git commit -m "$(cat commit_msg.txt)" || exit 0
           git pull --rebase origin "${GITHUB_REF_NAME}" || true
           git push
+
+      - name: Delete old releases (keep the latest 30)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName \
+            --jq '[.[] | select(.tagName | startswith("short-"))] | .[30:] | .[].tagName' \
+          | while read -r t; do
+              [ -n "$t" ] && gh release delete "$t" --cleanup-tag --yes || true
+            done
 
       - name: Upload debug artifacts
         if: always()
