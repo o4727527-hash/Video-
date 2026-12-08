@@ -1,0 +1,38 @@
+{
+  "title": "The Man Who Saved 669 Children & Kept It Secret",
+  "thumb_text": "Saved 669 Kids",
+  "description": "In 1938 Prague, British stockbroker Nicholas Winton organized eight transports to rescue 669 children from Nazi-occupied territory. He kept his heroic actions a total secret for fifty years until his wife discovered his scrapbook, leading to an emotional television reunion.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WW2History",
+    "#NicholasWinton",
+    "#Hero"
+  ],
+  "topic": "The Secret Savior - Nicholas Winton secretly rescued 669 children from Nazi-occupied Prague, never spoke a word of it for 50 years, and was only exposed when his wife found his attic scrapbook and arranged a live TV broadcast where the entire audience turned out to be the grown kids he saved.",
+  "date": "2026-12-08",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 83.3,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.bbc.com/news/uk-england-berkshire-33355599",
+      "https://www.nobelpeaceprize.org/history/nicholas-winton"
+    ],
+    "issues": [
+      "Nicholas Winton actually arrived in Prague in late December 1938, not just 'Prague, 1938' as a general atmosphere, but more importantly, the skiing trip was originally planned with a friend, Martin Blake, who called him to come to Prague.",
+      "The 9th train scheduled for September 3, 1939, is stated to have carried 250 children and vanished with none seen again; while the 9th transport was indeed blocked by the outbreak of war on September 1, 1939, and most of those children did not survive, the exact number 250 and the dramatic framing contain historical inaccuracies regarding the exact passenger count and fate of that specific day.",
+      "The discovery of the scrapbook in the attic actually occurred in 1988 (or late 1988), and the BBC television show 'That's Life!' broadcasted it in February 1988, but the detail of 'every single person in the audience' standing up is a slight hyperbole—the audience contained several dozen of the 'Winton children' seated around him, not literally the entire studio audience of hundreds of strangers."
+    ]
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Ensure consistent character scaling and framing across sequential shots to prevent jarring jumps in perspective, such as the sudden extreme close-up in the final frame.",
+    "Refine caption capitalization consistency so all subtitle words follow the same styling rules."
+  ],
+  "publish_ok": true
+}
