@@ -1,0 +1,43 @@
+{
+  "title": "The Drunk Baker Who Survived The Titanic",
+  "thumb_text": "Drunk Titanic Survivor",
+  "description": "Chief Baker Charles Joughin drank whiskey and survived hours in the freezing Atlantic waters after the Titanic sank. Medical science remains baffled by his endurance in the deadly cold.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Titanic",
+    "#SurvivalStory"
+  ],
+  "topic": "The Drunk Titanic Baker - Titanic's chief baker survived hours in sub-zero Atlantic waters because he drank so much whiskey it staved off lethal hypothermia.",
+  "date": "2026-12-08",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 69.1,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "United States Senate Inquiry Testimony of Charles Joughin",
+      "British Wreck Commissioner's Inquiry Testimony of Charles Joughin"
+    ],
+    "issues": [
+      "The Titanic sank at approximately 2:20 AM on April 15, 1912, but Joughin did not step off the stern 'as if stepping off a curb' with hair not getting wet; he actually rode the ship down and reported getting his head barely wet.",
+      "The exact number of deck chairs thrown overboard (fifty) is an estimate/dramatic embellishment not definitively verified.",
+      "While Joughin consumed whiskey, attributing his survival solely or primarily to being 'completely, impossibly drunk' staving off hypothermia is a popular myth; medical consensus notes alcohol actually accelerates hypothermia, and his survival was more likely due to a combination of keeping his head out of the water, paddling, and eventually finding a collapsible lifeboat."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Frame 3 has an extreme close-up where the character is severely cut off, leaving only half a face and torso.",
+    "Frame 4 ('cabin') is another awkward extreme close-up where the character is cropped improperly, showing just the side of the head and body.",
+    "Several frames suffer from very repetitive composition, showing the same character standing on the exact same wooden deck from similar medium or wide angles.",
+    "The environment feels quite sparse and flat with basic geometry, lacking rich colors and detailed background props to match the polished target style.",
+    "Lighting is often harsh or creates very dark areas, reducing visual clarity."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
