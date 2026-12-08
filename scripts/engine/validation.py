@@ -1,13 +1,17 @@
-VALID_WORLDS = {"harbor_night", "city_day", "camp", "default"}
+from .world import list_worlds, list_props
+
+VALID_WORLDS = set(list_worlds())
+VALID_PROPS  = set(list_props())
+
 VALID_ACTIONS = {
     "idle", "walk", "run", "sneak", "wave", "point", "talk", "look_around",
     "sit", "kneel", "fall", "jump", "carry", "steer", "salute",
     "celebrate", "shocked",
 }
-VALID_CAMERAS = {"push_in", "pull_out", "orbit", "pan", "tilt", "tracking", "whip_pan", "handheld"}
+VALID_CAMERAS = {"push_in", "pull_out", "orbit", "pan", "tilt", "tracking",
+                 "whip_pan", "handheld"}
 VALID_TRANSITIONS = {"shape_wipe", "fade", "slide_left", "none"}
 VALID_GRAPHICS = {"date_stamp", "lower_third", "counter", "arrow", "timeline"}
-VALID_PROPS = {"ship", "lamp", "truck", "tree", "tent", "building", "wheel", "box"}
 
 
 def validate_script(script):
