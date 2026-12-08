@@ -5,15 +5,28 @@ on:
     - cron: "0 9 * * *"
     - cron: "0 21 * * *"
   workflow_dispatch:
+    inputs:
+      llm_model:
+        description: "Ollama model to use (empty = repo variable LLM_MODEL, else qwen2.5:1.5b)"
+        required: false
+        default: ""
 
 # Lets the job push meta files and create releases (no personal token needed)
 permissions:
   contents: write
 
+env:
+  # Local, free LLM served by Ollama on the runner (OpenAI-compatible API). No real key exists.
+  OPENAI_BASE_URL: http://127.0.0.1:11434/v1
+  OPENAI_API_KEY: ollama
+  # ONE variable to change the model: manual-run input > repo variable LLM_MODEL > default
+  LLM_MODEL: ${{ github.event.inputs.llm_model || vars.LLM_MODEL || 'qwen2.5:1.5b' }}
+  LLM_TIMEOUT: "900"
+
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
 
     steps:
       - name: Checkout
@@ -27,16 +40,71 @@ jobs:
       - name: Install system deps
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          sudo apt-get install -y ffmpeg fonts-dejavu-core zstd
 
       - name: Install Python deps
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Install Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          # use our own server (below) so we control env vars and the models folder
+          sudo systemctl stop ollama 2>/dev/null || true
+          sudo systemctl disable ollama 2>/dev/null || true
+          ollama --version
+
+      - name: Restore Ollama model cache
+        id: ollama_cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-models-${{ runner.os }}-${{ env.LLM_MODEL }}
+
+      - name: Start Ollama server
+        run: |
+          mkdir -p ~/.ollama/models
+          OLLAMA_HOST=127.0.0.1:11434 \
+          OLLAMA_CONTEXT_LENGTH=8192 \
+          OLLAMA_KEEP_ALIVE=3m \
+          OLLAMA_NUM_PARALLEL=1 \
+          nohup ollama serve > ollama.log 2>&1 &
+          echo "started"
+
+      - name: Wait until Ollama is ready
+        run: |
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:11434/ > /dev/null 2>&1; then
+              echo "Ollama is ready"; exit 0
+            fi
+            sleep 2
+          done
+          echo "Ollama did not start"; cat ollama.log; exit 1
+
+      - name: Pull model ${{ env.LLM_MODEL }}
+        run: |
+          for i in 1 2 3; do
+            ollama pull "$LLM_MODEL" && break
+            echo "pull failed (try $i)"; sleep 15
+          done
+          ollama list | grep -F "${LLM_MODEL%%:*}"
+
+      - name: Save Ollama model cache
+        if: steps.ollama_cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-models-${{ runner.os }}-${{ env.LLM_MODEL }}
+
+      - name: Smoke test the OpenAI-compatible endpoint
+        run: |
+          curl -fsS -m 600 http://127.0.0.1:11434/v1/chat/completions \
+            -H "Content-Type: application/json" -H "Authorization: Bearer ollama" \
+            -d "{\"model\":\"$LLM_MODEL\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with JSON {\\\"ok\\\": true}\"}],\"response_format\":{\"type\":\"json_object\"},\"max_tokens\":20}"
+          echo
+
       - name: Run pipeline
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/main.py
 
       - name: Upload video to a GitHub Release (keeps the repo small)
@@ -75,6 +143,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: debug-output
-          path: debug/
+          path: |
+            debug/
+            ollama.log
           retention-days: 3
           if-no-files-found: ignore
