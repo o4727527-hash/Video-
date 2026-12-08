@@ -323,8 +323,18 @@ def main():
     ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M")
     folder = VIDEOS_DIR / ts
     folder.mkdir(parents=True, exist_ok=True)
-    shutil.copy(video_path, folder / "video.mp4")
-    shutil.copy(thumb_path, folder / "thumbnail.jpg")
+    # The big video file goes to a GitHub Release (not into git history, so the repo never bloats).
+    # Only small files (meta.json, script.json) are committed.
+    tag = f"short-{ts}"
+    repo = os.environ.get("GITHUB_REPOSITORY", "o4727527-hash/Video-")
+    video_url = None
+    if publish_ok:
+        rel_dir = ROOT / "release_out"
+        rel_dir.mkdir(exist_ok=True)
+        shutil.copy(video_path, rel_dir / "video.mp4")
+        (ROOT / "release_tag.txt").write_text(tag, encoding="utf-8")
+        video_url = f"https://github.com/{repo}/releases/download/{tag}/video.mp4"
+    shutil.copy(thumb_path, DEBUG_DIR / "thumbnail.jpg")
 
     hashtags = [h for h in script.get("hashtags", []) if isinstance(h, str)] or ["#history", "#facts"]
     meta = {
@@ -335,6 +345,8 @@ def main():
         "qa_score": round(qa["score"], 1),
         "factcheck": {"verdict": verdict, "issues": issues},
         "duration_seconds": round(voice_dur, 1),
+        "video_url": video_url,
+        "release_tag": tag if publish_ok else None,
     }
     (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
