@@ -1,0 +1,461 @@
+{
+  "title": "The 'Invisible' Emperor: Emperor of the Sun",
+  "description": "During the reign of the Emperor of the Sun, the Spanish Inquisition burned a local hermit alive in the public square. The story of a man who kept his secret identity a state secret.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime"
+  ],
+  "cast": [
+    {
+      "id": "hermit",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "spain",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A local hermit, known as the 'Invisible' Emperor of the Sun, was the only one who knew his true identity.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He lived in the shadows, his wisdom and knowledge passed down through generations without his name being revealed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The hermit was often sought after for guidance and wisdom, but the knowledge of his true power and identity was kept hidden from the public.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "amused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was said that the Emperor of the Sun could heal the sick, cure the sick, and guide the weak towards a brighter future.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "shocked"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He was a figure of great mystery, revered and feared, but never fully understood or acknowledged.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the hermit's wisdom and the emperor's healing power, the Spanish Inquisition saw fit to burn him alive in the public square.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "amused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His identity remained a whispered secret, and the Spanish Inquisition saw fit to burn him alive in the public square.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            2.5,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Spanish Inquisition’s cruel and unjust actions led to the public’s increasing fear of the emperor, causing many to question his true nature.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spain",
+          "action": "celebrate",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            2.5,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The public’s growing fear and mistrust of the emperor's true power led to the Spanish Inquisition's cruel and unjust actions in burning him alive.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "His story, though hidden from the public, remained a source of wonder and mystery, fueling the emperor's legend as the 'Invisible' Emperor of the Sun.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spain",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The truth of the Emperor of the Sun is revealed, changing history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spain",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Emperor of the Sun's true power is felt throughout the land.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spain",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "His legend as the 'Invisible' Emperor of the Sun spreads far and wide.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Local communities celebrate his memory, honoring him with annual festivals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spain",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Many believe he watches over them, ensuring their prosperity and well-being.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His stories are passed down through generations, inspiring hope and resilience.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hermit",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
