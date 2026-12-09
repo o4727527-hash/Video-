@@ -26,7 +26,7 @@ FONT = ROOT / "fonts" / "LilitaOne-Regular.ttf"
 FONT_PATH = str(FONT) if FONT.exists() else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_NAME = "Lilita One" if FONT.exists() else "DejaVu Sans"
 
-import engine_legacy as E
+import engine as E
 
 RUNLOG = {"errors": [], "ideas": []}
 

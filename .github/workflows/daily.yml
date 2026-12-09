@@ -51,8 +51,6 @@ jobs:
         run: |
           pip install --upgrade pip
           pip install google-genai "kokoro>=0.9.4" soundfile faster-whisper cairosvg cairocffi pillow numpy
-      - name: Stickman Engine v2 dependencies
-        run: pip install requests pytest
 
       - name: Generate the Short
         env:
@@ -65,7 +63,7 @@ jobs:
           git config user.name "history-bot"
           git config user.email "history-bot@users.noreply.github.com"
           STATUS=$(cat status.txt 2>/dev/null || echo REJECTED)
-          git add videos rejected logs used_topics.json data 2>/dev/null || true
+          git add videos rejected logs used_topics.json 2>/dev/null || true
           if [ "$STATUS" = "OK" ]; then MSG="New Short $(date -u +%F)"; else MSG="Rejected Short $(date -u +%F)"; fi
           git commit -m "$MSG" || echo "nothing to commit"
           git pull --rebase || true

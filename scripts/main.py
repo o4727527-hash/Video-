@@ -1,134 +1,251 @@
-"""End-to-end CLI entrypoint: research -> script -> render -> vision review (max 2 cycles) -> packaging."""
-
-from __future__ import annotations
-
-import argparse
+#!/usr/bin/env python3
+"""Daily Short pipeline: local LLM (Ollama) script -> fact-check -> voice -> 3D stickman engine -> QA -> commit."""
+import os
+import re
+import sys
 import json
+import time
+import shutil
+import random
+import asyncio
+import datetime
+import subprocess
+import tempfile
 from pathlib import Path
-from typing import Any, Dict, List
 
-from packaging.thumbnails import generate_thumbnail
-from packaging.titles import generate_title_alternatives, load_style_notes
-from research.fetcher import assert_topic_unused, fetch_research_bundle, is_topic_used, mark_topic_used
-from research.sources import extract_fact_numbers, save_video_metadata
-from review.frame_extract import extract_review_frames
-from review.vision_review import apply_vision_fixes, review_rendered_frames
-from scripts.generate_script import generate_verified_script
-from scripts.render_scenes import render_full_video
+import edge_tts
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_DEMO_TOPIC = "Great Siege of Malta 1565"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from render_video import render_video
+from audio import generate_ambient_music
+from llm import generate_script, fact_check, LLM_MODEL, BASE_URL
+from engine.rasterizer import warmup
+from engine.compose import render_scene_frame
+from engine.validation import (VALID_WORLDS, VALID_ACTIONS, VALID_CAMERAS,
+                               VALID_TRANSITIONS, VALID_GRAPHICS)
+
+ROOT = Path(os.environ.get("GITHUB_WORKSPACE", Path.cwd()))
+VIDEOS_DIR = ROOT / "videos"
+DEBUG_DIR = ROOT / "debug"
+
+TTS_VOICE = "en-US-GuyNeural"
+XFADE = 0.30  # must match T in render_video._compose
+HATS = ["cap", "beanie", "helmet", "tophat"]
+HAND_PROPS = ["box", "wheel", "flag", "baton"]
+HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
+
+async def _tts_async(text, out_path):
+    await edge_tts.Communicate(text, TTS_VOICE).save(out_path)
 
 
-def run_pipeline(
-    topic: str,
-    demo: bool = False,
-    out_dir: str | Path = PROJECT_ROOT / "output",
-) -> Dict[str, Any]:
-    out_root = Path(out_dir)
-    out_root.mkdir(parents=True, exist_ok=True)
-    slug = "".join(c.lower() if c.isalnum() else "_" for c in topic).strip("_")[:48] or "video"
-    work_dir = out_root / slug
-    work_dir.mkdir(parents=True, exist_ok=True)
+def synthesize_voice(text, out_path):
+    asyncio.run(_tts_async(text, out_path))
 
-    # 1. Duplicate topic guard (data/used_topics.json)
-    if not demo:
-        assert_topic_unused(topic)
-    elif is_topic_used(topic):
-        # Allow repeated --demo invocations without blocking automated verification
-        pass
 
-    # 2. Load analytics feedback notes
-    _ = load_style_notes()
+def probe_duration(path):
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                   "-of", "default=noprint_wrappers=1:nokey=1", str(path)])
+    return float(out.decode().strip())
 
-    # 3. Research phase (before script generation)
-    sources = fetch_research_bundle(topic, allow_offline_demo=demo)
-    verified_numbers = sorted(extract_fact_numbers(sources))
 
-    # 4. Script generation + strict factuality check
-    script = generate_verified_script(topic=topic, sources=sources, force_demo=demo)
-    with open(work_dir / "script.json", "w", encoding="utf-8") as f:
-        json.dump(script, f, indent=2)
+def _vec(v, default):
+    try:
+        x, y, z = [float(a) for a in v]
+        return [float(np.clip(x, -4, 4)), 0.0, float(np.clip(z, -4, 3))]
+    except Exception:
+        return list(default)
 
-    # 5. Initial render (720x1280)
-    out_mp4 = work_dir / f"{slug}.mp4"
-    render_info = render_full_video(
-        script=script,
-        work_dir=work_dir,
-        out_mp4=out_mp4,
-        width=720,
-        height=1280,
-        fps=30,
-        seed=42,
-    )
-    scene_cache = render_info["scene_cache"]
 
-    # 6. Vision review loop (max 2 cycles, re-rendering ONLY failed scenes)
-    review_history: List[Dict[str, Any]] = []
-    for cycle in range(1, 3):
-        review_frames = extract_review_frames(out_mp4, work_dir / f"review_cycle_{cycle}", count=12)
-        review_res = review_rendered_frames(review_frames, script, force_fallback=demo)
-        review_history.append({"cycle": cycle, "frames_extracted": len(review_frames), "result": review_res})
-        if review_res.get("passed", False):
-            break
-        failed_indices = apply_vision_fixes(script, review_res)
-        if not failed_indices:
-            break
-        render_info = render_full_video(
-            script=script,
-            work_dir=work_dir,
-            out_mp4=out_mp4,
-            width=720,
-            height=1280,
-            fps=30,
-            seed=42 + cycle,
-            scene_cache=scene_cache,
-            only_rerender_indices=failed_indices,
-        )
-        scene_cache = render_info["scene_cache"]
+def _clean_graphics(gfx):
+    out = []
+    for g in gfx or []:
+        if not isinstance(g, dict):
+            continue
+        g = dict(g)
+        if g.get("type") == "counter":
+            try:
+                g["value"] = float(g.get("value", 100))
+            except Exception:
+                g["value"] = 100
+        elif g.get("type") in ("date_stamp", "lower_third"):
+            g["text"] = str(g.get("text", ""))[:40]
+        out.append(g)
+    return out[:2]
 
-    # 7. Packaging: 3 titles (<60 chars) + high-contrast 3-word thumbnail
-    titles = generate_title_alternatives(topic, script)
-    thumb_info = generate_thumbnail(topic, script, work_dir / "thumbnail.png", width=720, height=1280, seed=42)
 
-    # 8. Persist sources, titles, thumbnail to data/meta.json & mark topic used
-    meta_entry = save_video_metadata(
-        topic=topic,
-        sources=sources,
-        titles=titles,
-        thumbnail_path=thumb_info["path"],
-        thumbnail_text=thumb_info["hook_text"],
-        video_path=str(out_mp4),
-        verified_numbers=verified_numbers,
-    )
-    mark_topic_used(topic)
+def build_scene_list(script, voice_dur):
+    """Engine scene list whose timing follows the REAL voice length.
+    Each scene except the last is extended by XFADE so cross-fades don't shorten the video."""
+    cast = {}
+    for c in script.get("cast", []) or []:
+        if isinstance(c, dict) and c.get("id"):
+            cast[str(c["id"])] = c
 
-    summary = {
-        "topic": topic,
-        "video_path": str(out_mp4),
-        "thumbnail_path": thumb_info["path"],
-        "thumbnail_hook": thumb_info["hook_text"],
-        "titles": titles,
-        "total_duration_sec": render_info["total_duration_sec"],
-        "total_frames": render_info["total_frames"],
-        "audio_mix": render_info["audio_mix"],
-        "review_cycles": len(review_history),
-        "review_passed": review_history[-1]["result"].get("passed", True) if review_history else True,
-        "sources_count": len(sources),
-        "meta_recorded_at": meta_entry["created_at"],
+    scenes_in = script["scenes"]
+    counts = [max(1, len(s["text"].split())) for s in scenes_in]
+    total = float(sum(counts))
+    n = len(scenes_in)
+    t = 0.0
+    out = []
+    for i, (sc, cnt) in enumerate(zip(scenes_in, counts)):
+        d = voice_dur * cnt / total
+        if i == n - 1:
+            d += 0.4
+        chars = []
+        for j, ch in enumerate((sc.get("characters") or [])[:3]):
+            if not isinstance(ch, dict):
+                continue
+            base = cast.get(str(ch.get("id")), {})
+            color = base.get("color", ch.get("color", "#FA8072"))
+            hat = base.get("hat", ch.get("hat"))
+            prop = base.get("prop", ch.get("prop"))
+            chars.append({
+                "id": str(ch.get("id", f"c{j}")),
+                "color": color if isinstance(color, str) and HEX.match(color) else "#FA8072",
+                "hat": hat if hat in HATS else None,
+                "prop": prop if prop in HAND_PROPS else None,
+                "action": ch.get("action", "idle"),
+                "from": _vec(ch.get("from"), [0, 0, 0]),
+                "to": _vec(ch.get("to"), ch.get("from") or [0, 0, 0]),
+            })
+        if not chars:
+            chars = [{"id": "hero", "color": "#FA8072", "hat": None, "prop": None,
+                      "action": "talk", "from": [0, 0, 0], "to": [0, 0, 0]}]
+        cam = sc.get("camera") if isinstance(sc.get("camera"), dict) else {}
+        out.append({
+            "start": t,
+            "end": t + d + (XFADE if i < n - 1 else 0.0),
+            "text": sc["text"],
+            "world": sc.get("world", "default"),
+            "characters": chars,
+            "props": [],
+            "camera": {"move": cam.get("move", "push_in")},
+            "graphics": _clean_graphics(sc.get("graphics")),
+            "transition": sc.get("transition", "fade"),
+        })
+        t += d
+    return out
+
+
+MAX_VIDEO_MB = 90  # GitHub rejects files over 100 MB
+
+
+def video_mb(path):
+    return os.path.getsize(path) / 1e6
+
+
+def shrink_if_needed(path):
+    """Safety net: re-encode harder if the file is still too big for GitHub."""
+    if video_mb(path) <= MAX_VIDEO_MB:
+        return
+    tmp = str(path) + ".small.mp4"
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path),
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "30",
+                           "-maxrate", "2000k", "-bufsize", "4000k", "-c:a", "copy",
+                           "-movflags", "+faststart", tmp])
+    os.replace(tmp, str(path))
+
+
+def make_thumbnail(scene, title, out_path):
+    frame = render_scene_frame(scene, 1.0, 720, 1280)
+    img = Image.fromarray(frame).resize((1080, 1920), Image.LANCZOS)
+    draw = ImageDraw.Draw(img)
+    try:
+        font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 96)
+    except Exception:
+        font = ImageFont.load_default()
+    draw.rectangle([0, 1920 - 340, 1080, 1920], fill=(0, 0, 0))
+    x, y = 60, 1920 - 280
+    for dx in (-3, 0, 3):
+        for dy in (-3, 0, 3):
+            draw.text((x + dx, y + dy), title[:40], font=font, fill=(0, 0, 0))
+    draw.text((x, y), title[:40], font=font, fill="#F7D21E")
+    img.save(out_path, "JPEG", quality=92)
+
+
+def main():
+    print(f"[Main] LLM = {LLM_MODEL} @ {BASE_URL} (local Ollama, no API key)")
+    seed = random.randint(0, 10_000_000)
+    print(f"[Main] Seed = {seed}")
+
+    script = generate_script(seed)
+    title = " ".join(str(script.get("title", "History Short")).split())[:60]
+    script["title"] = title
+    print(f"[Main] Titre : {title}")
+
+    verdict, issues = fact_check(script)
+    print(f"[Main] Fact-check : {verdict} {issues}")
+
+    tmp = Path(tempfile.mkdtemp(prefix="shortgen_"))
+    DEBUG_DIR.mkdir(exist_ok=True)
+
+    voice_path = tmp / "voice.mp3"
+    synthesize_voice(" ".join(s["text"] for s in script["scenes"]), str(voice_path))
+    voice_dur = probe_duration(voice_path)
+    print(f"[Main] Voix OK ({voice_dur:.1f}s)")
+    shutil.copy(voice_path, DEBUG_DIR / "voice.mp3")
+
+    scenes = build_scene_list(script, voice_dur)
+    (DEBUG_DIR / "scenes.json").write_text(json.dumps(scenes, indent=1), encoding="utf-8")
+
+    music_path = tmp / "music.wav"
+    generate_ambient_music(str(music_path), duration=voice_dur + 2)
+
+    warmup()
+    t0 = time.time()
+    video_path = tmp / "video.mp4"
+    qa = render_video(scenes, str(voice_path), str(music_path), str(video_path))
+    print(f"[Main] Rendu 3D : {time.time() - t0:.0f}s, QA={qa}")
+    shrink_if_needed(video_path)
+    print(f"[Main] Taille video : {video_mb(video_path):.1f} MB")
+    shutil.copy(video_path, DEBUG_DIR / "video.mp4")
+
+    thumb_path = tmp / "thumbnail.jpg"
+    make_thumbnail(scenes[0], title, thumb_path)
+
+    failed_ratio = len(qa["failed_scenes"]) / max(1, len(scenes))
+    publish_ok = (verdict in ("VERIFIED", "FIXED")
+                  and 45 <= voice_dur <= 175
+                  and qa["score"] >= 70
+                  and failed_ratio <= 0.25
+                  and video_mb(video_path) <= MAX_VIDEO_MB)
+
+    ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M")
+    folder = VIDEOS_DIR / ts
+    folder.mkdir(parents=True, exist_ok=True)
+    # The big video file goes to a GitHub Release (not into git history, so the repo never bloats).
+    # Only small files (meta.json, script.json) are committed.
+    tag = f"short-{ts}"
+    repo = os.environ.get("GITHUB_REPOSITORY", "o4727527-hash/Video-")
+    video_url = None
+    if publish_ok:
+        rel_dir = ROOT / "release_out"
+        rel_dir.mkdir(exist_ok=True)
+        shutil.copy(video_path, rel_dir / "video.mp4")
+        (ROOT / "release_tag.txt").write_text(tag, encoding="utf-8")
+        video_url = f"https://github.com/{repo}/releases/download/{tag}/video.mp4"
+    shutil.copy(thumb_path, DEBUG_DIR / "thumbnail.jpg")
+
+    hashtags = [h for h in script.get("hashtags", []) if isinstance(h, str)] or ["#history", "#facts"]
+    meta = {
+        "title": title,
+        "description": str(script.get("description", "")).strip(),
+        "hashtags": hashtags,
+        "publish_ok": publish_ok,
+        "qa_score": round(qa["score"], 1),
+        "factcheck": {"verdict": verdict, "issues": issues},
+        "duration_seconds": round(voice_dur, 1),
+        "video_url": video_url,
+        "release_tag": tag if publish_ok else None,
     }
-    return summary
+    (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    (folder / "script.json").write_text(json.dumps(script, ensure_ascii=False, indent=2), encoding="utf-8")
 
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Stickman Engine v2 historical video pipeline")
-    parser.add_argument("--topic", type=str, default=DEFAULT_DEMO_TOPIC, help="Historical topic to produce")
-    parser.add_argument("--demo", action="store_true", help="Run end-to-end demo at 720x1280 with offline fallbacks")
-    parser.add_argument("--out-dir", type=str, default=str(PROJECT_ROOT / "output"), help="Output directory")
-    args = parser.parse_args()
-
-    result = run_pipeline(topic=args.topic, demo=args.demo, out_dir=args.out_dir)
-    print(json.dumps(result, indent=2))
+    prefix = "New Short" if publish_ok else "Rejected Short"
+    (ROOT / "commit_msg.txt").write_text(f"{prefix}: {title}\n", encoding="utf-8")
+    print(f"[Main] Termine ({prefix}).")
 
 
 if __name__ == "__main__":
