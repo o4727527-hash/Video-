@@ -1,0 +1,40 @@
+{
+  "title": "Survived Both Atomic Bombs",
+  "thumb_text": "Hit By Two Bombs",
+  "description": "Tsutomu Yamaguchi survived the atomic bombing of Hiroshima on August 6, 1945, and returned home to Nagasaki. Just three days later, he miraculously survived the second atomic bomb dropped on his hometown.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Hiroshima",
+    "#Nagasaki",
+    "#WorldWar2"
+  ],
+  "topic": "The Resolute Diver - Pearl diver Torao Iwata survives the 1945 Hiroshima atomic bomb, goes home to Nagasaki, and gets hit by the second bomb the next day.",
+  "date": "2026-12-08",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 76.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.history.com/news/the-man-who-survived-both-atomic-bombs",
+      "https://www.npr.org/templates/story/story.php?storyId=121959325"
+    ],
+    "issues": [
+      "While Tsutomu Yamaguchi is a well-documented survivor of both Hiroshima and Nagasaki, 'Torao Iwata' as a pearl diver experiencing this exact narrative timeline is not the historically verified double survivor.",
+      "The date of arrival in Nagasaki and the timeline of the second bomb are compressed incorrectly in the script (Nagasaki was bombed on August 9, not August 8).",
+      "The exact casualty number for Hiroshima (80,000 instantly) is an estimate, though widely cited, but the personal biography of Torao Iwata is not the canonical account of a double atomic bomb survivor."
+    ]
+  },
+  "qa_score": 5.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Multiple frames have plain, empty backgrounds with flat coloring lacking depth and polish",
+    "Character scale is inconsistent across frames, appearing too small in some scenes",
+    "Some backgrounds look repetitive and lack detail compared to the target style",
+    "Captions are inconsistently capitalized and styled"
+  ],
+  "publish_ok": false
+}
