@@ -57,7 +57,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: System packages
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng libcairo2 blender fonts-dejavu-core
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng libcairo2 libcairo2-dev libpango1.0-dev pkg-config blender fonts-dejavu-core
       - name: Caption font
         run: |
           mkdir -p fonts
@@ -65,7 +65,7 @@ jobs:
       - name: Python packages
         run: |
           pip install --upgrade pip
-          pip install google-genai soundfile cairosvg cairocffi pillow numpy
+          pip install google-genai soundfile cairosvg cairocffi pillow numpy librosa manim
           if [ "$MODE" = "real" ]; then pip install "kokoro>=0.9.4" faster-whisper; fi
       - name: Plan (idea, script, fact-check, voice, storyboard, preview review)
         id: plan
@@ -141,13 +141,13 @@ jobs:
         with:
           python-version: "3.11"
       - name: System packages
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2 fonts-dejavu-core
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libcairo2 libcairo2-dev libpango1.0-dev pkg-config fonts-dejavu-core
       - name: Caption font
         run: |
           mkdir -p fonts
           curl -sSL -o fonts/LilitaOne-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/LilitaOne-Regular.ttf || true
       - name: Python packages
-        run: pip install google-genai soundfile cairosvg cairocffi pillow numpy
+        run: pip install google-genai soundfile cairosvg cairocffi pillow numpy librosa manim
       - uses: actions/download-artifact@v4
         with:
           name: plan
