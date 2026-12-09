@@ -1,2 +1,2 @@
-chunk 2: rendered 97 frames in 253s
+chunk 2: rendered 97 frames in 348s
 chunk 2: rendered 0 frames in 0s

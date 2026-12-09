@@ -36,18 +36,19 @@
     "grounded fact-check failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "attempt 1: preview score 8 (vision ran: True); rules: []"
   ],
   "ideas": [
     {
-      "title": "The Teenager Who Landed in Red Square",
-      "verdict": "FIXED",
-      "method": "model-only",
+      "title": "Test Story",
+      "verdict": "VERIFIED",
+      "method": "google-search",
       "issues": []
     }
   ],
   "date": "2026-12-09",
   "status": "ok",
-  "topic": "The Teenager Who Landed in Red Square - In 1987, 18-year-old Mathias Rust bypassed the world's most terrifying air defenses to land a tiny plane in Moscow, but his illegal stunt unintentionally allowed Gorbachev to purge the Soviet military hardliners and end the Cold War.",
-  "time_utc": "2026-12-09T18:42:42+00:00"
+  "topic": "Test Story - a test",
+  "time_utc": "2026-12-09T19:22:49+00:00"
 }
