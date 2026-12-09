@@ -107,41 +107,85 @@ def chat_json(system, user, validate, max_tokens=3000, label="llm", salvage=None
 
 
 # ----------------------------------------------------------------- story
-STORY_SYSTEM = f"""You write narration for a YouTube Short about a TRUE, verifiable historical story.
+# Small models can not write 25 sentences in one go (they stop at 5-6 or ramble until cut off),
+# so: 1) a short outline of N beats, 2) one small request per beat (about 6 sentences each).
+BEATS = max(3, int(os.environ.get("STORY_BEATS", "4")))
+PER_BEAT = max(3, int(os.environ.get("SENTENCES_PER_BEAT", "5")))
+
+OUTLINE_SYSTEM = f"""You plan a YouTube Short about a TRUE, verifiable historical story.
 Reply with JSON only, exactly this shape:
 {{"title": "max 60 chars",
   "description": "1-2 sentences",
   "hashtags": ["#history", "#facts", "#storytime"],
   "cast": [{{"id": "hero", "color": "#FA8072", "hat": "cap", "prop": null}}],
-  "narration": ["sentence 1", "sentence 2"]}}
+  "beats": ["one sentence", "one sentence", "one sentence", "one sentence"]}}
 Rules:
 - Only facts you are certain about. Never invent people, quotes, numbers or dates; if unsure, leave the detail out.
-- narration: 22 to 30 sentences, 8 to 18 words each, about 220 words in total. First sentence is a strong hook, last is a punchy ending. Plain spoken English, no emojis.
+- beats: exactly {BEATS} one-sentence summaries in order: 1 = the hook, then the build-up, the turning point, the ending.
 - cast: 1 to 3 main people. color from {COLORS} (different for each person), hat one of {HATS} or null, prop one of {HAND_PROPS} or null.
 """
 
+BEAT_SYSTEM = f"""You write the spoken narration of ONE part of a YouTube Short about a true story.
+Reply with JSON only: {{"sentences": ["...", "..."]}}
+Rules: exactly {PER_BEAT} sentences, 8 to 16 words each, plain spoken English, no emojis, no lists.
+Only facts you are certain about; never invent quotes, numbers or dates. Do not repeat earlier parts."""
 
-def _story_check(d):
+
+def _outline_check(d):
     if not isinstance(d, dict):
         return "top level must be an object"
     if not isinstance(d.get("title"), str) or not d["title"].strip():
         return "missing title"
-    n = d.get("narration")
-    if not isinstance(n, list) or not all(isinstance(x, str) and x.strip() for x in n):
-        return "narration must be a list of non-empty strings"
-    if not 14 <= len(n) <= 40:
-        return f"narration has {len(n)} sentences, need 22 to 30"
-    words = sum(len(x.split()) for x in n)
-    if not 130 <= words <= 340:
-        return f"narration has {words} words, need about 220"
+    bt = d.get("beats")
+    if not isinstance(bt, list) or not all(isinstance(x, str) and x.strip() for x in bt):
+        return "beats must be a list of non-empty strings"
+    if not 3 <= len(bt) <= 8:
+        return f"beats has {len(bt)} items, need {BEATS}"
     return None
 
 
-def _story_usable(d):
-    n = d.get("narration") if isinstance(d, dict) else None
-    return (isinstance(d.get("title"), str) and d["title"].strip() and isinstance(n, list)
-            and 8 <= len(n) <= 60 and all(isinstance(x, str) and x.strip() for x in n)
-            and sum(len(x.split()) for x in n) >= 60)
+def _beat_check(d):
+    sn = d.get("sentences") if isinstance(d, dict) else None
+    if not isinstance(sn, list) or not all(isinstance(x, str) and x.strip() for x in sn):
+        return 'need {"sentences": [list of strings]}'
+    if len(sn) < PER_BEAT - 1:
+        return f"you wrote {len(sn)} sentences, need {PER_BEAT}"
+    if len(sn) > PER_BEAT + 3:
+        return f"you wrote {len(sn)} sentences, need {PER_BEAT}"
+    if any(len(x.split()) > 32 for x in sn):
+        return "a sentence is too long (max 18 words)"
+    return None
+
+
+def _beat_usable(d):
+    sn = d.get("sentences") if isinstance(d, dict) else None
+    return isinstance(sn, list) and len(sn) >= 2 and all(isinstance(x, str) and x.strip() for x in sn)
+
+
+def write_story(seed, category, era):
+    outline = chat_json(
+        OUTLINE_SYSTEM,
+        f"Seed {seed}. Topic area: {category}. Era: {era}. "
+        f"Pick one lesser-known TRUE story in that area.",
+        _outline_check, max_tokens=700, label="outline")
+    beats = [b.strip() for b in outline["beats"]][:BEATS]
+    outline_txt = " | ".join(f"{i + 1}) {b}" for i, b in enumerate(beats))
+    lines = []
+    for i, beat in enumerate(beats):
+        try:
+            res = chat_json(
+                BEAT_SYSTEM,
+                f"Story title: {outline['title']}\nFull outline: {outline_txt}\n"
+                f"Already narrated: {' '.join(lines[-3:]) or 'nothing yet'}\n"
+                f"Now write part {i + 1} of {len(beats)}: {beat}",
+                _beat_check, max_tokens=500, label=f"beat{i + 1}", salvage=_beat_usable)
+            part = [x.strip() for x in res["sentences"]]
+        except Exception as e:
+            print(f"[LLM] beat {i + 1} failed ({e}); using the outline sentence")
+            part = [beat]
+        lines.extend(part)
+    outline["narration"] = lines
+    return outline
 
 
 # ------------------------------------------------------------ directions
@@ -203,11 +247,9 @@ def _fallback_direction(i, cast_id, prev_world):
 def generate_script(seed):
     rng = random.Random(seed)
     category, era = rng.choice(CATEGORIES), rng.choice(ERAS)
-    story = chat_json(
-        STORY_SYSTEM,
-        f"Seed {seed}. Topic area: {category}. Era: {era}. "
-        f"Pick one lesser-known TRUE story in that area and tell it.",
-        _story_check, max_tokens=1800, label="story", salvage=_story_usable)
+    story = write_story(seed, category, era)
+    if sum(len(x.split()) for x in story["narration"]) < 60:
+        raise RuntimeError("story too short even after writing every part")
 
     lines = [x.strip() for x in story["narration"]]
     cast = [c for c in (story.get("cast") or []) if isinstance(c, dict) and c.get("id")]
@@ -246,7 +288,7 @@ def generate_script(seed):
 
 # ------------------------------------------------------------ fact check
 FACTCHECK_SYSTEM = """You are a strict history fact-checker. Check every claim (people, dates, places, numbers, events) in this Short narration.
-Reply JSON only: {"verdict": "VERIFIED" | "FIXED" | "REJECTED", "issues": ["short note per problem"], "texts": ["corrected narration line for each input line, same order and same count"]}
+Reply JSON only: {"verdict": "VERIFIED" | "FIXED" | "REJECTED", "issues": ["short note per problem"], "texts": ["only when FIXED: corrected narration line for each input line, same order and same count"]}
 - VERIFIED: everything is correct, texts = the original lines.
 - FIXED: some details were wrong and you corrected them.
 - REJECTED: the story is invented, unverifiable or cannot be fixed.
