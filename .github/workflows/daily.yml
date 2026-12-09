@@ -9,6 +9,10 @@ permissions:
   contents: write          # lets the job push the video to this repo
   models: read             # free GitHub Models fallback when Gemini quota runs out
 
+concurrency:               # never run two builds at once (saves minutes + avoids push conflicts)
+  group: daily-history-short
+  cancel-in-progress: false
+
 jobs:
   gate:
     runs-on: ubuntu-latest

@@ -102,6 +102,13 @@ jobs:
         chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
     steps:
       - uses: actions/checkout@v4
+        with:                # render jobs only need the code, not ~400 MB of old videos
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+            !/rejected/
+            !/*.mp4
       - name: Install Blender and ffmpeg
         run: sudo apt-get update && sudo apt-get install -y blender ffmpeg
       - uses: actions/download-artifact@v4

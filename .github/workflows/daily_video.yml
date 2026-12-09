@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:               # one run at a time (saves minutes + avoids push conflicts)
+  group: daily-youtube-short
+  cancel-in-progress: false
+
 env:
   # Local, free LLM served by Ollama on the runner (OpenAI-compatible API). No real key exists.
   OPENAI_BASE_URL: http://127.0.0.1:11434/v1
@@ -36,6 +40,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: Install system deps
         run: |
