@@ -1,0 +1,32 @@
+{
+  "title": "How a Teenager Accidentally Ended the Cold War",
+  "thumb_text": "Teen Lands in Red Square",
+  "description": "In 1987, an 18-year-old amateur pilot bypassed Soviet air defenses to land a Cessna in Red Square. This national humiliation allowed Mikhail Gorbachev to purge military hardliners and pave the way to end the Cold War.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#ColdWar",
+    "#SovietUnion"
+  ],
+  "topic": "The Teenager Who Landed in Red Square - In 1987, 18-year-old Mathias Rust bypassed the world's most terrifying air defenses to land a tiny plane in Moscow, but his illegal stunt unintentionally allowed Gorbachev to purge the Soviet military hardliners and end the Cold War.",
+  "date": "2026-12-09",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 75.2,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.history.com/this-day-in-history/german-teenager-flies-cessna-into-red-square"
+    ],
+    "issues": []
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Some captions use lowercase instead of proper capitalisation for standalone emphasized words.",
+    "Background perspective lines in frames 5 through 8 appear slightly warped or misaligned at the top convergence point."
+  ],
+  "publish_ok": true
+}
