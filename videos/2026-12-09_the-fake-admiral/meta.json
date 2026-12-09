@@ -1,0 +1,39 @@
+{
+  "title": "How Pranksters Tricked Britain's Mightiest Warship",
+  "thumb_text": "The Fake Royals",
+  "description": "In 1910, pranksters led by Horace de Vere Cole dressed in elaborate disguise and successfully bluffed their way onto Britain's most secure warship, the HMS Dreadnought. The impostors inspected the bewildered crew, awarded fake medals, and sparked a massive public scandal after revealing the truth.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#BritishHistory",
+    "#PrankHistory"
+  ],
+  "topic": "The Fake Admiral - A group of British pranksters dressed in elaborate tribal attire boarded the nation's most secure warship and demanded a royal tour.",
+  "date": "2026-12-09",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 67.1,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dreadnought_hoax"
+    ],
+    "issues": [
+      "The date was actually February 10, 1910.",
+      "Virginia Woolf was not a young man; she was part of the group disguised as men (specifically, she was Virginia Stephen at the time).",
+      "The ship visited was HMS Dreadnought stationed in Portland, Dorset, rather than Weymouth directly receiving the telegram first.",
+      "The anthem played was actually the Zanzibar national anthem, not the British national anthem backwards.",
+      "The language spoken was mostly gibberish mixed with Latin and Greek words."
+    ]
+  },
+  "qa_score": 7.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Some frames have sparse or less detailed backgrounds compared to the rich 3D environments requested",
+    "Occasional character framing makes subjects look a bit too small or distant",
+    "Minor visual artifacts and motion blur on characters in certain action frames"
+  ],
+  "publish_ok": true
+}
