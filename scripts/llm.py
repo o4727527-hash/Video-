@@ -58,10 +58,11 @@ def extract_json(text):
         return json.loads(re.sub(r",\s*([}\]])", r"\1", t))
 
 
-def chat_json(system, user, validate, max_tokens=3000, label="llm"):
+def chat_json(system, user, validate, max_tokens=3000, label="llm", salvage=None):
     """Ask the model for JSON. validate(data) -> error string or None. Retries with feedback."""
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     last = "no answer"
+    best = None  # last parseable answer that only failed the strict rules
     for attempt in range(1, LLM_ATTEMPTS + 1):
         try:
             resp = client().chat.completions.create(
@@ -91,12 +92,17 @@ def chat_json(system, user, validate, max_tokens=3000, label="llm"):
             print(f"[LLM:{label}] OK ({LLM_MODEL}, attempt {attempt})")
             return data
         last = err
-        print(f"[LLM:{label}] attempt {attempt} rejected: {err}")
+        print(f"[LLM:{label}] attempt {attempt} rejected: {err} | raw head: {raw[:160]!r}")
+        if data is not None and salvage and salvage(data):
+            best = data
         messages = messages[:2] + [
             {"role": "assistant", "content": raw[:1500]},
             {"role": "user", "content": f"That answer was rejected: {err}. "
                                         f"Return the complete corrected JSON only."},
         ]
+    if best is not None:
+        print(f"[LLM:{label}] strict rules never met ({last}); using the best usable answer")
+        return best
     raise RuntimeError(f"LLM step '{label}' failed after {LLM_ATTEMPTS} attempts: {last}")
 
 
@@ -129,6 +135,13 @@ def _story_check(d):
     if not 130 <= words <= 340:
         return f"narration has {words} words, need about 220"
     return None
+
+
+def _story_usable(d):
+    n = d.get("narration") if isinstance(d, dict) else None
+    return (isinstance(d.get("title"), str) and d["title"].strip() and isinstance(n, list)
+            and 8 <= len(n) <= 60 and all(isinstance(x, str) and x.strip() for x in n)
+            and sum(len(x.split()) for x in n) >= 60)
 
 
 # ------------------------------------------------------------ directions
@@ -194,7 +207,7 @@ def generate_script(seed):
         STORY_SYSTEM,
         f"Seed {seed}. Topic area: {category}. Era: {era}. "
         f"Pick one lesser-known TRUE story in that area and tell it.",
-        _story_check, max_tokens=1800, label="story")
+        _story_check, max_tokens=1800, label="story", salvage=_story_usable)
 
     lines = [x.strip() for x in story["narration"]]
     cast = [c for c in (story.get("cast") or []) if isinstance(c, dict) and c.get("id")]
