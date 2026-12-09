@@ -1,0 +1,49 @@
+{
+  "render_presets": {
+    "test": {
+      "width": 320,
+      "height": 568,
+      "samples": 16,
+      "adaptive_threshold": 0.08,
+      "fps": 12,
+      "upscale_to_1080x1920": false,
+      "motion_blur": false,
+      "volumetric_fog": false,
+      "max_bounces": 4,
+      "diffuse_bounces": 1,
+      "glossy_bounces": 1
+    },
+    "half_res": {
+      "width": 540,
+      "height": 960,
+      "samples": 48,
+      "adaptive_threshold": 0.035,
+      "fps": 12,
+      "upscale_to_1080x1920": true,
+      "motion_blur": false,
+      "volumetric_fog": false,
+      "max_bounces": 5,
+      "diffuse_bounces": 2,
+      "glossy_bounces": 2
+    },
+    "final": {
+      "width": 1080,
+      "height": 1920,
+      "samples": 64,
+      "adaptive_threshold": 0.025,
+      "fps": 24,
+      "upscale_to_1080x1920": false,
+      "motion_blur": true,
+      "volumetric_fog": true,
+      "max_bounces": 6,
+      "diffuse_bounces": 2,
+      "glossy_bounces": 2
+    }
+  },
+  "budget": {
+    "target_sec_per_frame": 90.0,
+    "ci_job_limit_sec": 21600,
+    "safety_margin": 0.8,
+    "allowed_fps": [12, 18, 24]
+  }
+}

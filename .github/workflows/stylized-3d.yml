@@ -1,0 +1,200 @@
+name: Stylized 3D Short (Assets)
+
+on:
+  workflow_dispatch:
+    inputs:
+      plan_path:
+        description: "Path to plan.json"
+        required: false
+        default: "plan/plan.json"
+      use_official_blender:
+        description: "Try downloading official Blender 4.0.2 tarball (with OIDN) before apt fallback"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: stylized3d
+
+jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Run non-Blender unit tests
+        run: pytest -q
+
+  plan:
+    needs: gate
+    runs-on: ubuntu-24.04
+    outputs:
+      ok: ${{ steps.compute.outputs.ok }}
+      chunks: ${{ steps.compute.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Validate plan and compute render chunks
+        id: compute
+        run: |
+          python3 - << 'EOF'
+          import json
+          import os
+          from pathlib import Path
+          from engine.estimator import split_scenes_into_chunks
+          from engine.schema import load_and_validate_plan
+          from scripts.make_plan_sample import build_sample_plan
+
+          plan_path = Path("${{ github.event.inputs.plan_path || 'plan/plan.json' }}")
+          if not plan_path.exists():
+              plan_path.parent.mkdir(parents=True, exist_ok=True)
+              plan_path.write_text(json.dumps(build_sample_plan(), indent=2), encoding="utf-8")
+
+          plan = load_and_validate_plan(plan_path)
+          chunks = split_scenes_into_chunks(plan["scenes"])
+          chunk_ids = list(range(len(chunks)))
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"ok=true\n")
+              fh.write(f"chunks={json.dumps(chunk_ids)}\n")
+          EOF
+      - name: Upload validated plan
+        uses: actions/upload-artifact@v4
+        with:
+          name: validated-plan
+          path: stylized3d/${{ github.event.inputs.plan_path || 'plan/plan.json' }}
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ok == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python deps and ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg xz-utils
+          pip install -r requirements.txt
+      - name: Download plan artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: validated-plan
+          path: stylized3d/plan
+      - name: Cache official Blender tarball
+        id: cache-blender
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/blender-4.0.2
+          key: blender-4.0.2-linux-x64
+      - name: Install Blender 4.0.2 (official tarball with apt fallback)
+        run: |
+          set +e
+          BLENDER_DIR="$HOME/.cache/blender-4.0.2/blender-4.0.2-linux-x64"
+          if [ "${{ github.event.inputs.use_official_blender || 'true' }}" = "true" ] && [ ! -x "$BLENDER_DIR/blender" ]; then
+            mkdir -p "$HOME/.cache/blender-4.0.2"
+            curl -fL --retry 3 --max-time 120 \
+              "https://download.blender.org/release/Blender4.0/blender-4.0.2-linux-x64.tar.xz" \
+              -o /tmp/blender.tar.xz && \
+              tar -xf /tmp/blender.tar.xz -C "$HOME/.cache/blender-4.0.2"
+          fi
+          if [ -x "$BLENDER_DIR/blender" ]; then
+            echo "$BLENDER_DIR" >> "$GITHUB_PATH"
+          else
+            sudo apt-get install -y blender
+          fi
+      - name: Cache CC0 assets
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/engine_assets
+          key: engine-assets-${{ hashFiles('stylized3d/config/assets.json') }}
+      - name: Render chunk ${{ matrix.chunk }}
+        run: |
+          mkdir -p frames_chunk_${{ matrix.chunk }}
+          blender -b -P render_chunk.py -- \
+            plan=plan/plan.json \
+            mode=chunk \
+            chunk=${{ matrix.chunk }} \
+            out=frames_chunk_${{ matrix.chunk }}
+      - name: Encode chunk ${{ matrix.chunk }}
+        run: |
+          python3 encode_chunk.py \
+            plan/plan.json \
+            ${{ matrix.chunk }} \
+            frames_chunk_${{ matrix.chunk }} \
+            chunk_${{ matrix.chunk }}.mp4
+      - name: Upload chunk artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: |
+            stylized3d/chunk_${{ matrix.chunk }}.mp4
+            stylized3d/frames_chunk_${{ matrix.chunk }}/frame_*.png
+            stylized3d/frames_chunk_${{ matrix.chunk }}/errors_chunk_${{ matrix.chunk }}.txt
+            stylized3d/frames_chunk_${{ matrix.chunk }}/timings_chunk_${{ matrix.chunk }}.json
+            stylized3d/frames_chunk_${{ matrix.chunk }}/licenses_chunk_${{ matrix.chunk }}.json
+
+  assemble:
+    needs: [plan, render]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install deps and ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Download plan and chunk artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: stylized3d/artifacts
+      - name: Run QA on sampled frames
+        run: |
+          mkdir -p all_frames
+          cp artifacts/chunk-*/frames_chunk_*/frame_*.png all_frames/ || true
+          python3 qa/check_frames.py artifacts/validated-plan/plan.json all_frames qa_report.json
+      - name: Concatenate chunks into final MP4
+        run: |
+          ls -1 artifacts/chunk-*/chunk_*.mp4 | sort | sed "s/^/file '/;s/$/'/" > concat_list.txt
+          ffmpeg -y -f concat -safe 0 -i concat_list.txt -c copy final_short_3d.mp4
+      - name: Publish final MP4 to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: stylized-3d-${{ github.run_number }}
+          name: "Short 3D Render #${{ github.run_number }}"
+          files: |
+            stylized3d/final_short_3d.mp4
+            stylized3d/qa_report.json
+
+  report:
+    needs: [gate, plan, render, assemble]
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Summarize pipeline status
+        run: |
+          echo "Gate: ${{ needs.gate.result }}"
+          echo "Plan OK: ${{ needs.plan.outputs.ok }} | Chunks: ${{ needs.plan.outputs.chunks }}"
+          echo "Render: ${{ needs.render.result }}"
+          echo "Assemble: ${{ needs.assemble.result }}"
