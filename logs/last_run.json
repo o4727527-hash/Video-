@@ -18,6 +18,7 @@
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "attempt 1: preview score 8 (vision ran: True); rules: []",
+    "attempt 1: preview score 8 (vision ran: True); rules: []",
     "attempt 1: preview score 8 (vision ran: True); rules: []"
   ],
   "ideas": [
@@ -31,5 +32,5 @@
   "date": "2026-12-09",
   "status": "ok",
   "topic": "Test Story - a test",
-  "time_utc": "2026-12-09T12:34:29+00:00"
+  "time_utc": "2026-12-09T13:36:18+00:00"
 }
