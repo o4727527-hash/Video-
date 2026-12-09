@@ -1,0 +1,105 @@
+name: VF - Notify Email
+
+on:
+  workflow_call:
+    inputs:
+      status:
+        description: "Pipeline status: success or failure"
+        required: true
+        type: string
+      title:
+        description: "Video title"
+        required: false
+        type: string
+        default: ""
+      stage:
+        description: "Stage that failed (for failure emails)"
+        required: false
+        type: string
+        default: ""
+      error:
+        description: "Error message or stack trace excerpt"
+        required: false
+        type: string
+        default: ""
+      youtube_url:
+        description: "Published YouTube URL (success)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    env:
+      NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      NF_STATUS: ${{ inputs.status }}
+      NF_TITLE: ${{ inputs.title }}
+      NF_STAGE: ${{ inputs.stage }}
+      NF_ERROR: ${{ inputs.error }}
+      NF_YOUTUBE_URL: ${{ inputs.youtube_url }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+
+      - name: Send notification email
+        run: |
+          python - <<'PY'
+          import os
+          import sys
+
+          sys.path.insert(0, "scripts")
+
+          from utils.notifications import (
+              send_success_email,
+              send_failure_email,
+          )
+
+          email = os.getenv("NOTIFY_EMAIL", "").strip()
+          password = os.getenv("GMAIL_APP_PASSWORD", "").strip()
+
+          if not email or not password:
+              print("No notification credentials configured; skipping email.")
+              sys.exit(0)
+
+          video = {
+              "title": os.getenv("NF_TITLE", ""),
+              "category": "",
+              "youtube_url": os.getenv("NF_YOUTUBE_URL", ""),
+          }
+          status = os.getenv("NF_STATUS", "failure").lower()
+
+          if status == "success":
+              ok = send_success_email(
+                  video,
+                  {"duration_s": 0, "tokens": 0},
+                  email,
+                  password,
+              )
+          else:
+              ok = send_failure_email(
+                  video,
+                  os.getenv("NF_ERROR", ""),
+                  os.getenv("NF_STAGE", ""),
+                  email,
+                  password,
+              )
+
+          sys.exit(0 if ok else 1)
+          PY
+
+    outputs:
+      status: ${{ job.status }}

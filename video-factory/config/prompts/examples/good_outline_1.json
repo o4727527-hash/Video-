@@ -1,0 +1,13 @@
+{
+  "narrative_style": "investigative",
+  "total_duration_s": 600,
+  "beats": [
+    {"name": "Hook", "purpose": "Introduce the mystery", "duration_s": 10, "key_points": ["9 hikers", "cut tent", "strange injuries"]},
+    {"name": "Context", "purpose": "Establish setting", "duration_s": 90, "key_points": ["1959 USSR", "Ural Mountains", "hikers' profile"]},
+    {"name": "Inciting Incident", "purpose": "The disappearance", "duration_s": 120, "key_points": ["last photos", "final diary entries", "weather"]},
+    {"name": "Development", "purpose": "The search and findings", "duration_s": 150, "key_points": ["search operation", "body positions", "injuries"]},
+    {"name": "Twist", "purpose": "Bizarre details emerge", "duration_s": 120, "key_points": ["radiation on clothing", "missing tongue", "internal injuries"]},
+    {"name": "Climax", "purpose": "Theories and investigations", "duration_s": 90, "key_points": ["military cover-up", "paranormal theories", "recent findings"]},
+    {"name": "Conclusion", "purpose": "Wrap up + CTA", "duration_s": 20, "key_points": ["unsolved", "subscribe", "comment"]}
+  ]
+}

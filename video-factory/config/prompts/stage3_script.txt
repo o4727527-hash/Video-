@@ -1,0 +1,38 @@
+TOPIC: {topic}
+OUTLINE: {outline}
+
+Write the FULL voiceover script for each beat.
+
+REQUIREMENTS:
+
+· English (US), spoken register
+· 130-180 words per minute
+· Concrete details: names, dates, numbers
+· Short sentences. Active voice.
+· NO filler words. Every sentence must advance the story.
+
+PER BEAT OUTPUT:
+
+· name: beat name (from outline)
+· voiceover: full text
+· word_count: integer
+· estimated_duration_s: word_count / 2.5 (words per second)
+· pace: slow | normal | fast
+· music_mood: tense | sad | epic | mysterious | hopeful | dramatic
+
+OUTPUT FORMAT (strict JSON):
+{{
+"full_narration": "entire voiceover concatenated",
+"beats": [
+{{
+"name": "Hook",
+"voiceover": "...",
+"word_count": 25,
+"estimated_duration_s": 10,
+"pace": "fast",
+"music_mood": "tense"
+}}
+]
+}}
+
+Total duration must be close to target. Return ONLY the JSON.

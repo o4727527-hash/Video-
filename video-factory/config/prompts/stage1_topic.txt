@@ -1,0 +1,51 @@
+TODAY'S DATE: {today}
+DAY OF WEEK: {day_of_week}
+
+TRENDING SOURCES (today):
+{trending}
+
+ALREADY-USED TOPICS (do NOT repeat any of these):
+{used_topics}
+
+CHANNEL FOCUS:
+- History (major events, forgotten figures, ancient mysteries)
+- True Crime (unsolved cases, disappearances, heists)
+- World Events (geopolitics, disasters, turning points)
+- Mysteries (unsolved phenomena, strange occurrences)
+
+TASK:
+Pick ONE topic for today's video. It must satisfy ALL of these:
+1. Fit our channel focus (history/crime/world_events/mysteries)
+2. Be either tied to today's trending data OR evergreen and viral-worthy
+3. NOT overlap with any of the used topics above
+4. Have a strong "why now" — either a recent event OR a timeless hook
+5. Be interesting to a global English-speaking audience
+6. Have enough substance for a 10-minute video
+7. Have a potential for a strong visual story (maps, timelines, photos)
+
+CATEGORY DEFINITIONS:
+- history: pre-2000 events, ancient civilizations, historical figures
+- crime: modern crimes, unsolved cases, investigations
+- world_events: post-2000 geopolitics, disasters, global moments
+- mysteries: paranormal, unexplained, conspiracy-adjacent (fact-checked)
+
+OUTPUT FORMAT (strict JSON, no markdown, no explanation):
+{{
+  "title": "The exact video title (max 60 chars, curiosity-driven, clickable)",
+  "category": "history | crime | world_events | mysteries",
+  "angle": "The specific angle we take (1-2 sentences, unique perspective)",
+  "why_now": "Why this topic is timely OR why it will go viral now",
+  "key_facts": [
+    "fact 1 with specific detail (name/date/number)",
+    "fact 2 with specific detail",
+    "fact 3 with specific detail",
+    "fact 4 with specific detail",
+    "fact 5 with specific detail"
+  ],
+  "hook_idea": "One-sentence opening hook (max 20 words)",
+  "estimated_duration_min": 10,
+  "visual_potential": "What visual elements would work (maps/charts/photos/3D)",
+  "target_audience": "Who would watch this (age, interests)"
+}}
+
+Return ONLY the JSON object. No preamble. No explanation. No markdown fences.
