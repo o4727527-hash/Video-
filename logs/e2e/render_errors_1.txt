@@ -1,2 +1,2 @@
-chunk 1: rendered 120 frames in 201s
+chunk 1: rendered 120 frames in 357s
 chunk 1: rendered 0 frames in 0s
