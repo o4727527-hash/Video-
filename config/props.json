@@ -1,0 +1,307 @@
+{
+  "version": "2.0",
+  "props": {
+    "tank": {
+      "category": "military",
+      "footprint": [2.8, 1.8],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.35, 0], "size": [2.6, 0.55, 1.6], "color": "#4b5320"},
+        {"shape": "box", "pos": [0, 0.2, 0.82], "size": [2.7, 0.35, 0.25], "color": "#2f3328"},
+        {"shape": "box", "pos": [0, 0.2, -0.82], "size": [2.7, 0.35, 0.25], "color": "#2f3328"},
+        {"shape": "box", "pos": [0.1, 0.85, 0], "size": [1.3, 0.45, 1.1], "color": "#556b2f"},
+        {"shape": "box", "pos": [1.35, 0.88, 0], "size": [1.5, 0.14, 0.14], "color": "#3c4223"}
+      ]
+    },
+    "plane": {
+      "category": "vehicle",
+      "footprint": [3.4, 3.6],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.65, 0], "size": [3.2, 0.55, 0.55], "color": "#8b9bb4"},
+        {"shape": "box", "pos": [0.1, 0.65, 0], "size": [0.9, 0.12, 3.6], "color": "#a3b4cc"},
+        {"shape": "box", "pos": [-1.35, 1.0, 0], "size": [0.45, 0.65, 0.1], "color": "#c0392b"},
+        {"shape": "box", "pos": [1.65, 0.65, 0], "size": [0.12, 0.9, 0.12], "color": "#2c3e50"}
+      ]
+    },
+    "horse": {
+      "category": "animal",
+      "footprint": [1.8, 0.8],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.95, 0], "size": [1.4, 0.55, 0.52], "color": "#7b4b2a"},
+        {"shape": "box", "pos": [0.65, 1.35, 0], "size": [0.45, 0.55, 0.32], "color": "#6a3f22"},
+        {"shape": "box", "pos": [0.88, 1.5, 0], "size": [0.35, 0.28, 0.26], "color": "#59331a"},
+        {"shape": "box", "pos": [0.5, 0.4, 0.18], "size": [0.16, 0.8, 0.16], "color": "#5c361d"},
+        {"shape": "box", "pos": [0.5, 0.4, -0.18], "size": [0.16, 0.8, 0.16], "color": "#5c361d"},
+        {"shape": "box", "pos": [-0.5, 0.4, 0.18], "size": [0.16, 0.8, 0.16], "color": "#5c361d"},
+        {"shape": "box", "pos": [-0.5, 0.4, -0.18], "size": [0.16, 0.8, 0.16], "color": "#5c361d"}
+      ]
+    },
+    "cannon": {
+      "category": "military",
+      "footprint": [1.8, 1.1],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.35, 0], "size": [1.1, 0.28, 0.5], "color": "#6e4726"},
+        {"shape": "cylinder", "pos": [0.25, 0.65, 0], "size": [1.5, 0.34, 0.34], "color": "#2f3640"},
+        {"shape": "cylinder", "pos": [0.1, 0.32, 0.42], "size": [0.12, 0.64, 0.64], "color": "#4e342e"},
+        {"shape": "cylinder", "pos": [0.1, 0.32, -0.42], "size": [0.12, 0.64, 0.64], "color": "#4e342e"}
+      ]
+    },
+    "throne": {
+      "category": "royal",
+      "footprint": [1.2, 1.2],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.45, 0], "size": [1.0, 0.9, 0.95], "color": "#9b2226"},
+        {"shape": "box", "pos": [-0.38, 1.35, 0], "size": [0.22, 1.5, 0.95], "color": "#d4af37"},
+        {"shape": "box", "pos": [0, 0.75, 0.44], "size": [0.85, 0.35, 0.14], "color": "#b08d28"},
+        {"shape": "box", "pos": [0, 0.75, -0.44], "size": [0.85, 0.35, 0.14], "color": "#b08d28"}
+      ]
+    },
+    "boat": {
+      "category": "naval",
+      "footprint": [2.8, 1.3],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.25, 0], "size": [2.6, 0.48, 1.1], "color": "#7f4f24"},
+        {"shape": "box", "pos": [0, 0.55, 0], "size": [2.2, 0.14, 0.9], "color": "#9c6644"},
+        {"shape": "cylinder", "pos": [0, 1.35, 0], "size": [0.12, 1.7, 0.12], "color": "#582f0e"},
+        {"shape": "box", "pos": [0.15, 1.55, 0], "size": [0.08, 0.95, 1.15], "color": "#f5ecd7"}
+      ]
+    },
+    "book": {
+      "category": "academic",
+      "footprint": [0.5, 0.4],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.08, 0], "size": [0.46, 0.12, 0.34], "color": "#7f1d1d"},
+        {"shape": "box", "pos": [0, 0.15, 0], "size": [0.42, 0.05, 0.3], "color": "#f5ecd7"}
+      ]
+    },
+    "map_table": {
+      "category": "command",
+      "footprint": [1.8, 1.2],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.8, 0], "size": [1.7, 0.14, 1.15], "color": "#5c3a21"},
+        {"shape": "box", "pos": [0, 0.89, 0], "size": [1.45, 0.04, 0.95], "color": "#d9c9a3"},
+        {"shape": "box", "pos": [0.7, 0.38, 0.45], "size": [0.14, 0.76, 0.14], "color": "#432818"},
+        {"shape": "box", "pos": [-0.7, 0.38, 0.45], "size": [0.14, 0.76, 0.14], "color": "#432818"},
+        {"shape": "box", "pos": [0.7, 0.38, -0.45], "size": [0.14, 0.76, 0.14], "color": "#432818"},
+        {"shape": "box", "pos": [-0.7, 0.38, -0.45], "size": [0.14, 0.76, 0.14], "color": "#432818"}
+      ]
+    },
+    "torch": {
+      "category": "lighting",
+      "footprint": [0.4, 0.4],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 0.65, 0], "size": [0.12, 1.3, 0.12], "color": "#4a2c16"},
+        {"shape": "cone", "pos": [0, 1.45, 0], "size": [0.28, 0.38, 0.28], "color": "#f97316"}
+      ]
+    },
+    "barrel": {
+      "category": "storage",
+      "footprint": [0.7, 0.7],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 0.45, 0], "size": [0.62, 0.9, 0.62], "color": "#8b5a2b"},
+        {"shape": "cylinder", "pos": [0, 0.25, 0], "size": [0.66, 0.08, 0.66], "color": "#374151"},
+        {"shape": "cylinder", "pos": [0, 0.68, 0], "size": [0.66, 0.08, 0.66], "color": "#374151"}
+      ]
+    },
+    "crate": {
+      "category": "storage",
+      "footprint": [0.9, 0.9],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.42, 0], "size": [0.85, 0.84, 0.85], "color": "#b08968"},
+        {"shape": "box", "pos": [0, 0.42, 0], "size": [0.88, 0.14, 0.88], "color": "#7f5539"}
+      ]
+    },
+    "tent": {
+      "category": "camp",
+      "footprint": [2.2, 2.0],
+      "parts": [
+        {"shape": "cone", "pos": [0, 0.95, 0], "size": [2.1, 1.9, 1.9], "color": "#d6c59f"},
+        {"shape": "box", "pos": [0.55, 0.45, 0], "size": [0.15, 0.9, 0.65], "color": "#2b2118"}
+      ]
+    },
+    "flag": {
+      "category": "marker",
+      "footprint": [0.5, 0.5],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 1.25, 0], "size": [0.08, 2.5, 0.08], "color": "#d1d5db"},
+        {"shape": "box", "pos": [0.45, 2.1, 0], "size": [0.85, 0.55, 0.06], "color": "#c0392b"}
+      ]
+    },
+    "tree_pine": {
+      "category": "nature",
+      "footprint": [1.3, 1.3],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 0.55, 0], "size": [0.28, 1.1, 0.28], "color": "#5c3a21"},
+        {"shape": "cone", "pos": [0, 1.45, 0], "size": [1.3, 1.3, 1.3], "color": "#2d6a4f"},
+        {"shape": "cone", "pos": [0, 2.15, 0], "size": [0.95, 1.1, 0.95], "color": "#40916c"}
+      ]
+    },
+    "tree_palm": {
+      "category": "nature",
+      "footprint": [1.4, 1.4],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 1.15, 0], "size": [0.24, 2.3, 0.24], "color": "#8d6e63"},
+        {"shape": "box", "pos": [0.5, 2.3, 0], "size": [1.1, 0.12, 0.4], "color": "#4d7c0f"},
+        {"shape": "box", "pos": [-0.5, 2.3, 0], "size": [1.1, 0.12, 0.4], "color": "#4d7c0f"},
+        {"shape": "box", "pos": [0, 2.3, 0.5], "size": [0.4, 0.12, 1.1], "color": "#65a30d"},
+        {"shape": "box", "pos": [0, 2.3, -0.5], "size": [0.4, 0.12, 1.1], "color": "#65a30d"}
+      ]
+    },
+    "rock_cluster": {
+      "category": "nature",
+      "footprint": [1.6, 1.4],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.4, 0], "size": [1.1, 0.8, 0.95], "color": "#6b7280"},
+        {"shape": "box", "pos": [0.55, 0.25, 0.3], "size": [0.65, 0.5, 0.6], "color": "#9ca3af"},
+        {"shape": "box", "pos": [-0.45, 0.22, -0.25], "size": [0.55, 0.45, 0.55], "color": "#4b5563"}
+      ]
+    },
+    "well": {
+      "category": "village",
+      "footprint": [1.3, 1.3],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 0.45, 0], "size": [1.1, 0.9, 1.1], "color": "#78716c"},
+        {"shape": "box", "pos": [0, 1.2, 0.48], "size": [0.12, 1.0, 0.12], "color": "#5c3a21"},
+        {"shape": "box", "pos": [0, 1.2, -0.48], "size": [0.12, 1.0, 0.12], "color": "#5c3a21"},
+        {"shape": "cone", "pos": [0, 1.9, 0], "size": [1.35, 0.65, 1.35], "color": "#92400e"}
+      ]
+    },
+    "cart": {
+      "category": "transport",
+      "footprint": [1.9, 1.1],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.55, 0], "size": [1.6, 0.45, 0.95], "color": "#8d5b34"},
+        {"shape": "cylinder", "pos": [0, 0.3, 0.54], "size": [0.12, 0.6, 0.6], "color": "#4a2c16"},
+        {"shape": "cylinder", "pos": [0, 0.3, -0.54], "size": [0.12, 0.6, 0.6], "color": "#4a2c16"}
+      ]
+    },
+    "anvil": {
+      "category": "craft",
+      "footprint": [0.9, 0.6],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.25, 0], "size": [0.65, 0.5, 0.45], "color": "#4a3222"},
+        {"shape": "box", "pos": [0, 0.65, 0], "size": [0.85, 0.32, 0.38], "color": "#374151"}
+      ]
+    },
+    "gallows": {
+      "category": "justice",
+      "footprint": [1.8, 1.6],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.2, 0], "size": [1.7, 0.4, 1.5], "color": "#5c3a21"},
+        {"shape": "box", "pos": [-0.55, 1.4, 0], "size": [0.18, 2.2, 0.18], "color": "#432818"},
+        {"shape": "box", "pos": [0, 2.45, 0], "size": [1.3, 0.18, 0.18], "color": "#432818"}
+      ]
+    },
+    "gurney": {
+      "category": "medical",
+      "footprint": [1.9, 0.85],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.65, 0], "size": [1.8, 0.16, 0.78], "color": "#e5e7eb"},
+        {"shape": "box", "pos": [0, 0.78, 0], "size": [1.75, 0.12, 0.72], "color": "#f8fafc"},
+        {"shape": "box", "pos": [0.7, 0.3, 0.3], "size": [0.1, 0.6, 0.1], "color": "#94a3b8"},
+        {"shape": "box", "pos": [-0.7, 0.3, 0.3], "size": [0.1, 0.6, 0.1], "color": "#94a3b8"},
+        {"shape": "box", "pos": [0.7, 0.3, -0.3], "size": [0.1, 0.6, 0.1], "color": "#94a3b8"},
+        {"shape": "box", "pos": [-0.7, 0.3, -0.3], "size": [0.1, 0.6, 0.1], "color": "#94a3b8"}
+      ]
+    },
+    "microscope": {
+      "category": "science",
+      "footprint": [0.45, 0.45],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.08, 0], "size": [0.4, 0.14, 0.36], "color": "#1e293b"},
+        {"shape": "box", "pos": [-0.08, 0.38, 0], "size": [0.12, 0.52, 0.12], "color": "#cbd5e1"},
+        {"shape": "cylinder", "pos": [0.06, 0.5, 0], "size": [0.12, 0.38, 0.12], "color": "#38bdf8"}
+      ]
+    },
+    "terminal": {
+      "category": "scifi",
+      "footprint": [1.1, 0.8],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.55, 0], "size": [1.0, 1.1, 0.65], "color": "#334155"},
+        {"shape": "box", "pos": [0.12, 0.95, 0], "size": [0.12, 0.55, 0.85], "color": "#0ea5e9"}
+      ]
+    },
+    "satellite_dish": {
+      "category": "scifi",
+      "footprint": [1.6, 1.6],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 0.6, 0], "size": [0.32, 1.2, 0.32], "color": "#64748b"},
+        {"shape": "cone", "pos": [0.15, 1.45, 0], "size": [1.45, 0.65, 1.45], "color": "#e2e8f0"}
+      ]
+    },
+    "wagon": {
+      "category": "transport",
+      "footprint": [2.2, 1.2],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.6, 0], "size": [1.9, 0.55, 1.05], "color": "#7c4a24"},
+        {"shape": "cylinder", "pos": [0, 1.25, 0], "size": [1.85, 0.85, 1.0], "color": "#ede0d4"},
+        {"shape": "cylinder", "pos": [0.65, 0.32, 0.58], "size": [0.12, 0.64, 0.64], "color": "#432818"},
+        {"shape": "cylinder", "pos": [-0.65, 0.32, 0.58], "size": [0.12, 0.64, 0.64], "color": "#432818"}
+      ]
+    },
+    "well_pump": {
+      "category": "farm",
+      "footprint": [0.8, 0.8],
+      "parts": [
+        {"shape": "cylinder", "pos": [0, 0.55, 0], "size": [0.24, 1.1, 0.24], "color": "#991b1b"},
+        {"shape": "box", "pos": [0.28, 0.85, 0], "size": [0.55, 0.1, 0.1], "color": "#374151"}
+      ]
+    },
+    "fence": {
+      "category": "architecture",
+      "footprint": [2.0, 0.3],
+      "parts": [
+        {"shape": "box", "pos": [-0.8, 0.5, 0], "size": [0.14, 1.0, 0.14], "color": "#7f5539"},
+        {"shape": "box", "pos": [0, 0.5, 0], "size": [0.14, 1.0, 0.14], "color": "#7f5539"},
+        {"shape": "box", "pos": [0.8, 0.5, 0], "size": [0.14, 1.0, 0.14], "color": "#7f5539"},
+        {"shape": "box", "pos": [0, 0.72, 0], "size": [1.9, 0.12, 0.08], "color": "#9c6644"},
+        {"shape": "box", "pos": [0, 0.35, 0], "size": [1.9, 0.12, 0.08], "color": "#9c6644"}
+      ]
+    },
+    "gate": {
+      "category": "architecture",
+      "footprint": [2.6, 0.8],
+      "parts": [
+        {"shape": "box", "pos": [-1.05, 1.35, 0], "size": [0.45, 2.7, 0.55], "color": "#6b7280"},
+        {"shape": "box", "pos": [1.05, 1.35, 0], "size": [0.45, 2.7, 0.55], "color": "#6b7280"},
+        {"shape": "box", "pos": [0, 2.45, 0], "size": [2.55, 0.5, 0.55], "color": "#4b5563"},
+        {"shape": "box", "pos": [0, 1.1, 0], "size": [1.65, 2.0, 0.14], "color": "#5c3a21"}
+      ]
+    },
+    "bridge": {
+      "category": "architecture",
+      "footprint": [3.4, 1.6],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.35, 0], "size": [3.2, 0.25, 1.4], "color": "#8d6e63"},
+        {"shape": "box", "pos": [0, 0.75, 0.65], "size": [3.2, 0.55, 0.12], "color": "#6d4c41"},
+        {"shape": "box", "pos": [0, 0.75, -0.65], "size": [3.2, 0.55, 0.12], "color": "#6d4c41"}
+      ]
+    },
+    "statue": {
+      "category": "monument",
+      "footprint": [1.2, 1.2],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.45, 0], "size": [1.05, 0.9, 1.05], "color": "#9ca3af"},
+        {"shape": "cylinder", "pos": [0, 1.45, 0], "size": [0.48, 1.15, 0.48], "color": "#d1d5db"},
+        {"shape": "sphere", "pos": [0, 2.25, 0], "size": [0.42, 0.42, 0.42], "color": "#e5e7eb"}
+      ]
+    },
+    "pillar": {
+      "category": "monument",
+      "footprint": [0.9, 0.9],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.2, 0], "size": [0.85, 0.4, 0.85], "color": "#d6d3d1"},
+        {"shape": "cylinder", "pos": [0, 1.45, 0], "size": [0.55, 2.1, 0.55], "color": "#e7e5e4"},
+        {"shape": "box", "pos": [0, 2.6, 0], "size": [0.85, 0.25, 0.85], "color": "#d6d3d1"}
+      ]
+    },
+    "desk": {
+      "category": "interior",
+      "footprint": [1.6, 0.9],
+      "parts": [
+        {"shape": "box", "pos": [0, 0.75, 0], "size": [1.5, 0.12, 0.8], "color": "#7c4a24"},
+        {"shape": "box", "pos": [-0.55, 0.36, 0], "size": [0.35, 0.72, 0.7], "color": "#5c3a21"},
+        {"shape": "box", "pos": [0.55, 0.36, 0], "size": [0.35, 0.72, 0.7], "color": "#5c3a21"}
+      ]
+    }
+  }
+}

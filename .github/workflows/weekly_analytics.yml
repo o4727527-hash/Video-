@@ -1,0 +1,108 @@
+name: Weekly YouTube Analytics & Style Feedback
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  analyze-and-update-style:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests google-genai
+
+      - name: Fetch YouTube Analytics & Ask Gemini for Style Notes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_ACCESS_TOKEN: ${{ secrets.YOUTUBE_ACCESS_TOKEN }}
+          ZAPIER_ANALYTICS_WEBHOOK: ${{ secrets.ZAPIER_ANALYTICS_WEBHOOK }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from datetime import date, timedelta
+          from pathlib import Path
+          import requests
+          from google import genai
+          from google.genai import types
+
+          end_d = date.today()
+          start_d = end_d - timedelta(days=7)
+          analytics_payload = {}
+
+          yt_token = os.environ.get("YOUTUBE_ACCESS_TOKEN", "").strip()
+          zapier_url = os.environ.get("ZAPIER_ANALYTICS_WEBHOOK", "").strip()
+
+          if yt_token:
+              resp = requests.get(
+                  "https://youtubeanalytics.googleapis.com/v2/reports",
+                  headers={"Authorization": f"Bearer {yt_token}"},
+                  params={
+                      "ids": "channel==MINE",
+                      "startDate": start_d.isoformat(),
+                      "endDate": end_d.isoformat(),
+                      "metrics": "views,averageViewPercentage,impressionClickThroughRate",
+                      "dimensions": "video",
+                      "sort": "-views",
+                      "maxResults": 15,
+                  },
+                  timeout=15,
+              )
+              resp.raise_for_status()
+              analytics_payload = resp.json()
+          elif zapier_url:
+              resp = requests.get(zapier_url, timeout=15)
+              resp.raise_for_status()
+              analytics_payload = resp.json()
+          else:
+              print("No YOUTUBE_ACCESS_TOKEN or ZAPIER_ANALYTICS_WEBHOOK set; keeping existing style_notes.json")
+              raise SystemExit(0)
+
+          meta_path = Path("data/meta.json")
+          meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+
+          client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+          prompt = (
+              "Analyze weekly YouTube Analytics (views, retention, CTR) paired with recent video metadata.\n"
+              f"Analytics:\n{json.dumps(analytics_payload, indent=2)}\n\n"
+              f"Video Meta:\n{json.dumps(meta.get('videos', [])[-15:], indent=2)}\n\n"
+              "Identify which hooks, historical topics, worlds, and video lengths performed best. "
+              "Return JSON matching: "
+              '{"updated_at": str, "recommended_hook_style": str, "optimal_duration_sec": int, '
+              '"top_performing_worlds": [str], "notes": [str]}'
+          )
+          res = client.models.generate_content(
+              model="gemini-4-hydrogen",
+              contents=prompt,
+              config=types.GenerateContentConfig(response_mime_type="application/json"),
+          )
+          updated = json.loads((res.text or "{}").strip())
+          Path("data/style_notes.json").write_text(json.dumps(updated, indent=2), encoding="utf-8")
+          print("Updated data/style_notes.json successfully.")
+          PY
+
+      - name: Commit updated data/style_notes.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/style_notes.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(analytics): update weekly style_notes.json"
+            git push
+          else
+            echo "No style_notes changes to commit."
+          fi

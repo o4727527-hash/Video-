@@ -67,6 +67,8 @@ jobs:
           pip install --upgrade pip
           pip install google-genai soundfile cairosvg cairocffi pillow numpy
           if [ "$MODE" = "real" ]; then pip install "kokoro>=0.9.4" faster-whisper; fi
+      - name: Stickman Engine v2 dependencies
+        run: pip install requests pytest
       - name: Plan (idea, script, fact-check, voice, storyboard, preview review)
         id: plan
         env:
@@ -180,7 +182,7 @@ jobs:
           else
             MSG="Rejected Short $(date -u +%F)"
           fi
-          git add videos rejected logs used_topics.json 2>/dev/null || true
+          git add videos rejected logs used_topics.json data 2>/dev/null || true
           git commit -m "$MSG" || echo "nothing to commit"
           git pull --rebase || true
           git push

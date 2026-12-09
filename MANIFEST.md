@@ -1,0 +1,43 @@
+# Stickman Engine v2 — File Manifest
+
+Every file contained inside `stickman_engine_v2.zip`:
+
+- `stickman_engine_v2/README.md`: Project documentation, installation steps, single-command demo instructions, and zero Content ID audio policy.
+- `stickman_engine_v2/MANIFEST.md`: Complete one-line-per-file manifest matching the ZIP archive contents literally.
+- `stickman_engine_v2/requirements.txt`: Exact pinned Python package dependencies for installation via pip.
+- `stickman_engine_v2/build_zip.py`: Reproducible packaging script that creates `stickman_engine_v2.zip` matching this manifest.
+- `stickman_engine_v2/config/worlds.json`: Data definitions for 22 low-poly 3D worlds with ground, sky, fog, palettes, and 6-12 props each.
+- `stickman_engine_v2/config/props.json`: Data definitions for 32 reusable low-poly 3D prop meshes and footprints.
+- `stickman_engine_v2/config/animations.json`: Keyframed joint data for 15 character actions plus base poses and 0.2s blend duration.
+- `stickman_engine_v2/config/voices.json`: Kokoro-82M voice configuration for 3 narrator personas at 24000 Hz.
+- `stickman_engine_v2/engine/__init__.py`: Public package exports for the world, rig, validation, and renderer modules.
+- `stickman_engine_v2/engine/world.py`: Data-driven loader that constructs 3D low-poly WorldScene geometry from JSON configs.
+- `stickman_engine_v2/engine/rig.py`: Deterministic articulated stickman rig with outfits, hair styles, emotions, and 0.2s pose blending.
+- `stickman_engine_v2/engine/validation.py`: Schema and enum validator enforcing valid worlds, props, rigs, actions, voices, and scripts.
+- `stickman_engine_v2/engine/renderer.py`: Fast CPU 2D/3D software renderer (<0.3s/frame at 720x1280) with FFmpeg MP4 streaming output.
+- `stickman_engine_v2/audio/__init__.py`: Package marker for Kokoro TTS, procedural SFX, and LUFS audio mixing modules.
+- `stickman_engine_v2/audio/tts.py`: Kokoro-82M CPU-friendly TTS synthesis wrapper with deterministic offline fallback.
+- `stickman_engine_v2/audio/sfx.py`: Procedural CC0-safe sound effect synthesizer and world-matched ambient bed generator.
+- `stickman_engine_v2/audio/mixer.py`: Audio mixer implementing speech-envelope ducking and -14 LUFS loudness normalization.
+- `stickman_engine_v2/research/__init__.py`: Package marker for Wikipedia/Wikidata research and factual verification modules.
+- `stickman_engine_v2/research/fetcher.py`: Wikipedia and Wikidata factual research fetcher and duplicate-topic checker against used_topics.json.
+- `stickman_engine_v2/research/sources.py`: Strict numeric/date traceability verifier and data/meta.json persistence manager.
+- `stickman_engine_v2/review/__init__.py`: Package marker for frame extraction and Gemini Vision quality review modules.
+- `stickman_engine_v2/review/frame_extract.py`: FFmpeg utility that extracts 12 evenly spaced PNG frames from rendered MP4 output.
+- `stickman_engine_v2/review/vision_review.py`: Multimodal Gemini Vision QA evaluator returning failed scene indices and targeted fixes.
+- `stickman_engine_v2/packaging/__init__.py`: Package marker for click-worthy title and thumbnail packaging modules.
+- `stickman_engine_v2/packaging/thumbnails.py`: High-contrast 720x1280 thumbnail generator featuring bold 3-word hook text.
+- `stickman_engine_v2/packaging/titles.py`: Hook-driven title generator producing 3 alternatives strictly under 60 characters.
+- `stickman_engine_v2/scripts/__init__.py`: Package marker for pipeline CLI, script generator, and scene rendering scripts.
+- `stickman_engine_v2/scripts/main.py`: Main CLI pipeline orchestrating research, script generation, rendering, vision QA, and packaging.
+- `stickman_engine_v2/scripts/generate_script.py`: Gemini structured prompt/schema builder with dynamic enums and factual regeneration loop.
+- `stickman_engine_v2/scripts/render_scenes.py`: Scene renderer and audio mixer supporting selective re-rendering of failed scenes.
+- `stickman_engine_v2/tests/__init__.py`: Package marker enabling standard test discovery across the test suite.
+- `stickman_engine_v2/tests/test_worlds.py`: Unit tests verifying 20+ worlds and 30+ props build without exceptions.
+- `stickman_engine_v2/tests/test_rig.py`: Unit tests verifying outfits, emotions, 15 actions, 0.2s blending, and byte-exact seed determinism.
+- `stickman_engine_v2/tests/test_validation.py`: Unit tests verifying validation, prompt enums, factual number checks, audio mixing, and titles.
+- `stickman_engine_v2/tests/test_perf.py`: Strict CPU benchmark failing if 720x1280 rendering exceeds 0.3s/frame across 10 random worlds.
+- `stickman_engine_v2/.github/workflows/weekly_analytics.yml`: Weekly GitHub Action analyzing YouTube Analytics with Gemini to update style_notes.json.
+- `stickman_engine_v2/data/used_topics.json`: Persistent registry of published topics used to reject duplicates.
+- `stickman_engine_v2/data/style_notes.json`: Weekly analytics insights consumed by script generation and title packaging.
+- `stickman_engine_v2/data/meta.json`: Persistent archive of video outputs, research sources, titles, and thumbnail metadata.

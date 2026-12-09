@@ -1,0 +1,29 @@
+{
+  "version": "2.0",
+  "engine": "kokoro-82m",
+  "sample_rate": 24000,
+  "voices": {
+    "am_michael": {
+      "lang_code": "a",
+      "speed": 1.0,
+      "gender": "male",
+      "tone": "calm documentary narrator",
+      "base_freq_hz": 118.0
+    },
+    "am_fenrir": {
+      "lang_code": "a",
+      "speed": 0.98,
+      "gender": "male",
+      "tone": "deep dramatic storyteller",
+      "base_freq_hz": 98.0
+    },
+    "bf_emma": {
+      "lang_code": "b",
+      "speed": 1.02,
+      "gender": "female",
+      "tone": "crisp British historian",
+      "base_freq_hz": 195.0
+    }
+  },
+  "default_voice": "am_michael"
+}

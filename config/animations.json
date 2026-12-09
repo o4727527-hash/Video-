@@ -1,0 +1,173 @@
+{
+  "version": "2.0",
+  "blend_duration_sec": 0.2,
+  "joints": [
+    "torso", "head",
+    "l_shoulder", "l_elbow", "r_shoulder", "r_elbow",
+    "l_hip", "l_knee", "r_hip", "r_knee"
+  ],
+  "animations": {
+    "idle": {
+      "duration": 1.6,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [0, 0, 0], "head": [0, 0, 0], "l_shoulder": [8, 0, 12], "l_elbow": [-12, 0, 0], "r_shoulder": [8, 0, -12], "r_elbow": [-12, 0, 0], "l_hip": [0, 0, 3], "l_knee": [4, 0, 0], "r_hip": [0, 0, -3], "r_knee": [4, 0, 0]},
+        {"t": 0.8, "root_offset": [0.0, 0.02, 0.0], "torso": [2, 0, 0], "head": [-2, 4, 0], "l_shoulder": [10, 0, 15], "l_elbow": [-18, 0, 0], "r_shoulder": [10, 0, -15], "r_elbow": [-18, 0, 0], "l_hip": [0, 0, 3], "l_knee": [4, 0, 0], "r_hip": [0, 0, -3], "r_knee": [4, 0, 0]},
+        {"t": 1.6, "root_offset": [0.0, 0.0, 0.0], "torso": [0, 0, 0], "head": [0, 0, 0], "l_shoulder": [8, 0, 12], "l_elbow": [-12, 0, 0], "r_shoulder": [8, 0, -12], "r_elbow": [-12, 0, 0], "l_hip": [0, 0, 3], "l_knee": [4, 0, 0], "r_hip": [0, 0, -3], "r_knee": [4, 0, 0]}
+      ]
+    },
+    "walk": {
+      "duration": 0.9,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [6, 4, 0], "head": [-4, 0, 0], "l_shoulder": [-28, 0, 10], "l_elbow": [-20, 0, 0], "r_shoulder": [28, 0, -10], "r_elbow": [-25, 0, 0], "l_hip": [28, 0, 2], "l_knee": [15, 0, 0], "r_hip": [-24, 0, -2], "r_knee": [18, 0, 0]},
+        {"t": 0.45, "root_offset": [0.0, 0.04, 0.0], "torso": [6, -4, 0], "head": [-4, 0, 0], "l_shoulder": [28, 0, 10], "l_elbow": [-25, 0, 0], "r_shoulder": [-28, 0, -10], "r_elbow": [-20, 0, 0], "l_hip": [-24, 0, 2], "l_knee": [18, 0, 0], "r_hip": [28, 0, -2], "r_knee": [15, 0, 0]},
+        {"t": 0.9, "root_offset": [0.0, 0.0, 0.0], "torso": [6, 4, 0], "head": [-4, 0, 0], "l_shoulder": [-28, 0, 10], "l_elbow": [-20, 0, 0], "r_shoulder": [28, 0, -10], "r_elbow": [-25, 0, 0], "l_hip": [28, 0, 2], "l_knee": [15, 0, 0], "r_hip": [-24, 0, -2], "r_knee": [18, 0, 0]}
+      ]
+    },
+    "talk": {
+      "duration": 1.2,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [3, 0, 0], "head": [2, -6, 0], "l_shoulder": [22, 0, 18], "l_elbow": [-55, 0, 0], "r_shoulder": [30, 0, -20], "r_elbow": [-65, 0, 0], "l_hip": [0, 0, 4], "l_knee": [5, 0, 0], "r_hip": [0, 0, -4], "r_knee": [5, 0, 0]},
+        {"t": 0.6, "root_offset": [0.0, 0.02, 0.0], "torso": [-2, 6, 0], "head": [-4, 8, 4], "l_shoulder": [42, 0, 26], "l_elbow": [-75, 0, 0], "r_shoulder": [18, 0, -16], "r_elbow": [-45, 0, 0], "l_hip": [0, 0, 4], "l_knee": [5, 0, 0], "r_hip": [0, 0, -4], "r_knee": [5, 0, 0]},
+        {"t": 1.2, "root_offset": [0.0, 0.0, 0.0], "torso": [3, 0, 0], "head": [2, -6, 0], "l_shoulder": [22, 0, 18], "l_elbow": [-55, 0, 0], "r_shoulder": [30, 0, -20], "r_elbow": [-65, 0, 0], "l_hip": [0, 0, 4], "l_knee": [5, 0, 0], "r_hip": [0, 0, -4], "r_knee": [5, 0, 0]}
+      ]
+    },
+    "sword_fight": {
+      "duration": 1.0,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.06, 0.0], "torso": [15, -22, 0], "head": [-8, 18, 0], "l_shoulder": [25, 0, 35], "l_elbow": [-50, 0, 0], "r_shoulder": [65, -25, -20], "r_elbow": [-35, 0, 0], "l_hip": [28, 0, 10], "l_knee": [28, 0, 0], "r_hip": [-24, 0, -10], "r_knee": [20, 0, 0]},
+        {"t": 0.45, "root_offset": [0.0, -0.1, 0.12], "torso": [24, 28, 0], "head": [-12, -16, 0], "l_shoulder": [-18, 0, 42], "l_elbow": [-35, 0, 0], "r_shoulder": [105, 18, -10], "r_elbow": [-10, 0, 0], "l_hip": [36, 0, 12], "l_knee": [34, 0, 0], "r_hip": [-30, 0, -12], "r_knee": [18, 0, 0]},
+        {"t": 1.0, "root_offset": [0.0, -0.06, 0.0], "torso": [15, -22, 0], "head": [-8, 18, 0], "l_shoulder": [25, 0, 35], "l_elbow": [-50, 0, 0], "r_shoulder": [65, -25, -20], "r_elbow": [-35, 0, 0], "l_hip": [28, 0, 10], "l_knee": [28, 0, 0], "r_hip": [-24, 0, -10], "r_knee": [20, 0, 0]}
+      ]
+    },
+    "ride_horse": {
+      "duration": 0.8,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.35, 0.0], "torso": [14, 0, 0], "head": [-8, 0, 0], "l_shoulder": [45, 0, 14], "l_elbow": [-55, 0, 0], "r_shoulder": [45, 0, -14], "r_elbow": [-55, 0, 0], "l_hip": [55, 0, 26], "l_knee": [65, 0, 0], "r_hip": [55, 0, -26], "r_knee": [65, 0, 0]},
+        {"t": 0.4, "root_offset": [0.0, 0.44, 0.0], "torso": [20, 0, 0], "head": [-12, 0, 0], "l_shoulder": [52, 0, 16], "l_elbow": [-65, 0, 0], "r_shoulder": [52, 0, -16], "r_elbow": [-65, 0, 0], "l_hip": [58, 0, 28], "l_knee": [70, 0, 0], "r_hip": [58, 0, -28], "r_knee": [70, 0, 0]},
+        {"t": 0.8, "root_offset": [0.0, 0.35, 0.0], "torso": [14, 0, 0], "head": [-8, 0, 0], "l_shoulder": [45, 0, 14], "l_elbow": [-55, 0, 0], "r_shoulder": [45, 0, -14], "r_elbow": [-55, 0, 0], "l_hip": [55, 0, 26], "l_knee": [65, 0, 0], "r_hip": [55, 0, -26], "r_knee": [65, 0, 0]}
+      ]
+    },
+    "write": {
+      "duration": 1.2,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.04, 0.0], "torso": [18, 0, 0], "head": [22, -6, 0], "l_shoulder": [35, 0, 12], "l_elbow": [-65, 0, 0], "r_shoulder": [52, 12, -8], "r_elbow": [-75, 0, 0], "l_hip": [5, 0, 5], "l_knee": [10, 0, 0], "r_hip": [5, 0, -5], "r_knee": [10, 0, 0]},
+        {"t": 0.6, "root_offset": [0.0, -0.04, 0.0], "torso": [20, 4, 0], "head": [24, 6, 0], "l_shoulder": [35, 0, 12], "l_elbow": [-65, 0, 0], "r_shoulder": [58, -10, -12], "r_elbow": [-62, 0, 0], "l_hip": [5, 0, 5], "l_knee": [10, 0, 0], "r_hip": [5, 0, -5], "r_knee": [10, 0, 0]},
+        {"t": 1.2, "root_offset": [0.0, -0.04, 0.0], "torso": [18, 0, 0], "head": [22, -6, 0], "l_shoulder": [35, 0, 12], "l_elbow": [-65, 0, 0], "r_shoulder": [52, 12, -8], "r_elbow": [-75, 0, 0], "l_hip": [5, 0, 5], "l_knee": [10, 0, 0], "r_hip": [5, 0, -5], "r_knee": [10, 0, 0]}
+      ]
+    },
+    "read": {
+      "duration": 1.6,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [10, 0, 0], "head": [20, -4, 0], "l_shoulder": [48, -12, 12], "l_elbow": [-75, 0, 0], "r_shoulder": [48, 12, -12], "r_elbow": [-75, 0, 0], "l_hip": [0, 0, 4], "l_knee": [6, 0, 0], "r_hip": [0, 0, -4], "r_knee": [6, 0, 0]},
+        {"t": 0.8, "root_offset": [0.0, 0.01, 0.0], "torso": [12, 0, 0], "head": [22, 6, 0], "l_shoulder": [50, -12, 12], "l_elbow": [-72, 0, 0], "r_shoulder": [50, 12, -12], "r_elbow": [-72, 0, 0], "l_hip": [0, 0, 4], "l_knee": [6, 0, 0], "r_hip": [0, 0, -4], "r_knee": [6, 0, 0]},
+        {"t": 1.6, "root_offset": [0.0, 0.0, 0.0], "torso": [10, 0, 0], "head": [20, -4, 0], "l_shoulder": [48, -12, 12], "l_elbow": [-75, 0, 0], "r_shoulder": [48, 12, -12], "r_elbow": [-75, 0, 0], "l_hip": [0, 0, 4], "l_knee": [6, 0, 0], "r_hip": [0, 0, -4], "r_knee": [6, 0, 0]}
+      ]
+    },
+    "shake_hands": {
+      "duration": 1.0,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [8, 0, 0], "head": [4, 0, 0], "l_shoulder": [10, 0, 12], "l_elbow": [-18, 0, 0], "r_shoulder": [62, 10, -8], "r_elbow": [-32, 0, 0], "l_hip": [6, 0, 4], "l_knee": [6, 0, 0], "r_hip": [-4, 0, -4], "r_knee": [6, 0, 0]},
+        {"t": 0.5, "root_offset": [0.0, 0.01, 0.0], "torso": [10, 0, 0], "head": [8, 0, 0], "l_shoulder": [10, 0, 12], "l_elbow": [-18, 0, 0], "r_shoulder": [74, 10, -8], "r_elbow": [-42, 0, 0], "l_hip": [6, 0, 4], "l_knee": [6, 0, 0], "r_hip": [-4, 0, -4], "r_knee": [6, 0, 0]},
+        {"t": 1.0, "root_offset": [0.0, 0.0, 0.0], "torso": [8, 0, 0], "head": [4, 0, 0], "l_shoulder": [10, 0, 12], "l_elbow": [-18, 0, 0], "r_shoulder": [62, 10, -8], "r_elbow": [-32, 0, 0], "l_hip": [6, 0, 4], "l_knee": [6, 0, 0], "r_hip": [-4, 0, -4], "r_knee": [6, 0, 0]}
+      ]
+    },
+    "hug": {
+      "duration": 1.4,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [12, 0, 0], "head": [8, 12, 6], "l_shoulder": [65, 22, 18], "l_elbow": [-80, 0, 0], "r_shoulder": [65, -22, -18], "r_elbow": [-80, 0, 0], "l_hip": [6, 0, 5], "l_knee": [10, 0, 0], "r_hip": [-4, 0, -5], "r_knee": [10, 0, 0]},
+        {"t": 0.7, "root_offset": [0.0, 0.02, 0.0], "torso": [16, 0, 4], "head": [10, 14, 10], "l_shoulder": [72, 28, 12], "l_elbow": [-88, 0, 0], "r_shoulder": [72, -28, -12], "r_elbow": [-88, 0, 0], "l_hip": [6, 0, 5], "l_knee": [10, 0, 0], "r_hip": [-4, 0, -5], "r_knee": [10, 0, 0]},
+        {"t": 1.4, "root_offset": [0.0, 0.0, 0.0], "torso": [12, 0, 0], "head": [8, 12, 6], "l_shoulder": [65, 22, 18], "l_elbow": [-80, 0, 0], "r_shoulder": [65, -22, -18], "r_elbow": [-80, 0, 0], "l_hip": [6, 0, 5], "l_knee": [10, 0, 0], "r_hip": [-4, 0, -5], "r_knee": [10, 0, 0]}
+      ]
+    },
+    "cry": {
+      "duration": 1.2,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.08, 0.0], "torso": [26, 0, 0], "head": [24, 0, -4], "l_shoulder": [82, 10, 10], "l_elbow": [-110, 0, 0], "r_shoulder": [82, -10, -10], "r_elbow": [-110, 0, 0], "l_hip": [12, 0, 6], "l_knee": [22, 0, 0], "r_hip": [12, 0, -6], "r_knee": [22, 0, 0]},
+        {"t": 0.6, "root_offset": [0.0, -0.1, 0.0], "torso": [32, 0, 4], "head": [28, 0, 4], "l_shoulder": [88, 12, 8], "l_elbow": [-116, 0, 0], "r_shoulder": [88, -12, -8], "r_elbow": [-116, 0, 0], "l_hip": [14, 0, 6], "l_knee": [26, 0, 0], "r_hip": [14, 0, -6], "r_knee": [26, 0, 0]},
+        {"t": 1.2, "root_offset": [0.0, -0.08, 0.0], "torso": [26, 0, 0], "head": [24, 0, -4], "l_shoulder": [82, 10, 10], "l_elbow": [-110, 0, 0], "r_shoulder": [82, -10, -10], "r_elbow": [-110, 0, 0], "l_hip": [12, 0, 6], "l_knee": [22, 0, 0], "r_hip": [12, 0, -6], "r_knee": [22, 0, 0]}
+      ]
+    },
+    "climb": {
+      "duration": 1.0,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.12, 0.0], "torso": [10, 0, 0], "head": [-20, 0, 0], "l_shoulder": [135, 0, 14], "l_elbow": [-45, 0, 0], "r_shoulder": [55, 0, -14], "r_elbow": [-75, 0, 0], "l_hip": [20, 0, 6], "l_knee": [25, 0, 0], "r_hip": [62, 0, -6], "r_knee": [75, 0, 0]},
+        {"t": 0.5, "root_offset": [0.0, 0.22, 0.0], "torso": [10, 0, 0], "head": [-20, 0, 0], "l_shoulder": [55, 0, 14], "l_elbow": [-75, 0, 0], "r_shoulder": [135, 0, -14], "r_elbow": [-45, 0, 0], "l_hip": [62, 0, 6], "l_knee": [75, 0, 0], "r_hip": [20, 0, -6], "r_knee": [25, 0, 0]},
+        {"t": 1.0, "root_offset": [0.0, 0.12, 0.0], "torso": [10, 0, 0], "head": [-20, 0, 0], "l_shoulder": [135, 0, 14], "l_elbow": [-45, 0, 0], "r_shoulder": [55, 0, -14], "r_elbow": [-75, 0, 0], "l_hip": [20, 0, 6], "l_knee": [25, 0, 0], "r_hip": [62, 0, -6], "r_knee": [75, 0, 0]}
+      ]
+    },
+    "row": {
+      "duration": 1.2,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.25, 0.0], "torso": [28, 0, 0], "head": [-10, 0, 0], "l_shoulder": [80, 0, 18], "l_elbow": [-22, 0, 0], "r_shoulder": [80, 0, -18], "r_elbow": [-22, 0, 0], "l_hip": [75, 0, 12], "l_knee": [75, 0, 0], "r_hip": [75, 0, -12], "r_knee": [75, 0, 0]},
+        {"t": 0.6, "root_offset": [0.0, -0.25, -0.08], "torso": [-18, 0, 0], "head": [12, 0, 0], "l_shoulder": [35, 0, 20], "l_elbow": [-75, 0, 0], "r_shoulder": [35, 0, -20], "r_elbow": [-75, 0, 0], "l_hip": [75, 0, 12], "l_knee": [75, 0, 0], "r_hip": [75, 0, -12], "r_knee": [75, 0, 0]},
+        {"t": 1.2, "root_offset": [0.0, -0.25, 0.0], "torso": [28, 0, 0], "head": [-10, 0, 0], "l_shoulder": [80, 0, 18], "l_elbow": [-22, 0, 0], "r_shoulder": [80, 0, -18], "r_elbow": [-22, 0, 0], "l_hip": [75, 0, 12], "l_knee": [75, 0, 0], "r_hip": [75, 0, -12], "r_knee": [75, 0, 0]}
+      ]
+    },
+    "drive": {
+      "duration": 1.4,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.22, 0.0], "torso": [8, 0, 0], "head": [-4, 0, 0], "l_shoulder": [62, -10, 14], "l_elbow": [-48, 0, 0], "r_shoulder": [62, 10, -14], "r_elbow": [-48, 0, 0], "l_hip": [75, 0, 10], "l_knee": [78, 0, 0], "r_hip": [75, 0, -10], "r_knee": [78, 0, 0]},
+        {"t": 0.7, "root_offset": [0.0, -0.2, 0.0], "torso": [8, 0, 4], "head": [-4, 6, 4], "l_shoulder": [68, -10, 14], "l_elbow": [-45, 0, 0], "r_shoulder": [56, 10, -14], "r_elbow": [-52, 0, 0], "l_hip": [75, 0, 10], "l_knee": [78, 0, 0], "r_hip": [75, 0, -10], "r_knee": [78, 0, 0]},
+        {"t": 1.4, "root_offset": [0.0, -0.22, 0.0], "torso": [8, 0, 0], "head": [-4, 0, 0], "l_shoulder": [62, -10, 14], "l_elbow": [-48, 0, 0], "r_shoulder": [62, 10, -14], "r_elbow": [-48, 0, 0], "l_hip": [75, 0, 10], "l_knee": [78, 0, 0], "r_hip": [75, 0, -10], "r_knee": [78, 0, 0]}
+      ]
+    },
+    "push": {
+      "duration": 1.0,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.06, 0.0], "torso": [34, 0, 0], "head": [-18, 0, 0], "l_shoulder": [82, 0, 10], "l_elbow": [-18, 0, 0], "r_shoulder": [82, 0, -10], "r_elbow": [-18, 0, 0], "l_hip": [32, 0, 6], "l_knee": [28, 0, 0], "r_hip": [-28, 0, -6], "r_knee": [18, 0, 0]},
+        {"t": 0.5, "root_offset": [0.0, -0.08, 0.06], "torso": [38, 0, 0], "head": [-22, 0, 0], "l_shoulder": [88, 0, 10], "l_elbow": [-12, 0, 0], "r_shoulder": [88, 0, -10], "r_elbow": [-12, 0, 0], "l_hip": [36, 0, 6], "l_knee": [32, 0, 0], "r_hip": [-32, 0, -6], "r_knee": [14, 0, 0]},
+        {"t": 1.0, "root_offset": [0.0, -0.06, 0.0], "torso": [34, 0, 0], "head": [-18, 0, 0], "l_shoulder": [82, 0, 10], "l_elbow": [-18, 0, 0], "r_shoulder": [82, 0, -10], "r_elbow": [-18, 0, 0], "l_hip": [32, 0, 6], "l_knee": [28, 0, 0], "r_hip": [-28, 0, -6], "r_knee": [18, 0, 0]}
+      ]
+    },
+    "pull": {
+      "duration": 1.0,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, -0.06, 0.0], "torso": [-24, 0, 0], "head": [12, 0, 0], "l_shoulder": [70, 0, 12], "l_elbow": [-35, 0, 0], "r_shoulder": [70, 0, -12], "r_elbow": [-35, 0, 0], "l_hip": [34, 0, 6], "l_knee": [32, 0, 0], "r_hip": [-22, 0, -6], "r_knee": [22, 0, 0]},
+        {"t": 0.5, "root_offset": [0.0, -0.08, -0.08], "torso": [-30, 0, 0], "head": [16, 0, 0], "l_shoulder": [45, 0, 12], "l_elbow": [-75, 0, 0], "r_shoulder": [45, 0, -12], "r_elbow": [-75, 0, 0], "l_hip": [38, 0, 6], "l_knee": [36, 0, 0], "r_hip": [-26, 0, -6], "r_knee": [26, 0, 0]},
+        {"t": 1.0, "root_offset": [0.0, -0.06, 0.0], "torso": [-24, 0, 0], "head": [12, 0, 0], "l_shoulder": [70, 0, 12], "l_elbow": [-35, 0, 0], "r_shoulder": [70, 0, -12], "r_elbow": [-35, 0, 0], "l_hip": [34, 0, 6], "l_knee": [32, 0, 0], "r_hip": [-22, 0, -6], "r_knee": [22, 0, 0]}
+      ]
+    },
+    "bow": {
+      "duration": 1.4,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [6, 0, 0], "head": [6, 0, 0], "l_shoulder": [10, 0, 12], "l_elbow": [-20, 0, 0], "r_shoulder": [10, 0, -12], "r_elbow": [-20, 0, 0], "l_hip": [0, 0, 4], "l_knee": [5, 0, 0], "r_hip": [0, 0, -4], "r_knee": [5, 0, 0]},
+        {"t": 0.7, "root_offset": [0.0, -0.08, 0.0], "torso": [52, 0, 0], "head": [22, 0, 0], "l_shoulder": [-15, 0, 22], "l_elbow": [-35, 0, 0], "r_shoulder": [35, 18, -12], "r_elbow": [-85, 0, 0], "l_hip": [8, 0, 4], "l_knee": [8, 0, 0], "r_hip": [8, 0, -4], "r_knee": [8, 0, 0]},
+        {"t": 1.4, "root_offset": [0.0, 0.0, 0.0], "torso": [6, 0, 0], "head": [6, 0, 0], "l_shoulder": [10, 0, 12], "l_elbow": [-20, 0, 0], "r_shoulder": [10, 0, -12], "r_elbow": [-20, 0, 0], "l_hip": [0, 0, 4], "l_knee": [5, 0, 0], "r_hip": [0, 0, -4], "r_knee": [5, 0, 0]}
+      ]
+    },
+    "argue": {
+      "duration": 0.9,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.0, 0.0], "torso": [12, -10, 0], "head": [-6, 10, 6], "l_shoulder": [52, 0, 35], "l_elbow": [-75, 0, 0], "r_shoulder": [88, 12, -18], "r_elbow": [-25, 0, 0], "l_hip": [10, 0, 8], "l_knee": [10, 0, 0], "r_hip": [-6, 0, -8], "r_knee": [8, 0, 0]},
+        {"t": 0.45, "root_offset": [0.0, 0.03, 0.0], "torso": [16, 12, 0], "head": [-8, -12, -6], "l_shoulder": [85, -10, 25], "l_elbow": [-30, 0, 0], "r_shoulder": [45, 0, -35], "r_elbow": [-85, 0, 0], "l_hip": [-6, 0, 8], "l_knee": [8, 0, 0], "r_hip": [10, 0, -8], "r_knee": [10, 0, 0]},
+        {"t": 0.9, "root_offset": [0.0, 0.0, 0.0], "torso": [12, -10, 0], "head": [-6, 10, 6], "l_shoulder": [52, 0, 35], "l_elbow": [-75, 0, 0], "r_shoulder": [88, 12, -18], "r_elbow": [-25, 0, 0], "l_hip": [10, 0, 8], "l_knee": [10, 0, 0], "r_hip": [-6, 0, -8], "r_knee": [8, 0, 0]}
+      ]
+    },
+    "march": {
+      "duration": 0.8,
+      "loop": true,
+      "keyframes": [
+        {"t": 0.0, "root_offset": [0.0, 0.02, 0.0], "torso": [2, 0, 0], "head": [0, 0, 0], "l_shoulder": [-35, 0, 8], "l_elbow": [-25, 0, 0], "r_shoulder": [45, 0, -8], "r_elbow": [-45, 0, 0], "l_hip": [48, 0, 2], "l_knee": [42, 0, 0], "r_hip": [-28, 0, -2], "r_knee": [10, 0, 0]},
+        {"t": 0.4, "root_offset": [0.0, 0.02, 0.0], "torso": [2, 0, 0], "head": [0, 0, 0], "l_shoulder": [45, 0, 8], "l_elbow": [-45, 0, 0], "r_shoulder": [-35, 0, -8], "r_elbow": [-25, 0, 0], "l_hip": [-28, 0, 2], "l_knee": [10, 0, 0], "r_hip": [48, 0, -2], "r_knee": [42, 0, 0]},
+        {"t": 0.8, "root_offset": [0.0, 0.02, 0.0], "torso": [2, 0, 0], "head": [0, 0, 0], "l_shoulder": [-35, 0, 8], "l_elbow": [-25, 0, 0], "r_shoulder": [45, 0, -8], "r_elbow": [-45, 0, 0], "l_hip": [48, 0, 2], "l_knee": [42, 0, 0], "r_hip": [-28, 0, -2], "r_knee": [10, 0, 0]}
+      ]
+    }
+  }
+}

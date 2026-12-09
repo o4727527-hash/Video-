@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-01-01T00:00:00Z",
+  "recommended_hook_style": "question_with_specific_year_or_number",
+  "optimal_duration_sec": 75,
+  "top_performing_worlds": ["ocean_ship_deck", "battlefield", "castle"],
+  "notes": [
+    "Open with a sharp historical stakes question within the first 4 seconds.",
+    "Keep captions 3-5 words max in high-contrast bold uppercase.",
+    "Maintain rapid scene rhythm (3-5 seconds per camera cut)."
+  ]
+}
