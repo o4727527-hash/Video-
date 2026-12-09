@@ -1,0 +1,61 @@
+{
+  "full_narration": "On the night of February 1, 1959, nine experienced hikers vanished on the slope of Kholat Syakhl in the Ural Mountains. Their tent was found cut open from the inside. Over the next weeks, search teams recovered bodies scattered across the snow, some with fatal internal injuries yet no external wounds. Radiation was detected on their clothing. Sixty years later, the case remains officially unsolved. If you have followed this mystery this far, subscribe for more cases history forgot.",
+  "beats": [
+    {
+      "name": "Hook",
+      "voiceover": "On the night of February 1, 1959, nine experienced hikers vanished on the slope of Kholat Syakhl. Their tent was found cut open from the inside.",
+      "word_count": 26,
+      "estimated_duration_s": 10,
+      "pace": "fast",
+      "music_mood": "tense"
+    },
+    {
+      "name": "Context",
+      "voiceover": "The group was led by 23-year-old Igor Dyatlov, a determined student hiking the northern Urals in the depths of winter. Temperatures dropped to minus thirty degrees. They carried no reason to expect anything worse than a storm.",
+      "word_count": 45,
+      "estimated_duration_s": 18,
+      "pace": "normal",
+      "music_mood": "mysterious"
+    },
+    {
+      "name": "Inciting Incident",
+      "voiceover": "When they did not report in on February 12, searchers pushed into the mountains. The camp lay half-buried in snow. Boots and coats were left behind, yet the tracks leading downhill showed bare feet in the cold.",
+      "word_count": 44,
+      "estimated_duration_s": 18,
+      "pace": "normal",
+      "music_mood": "tense"
+    },
+    {
+      "name": "Development",
+      "voiceover": "Over weeks, investigators found five bodies near the cedar tree and the remains of a fire. Four more lay deeper in a ravine, their chests crushed by forces strong enough to break ribs, with almost no marks on the skin.",
+      "word_count": 48,
+      "estimated_duration_s": 19,
+      "pace": "normal",
+      "music_mood": "epic"
+    },
+    {
+      "name": "Twist",
+      "voiceover": "Then came the details no explanation could settle. Radiation readings on clothing, the missing tongue and eyes of one victim, the scattered distances between bodies. Official Soviet files were sealed in 1959.",
+      "word_count": 39,
+      "estimated_duration_s": 16,
+      "pace": "slow",
+      "music_mood": "mysterious"
+    },
+    {
+      "name": "Climax",
+      "voiceover": "Decades of theories followed: avalanche, infrasound panic, military tests, secret weapons. Modern avalanche models explain some injuries, but not all of them. The most dangerous part of the mountain was never named.",
+      "word_count": 41,
+      "estimated_duration_s": 16,
+      "pace": "normal",
+      "music_mood": "dramatic"
+    },
+    {
+      "name": "Conclusion",
+      "voiceover": "Sixty years later, the Dyatlov Pass case remains officially unsolved. If you want to follow cases history left open, subscribe and comment which mystery we should cover next.",
+      "word_count": 28,
+      "estimated_duration_s": 11,
+      "pace": "normal",
+      "music_mood": "hopeful"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+TOPIC: {topic}
+
+Create a documentary outline with 5-7 beats. The narrative style MUST be
+chosen based on the topic's nature.
+
+AVAILABLE NARRATIVE STYLES:
+
+· netflix: slow, dramatic, tension-building (best for crime/mystery)
+· investigative: questions, clues, gradual revelation (best for unsolved cases)
+· explainer: fast-paced, fact-dense, visual (best for world events)
+· storytelling: characters, emotion, dialogue (best for history/human stories)
+
+BEAT STRUCTURE (required):
+
+1. HOOK (5-10 seconds) — grab attention, make it impossible to scroll
+2. CONTEXT — establish setting, characters, stakes
+3. INCITING INCIDENT — the event that starts everything
+4. DEVELOPMENT — complications, discoveries, escalation
+5. TWIST/REVELATION — the surprising turn
+6. CLIMAX — peak tension, most important moment
+7. CONCLUSION — resolution + call to action (subscribe, watch next)
+
+OUTPUT FORMAT (strict JSON, no markdown):
+{{
+"narrative_style": "netflix | investigative | explainer | storytelling",
+"total_duration_s": 600,
+"beats": [
+{{
+"name": "Hook",
+"purpose": "Grab attention immediately",
+"duration_s": 8,
+"key_points": ["point 1", "point 2", "point 3"]
+}}
+]
+}}
+
+Total duration must equal the target (600s for long, 80s for reels).
+Return ONLY the JSON. No explanation.

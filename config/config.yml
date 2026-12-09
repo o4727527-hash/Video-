@@ -1,0 +1,103 @@
+version: "1.0"
+timezone: America/New_York
+publish_time: "18:00"
+
+video:
+  long:
+    resolution: "1920x1080"
+    width: 1920
+    height: 1080
+    fps: 30
+    bitrate: "6M"
+    codec: "libx264"
+    duration_target_s: 600
+    duration_min_s: 480
+    duration_max_s: 720
+  reels:
+    resolution: "1080x1920"
+    width: 1080
+    height: 1920
+    fps: 30
+    bitrate: "8M"
+    codec: "libx264"
+    duration_target_s: 80
+    duration_min_s: 60
+    duration_max_s: 100
+
+audio:
+  sample_rate: 48000
+  bitrate: "192k"
+  codec: "aac"
+  channels: 2
+  voice_volume: 1.0
+  music_volume: 0.30
+  fade_in_s: 2
+  fade_out_s: 2
+
+music:
+  enabled: true
+  soundfont_path: "assets/soundfonts/FluidR3_GM.sf2"
+  default_tempo: 75
+  moods:
+    tense: {scale: "D_minor", tempo: 75, progression: "i-VI-III-VII"}
+    sad: {scale: "A_minor", tempo: 60, progression: "i-iv-v-i"}
+    epic: {scale: "G_minor", tempo: 90, progression: "I-V-vi-IV"}
+    mysterious: {scale: "E_minor", tempo: 70, progression: "i-iv-VII-III"}
+    hopeful: {scale: "C_major", tempo: 80, progression: "I-V-vi-IV"}
+    dramatic: {scale: "C_minor", tempo: 85, progression: "i-VI-III-VII"}
+
+voice:
+  crime: "en-US-GuyNeural"
+  history: "en-US-ChristopherNeural"
+  world_events: "en-US-ChristopherNeural"
+  mysteries: "en-US-AriaNeural"
+  default: "en-US-ChristopherNeural"
+  rate_by_pace:
+    slow: "-10%"
+    normal: "0%"
+    fast: "+15%"
+
+llm:
+  rate_limit_seconds: 3.0
+  cache_enabled: true
+  max_retries: 3
+  timeouts: {openrouter: 120, groq: 120, github: 120}
+  temperature: {topic: 0.9, outline: 0.7, script: 0.8, scenes: 0.6}
+  max_tokens: {topic: 1200, outline: 2000, script: 6000, scenes: 5000}
+
+thumbnail:
+  width_long: 1280
+  height_long: 720
+  width_reels: 1080
+  height_reels: 1920
+  pollinations_timeout: 30
+  fallback: true
+  fonts: {primary: "BebasNeue-Regular", fallback: "DejaVuSans-Bold"}
+  colors: {primary: "#FFFFFF", accent: "#D4AF37", shadow: "#000000"}
+
+subtitles:
+  burn_reels: true
+  burn_long: false
+  srt_always: true
+  reels_font_size: 80
+  long_font_size: 50
+  reels_words_per_cue: 3
+  long_words_per_cue: 20
+
+database:
+  path: "data/topics.db"
+  wal_mode: true
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+paths:
+  output_dir: "output"
+  logs_dir: "logs"
+  cache_dir: ".cache"
+  assets_dir: "assets"
+  reports_dir: "reports"
+
+categories: [history, crime, world_events, mysteries]

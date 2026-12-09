@@ -1,0 +1,38 @@
+SCRIPT: {script}
+VIDEO_TYPE: {video_type}
+DURATION: {seconds} seconds
+
+For each beat, design visual scenes. Available techniques:
+
+· pillow: backgrounds, text, shapes (fast)
+· matplotlib: charts, maps, timelines (medium)
+· manim: animated numbers, dramatic timelines (slow, high quality)
+· moviepy: transitions only
+
+RULES:
+
+· 70% cuts, 15% fades, 10% ken_burns, 5% glitch
+· Text overlays: MAX 6 words, high contrast
+· Colors: black/gold/white (Netflix style)
+
+OUTPUT (strict JSON):
+{{
+"scenes": [
+{{
+"beat_index": 0,
+"duration_s": 5.5,
+"technique": "pillow | matplotlib | manim",
+"content": {{
+"text": "main text",
+"bg_prompt": "description for bg",
+"chart_data": null,
+"manim_type": null
+}},
+"transition_in": "cut | fade | ken_burns | glitch",
+"transition_out": "cut | fade | ken_burns | glitch",
+"music_mood": "tense | sad | epic | mysterious | hopeful"
+}}
+]
+}}
+
+Sum of durations must equal {seconds}. Return ONLY the JSON.
