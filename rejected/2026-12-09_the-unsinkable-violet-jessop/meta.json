@@ -1,0 +1,35 @@
+{
+  "title": "She Survived the Titanic AND Two Other Disasters",
+  "thumb_text": "Survived 3 Shipwrecks",
+  "description": "Ocean liner stewardess Violet Jessop defied the odds by surviving the catastrophic sinkings of both the RMS Titanic and the HMHS Britannic. Remarkably, she was also aboard the RMS Olympic when it collided with a warship, yet she continued working at sea for decades.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Titanic",
+    "#VioletJessop"
+  ],
+  "topic": "The Unsinkable Violet Jessop - Ocean liner stewardess Violet Jessop survived the sinkings of both the RMS Titanic and the HMHS Britannic, and was even aboard the RMS Olympic when it collided with a warship.",
+  "date": "2026-12-09",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 69.1,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.encyclopedia-titanica.org/titanic-survivor/violet-jessop.html",
+      "https://www.britannica.com/biography/Violet-Jessop"
+    ],
+    "issues": []
+  },
+  "qa_score": 5.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Multiple captions contain multi-word phrases or punctuation instead of a single white caption word.",
+    "Several frames cut off the character awkwardly at the torso or head.",
+    "Backgrounds lack the requested polished 3D depth and dynamic camera angles in some shots.",
+    "Frame 7 is missing the character entirely."
+  ],
+  "publish_ok": false
+}
