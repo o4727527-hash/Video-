@@ -105,7 +105,15 @@ jobs:
           echo
 
       - name: Run pipeline
-        run: python scripts/main.py
+        run: |
+          set -o pipefail
+          python -u scripts/main.py 2>&1 | tee pipeline.log
+
+      - name: Show why the pipeline failed
+        if: failure()
+        run: |
+          MSG="$(tail -n 18 pipeline.log 2>/dev/null | cut -c1-400 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+          echo "::error title=Pipeline log (last lines)::${MSG}"
 
       - name: Upload video to a GitHub Release (keeps the repo small)
         if: hashFiles('release_tag.txt') != ''
@@ -146,5 +154,6 @@ jobs:
           path: |
             debug/
             ollama.log
+            pipeline.log
           retention-days: 3
           if-no-files-found: ignore
