@@ -1,0 +1,991 @@
+{
+  "title": "The Case of the Medieval Murderer",
+  "description": "A gruesome crime in medieval England that captured the public's attention and led to a dramatic resolution.",
+  "hashtags": [
+    "#history",
+    "#crime",
+    "#justice"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#E9967A",
+      "hat": "cap",
+      "prop": "sword"
+    },
+    {
+      "id": "suspect",
+      "color": "#2A2A2A",
+      "hat": "beanie",
+      "prop": "map"
+    },
+    {
+      "id": "investigator",
+      "color": "#C0C0C0",
+      "hat": "tophat",
+      "prop": "notebook"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Riverside was the last place she was seen,",
+      "world": "riverside",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "but the river was too deep for her to have fallen in alone.",
+      "world": "riverside",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "suspect",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Her body was found hours later,",
+      "world": "riverside",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "suspect",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "investigator",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "the villagers couldn't believe what they were seeing,",
+      "world": "riverside",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "investigator",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "but the crime wasn't just any ordinary murder.",
+      "world": "riverside",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "fall",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "suspect",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "investigator",
+          "action": "fall",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The crime had an unusual twist involving a medieval dagger and a bloody crossbow bolt.",
+      "world": "riverside",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "suspect",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "investigator",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Amid the confusion, the villagers gathered at the town's central square, their faces pale with fear.",
+      "world": "town_square",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            -1,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "suspect",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A nearby tavern owner, known for his tales of the supernatural, was called upon to explain the events.",
+      "world": "town_square",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            -1,
+            0,
+            -1
+          ],
+          "emotion": "alarmed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "concerned"
+        },
+        {
+          "id": "investigator",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "doubtful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He reported seeing a figure with a dagger, and the sight of a bolt from a crossbow, which had been found nearby.",
+      "world": "town_square",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            -1,
+            0,
+            -1
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "suspect",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "concerned"
+        },
+        {
+          "id": "investigator",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "doubtful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The tavern owner's account was taken seriously by the villagers, leading them to question the innocence of the suspect.",
+      "world": "town_square",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            -1,
+            0,
+            -1
+          ],
+          "emotion": "alarmed"
+        },
+        {
+          "id": "suspect",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "concerned"
+        },
+        {
+          "id": "investigator",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "doubtful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The merchant, known for his odd practices, was brought in as the prime suspect.",
+      "world": "town_square",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "alarmed"
+        },
+        {
+          "id": "suspect",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "concerned"
+        },
+        {
+          "id": "investigator",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "doubtful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His goods were found in the victim's bedroom, and a mysterious letter addressed to him was found near the crime scene.",
+      "world": "town_square",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            -1,
+            0,
+            -1
+          ],
+          "emotion": "alarmed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "concerned"
+        },
+        {
+          "id": "investigator",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "doubtful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The tavern owner's account was taken seriously, leading villagers to question the innocence of the suspect.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The investigation intensified, with the townspeople divided over each suspect's guilt.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The evidence, though scarce, included the bolt from a crossbow found nearby and the figure with a dagger seen by the tavern owner.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The tavern owner’s account was taken seriously, leading villagers to question the innocence of the suspect.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The investigation intensified, with the townspeople divided over each suspect's guilt.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The evidence, though scarce, included the bolt from a crossbow found nearby and the figure with a dagger seen by the tavern owner.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "investigator",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The townspeople's doubts grew as more details emerged about the crime, adding to the confusion and tension in the community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "suspect",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the overwhelming evidence, the townspeople remained divided, with some believing the prime suspect to be innocent, while others strongly argued otherwise.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "investigator",
+          "action": "kneel",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "worried"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
