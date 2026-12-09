@@ -16,24 +16,19 @@
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "attempt 1: preview score 8 (vision ran: True); rules: []"
   ],
   "ideas": [
     {
-      "title": "The Fake Admiral",
-      "verdict": "FIXED",
-      "method": "model-only",
-      "issues": [
-        "The date was actually February 10, 1910.",
-        "Virginia Woolf was not a young man; she was part of the group disguised as men (specifically, she was Virginia Stephen at the time).",
-        "The ship visited was HMS Dreadnought stationed in Portland, Dorset, rather than Weymouth directly receiving the telegram first.",
-        "The anthem played was actually the Zanzibar national anthem, not the British national anthem backwards.",
-        "The language spoken was mostly gibberish mixed with Latin and Greek words."
-      ]
+      "title": "Test Story",
+      "verdict": "VERIFIED",
+      "method": "google-search",
+      "issues": []
     }
   ],
   "date": "2026-12-09",
   "status": "ok",
-  "topic": "The Fake Admiral - A group of British pranksters dressed in elaborate tribal attire boarded the nation's most secure warship and demanded a royal tour.",
-  "time_utc": "2026-12-09T05:08:40+00:00"
+  "topic": "Test Story - a test",
+  "time_utc": "2026-12-09T11:13:55+00:00"
 }
