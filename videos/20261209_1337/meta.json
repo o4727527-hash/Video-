@@ -1,0 +1,20 @@
+{
+  "title": "The Ancient Polish Spinning Wheel",
+  "description": "In medieval Europe, a simple spinning wheel turned out to be a groundbreaking invention.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#technology"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 112.1,
+  "video_url": null,
+  "release_tag": null
+}
