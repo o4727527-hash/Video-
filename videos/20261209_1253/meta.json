@@ -1,0 +1,22 @@
+{
+  "title": "The Seed 2499313",
+  "description": "In 1805, a group of American explorers were marooned on an uninhabited island. Their survival tale.",
+  "hashtags": [
+    "#exploration",
+    "#survival",
+    "#history"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "incorrect timeline",
+      "incorrect captain's name",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 92.9,
+  "video_url": null,
+  "release_tag": null
+}

@@ -1,0 +1,1174 @@
+{
+  "title": "The Seed 2499313",
+  "description": "In 1805, a group of American explorers were marooned on an uninhabited island. Their survival tale.",
+  "hashtags": [
+    "#exploration",
+    "#survival",
+    "#history"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#E0AD01",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "friend",
+      "color": "#2E4A9E",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "stranger",
+      "color": "#1F7A7A",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The group of American explorers",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        },
+        {
+          "id": "stranger",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "were heading to California when",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "friend",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "stranger",
+          "action": "jump",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "text": "9"
+        },
+        {
+          "type": "counter",
+          "text": "20"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "a fierce storm swept them off course.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "friend",
+          "action": "salute",
+          "from": [
+            -5,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "respected"
+        },
+        {
+          "id": "stranger",
+          "action": "wave",
+          "from": [
+            -6,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "kind"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1850"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "They were forced to",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "confident"
+        },
+        {
+          "id": "friend",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "stranger",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1850"
+        },
+        {
+          "type": "timeline",
+          "text": "1400"
+        },
+        {
+          "type": "date_stamp",
+          "text": "2050"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "make a detour to an uncharted island.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "salute",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "respected"
+        },
+        {
+          "id": "friend",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "stranger",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The captain, a man of great ambition, realized the supplies on their ship were nearly depleted.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "friend",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        },
+        {
+          "id": "stranger",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He knew they needed to find a new source of food, medicine, and tools to continue their voyage.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "friend",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "stranger",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Driven by desperation, he made the decision to set them down on this uncharted island.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "friend",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "stranger",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This was not a destination they were planning to reach, but they were forced to adapt and survive.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "stranger",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They were forced to learn from nature, cultivating crops and hunting with their limited weapons.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "friend",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "stranger",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their spirits soared as they found a small grove, where they discovered edible plants.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "friend",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "stranger",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the scarcity, their resilience shone through as they began to thrive on this paradise in the wilderness.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "friend",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "stranger",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their survival skills were tested by the island's harsh terrain and unfamiliar wildlife.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "friend",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "stranger",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "They were eventually rescued by a passing British ship, returning to their homeland with tales of their incredible journey.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "friend",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "stranger",
+          "action": "celebrate",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2023"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the odds, they were eventually rescued by a passing British ship.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "friend",
+          "action": "idle",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "stranger",
+          "action": "look_around",
+          "from": [
+            -5,
+            0,
+            0
+          ],
+          "to": [
+            -5,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2023"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Returning to their homeland, they brought back their incredible journey to tell.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -3
+          ],
+          "to": [
+            2,
+            0,
+            -3
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "friend",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            -4
+          ],
+          "to": [
+            3,
+            0,
+            -4
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "stranger",
+          "action": "look_around",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Their tales of survival and adaptability inspired many.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -5
+          ],
+          "to": [
+            1,
+            0,
+            -5
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "friend",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            -6
+          ],
+          "to": [
+            -2,
+            0,
+            -6
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "stranger",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Their story became a true-life adventure that captivated the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            -7
+          ],
+          "to": [
+            3,
+            0,
+            -7
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "friend",
+          "action": "walk",
+          "from": [
+            -4,
+            0,
+            -8
+          ],
+          "to": [
+            4,
+            0,
+            -8
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "stranger",
+          "action": "celebrate",
+          "from": [
+            -5,
+            0,
+            -9
+          ],
+          "to": [
+            -5,
+            0,
+            -9
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2023"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "A monument was built in their honor, honoring their bravery and resilience.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            2.5,
+            0,
+            -1
+          ],
+          "to": [
+            2.5,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their journey was a reminder of the strength found in the unknown.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            2.5,
+            0,
+            -1
+          ],
+          "to": [
+            2.5,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, their story is celebrated as a testament to human ingenuity and perseverance.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            2.5,
+            0,
+            -1
+          ],
+          "to": [
+            2.5,
+            0,
+            -1
+          ],
+          "emotion": "proud"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
