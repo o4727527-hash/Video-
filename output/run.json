@@ -1,38 +1,39 @@
 {
-  "kind": "long",
+  "kind": "reels",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of the Flannan Isles Lighthouse Keepers",
+      "topic": "The Disappearance of Agatha Christie in 1926",
       "category": "mysteries",
-      "hook": "In 1900, three lighthouse keepers vanished from a remote Scottish island without a single trace.",
-      "why_interesting": "The station was found locked from the inside with half-eaten meals on the table and undisturbed rain gear, leaving behind an enduring maritime puzzle that defies conventional explanation."
+      "hook": "When Britain's best-selling mystery writer vanished for eleven days, the real-world search became a national obsession.",
+      "why_interesting": "It combines the intrigue of a classic whodunit with a genuine historical puzzle, as the famous author was found checked into a hotel under the name of her husband's mistress."
     },
     "outline": {
-      "title": "The Mystery of the Flannan Isles Vanishing Keepers",
+      "title": "When Agatha Christie Vanished: The Real 1926 Mystery",
       "tags": [
-        "flannan isles",
-        "lighthouse mystery",
-        "unsolved mysteries",
-        "scottish history",
-        "maritime mystery",
-        "1900 disappearance",
-        "vynix factory",
-        "documentary"
+        "agatha christie",
+        "history mystery",
+        "1926 disappearance",
+        "true crime history",
+        "literary history",
+        "british history",
+        "cold case",
+        "vynix factory"
       ]
     },
     "script": {
-      "words": 560,
-      "segments": 3
+      "words": 1392,
+      "segments": 7
     },
-    "scenes": 19,
+    "scenes": 7,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 221.16
+      "duration_s": 269.8
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
+  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
+  "caption_cues": 0
 }

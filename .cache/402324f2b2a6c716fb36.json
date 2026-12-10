@@ -1,0 +1,66 @@
+{
+  "title": "When Agatha Christie Vanished: The Real 1926 Mystery",
+  "description": "In 1926, Britain's most famous mystery writer disappeared, triggering a massive national manhunt. Discover the true story behind the eleven-day vanishing act.",
+  "tags": [
+    "agatha christie",
+    "history mystery",
+    "1926 disappearance",
+    "true crime history",
+    "literary history",
+    "british history",
+    "cold case",
+    "vynix factory"
+  ],
+  "hook": "When Britain's best-selling mystery writer vanished for eleven days, the real-world search became a national obsession.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Abandoned Car",
+      "summary": "On a cold December morning in 1926, Agatha Christie's abandoned car is found perched on a chalk bank above a quarry, sparking immediate alarm.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "A Nation Panics",
+      "summary": "As news spreads, thousands of police officers, volunteers, and even literary figures like Arthur Conan Doyle join the unprecedented search.",
+      "duration_s": 85,
+      "mood": "epic"
+    },
+    {
+      "beat": 3,
+      "title": "Personal Turmoil",
+      "summary": "Investigators examine Christie's recent life, uncovering grief over her mother's death and deep strain in her marriage to Archibald Christie.",
+      "duration_s": 80,
+      "mood": "sad"
+    },
+    {
+      "beat": 4,
+      "title": "The False Leads",
+      "summary": "Rumors, fake sightings, and public pressure mount as the press turns the investigation into a sensationalized media circus.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "The Discovery at Harrogate",
+      "summary": "After eleven days of intense searching, police finally track down the missing author living under an assumed name at a spa hotel.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "Medical Amnesia or Public Stunt?",
+      "summary": "Christie claimed total memory loss, but historians and psychologists continue to debate whether it was a dissociative fugue or a calculated reaction.",
+      "duration_s": 95,
+      "mood": "sad"
+    },
+    {
+      "beat": 7,
+      "title": "The Lasting Enigma",
+      "summary": "Agatha Christie never spoke publicly of the disappearance again, leaving behind a real-life mystery that outlasted her fictional plots.",
+      "duration_s": 90,
+      "mood": "epic"
+    }
+  ]
+}

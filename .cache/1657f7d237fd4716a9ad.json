@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Abandoned Car",
+      "body_text": "December 1926: A car left empty by a dark quarry.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "On a cold December morning in 1926, a mystery unfolded that even the Queen of Crime could not have scripted. In the quiet English countryside, a car was discovered abandoned. It was perched precariously on a steep chalk bank above a dark quarry. The headlights were still on. The engine was cold. Inside, there was no sign of the driver, but personal items, including a fur coat and a driving licence, were left behind. The car belonged to Agatha Christie, one of the most famous and successful mystery writers in the world."
+    },
+    {
+      "index": 1,
+      "heading": "Nationwide Panic",
+      "body_text": "Thousands search the freezing woods for a missing icon.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "As news of the discovery spread, a nation panicked. The disappearance of Agatha Christie was not treated as a routine missing persons case. It became front-page news across the British Empire and beyond. Within days, the search effort grew to an unprecedented scale. Thousands of police officers, Boy Scouts, and civilian volunteers scoured the freezing woods and local ponds. Even famous literary figures joined the cultural obsession. Sir Arthur Conan Doyle, the creator of Sherlock Holmes, took a piece of Christie's stationery to a medium in hopes of finding a clue."
+    },
+    {
+      "index": 2,
+      "heading": "Personal Turmoil",
+      "body_text": "Grief, heartbreak, and a shattered marriage.",
+      "mood": "sad",
+      "duration_s": 10,
+      "narration": "Investigators quickly turned their attention to the author's recent personal life to understand why she might have left. They uncovered a period of deep personal turmoil. Just weeks earlier, Christie had suffered the devastating loss of her mother, an event that left her shattered with grief. At the same time, her marriage to Colonel Archibald Christie was under severe strain. Archibald had recently asked for a divorce, confessing to an affair with another woman named Nancy Neele. The revelation broke the writer's heart."
+    },
+    {
+      "index": 3,
+      "heading": "Media Circus",
+      "body_text": "Rumors, hoaxes, and wild theories fill the press.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "As the days dragged on without a concrete breakthrough, the investigation morphed into a sensationalized media circus. Rumors and false leads ran rampant through the daily newspapers. Some claimed the disappearance was an elaborate publicity stunt to boost sales for her latest novel, The Murder of Roger Ackroyd. Others whispered of foul play or secret identities. Hoax callers jammed police switchboards with useless tips, sending officers scrambling across the country on wild goose chases."
+    },
+    {
+      "index": 4,
+      "heading": "The Discovery",
+      "body_text": "Found alive under her husband's mistress's surname.",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "After eleven days of intense searching, the breakthrough finally came from an unexpected place. Police and hotel staff tracked down the missing author living under an assumed name at the opulent Swan Hydropathic Hotel in Harrogate, Yorkshire. Agatha Christie had checked in a few days after her car was found, using the surname Neele—the exact last name of her husband's mistress. She had been spending her time playing the piano, listening to the resident dance band, and interacting with guests as if nothing was wrong."
+    },
+    {
+      "index": 5,
+      "heading": "Total Memory Loss",
+      "body_text": "A genuine medical fugue or an emotional flight?",
+      "mood": "sad",
+      "duration_s": 15,
+      "narration": "When confronted by authorities, Christie claimed total memory loss. She stated that she had no recollection of who she was, how she got to Harrogate, or the frantic search taking place across the country. Medical professionals and the public were left divided. Was this a genuine case of dissociative fugue—a rare temporary amnesia brought on by severe psychological trauma and stress? Or was it a calculated reaction, an emotional breakdown translated into an instinctive flight from reality?"
+    },
+    {
+      "index": 6,
+      "heading": "An Enduring Mystery",
+      "body_text": "The greatest puzzle she never wrote.",
+      "mood": "epic",
+      "duration_s": 15,
+      "narration": "Agatha Christie never spoke publicly of her disappearance again. She eventually divorced Archibald, rebuilt her life, and went on to write dozens more masterpieces that defined the detective fiction genre. Yet, despite her prolific output and long career, the eleven days in December 1926 remained a forbidden topic in her presence. Today, the mystery outlasts even her most intricate fictional plots. It stands as a haunting reminder of the fragile boundaries of the human mind, proving that the most complex puzzle Agatha Christie ever created was the one she lived herself."
+    }
+  ]
+}
