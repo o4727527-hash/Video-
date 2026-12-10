@@ -75,9 +75,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin vynix-factory || true
           git add output/ used_topics.json .cache/ 2>/dev/null || true
           git diff --staged --quiet || git commit -m "long video $(date +%Y-%m-%d)"
-          git push
+          git pull --rebase origin vynix-factory || true
+          git push || true
 
       - name: Upload logs
         if: always() && steps.gate.outputs.run == 'true'
