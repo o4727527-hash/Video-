@@ -1,4 +1,4 @@
-name: "Vynix Factory — Reels"
+name: "Vynix 01 Factory — Reels"
 
 on:
   schedule:
@@ -95,7 +95,7 @@ jobs:
     uses: ./.github/workflows/vynix-notify.yml
     with:
       status: failure
-      title: "Reels video failed"
+      title: "Vynix 01 Factory: Reels video failed"
       error_msg: "See logs artifact"
       stage: "reels"
     secrets: inherit

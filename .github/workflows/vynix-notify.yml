@@ -1,4 +1,4 @@
-name: "Vynix Factory — Notify"
+name: "Vynix 01 Factory — Notify"
 
 on:
   workflow_call:

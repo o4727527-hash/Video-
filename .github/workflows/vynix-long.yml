@@ -1,4 +1,4 @@
-name: "Vynix Factory — Long"
+name: "Vynix 01 Factory — Long"
 
 on:
   schedule:
@@ -91,7 +91,7 @@ jobs:
     uses: ./.github/workflows/vynix-notify.yml
     with:
       status: failure
-      title: "Long video failed"
+      title: "Vynix 01 Factory: Long video failed"
       error_msg: "See logs artifact"
       stage: "long"
     secrets: inherit
