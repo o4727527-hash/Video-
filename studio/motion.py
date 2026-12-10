@@ -31,10 +31,12 @@ def camera(kind, u, seed):
     return 1.04 + 0.03 * math.sin(u * math.pi), 20 * math.sin(u * math.pi * 2 + seed), 0
 
 
-def _warp(img, zoom, dx, dy, out_w=OUT_W, out_h=OUT_H):
+def _warp(img, zoom, dx, dy, out_w=OUT_W, out_h=OUT_H, rot=0.0):
     s = zoom * (out_w / (SW / 1.2))  # base: 1.0 zoom shows the central 1080 px of the 1296 px scene
     cx, cy = SW / 2 + dx, SH / 2 + dy
-    M = np.array([[s, 0, out_w / 2 - cx * s], [0, s, out_h / 2 - cy * s]], np.float32)
+    th = math.radians(rot)
+    co, si = s * math.cos(th), s * math.sin(th)
+    M = np.array([[co, -si, out_w / 2 - (co * cx - si * cy)], [si, co, out_h / 2 - (si * cx + co * cy)]], np.float32)
     return cv2.warpAffine(img, M, (out_w, out_h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 
@@ -55,6 +57,12 @@ class Look:
         self.paper = ((paper - 0.5) * 0.06 + (fib - 0.5) * 0.9)[..., None].astype(np.float32) * 14.0
         self.grain = [((cv2.resize(rs.randn(OUT_H // 2, OUT_W // 2).astype(np.float32), (OUT_W, OUT_H))) * 6.5)[..., None] for _ in range(6)]
         self.warm = np.array([1.03, 1.0, 0.95], np.float32)
+        import os
+        if os.getenv("STUDIO_STYLE", "flat") == "flat":   # clean vector look: light grain, soft vignette, no paper
+            self.paper = self.paper * 0.0
+            self.gmul *= 0.22
+            self.vig = 1.0 - (1.0 - self.vig) * 0.55
+            self.warm = np.array([1.0, 1.0, 1.0], np.float32)
 
     def apply(self, frame, i):
         f = frame.astype(np.float32)
@@ -167,7 +175,7 @@ def anchor_fx(frame, anchors, t, cam):
     return frame
 
 
-def render_frame(sc, scene_t, scene_dur, cam_kind, seed, beat_phase, look, i, parts, flash=0.0):
+def render_frame(sc, scene_t, scene_dur, cam_kind, seed, beat_phase, look, i, parts, flash=0.0, talk=0):
     """sc = rendered scene dict; scene_t seconds into the scene; beat_phase = seconds since last beat."""
     u = scene_t / max(scene_dur, 1e-3)
     z, dx, dy = camera(cam_kind, u, seed)
@@ -176,8 +184,15 @@ def render_frame(sc, scene_t, scene_dur, cam_kind, seed, beat_phase, look, i, pa
     bgz = 1 + (z - 1) * 0.55
     bg = _warp(sc["bg"], bgz, dx * 0.6, dy * 0.6)
     blink_cycle = (scene_t + seed * 0.37) % 3.1
-    fg = sc["fg_blink"] if blink_cycle < 0.13 else sc["fg_open"]
-    fgw = _warp(fg, z * breath, dx, dy + 6 * math.sin(2 * math.pi * 0.33 * scene_t))
+    blink = blink_cycle < 0.13
+    fgs = sc.get("fg")
+    if fgs:
+        fg = fgs[(1 if blink else 0, talk)]
+    else:
+        fg = sc["fg_blink"] if blink else sc["fg_open"]
+    sway = 0.45 * math.sin(2 * math.pi * 0.27 * (scene_t + seed)) if fgs else 0.0
+    bob = (5 if talk else 0) + 6 * math.sin(2 * math.pi * 0.33 * scene_t)
+    fgw = _warp(fg, z * breath, dx, dy + bob, rot=sway)
     bg = anchor_fx(bg, sc["anchors"], scene_t, (z, dx, dy))   # glints / glow live BEHIND the characters
     frame = _blend(bg, fgw)
     for p in parts:

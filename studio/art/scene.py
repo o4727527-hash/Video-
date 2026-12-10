@@ -128,3 +128,8 @@ def render_scene(spec, seed):
     out["fg_open"], out["fg_blink"] = out.pop("open"), out.pop("blink")
     out["anchors"] = anchors
     return out
+
+
+# Default look: clean flat-vector (set STUDIO_STYLE=retro for the old hatched ink style)
+if os.getenv("STUDIO_STYLE", "flat") == "flat":
+    from .flat.scene import render_scene, font  # noqa: F401,F811

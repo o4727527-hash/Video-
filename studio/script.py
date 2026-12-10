@@ -10,11 +10,11 @@ LOCATIONS = ["sea", "harbor", "ship_deck", "city_street", "old_town", "interior"
 TODS = ["sunset", "dusk", "night", "day", "dawn", "overcast"]
 PROPS = ["document", "clock", "coins", "crate", "briefcase", "book", "lantern", "gavel", "key"]
 FX = ["none", "rain", "snow", "embers", "dust", "smoke", "explosion", "impact", "fire", "lightning", "cannon"]
-EMOTIONS = ["neutral", "angry", "worried", "surprised", "smug"]
+EMOTIONS = ["neutral", "angry", "worried", "surprised", "smug", "happy", "sad", "scared", "thinking"]
 POSES = ["idle", "walk", "point", "hands_up", "hold"]
 HEADWEAR = ["none", "top_hat", "bowler", "cap", "navy_hat", "bandana", "helmet", "crown", "bonnet", "hood"]
-OUTFITS = ["coat", "suit", "uniform", "dress", "apron", "robe", "rags"]
-HAIR = ["short", "slicked", "long", "curly", "bun", "bald"]
+OUTFITS = ["coat", "suit", "uniform", "dress", "apron", "robe", "rags", "hoodie"]
+HAIR = ["short", "slicked", "long", "curly", "bun", "bald", "spiky"]
 
 SCHEMA_HELP = f"""Return ONLY JSON:
 {{
@@ -28,19 +28,19 @@ SCHEMA_HELP = f"""Return ONLY JSON:
    "glasses":false,"freckles":false}}],
  "scenes": [{{"text":"voiceover fragment (3-9 words)", "location":"{'|'.join(LOCATIONS)}", "tod":"{'|'.join(TODS)}",
    "shot":"wide|medium|closeup", "characters":[{{"id":"a","emotion":"{'|'.join(EMOTIONS)}","pose":"{'|'.join(POSES)}"}}],
-   "props":[0-2 of {PROPS}], "plate":"optional place/date label <=22 chars like 'Paris, 1944'", "fx":"{'|'.join(FX)}",
+   "props":[0-2 of {PROPS}], "plate":"optional info card, <=44 chars: 'Title|small green line' like 'Paris, 1944|the night it began'", "fx":"{'|'.join(FX)}",
    "shot_card":"<one of the allowed shot card names>", "special":"none|timeline|counter|physics|blender3d",
    "special_data":{{"points":[["1912","Departure"],...]}} or {{"value":194,"label":"men saved"}} }}]
 }}"""
 
 
 def prompt(ctype, style, director, vocab, used, feedback=""):
-    return f"""You write 60-80 second vertical YouTube Shorts for a channel of grown-up retro cartoon motion graphics.
+    return f"""You write 60-80 second vertical YouTube Shorts for a channel of clean modern flat-vector 2D cartoon motion graphics (expressive big-headed characters, bold flat colours, detailed night/day backdrops, info cards).
 CONTENT TYPE TODAY: {LABEL[ctype]}.
 RULES: only TRUE, checkable facts (real people, real dates, real places); present-tense storytelling; short punchy sentences;
 the first scene is a strong hook that works in 2 seconds; the LAST scene is a twist that makes people comment.
 The voiceover is the concatenation of every scene's "text": it MUST total 150-200 words (target 170) across 26-32 scenes (new scene every 2-3 seconds,
-each scene shows exactly what its text says). Keep every character's look identical in every scene (use the same cast ids).
+each scene shows exactly what its text says). Design a cast of 1-3 characters UNIQUE to this story (real-looking people of the right era, culture, age, clothing and headwear), identical in every scene (same cast ids). Use emotions that match each line; add a short info card (plate) every 4-6 scenes for key names, places, dates or numbers.
 Do not repeat these already-used topics: {json.dumps(used[-60:])}
 VISUAL VARIANT (from the Lemo-Opuscar style library: {style.get('name')}): {style.get('line')} {style.get('essence')[:700]}
 DIRECTING NOTES (Lemo-Opuscar DIRECTOR.md): {director[:900]}
@@ -126,7 +126,7 @@ def normalize(s):
         x["shot"] = x.get("shot") if x.get("shot") in ("wide", "medium", "closeup") else "medium"
         x["props"] = [p for p in (x.get("props") or []) if p in PROPS][:2]
         x["fx"] = x.get("fx") if x.get("fx") in FX else "none"
-        x["plate"] = (x.get("plate") or "")[:22] or None
+        x["plate"] = (x.get("plate") or "")[:44] or None
         x["special"] = x.get("special") if x.get("special") in ("timeline", "counter", "physics", "blender3d") else "none"
         x["characters"] = [c for c in (x.get("characters") or []) if isinstance(c, dict)][:3]
     s["voiceover"] = " ".join(x["text"] for x in s["scenes"])

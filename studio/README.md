@@ -42,3 +42,9 @@ Every scene is rendered once and measured (contrast, edge density, character cov
 
 ## Publishing
 `meta.json` carries title, description, hashtags (+ `#Shorts`), `video_url` (GitHub Release asset) and the gate fields. The Zapier zap "Motion Short → YouTube" fires on commits whose message starts with `Motion Short` and uploads the release video. No tokens are stored in the repo: Gemini uses the repository secret `GEMINI_API_KEY`, GitHub Models uses the built-in `GITHUB_TOKEN`, YouTube/GitHub access lives in the linked Zapier account.
+
+
+## Art style (v2): clean flat-vector
+Default look is a modern flat-vector explainer style (`studio/art/flat/`): big expressive heads, per-story cast, layered night/day backdrops,
+desk foreground, cream info cards (`plate` = `Title|green line`), lip-sync mouth shapes driven by word timings, light grain.
+Set `STUDIO_STYLE=retro` to get the old hatched-ink renderer.

@@ -142,7 +142,7 @@ def chunks(tokens, tok_times, per=3):
     return res
 
 
-def caption_sprite(text, max_w=960):
+def caption_sprite(text, max_w=960, fill=None):
     size = 112
     while size > 56:
         f = font(size)
@@ -157,7 +157,7 @@ def caption_sprite(text, max_w=960):
     ImageDraw.Draw(sh).text((pad + 4, pad + 8), text, font=f, fill=(20, 12, 10, 190), stroke_width=7, stroke_fill=(20, 12, 10, 190))
     base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
     d = ImageDraw.Draw(base)
-    d.text((pad, pad), text, font=f, fill=YELLOW + (255,), stroke_width=5, stroke_fill=(43, 26, 18, 255))
+    d.text((pad, pad), text, font=f, fill=(fill or YELLOW) + (255,), stroke_width=5, stroke_fill=(43, 26, 18, 255))
     return np.asarray(base)
 
 
@@ -194,7 +194,9 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
     look = Look(grade=grade)
     cast = cast_map(script)
     caps = chunks(tokens, tok_times)
-    sprites = [caption_sprite(c["text"]) for c in caps]
+    sprites = [caption_sprite(c["text"], fill=(YELLOW if k % 2 else (255, 255, 255))) for k, c in enumerate(caps)]
+    tstarts = [a for a, b in tok_times]
+    MOUTH = (1, 2, 1, 2, 2, 1, 2, 1)
     cap_starts = [c["start"] for c in caps]
     pfx_cache = {}
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OUT_W}x{OUT_H}", "-r", str(FPS), "-i", "-",
@@ -251,7 +253,11 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
             frame = look.apply(fr, fi)
         else:
             flash = 0.18 * math.exp(-(t - s0) / 0.05) if cam == "crash_zoom" and fi > 0 else 0.0
-            frame = render_frame(cur, t - s0, s1 - s0, cam, scene_idx, phase, look, fi, cur_parts, flash)
+            q = bisect.bisect_right(tstarts, t) - 1
+            talk = 0
+            if q >= 0 and t < tok_times[q][1] - 0.04:
+                talk = MOUTH[int((t - tok_times[q][0]) * 11) % len(MOUTH)]
+            frame = render_frame(cur, t - s0, s1 - s0, cam, scene_idx, phase, look, fi, cur_parts, flash, talk)
             fx = pfx_cache.get(sc["fx"])
             if fx:
                 frame = pixelfx_fx.overlay(frame, fx, t - s0 - 0.1, OUT_W // 2, int(OUT_H * 0.40), scale=3, loop=(sc["fx"] == "fire"))
