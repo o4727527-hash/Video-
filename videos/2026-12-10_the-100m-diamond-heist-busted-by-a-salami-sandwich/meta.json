@@ -1,0 +1,49 @@
+{
+  "title": "The $100M Diamond Heist Busted by a Salami Sandwich",
+  "description": "In 2003, Leonardo Notarbartolo bypassed 10 layers of extreme security to pull off the biggest diamond heist in history. But a simple roadside mistake exposed the entire plot to Belgian police. Was it an impossible robbery or a massive insider scam?",
+  "hashtags": [
+    "#truecrime",
+    "#history",
+    "#heist",
+    "#antwerp",
+    "#investigation",
+    "#crime"
+  ],
+  "all_hashtags": [
+    "#truecrime",
+    "#history",
+    "#heist",
+    "#antwerp",
+    "#investigation",
+    "#crime",
+    "#Shorts"
+  ],
+  "type": "true_crime",
+  "style_variant": "dark-documentary",
+  "duration_s": 71.43,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 11 claims Notarbartolo picked the lock, but he actually retrieved the original vault key from a nearby utility closet."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Based on official records of the 2003 Antwerp Diamond Heist and Wired Magazine's investigative reports on Leonardo Notarbartolo.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261210-2147/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": false
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
