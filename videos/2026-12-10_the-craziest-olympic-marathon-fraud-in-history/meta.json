@@ -1,0 +1,50 @@
+{
+  "title": "The Craziest Olympic Marathon Fraud in History",
+  "description": "At the 1904 St. Louis Olympics, a runner cheated by riding 11 miles in a car, while another drank rat poison to win. But the ultimate twist came one year later. Would you have forgiven Fred Lorz?",
+  "hashtags": [
+    "#history",
+    "#olympics",
+    "#stlouis",
+    "#truestory",
+    "#marathon",
+    "#weirdhistory"
+  ],
+  "all_hashtags": [
+    "#history",
+    "#olympics",
+    "#stlouis",
+    "#truestory",
+    "#marathon",
+    "#weirdhistory",
+    "#Shorts"
+  ],
+  "type": "historical_twist",
+  "style_variant": "ink-wash",
+  "duration_s": 63.27,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 4: Lorz ran the first 9 miles and the last few miles, so stating he 'did not run the race at all' is inaccurate.",
+      "Scene 6: The 1904 Olympic marathon distance was 24.85 miles (40 km), not thirty miles."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "1904 St. Louis Olympic Marathon official reports, International Olympic Committee historical archives, and contemporary newspapers (August 1904).",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261210-2322/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": false
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
