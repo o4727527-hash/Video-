@@ -1,0 +1,43 @@
+{
+  "title": "The One-Legged Spy Who Outsmarted the Gestapo",
+  "thumb_text": "SHE OUTSMARTED THE GESTAPO",
+  "description": "Virginia Hall became the Gestapo's most wanted Allied operative in France despite having a prosthetic wooden leg she named Cuthbert. She built resistance networks, survived a perilous winter escape across the freezing Pyrenees, and returned disguised as an elderly woman to sabotage Nazi communications. For her extraordinary heroism, she became the only civilian woman in World War Two to receive the Distinguished Service Cross.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#VirginiaHall",
+    "#WWII",
+    "#SpyStory"
+  ],
+  "topic": "The Spy with the Wooden Leg - Hunted by the Gestapo as the Allies' most dangerous operative, American spy Virginia Hall organized French Resistance guerrilla networks and escaped across the freezing Pyrenees mountains on a prosthetic leg she nicknamed Cuthbert.",
+  "date": "2026-12-10",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 73.1,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.cia.gov/stories/story/virginia-hall-the-limping-lady-of-the-oss/",
+      "https://www.nationalww2museum.org/war/articles/virginia-hall"
+    ],
+    "issues": [
+      "Klaus Barbie operated primarily in Lyon, but historical records debate his direct personal obsession and primary role as the specific Gestapo chief hunting Virginia Hall in 1942, as the pursuit involved multiple German security organs.",
+      "The exact dialogue exchange about 'eliminating Cuthbert' is a well-known piece of spy folklore/anecdote and its exact wording is difficult to strictly verify from primary radio logs.",
+      "The distance and altitude details of the Pyrenees crossing (fifty miles, seven thousand feet) vary in specific biographical accounts and are slightly dramatized."
+    ]
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Environments lack detail, relying on plain tiled grids and basic walls.",
+    "Extreme camera angles cause severe clipping and cut off characters awkwardly.",
+    "Explosion and smoke effects appear as primitive meshes clipping through character models.",
+    "Character poses and room compositions are static and repetitive."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
