@@ -75,3 +75,11 @@ assets/fonts/*.otf
 *.tmp
 *.temp
 tmp/
+
+# Motion Studio
+external/
+_studio_work/
+studio/physics/node_modules/
+studio/physics/dist/
+studio.log
+__pycache__/

@@ -1,0 +1,14 @@
+# Motion Studio (kept separate from requirements.txt so the legacy pipelines are untouched).
+# CPU torch is installed first by the workflow: pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26,<2.1
+scipy>=1.11
+Pillow>=10.3
+opencv-python-headless>=4.9
+soundfile>=0.12
+librosa>=0.10.2          # Librosa: beat tracking / onset energy -> every cut and motion pulse is beat-synced
+manim>=0.18              # Manim Community: timelines, counters, diagrams (system libs: libcairo2-dev libpango1.0-dev)
+kokoro>=0.9.4            # Kokoro-82M, voice am_adam
+faster-whisper>=1.0      # word timings for the captions
+google-genai>=1.0        # Gemini scripts + fact-check
+openai>=1.40             # GitHub Models fallback when Gemini quota is exhausted
+PyYAML>=6.0

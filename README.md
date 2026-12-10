@@ -60,3 +60,16 @@ video-factory-full/
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+## 🎞️ Motion Studio (new daily Short pipeline)
+
+A separate, new pipeline lives in [`studio/`](studio/README.md) and runs from `.github/workflows/motion-studio.yml`
+(the older workflows are untouched). It rotates 4 content types daily (historical twist, true crime, world event, oddity),
+writes the script with Gemini, fact-checks it, voices it with Kokoro-82M (`am_adam`), renders a beat-synced 1080×1920 retro-cartoon
+motion-graphics video, publishes it as a GitHub Release + `videos/` commit, and a Zapier zap uploads it to YouTube
+(title + description + hashtags + `#Shorts`). It integrates Lemo-Opuscar, Manim, PixelFX, Librosa, Video Shotcraft, Blender MCP and
+React Three Rapier – see the table in [`studio/README.md`](studio/README.md) for what each one does.
+
+Secrets used: `GEMINI_API_KEY` (already used by the other workflows) and the built-in `GITHUB_TOKEN`. YouTube/GitHub access lives in the linked Zapier account.
