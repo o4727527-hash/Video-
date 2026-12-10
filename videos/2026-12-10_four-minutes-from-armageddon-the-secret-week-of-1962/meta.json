@@ -1,0 +1,47 @@
+{
+  "title": "Four Minutes From Armageddon: The Secret Week of 1962",
+  "description": "During seven days in October 1962, the world almost ended four separate times. One naval officer's quiet decision changed human history forever. Did you know one man saved the entire world?",
+  "hashtags": [
+    "#history",
+    "#coldwar",
+    "#cubanmissilecrisis",
+    "#worldevents",
+    "#retrographics"
+  ],
+  "all_hashtags": [
+    "#history",
+    "#coldwar",
+    "#cubanmissilecrisis",
+    "#worldevents",
+    "#retrographics",
+    "#Shorts"
+  ],
+  "type": "world_event",
+  "style_variant": "news-package",
+  "duration_s": 77.38,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 0 calls all four events 'secret', but President Kennedy's October 22 address was a public nationwide television broadcast.",
+      "Scene 8 states twenty Soviet ships turned back, whereas historically fourteen Soviet ships turned back on October 24."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Declassified US National Security Archive records on the Cuban Missile Crisis and Soviet submarine B-59 incident (disclosed 2002).",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261210-1345/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
