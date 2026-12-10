@@ -1,0 +1,99 @@
+name: "Vynix 01 Factory — Long"
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: vynix-long
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+  TZ: "America/New_York"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      - name: Gate — check 6 PM EST
+        id: gate
+        run: |
+          HOUR=$(TZ="America/New_York" date +%H)
+          if [ "$HOUR" = "18" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT }}
+          ref: vynix-factory
+          fetch-depth: 0
+
+      - name: Setup Python 3.11
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install ffmpeg
+        if: steps.gate.outputs.run == 'true'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Run long-video pipeline
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+          MUSIC_VOLUME: ${{ vars.MUSIC_VOLUME || '0.30' }}
+        run: python scripts/main_long.py
+
+      - name: Commit outputs and manifests
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/ used_topics.json .cache/ 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "long video $(date +%Y-%m-%d)"
+          git push
+
+      - name: Upload logs
+        if: always() && steps.gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-long-${{ github.run_id }}
+          path: logs/
+          retention-days: 7
+
+  notify:
+    needs: build
+    if: failure() && needs.build.outputs.run == 'true'
+    uses: ./.github/workflows/vynix-notify.yml
+    with:
+      status: failure
+      title: "Vynix 01 Factory: Long video failed"
+      error_msg: "See logs artifact"
+      stage: "long"
+    secrets: inherit
