@@ -16,7 +16,7 @@ from pathlib import Path
 import numpy as np
 
 from . import rotation, script as S, voice as V, music as M, render as R, publish as P
-from .libs import opuscar, shotcraft
+from .libs import opuscar, shotcraft, sculta, stage3d
 
 
 def log(msg):
@@ -30,6 +30,7 @@ def main():
     ap.add_argument("--external", default="external")
     ap.add_argument("--work", default="_studio_work")
     ap.add_argument("--type", choices=rotation.TYPES)
+    ap.add_argument("--mode", choices=("2d", "3d"), default=os.getenv("STUDIO_MODE", "2d"), help="2d = flat-vector scenes, 3d = Sculta scenery + three.js stage")
     ap.add_argument("--max-scenes", type=int, default=0, help="test only: render the first N scenes")
     a = ap.parse_args()
     t0 = time.time()
@@ -47,7 +48,7 @@ def main():
     vocab = shotcraft.vocabulary(shot_root)
     director = opuscar.director_notes(opus_root)
     libs_used = {"lemo-opuscar": style["source"] == "lemo-opuscar", "video-shotcraft": bool(shotcraft.cards(shot_root)),
-                 "pixelfx": (pfx_root / "tools" / "render.mjs").exists(), "librosa": True, "manim": False, "blender": False, "react-three-rapier": False}
+                 "pixelfx": (pfx_root / "tools" / "render.mjs").exists(), "librosa": True, "manim": False, "blender": False, "react-three-rapier": False, "sculta": False}
     try:
         import manim  # noqa: F401
         libs_used["manim"] = True
@@ -55,13 +56,19 @@ def main():
         pass
     log(f"style variant: {style['slug']} ({style['source']}); shot cards: {len(vocab)}; libs: {libs_used}")
 
+    mode3d = "3d" if (a.mode == "3d" and sculta.available() and stage3d.available()) else "2d"
+    if a.mode == "3d" and mode3d != "3d":
+        log("[mode] 3D requested but Sculta (npx) or the stage bundle is missing - falling back to 2D")
+    libs_used["sculta"] = mode3d == "3d"
+    log(f"render mode: {mode3d}")
+
     # --- script + fact check
     notes = []
     if a.stub:
         sc = S.stub(ctype)
         fact = {"verdict": "STUB", "issues": [], "by": None}
     else:
-        sc = S.generate(ctype, style, director, vocab, state.get("used_titles", []), log)
+        sc = S.generate(ctype, style, director, vocab, state.get("used_titles", []), log, mode=mode3d, sculta_spec=sculta.spec_text() if mode3d else "")
         fact = S.fact_check(sc, log)
         log(f"[factcheck] {fact['verdict']} {fact.get('issues')}")
         sc = S.normalize(sc)
@@ -92,8 +99,16 @@ def main():
 
     # --- plan, QA stills (redraw bad scenes)
     times = R.plan(sc, tok_times, total, ana["beats"])
-    plans, qa, stills = R.qa_and_fix(sc, log)
-    sheets = R.contact_sheets(stills, work / "qa")
+    stage, sets = None, {}
+    if mode3d == "3d":
+        sets = sculta.make_sets(sc, work, log)
+        cast_ = R.cast_map(sc)
+        plans = [{"seed": 1000 + i * 17, "spec": R.scene_spec(x, cast_)} for i, x in enumerate(sc["scenes"])]
+        qa, sheets = {"scenes": [], "score": 1.0, "redrawn": 0, "mode": "3d"}, []
+        stage = stage3d.Stage(work / "sets")
+    else:
+        plans, qa, stills = R.qa_and_fix(sc, log)
+        sheets = R.contact_sheets(stills, work / "qa")
     log(f"[qa] score {qa['score']} redrawn {qa['redrawn']} sheets {sheets}")
 
     # --- audio mix + render
@@ -102,7 +117,12 @@ def main():
     R.build_audio(V.read_wav(str(wav), M.SR), bed, cut_times, total, str(mix_wav))
     mp4 = work / "video.mp4"
     libs = {"manim": libs_used["manim"] or True, "pixelfx_root": str(pfx_root) if libs_used["pixelfx"] else None}
-    first = R.render_video(sc, plans, times, tokens, tok_times, ana["beats"], mix_wav, mp4, style["grade"], libs, work, log)
+    libs["stage"], libs["sets"] = stage, sets
+    try:
+        first = R.render_video(sc, plans, times, tokens, tok_times, ana["beats"], mix_wav, mp4, style["grade"], libs, work, log)
+    finally:
+        if stage:
+            stage.close()
 
     # --- verdict + files
     dur_ok = 60 <= total <= 80

@@ -226,7 +226,7 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
                     log(f"[render] scene {scene_idx}: {sc['special']} via {special[1]}")
                 except Exception as e:
                     log(f"[render] scene {scene_idx}: special failed {e}")
-            if special is None and sc.get("special") in ("physics", "blender3d"):
+            if special is None and not libs.get("stage") and sc.get("special") in ("physics", "blender3d"):
                 dur_s = max(1.6, min(3.5, s1 - s0))
                 kind = (sc.get("special_data") or {}).get("scene", "collapse")
                 fr = rapier_scene.render(kind if kind in ("collapse", "explosion", "fall") else "collapse", dur_s) if sc["special"] == "physics" else \
@@ -236,7 +236,13 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
                     log(f"[render] scene {scene_idx}: {sc['special']} 3D clip, {len(fr)} frames")
                 else:
                     log(f"[render] scene {scene_idx}: {sc['special']} unavailable, using the 2D scene")
-            if special is None:
+            if special is None and libs.get("stage"):
+                sp3 = dict(plans[scene_idx]["spec"])
+                sp3["glb"] = (libs.get("sets") or {}).get(scene_idx)
+                sp3["characters"] = [{"spec": c["spec"], "emotion": c.get("emotion", "neutral"), "pose": c.get("pose", "idle")} for c in sp3.get("characters", [])]
+                libs["stage"].load(sp3)
+                cur = {"stage": True}
+            elif special is None:
                 cur = render_scene(plans[scene_idx]["spec"], plans[scene_idx]["seed"])
             cur_parts = [Particles(PARTICLE_FX[sc["fx"]], scene_idx)] if sc["fx"] in PARTICLE_FX else []
             if sc["fx"] in PIXELFX and libs.get("pixelfx_root"):
@@ -251,6 +257,20 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
             frames, _ = special
             fr = frames[min(len(frames) - 1, int((t - s0) * FPS))].copy()
             frame = look.apply(fr, fi)
+        elif cur.get("stage"):
+            u = (t - s0) / max(s1 - s0, 1e-3)
+            q = bisect.bisect_right(tstarts, t) - 1
+            talk = 0
+            if q >= 0 and t < tok_times[q][1] - 0.04:
+                talk = MOUTH[int((t - tok_times[q][0]) * 11) % len(MOUTH)]
+            blink = ((t - s0) + scene_idx * 0.37) % 3.1 < 0.13
+            fr = libs["stage"].frame(u, talk, blink, phase, t, cam)
+            for pp in cur_parts:
+                fr = pp.draw(fr, t - s0 + scene_idx)
+            frame = look.apply(fr, fi)
+            fx = pfx_cache.get(sc["fx"])
+            if fx:
+                frame = pixelfx_fx.overlay(frame, fx, t - s0 - 0.1, OUT_W // 2, int(OUT_H * 0.40), scale=3, loop=(sc["fx"] == "fire"))
         else:
             flash = 0.18 * math.exp(-(t - s0) / 0.05) if cam == "crash_zoom" and fi > 0 else 0.0
             q = bisect.bisect_right(tstarts, t) - 1

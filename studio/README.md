@@ -48,3 +48,8 @@ Every scene is rendered once and measured (contrast, edge density, character cov
 Default look is a modern flat-vector explainer style (`studio/art/flat/`): big expressive heads, per-story cast, layered night/day backdrops,
 desk foreground, cream info cards (`plate` = `Title|green line`), lip-sync mouth shapes driven by word timings, light grain.
 Set `STUDIO_STYLE=retro` to get the old hatched-ink renderer.
+
+## 3D mode (Sculta)
+`mode=3d` (workflow input or `--mode 3d`): [Sculta](https://github.com/wrong-nebula/sculta) (`npx sculta-3d`, pure-Rust modelling engine) builds watertight GLB scenery per scene
+(built-in templates for all 15 locations + optional LLM-written `set3d` landmarks), `studio/physics/stage.html` (three.js, toon shading, ink hulls) renders it with a
+procedural cartoon cast (lip-sync, blink, poses) and the shot-card camera moves. Falls back to 2D automatically if Sculta or the stage bundle is missing.

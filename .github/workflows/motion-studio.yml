@@ -16,6 +16,12 @@ on:
         default: ""
         type: choice
         options: ["", historical_twist, true_crime, world_event, oddity]
+      mode:
+        description: "Look: 2d = flat-vector cartoon, 3d = real 3D (Sculta scenery + three.js toon stage)"
+        required: false
+        default: "2d"
+        type: choice
+        options: ["2d", "3d"]
       stub:
         description: "Offline smoke test (stub script, silent voice, nothing is published)"
         required: false
@@ -100,6 +106,7 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ github.event.inputs.stub }}" = "true" ]; then ARGS="$ARGS --stub"; fi
+          if [ -n "${{ github.event.inputs.mode }}" ]; then ARGS="$ARGS --mode ${{ github.event.inputs.mode }}"; fi
           if [ -n "${{ github.event.inputs.content_type }}" ]; then ARGS="$ARGS --type ${{ github.event.inputs.content_type }}"; fi
           set +e
           python -m studio.run --out . --external external --work _studio_work $ARGS 2>&1 | tee studio.log

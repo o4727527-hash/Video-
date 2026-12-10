@@ -34,7 +34,12 @@ SCHEMA_HELP = f"""Return ONLY JSON:
 }}"""
 
 
-def prompt(ctype, style, director, vocab, used, feedback=""):
+def prompt(ctype, style, director, vocab, used, feedback="", mode="2d", sculta_spec=""):
+    m3d = f"""
+3D MODE: the video is rendered as real 3D (toon-shaded cartoon cast + 3D scenery modelled with the Sculta engine). The engine already builds generic scenery for each location.
+For at most 6 scenes where a landmark matters (a ship, tower, bridge, vehicle, building, monument) add an optional "set3d" field with Sculta-Pipe code (max 12 lines, variable names must start with x_, Z up, metres) placing that landmark BEHIND the characters: x in -12..12, y in 6..24, never near the origin (characters stand at the origin and the camera looks toward +y). Always give every object a mat(name,color=(r,g,b)). Language reference:
+{sculta_spec}
+""" if mode == "3d" else ""
     return f"""You write 60-80 second vertical YouTube Shorts for a channel of clean modern flat-vector 2D cartoon motion graphics (expressive big-headed characters, bold flat colours, detailed night/day backdrops, info cards).
 CONTENT TYPE TODAY: {LABEL[ctype]}.
 RULES: only TRUE, checkable facts (real people, real dates, real places); present-tense storytelling; short punchy sentences;
@@ -49,7 +54,7 @@ Use "special":"physics" (special_data {{"scene":"collapse|explosion|fall"}}) ONL
 Use "special":"blender3d" almost never (only if a story truly needs a real 3D object; special_data {{"scene":"ship_orbit|city_flyover"}}).
 Use "special":"timeline" at most once when dates matter and "counter" at most once for one striking number (the text of that scene must mention it).
 For fights, crimes and disasters use fx explosion/impact/fire/lightning/cannon sparingly (max 4 scenes). Mix wide, medium and closeup shots.
-{SCHEMA_HELP}
+{SCHEMA_HELP}{m3d}
 {('PREVIOUS ATTEMPT PROBLEMS, FIX THEM: ' + feedback) if feedback else ''}"""
 
 
@@ -127,6 +132,7 @@ def normalize(s):
         x["props"] = [p for p in (x.get("props") or []) if p in PROPS][:2]
         x["fx"] = x.get("fx") if x.get("fx") in FX else "none"
         x["plate"] = (x.get("plate") or "")[:44] or None
+        x["set3d"] = x["set3d"][:1800] if isinstance(x.get("set3d"), str) else ""
         x["special"] = x.get("special") if x.get("special") in ("timeline", "counter", "physics", "blender3d") else "none"
         x["characters"] = [c for c in (x.get("characters") or []) if isinstance(c, dict)][:3]
     s["voiceover"] = " ".join(x["text"] for x in s["scenes"])
@@ -135,10 +141,10 @@ def normalize(s):
     return s
 
 
-def generate(ctype, style, director, vocab, used, log=print, tries=3):
+def generate(ctype, style, director, vocab, used, log=print, tries=3, mode="2d", sculta_spec=""):
     fb, best = "", None
     for k in range(tries):
-        s, who = ask(prompt(ctype, style, director, vocab, used, fb), log)
+        s, who = ask(prompt(ctype, style, director, vocab, used, fb, mode, sculta_spec), log)
         s = normalize(s)
         p = problems(s)
         log(f"[script] try {k + 1} via {who}: {len(s['scenes'])} scenes, {len(s['voiceover'].split())} words, problems={p}")
