@@ -1,0 +1,615 @@
+{
+  "title": "The Case of the Missing Medicine",
+  "description": "A mysterious illness swept through the villages of 16th-century Europe. The doctors tried every known remedy but none worked. A local apothecary, known for his unusual medicines, became the town's only healer. He concocted a mysterious paste and cured everyone.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#medicine"
+  ],
+  "cast": [
+    {
+      "id": "doctor",
+      "color": "#E67D7C",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "apothecary",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The village was filled with the sound of groans and complaints.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "apothecary",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers were suffering from a mysterious ailment that no one could understand.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "apothecary",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The village elders gathered, worried for the well-being of their community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "apothecary",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The doctors had tried everything, but nothing seemed to work.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "apothecary",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The village was on the brink of despair.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "apothecary",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The village elders gathered, worried for the well-being of their community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "apothecary",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The doctors had tried everything, but nothing seemed to work.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "apothecary",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The village was on the brink of despair.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "apothecary",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The apothecary took a mysterious paste.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "apothecary",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He cured the entire village.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "apothecary",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The apothecary took a mysterious paste.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "apothecary",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He mixed it with water and applied it to the sick villagers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "apothecary",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The paste was a complex concoction of rare herbs and minerals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "After a week of treatment, the villagers started showing signs of improvement.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The village was now free from the strange disease.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He cured the entire village.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

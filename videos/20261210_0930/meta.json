@@ -1,0 +1,18 @@
+{
+  "title": "The Case of the Missing Medicine",
+  "description": "A mysterious illness swept through the villages of 16th-century Europe. The doctors tried every known remedy but none worked. A local apothecary, known for his unusual medicines, became the town's only healer. He concocted a mysterious paste and cured everyone.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#medicine"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": []
+  },
+  "duration_seconds": 59.7,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261210_0930/video.mp4",
+  "release_tag": "short-20261210_0930"
+}
