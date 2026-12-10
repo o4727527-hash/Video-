@@ -1,0 +1,26 @@
+TASK: Split the narration into visual scenes for rendering.
+
+VIDEO KIND: {video_kind}
+TARGET DURATION SECONDS: {target_duration_s}
+SCRIPT JSON:
+{script_json}
+
+Rules:
+- Long video: 18-22 scenes; Reels: 6-9 scenes.
+- Each scene carries a short heading, 1-3 lines of on-screen text, a mood, and the narration block attached to it.
+- Mood one of: tense, sad, epic.
+- Scene text must be short (max 90 characters total per scene); narration text is what the voiceover reads.
+
+Return STRICT JSON:
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "string, short title card line",
+      "body_text": "string, up to two short lines for the screen",
+      "mood": "tense | sad | epic",
+      "duration_s": 30,
+      "narration": "string, narration spoken during this scene"
+    }
+  ]
+}

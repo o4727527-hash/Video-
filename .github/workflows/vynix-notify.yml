@@ -1,0 +1,48 @@
+name: "Vynix Factory — Notify"
+
+on:
+  workflow_call:
+    inputs:
+      status:
+        type: string
+        default: "failure"
+      title:
+        type: string
+        default: "Vynix Factory run"
+      youtube_url:
+        type: string
+        default: ""
+      error_msg:
+        type: string
+        default: "See workflow logs"
+      stage:
+        type: string
+        default: "unknown"
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Minimal dependencies for notifier
+        run: pip install PyYAML==6.0.1
+
+      - name: Send email (best effort; never fails the workflow)
+        continue-on-error: true
+        env:
+          INPUT_STATUS: ${{ inputs.status }}
+          INPUT_TITLE: ${{ inputs.title }}
+          INPUT_YOUTUBE_URL: ${{ inputs.youtube_url }}
+          INPUT_ERROR_MSG: ${{ inputs.error_msg }}
+          INPUT_STAGE: ${{ inputs.stage }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python scripts/utils/notifications.py

@@ -1,0 +1,15 @@
+TASK: Choose today's fresh video topic.
+
+Allowed categories: {categories}
+Topics already used (do NOT repeat them):
+{used_topics}
+
+Pick a topic that fits the channel and has not been used before. Prefer evergreen true-crime, history, world-events and mystery subjects that hold attention for 8–10 minutes.
+
+Return STRICT JSON with exactly these keys:
+{
+  "topic": "string, concrete and specific (not 'history' but a named subject)",
+  "category": "one of: crime | history | world_events | mysteries",
+  "hook": "string, one punchy opening sentence (max 140 characters)",
+  "why_interesting": "string, 1-2 sentences explaining the angle"
+}

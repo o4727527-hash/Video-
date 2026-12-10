@@ -1,0 +1,25 @@
+TASK: Turn this outline into a spoken narration script.
+
+TOPIC: {topic}
+OUTLINE JSON:
+{outline_json}
+
+Rules:
+- Total spoken text target: roughly 1350-1550 words for ~10 minutes at a calm documentary pace.
+- Segment labels: "hook" (opening), "body" (main beats), "climax" (final tension / resolution).
+- Voice rates used by the renderer: hook = +15%, body = +0%, climax = -10%. Keep labels exactly.
+- Short sentences. Natural pauses implied by periods. No on-screen visuals instructions inside narration text.
+- Do not mention AI, prompts, or the production pipeline.
+
+Return STRICT JSON:
+{
+  "title": "string",
+  "segments": [
+    {
+      "label": "hook | body | climax",
+      "rate": "+15% | +0% | -10%",
+      "text": "string, the spoken narration for this segment"
+    }
+  ],
+  "total_words": 0
+}

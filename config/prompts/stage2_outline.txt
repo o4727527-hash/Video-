@@ -1,0 +1,26 @@
+TASK: Build the outline for a ~10-minute long video (about 600 seconds) on:
+
+TOPIC: {topic}
+CATEGORY: {category}
+HOOK: {hook}
+
+Structure: a strong hook, 5-7 body beats, a climax beat, a short closing takeaway.
+Durations are seconds; the sum of beat durations should be close to 600.
+Mood per beat must be one of: tense, sad, epic.
+
+Return STRICT JSON:
+{
+  "title": "string, YouTube title, max 70 chars, curiosity-driven but honest",
+  "description": "string, YouTube description paragraph, 120-220 chars",
+  "tags": ["string", "up to 8 lowercase tags"],
+  "hook": "string, refined opening hook",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "string",
+      "summary": "string, what this beat covers",
+      "duration_s": 80,
+      "mood": "tense"
+    }
+  ]
+}

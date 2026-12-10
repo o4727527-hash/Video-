@@ -1,0 +1,102 @@
+# =====================================================================
+# Vynix Factory — central configuration
+# Every script reads values from here; defaults are conservative.
+# =====================================================================
+
+project:
+  name: "Vynix Factory"
+  timezone: "America/New_York"
+  publish_hour: 18            # 6:00 PM EST gate in the workflows
+  languages: "en"
+
+llm:
+  primary_model: "gemini-2.5-flash"
+  fallback_model: "gemini-2.5-flash-lite"
+  endpoint: "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+  timeout_seconds: 30
+  retries: 3
+  retry_backoff_seconds: [2, 4, 8]
+  rate_limit_seconds: 4
+  cache_enabled: true
+  cache_dir: ".cache"
+  json_mime: "application/json"
+
+video:
+  long:
+    kind: "long"
+    width: 1920
+    height: 1080
+    fps: 30
+    codec: "libx264"
+    bitrate: "6000k"
+    audio_codec: "aac"
+    audio_bitrate: "192k"
+    audio_sample_rate: 48000
+    target_duration_s: 600
+    scenes_target: 20
+  reels:
+    kind: "reels"
+    width: 1080
+    height: 1920
+    fps: 30
+    codec: "libx264"
+    bitrate: "8000k"
+    audio_codec: "aac"
+    audio_bitrate: "192k"
+    audio_sample_rate: 48000
+    target_duration_s: 80
+    scenes_target: 8
+
+style:
+  colors:
+    bg_black: "#0A0A0F"
+    gold: "#D4AF37"
+    white: "#FFFFFF"
+    muted: "#8A8A93"
+  font_name: "DejaVu Sans"
+  font_bold: "DejaVuSans-Bold"
+  transitions: ["cut", "fade"]
+
+voices:
+  crime: "en-US-GuyNeural"
+  history: "en-US-ChristopherNeural"
+  world_events: "en-US-ChristopherNeural"
+  mysteries: "en-US-AriaNeural"
+  default: "en-US-GuyNeural"
+  rates:
+    hook: "+15%"
+    body: "+0%"
+    climax: "-10%"
+
+audio:
+  music_volume_default: 0.30
+  sample_rate: 48000
+  moods: ["tense", "sad", "epic"]
+  # Music replaces this fraction of the final mix; voice stays dominant.
+  music_cover_fraction: 0.30
+
+topics:
+  categories: ["crime", "history", "world_events", "mysteries"]
+  max_per_day: 1
+
+paths:
+  prompts_dir: "config/prompts"
+  output_dir: "output"
+  data_dir: "data"
+  cache_dir: ".cache"
+  logs_dir: "logs"
+  topics_file: "topics.md"
+  used_topics_file: "used_topics.json"
+
+publish:
+  retry_attempts: 3
+  zapier_timeout_seconds: 30
+  github_release_timeout_seconds: 30
+  fallback_log_file: "output/run.json"
+
+subtitles:
+  long_burn_in: true
+  long_srt: true
+  reels_burn_in_word_level: true
+  max_chars_per_cue: 42
+  words_per_reels_cue: 4
