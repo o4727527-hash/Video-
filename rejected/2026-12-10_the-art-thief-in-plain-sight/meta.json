@@ -1,0 +1,43 @@
+{
+  "title": "How He Stole the Mona Lisa Under His Coat",
+  "thumb_text": "Stealing The Mona Lisa",
+  "description": "In 1911, museum handyman Vincenzo Peruggia stole the Mona Lisa from the Louvre by hiding it under his coat. He kept it in his Parisian apartment for two years before getting caught trying to sell it in Florence.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#MonaLisa",
+    "#ArtTheft",
+    "#Louvre"
+  ],
+  "topic": "The Art Thief in Plain Sight - Vincenzo Peruggia stole the Mona Lisa from the Louvre in 1911 by simply hiding it under his coat during a quiet afternoon, only to be caught two years later when he tried to sell it to the Uffizi Gallery.",
+  "date": "2026-12-10",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 77.0,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.history.com/news/the-theft-of-the-mona-lisa-100-years-ago",
+      "https://www.britannica.com/biography/Vincenzo-Peruggia"
+    ],
+    "issues": [
+      "August 21, 1911 was a Monday, not a Tuesday.",
+      "Peruggia did not try to sell it to the Uffizi Gallery; he contacted an antique dealer in Florence named Alfredo Geri, and the painting was examined at a hotel, not directly inside the Uffizi Gallery during the initial meeting.",
+      "The painting was found in a trunk under his bed or in his apartment, but the specific detail of the police finding it 'sitting right under his bed' at the exact moment of arrest in a hotel is slightly dramatized, as he was arrested at a hotel or via the dealer trap."
+    ]
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Fix extreme camera framing that cuts off characters' heads, torsos, and actions.",
+    "Add detailed props, environmental depth, and rich texturing to remove empty indoor and outdoor spaces.",
+    "Improve lighting and rendering quality to add visual depth and dynamic polish.",
+    "Ensure character positioning and camera angles clearly show narrative action rather than awkward extreme close-ups."
+  ],
+  "preview_score": 3.0,
+  "publish_ok": false
+}
