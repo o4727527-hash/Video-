@@ -45,8 +45,8 @@ Do not repeat these already-used topics: {json.dumps(used[-60:])}
 VISUAL VARIANT (from the Lemo-Opuscar style library: {style.get('name')}): {style.get('line')} {style.get('essence')[:700]}
 DIRECTING NOTES (Lemo-Opuscar DIRECTOR.md): {director[:900]}
 ALLOWED shot_card names (Video Shotcraft shot cards): {', '.join(vocab)}. Use crash-zoom-punch / impact-feedback on shocks, tension-camera-moves on build-ups.
-Use "special":"physics" (special_data {"scene":"collapse|explosion|fall"}) ONLY when something really falls, collapses, explodes or crashes - at most once, 2-3 s scene.
-Use "special":"blender3d" almost never (only if a story truly needs a real 3D object; special_data {"scene":"ship_orbit|city_flyover"}).
+Use "special":"physics" (special_data {{"scene":"collapse|explosion|fall"}}) ONLY when something really falls, collapses, explodes or crashes - at most once, 2-3 s scene.
+Use "special":"blender3d" almost never (only if a story truly needs a real 3D object; special_data {{"scene":"ship_orbit|city_flyover"}}).
 Use "special":"timeline" at most once when dates matter and "counter" at most once for one striking number (the text of that scene must mention it).
 For fights, crimes and disasters use fx explosion/impact/fire/lightning/cannon sparingly (max 4 scenes). Mix wide, medium and closeup shots.
 {SCHEMA_HELP}

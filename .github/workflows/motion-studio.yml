@@ -111,7 +111,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          [ -f _studio_work/result.json ] || { echo "::error::no result.json - see studio.log"; exit 1; }
+          if [ ! -f _studio_work/result.json ]; then
+            echo "::error::Make the Short failed before producing a video. Last log lines:"
+            tail -n 40 studio.log || true
+            exit 1
+          fi
           OK=$(python -c "import json;print(json.load(open('_studio_work/result.json'))['publish_ok'])")
           FOLDER=$(python -c "import json;print(json.load(open('_studio_work/result.json'))['folder'])")
           TITLE=$(python -c "import json;print(json.load(open('_studio_work/result.json'))['title'])")
