@@ -12,3 +12,4 @@ faster-whisper>=1.0      # word timings for the captions
 google-genai>=1.0        # Gemini scripts + fact-check
 openai>=1.40             # GitHub Models fallback when Gemini quota is exhausted
 PyYAML>=6.0
+playwright

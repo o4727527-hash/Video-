@@ -101,11 +101,17 @@ def main():
     times = R.plan(sc, tok_times, total, ana["beats"])
     stage, sets = None, {}
     if mode3d == "3d":
-        sets = sculta.make_sets(sc, work, log)
+        try:
+            sets = sculta.make_sets(sc, work, log)
+            stage = stage3d.Stage(work / "sets")
+        except Exception as e:
+            log(f"[mode] 3D stage unavailable ({e.__class__.__name__}: {str(e)[:120]}) - falling back to 2D")
+            stage, mode3d = None, "2d"
+            libs_used["sculta"] = False
+    if mode3d == "3d":
         cast_ = R.cast_map(sc)
         plans = [{"seed": 1000 + i * 17, "spec": R.scene_spec(x, cast_)} for i, x in enumerate(sc["scenes"])]
         qa, sheets = {"scenes": [], "score": 1.0, "redrawn": 0, "mode": "3d"}, []
-        stage = stage3d.Stage(work / "sets")
     else:
         plans, qa, stills = R.qa_and_fix(sc, log)
         sheets = R.contact_sheets(stills, work / "qa")
