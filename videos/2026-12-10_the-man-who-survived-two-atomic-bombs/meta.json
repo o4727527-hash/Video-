@@ -1,0 +1,51 @@
+{
+  "title": "The Man Who Survived Two Atomic Bombs",
+  "description": "Tsutomu Yamaguchi was in Hiroshima when the first atomic bomb dropped, then traveled home to Nagasaki just in time for the second. He survived both blasts and lived to be ninety-three years old. Would you consider him the luckiest or unluckiest man in history?",
+  "hashtags": [
+    "#history",
+    "#ww2",
+    "#japan",
+    "#truestory",
+    "#historicalfacts",
+    "#untoldhistory"
+  ],
+  "all_hashtags": [
+    "#history",
+    "#ww2",
+    "#japan",
+    "#truestory",
+    "#historicalfacts",
+    "#untoldhistory",
+    "#Shorts"
+  ],
+  "type": "historical_twist",
+  "style_variant": "ink-wash",
+  "duration_s": 63.75,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 11: Yamaguchi was not bandaged from head to toe when he arrived at work in Nagasaki, though he was badly burned.",
+      "Scene 12-15: The dialogue about the boss not believing one bomb could destroy Hiroshima is a dramatized/fictionalized scene, not a documented historical quote.",
+      "Scene 16: The Nagasaki bomb dropped at approximately 11:02 AM, but the specific dramatized office dialogue and exact 11:00 clock hit are narrative embellishments.",
+      "Scene 21: Tsutomu Yamaguchi is the most famous, but the Japanese government officially recognized over 100 double hibakusha, though he was the first officially recognized for both."
+    ],
+    "by": "gemini:gemini-3.5-flash-lite"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Official records from the Government of Japan (Ministry of Health, Labour and Welfare) confirming Tsutomu Yamaguchi's dual recognition as a survivor of both Hiroshima and Nagasaki atomic bombings.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261210-1506/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}

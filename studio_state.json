@@ -1,13 +1,19 @@
 {
-  "last_type": "world_event",
+  "last_type": "historical_twist",
   "history": [
     {
       "date": "2026-12-10",
       "type": "world_event",
       "title": "Four Minutes From Armageddon: The Secret Week of 1962"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "historical_twist",
+      "title": "The Man Who Survived Two Atomic Bombs"
     }
   ],
   "used_titles": [
-    "Four Minutes From Armageddon: The Secret Week of 1962"
+    "Four Minutes From Armageddon: The Secret Week of 1962",
+    "The Man Who Survived Two Atomic Bombs"
   ]
 }
