@@ -1,0 +1,21 @@
+{
+  "title": "The Great Flood at Babylon",
+  "description": "In ancient Babylon, 917,615,000 years ago, a devastating flood nearly destroyed the city of Babylon. After a 30-year drought, the gods decided to test the faith of the Babylonians. The city was filled with the finest, most expensive building materials and the brightest of its citizens. When the water rose, only the strongest of leaders and the bravest of warriors survived.",
+  "hashtags": [
+    "#history",
+    "#disasters",
+    "#ancientengineering"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The text is a fictional narrative, not based on actual historical events. The details provided are either incorrect or fabricated.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 135.5,
+  "video_url": null,
+  "release_tag": null
+}

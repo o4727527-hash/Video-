@@ -1,0 +1,863 @@
+{
+  "title": "The Great Flood at Babylon",
+  "description": "In ancient Babylon, 917,615,000 years ago, a devastating flood nearly destroyed the city of Babylon. After a 30-year drought, the gods decided to test the faith of the Babylonians. The city was filled with the finest, most expensive building materials and the brightest of its citizens. When the water rose, only the strongest of leaders and the bravest of warriors survived.",
+  "hashtags": [
+    "#history",
+    "#disasters",
+    "#ancientengineering"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#1F7A7A",
+      "hat": "helmet",
+      "prop": "box"
+    },
+    {
+      "id": "villain",
+      "color": "#E0AD01",
+      "hat": "beanie",
+      "prop": "wheel"
+    },
+    {
+      "id": "observer",
+      "color": "#2E4A9E",
+      "hat": null,
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Built with the finest building materials and the brightest citizens, Babylon was the epitome of architectural splendor.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Stone, brick, and precious stones adorned its walls, while its citizens were renowned for their wisdom and courage.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Every artisan's masterpiece was poured into its foundations, ensuring its grandeur would endure forever.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Yet, the city's beauty was a mere facade, for within it lay a strength that would test the very nature of faith.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "From the moment the water began its rise, the city faced an existential crisis of its own making.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Only the strongest leaders and bravest warriors survived when the water rose.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They formed a defense, their faith unwavering in the face of the gods' wrath.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The remaining citizens of Babylon, too weak to contribute, were forced to watch as the city they had built crumbled around them.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Within the crumbling walls, a sense of resignation settled over the survivors.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The gods' test of faith had been harsh, but their strength had been undeniable. It was a lesson they would never forget, a reminder that even in the darkest of times, the faith of the Babylonians was unwavering.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Yet, even in the face of destruction, the city's grandeur was a testament to the strength of its citizens. The box of materials, untouched by the flood, and the wheel of the city stood as a reminder that their faith had not been in vain. The gods had chosen the Babylonians, and their strength had not been in vain.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The gods decided to test the faith of the Babylonians, and the flood nearly destroyed the city.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Only the strongest leaders and bravest warriors survived as the water rose.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The gods' decision was harsh, but their strength was evident.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "villain",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "fearless"
+        },
+        {
+          "id": "observer",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The city's grandeur remained, standing as a testament to the Babylonians' faith.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "villain",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "desperate"
+        },
+        {
+          "id": "observer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The box of materials and the wheel of the city were the only remnants left standing as a testament to their strength.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "carry",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "villain",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "observer",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "observant"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The box contained precious treasures, symbols of Babylon's power and wealth.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "jump",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "villain",
+          "action": "fall",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "terrified"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The wheel, a marvel of engineering, served as a testament to the city's advanced technology.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "villain",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "desperate"
+        },
+        {
+          "id": "observer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The gods' demand for faith had tested their citizens to the limit, and the survivors were left with the barest of reminders.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "angry"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Only the box of materials and the wheel of the city remained standing as a testament to the gods' test of faith.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
