@@ -38,7 +38,7 @@ class Stage:
         self.pg.wait_for_function("window.__ready === true", timeout=60000)
 
     def frame(self, u, talk, blink, beat, t, kind):
-        self.pg.evaluate("a => window.__frame(a)", {"u": u, "talk": talk, "blink": blink, "beat": beat, "t": t, "kind": kind})
+        self.pg.evaluate("a => window.__frame(a)", {"u": float(u), "talk": int(talk), "blink": bool(blink), "beat": float(beat), "t": float(t), "kind": str(kind)})
         png = self.pg.screenshot(type="png")
         return np.asarray(Image.open(io.BytesIO(png)).convert("RGB").resize((W, H), Image.BICUBIC))
 
