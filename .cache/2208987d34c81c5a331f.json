@@ -1,0 +1,66 @@
+{
+  "title": "The Mystery of the Flannan Isles Vanishing Keepers",
+  "description": "In 1900, three experienced lighthouse keepers vanished from a remote Scottish island. No bodies were found, and the station was locked from within. What happened?",
+  "tags": [
+    "flannan isles",
+    "lighthouse mystery",
+    "unsolved mysteries",
+    "scottish history",
+    "maritime mystery",
+    "1900 disappearance",
+    "vynix factory",
+    "documentary"
+  ],
+  "hook": "In 1900, three lighthouse keepers vanished from a remote Scottish island without a single trace, leaving behind a half-eaten meal and a station locked tight against the howling wind.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Remote Outpost",
+      "summary": "Introduce the Flannan Isles in the outer Hebrides, the harsh environment, and the establishment of the lighthouse just a year prior.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "The Relief Ship Arrives",
+      "summary": "The steamer Hesperus arrives in December 1900 with a replacement keeper. Crew members notice the eerie silence and the lack of a welcoming flag.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Entering the Locked Station",
+      "summary": "Investigators step inside to find cold ashes in the hearth, an overturned chair, and chronometers stopped. The heavy iron gate was bolted shut from the inside.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "The Logbook Clues",
+      "summary": "An examination of the station's logbook reveals erratic and distressed entries regarding severe gales and crying winds, contrasting with local weather records.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "The Western Landing",
+      "summary": "Inspectors trace the path to the western landing platform, noting heavy iron crane equipment displaced and smashed by immense force, hinting at a natural disaster.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "The Theories and the Climax",
+      "summary": "Explore the prevailing theories: a rogue wave sweeping the men away during an emergency, a sudden accident, or psychological strain in absolute isolation.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 7,
+      "title": "An Enduring Silence",
+      "summary": "Reflect on the legacy of the Flannan Isles mystery, a haunting reminder of humanity's vulnerability against the untamed power of the sea.",
+      "duration_s": 80,
+      "mood": "sad"
+    }
+  ]
+}

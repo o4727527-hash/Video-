@@ -1,0 +1,38 @@
+{
+  "kind": "long",
+  "dry_run": true,
+  "stages": {
+    "topic": {
+      "topic": "The Disappearance of the Flannan Isles Lighthouse Keepers",
+      "category": "mysteries",
+      "hook": "In 1900, three lighthouse keepers vanished from a remote Scottish island without a single trace.",
+      "why_interesting": "The station was found locked from the inside with half-eaten meals on the table and undisturbed rain gear, leaving behind an enduring maritime puzzle that defies conventional explanation."
+    },
+    "outline": {
+      "title": "The Mystery of the Flannan Isles Vanishing Keepers",
+      "tags": [
+        "flannan isles",
+        "lighthouse mystery",
+        "unsolved mysteries",
+        "scottish history",
+        "maritime mystery",
+        "1900 disappearance",
+        "vynix factory",
+        "documentary"
+      ]
+    },
+    "script": {
+      "words": 560,
+      "segments": 3
+    },
+    "scenes": 19,
+    "voice": {
+      "voice": "en-US-AriaNeural",
+      "duration_s": 221.16
+    }
+  },
+  "errors": [],
+  "mode": "DRY_RUN",
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
+}

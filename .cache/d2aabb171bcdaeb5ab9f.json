@@ -1,0 +1,156 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Flannan Isles",
+      "body_text": "Isolated in the unforgiving waters of the outer Hebrides.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Out in the unforgiving waters of the outer Hebrides lies an isolated cluster of rocky islands known as the Flannan Isles."
+    },
+    {
+      "index": 1,
+      "heading": "A Modern Lighthouse",
+      "body_text": "Built in 1899 to tame the darkness.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "For centuries, passing sailors avoided these treacherous shores. Then, in the year eighteen ninety-nine, a modern lighthouse was built to tame the darkness."
+    },
+    {
+      "index": 2,
+      "heading": "The Disappearance",
+      "body_text": "Three experienced men walked into the tower. None returned.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Just twelve months later, the station became the center of one of maritime history's most unsettling mysteries. Three experienced men walked into the stone tower. None of them were ever seen again."
+    },
+    {
+      "index": 3,
+      "heading": "The Relief Steamer",
+      "body_text": "December 26, 1900. The Hesperus approaches Eilean Mor.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "On December twenty-sixth, nineteen hundred, the relief steamer Hesperus approached Eilean Mor, the largest of the Flannan Isles."
+    },
+    {
+      "index": 4,
+      "heading": "Silence on the Island",
+      "body_text": "No flag. No smoke. Total stillness.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "A replacement keeper named Joseph Moore stood ready on the deck. But something was immediately wrong. The lighthouse stood silent against the winter wind. No welcoming flag fluttered from the flagpole. No smoke rose from the chimney."
+    },
+    {
+      "index": 5,
+      "heading": "Unanswered Signals",
+      "body_text": "The ship blows its horn. Only silence replies.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "The daily log had not been updated. Moore and the crew of the Hesperus sounded the ship's horn and fired a warning flare, but the island answered only with an eerie, deafening quiet."
+    },
+    {
+      "index": 6,
+      "heading": "Entering the Tower",
+      "body_text": "The heavy iron entrance gate was bolted from the inside.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Stepping ashore, the boarding party made their way up the steep cliff path and entered the lighthouse. The heavy iron entrance gate was firmly bolted from the inside."
+    },
+    {
+      "index": 7,
+      "heading": "Cold Ashes",
+      "body_text": "An unmade bed, an overturned chair, a stopped clock.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "Inside the living quarters, the atmosphere grew even colder. The fire in the hearth was dead, filled with cold, grey ashes. An unmade bed sat in one room, and an overturned chair rested near the table."
+    },
+    {
+      "index": 8,
+      "heading": "Abandoned Instruments",
+      "body_text": "Meticulously neat, but completely empty of life.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "The kitchen clock, exposed to the drafts, had wound down and stopped. Yet, everything was meticulously neat, save for the sudden absence of human life. The station's chronometers and instruments had been abandoned, waiting for keepers who would never return."
+    },
+    {
+      "index": 9,
+      "heading": "The Station Logbook",
+      "body_text": "Entries painted a picture of building dread.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Investigators turned to the official station logbook to piece together the final days. The entries painted a picture of building dread."
+    },
+    {
+      "index": 10,
+      "heading": "Violent Gales",
+      "body_text": "Keepers reported ferocious storms and howling winds.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "Days earlier, the keepers had reported severe, violent gales that battered the stone tower with a ferocity unlike anything they had ever witnessed. One entry described howling winds that supposedly reduced veteran men to tears."
+    },
+    {
+      "index": 11,
+      "heading": "The Weather Discrepancy",
+      "body_text": "Mainland stations recorded no such storms.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Yet, mainland weather stations and passing ships in the region recorded no such monumental storms during those specific dates. The entries ended abruptly, leaving more questions than answers about the state of mind of the men inside."
+    },
+    {
+      "index": 12,
+      "heading": "The Western Landing",
+      "body_text": "High above the churning, unforgiving ocean.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "Attention shifted outside, toward the western landing platform, sitting high above the churning ocean. Inspectors walked the rugged stone steps to examine the site of potential danger."
+    },
+    {
+      "index": 13,
+      "heading": "Colossal Destruction",
+      "body_text": "Heavy iron cranes displaced from their foundations.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "Here, massive iron crane equipment had been displaced from its concrete foundations, and heavy supply boxes were smashed by an immense, invisible force."
+    },
+    {
+      "index": 14,
+      "heading": " Wall of Water",
+      "body_text": "An immense wave reached heights that defied belief.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "The sheer scale of destruction suggested that a colossal wall of water had crashed over the cliffside, reaching heights that defied belief. Yet, the physical evidence offered no definitive trace of what ultimately swept the keepers into the abyss."
+    },
+    {
+      "index": 15,
+      "heading": "Decades of Debate",
+      "body_text": "Historians and investigators weigh conflicting theories.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Over the decades, investigators and historians have debated several prevailing theories. The most widely accepted explanation points to a rogue wave, a sudden and monstrous wall of water that could have caught the men unawares while they secured equipment at the western landing."
+    },
+    {
+      "index": 16,
+      "heading": "Isolation and Strain",
+      "body_text": "Whispers of sudden accidents or psychological strain.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "Others have whispered of sudden accidents, or the crushing psychological strain of absolute isolation driving men to desperate acts near the cliff edge. No bodies were ever recovered from the freezing North Atlantic."
+    },
+    {
+      "index": 17,
+      "heading": "Automation and Memory",
+      "body_text": "The lighthouse became fully automated.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "The lighthouse on Eilean Mor eventually became fully automated, erasing the need for resident keepers to brave its lonely halls."
+    },
+    {
+      "index": 18,
+      "heading": "Maritime Lore",
+      "body_text": "The ghosts of December 1900 linger on.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "But the ghosts of December nineteen hundred linger on in maritime lore. It remains a stark, haunting reminder of humanity's profound vulnerability when standing face to face with the raw, untamed power of the open sea."
+    }
+  ]
+}
