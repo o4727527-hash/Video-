@@ -6,7 +6,19 @@ Fully free, code-based daily video factory running on GitHub Actions:
 - **Reels** — 1080×1920, 30 fps, H.264 8 Mbps, AAC 192k, ~80 s → YouTube Shorts
 - Both are gated to **6:00 PM America/New_York** and dispatched to YouTube through a Zapier webhook.
 
-Everything stays in the approved stack: Python 3.11, Gemini (`gemini-2.5-flash`, fallback `gemini-2.5-flash-lite`), edge-tts, MoviePy, Pillow, NumPy, matplotlib only as a dependency placeholder. No paid APIs, no database, no banned libraries.
+Everything stays in the approved stack: Python 3.11, Gemini (configurable model chain in `config/config.yml`), edge-tts, MoviePy, Pillow, NumPy, matplotlib only as a dependency placeholder. No paid APIs, no database, no banned libraries.
+
+### Gemini model chain
+
+`config/config.yml → llm` holds the chain; no code edit is needed to change models:
+
+```yaml
+primary_model: "gemini-flash-lite-latest"
+fallback_model: "gemini-3.1-flash-lite"
+extra_fallbacks: ["gemini-3.5-flash-lite"]
+```
+
+The client sends the key both as `?key=` and as `x-goog-api-key`, retries transient errors (3 attempts, 2/4/8 s), skips permanent 4xx errors straight to the next model, caches successful JSON under `.cache/`, and falls back to conservative local JSON when every model is unavailable.
 
 ## Architecture
 

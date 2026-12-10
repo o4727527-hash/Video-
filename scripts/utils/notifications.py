@@ -11,9 +11,14 @@ from __future__ import annotations
 
 import logging
 import os
+import sys
+import pathlib as _pathlib
 import smtplib
 from datetime import datetime, timezone
 from email.mime.text import MIMEText
+
+# Allow direct execution: python scripts/utils/notifications.py (workflow entry)
+sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parents[2]))
 
 from scripts.utils import config_loader as cfg
 

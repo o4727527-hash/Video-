@@ -17,6 +17,13 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT / "config" / "config.yml"
 
+try:  # optional local .env loading; harmless when file/package absent
+    from dotenv import load_dotenv
+
+    load_dotenv(ROOT / ".env")
+except Exception:
+    pass
+
 
 def load_config(path: str | Path | None = None) -> dict:
     p = Path(path) if path else CONFIG_PATH

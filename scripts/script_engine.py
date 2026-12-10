@@ -56,6 +56,13 @@ def _coerce_json(text):
         return None
 
 
+def _as_dict(item, defaults: dict) -> dict:
+    base = dict(defaults)
+    if isinstance(item, dict):
+        base.update({k: v for k, v in item.items() if v is not None})
+    return base
+
+
 # ---------------------------------------------------------------------------
 # Used-topics persistence
 # ---------------------------------------------------------------------------
@@ -232,12 +239,29 @@ class ScriptEngine:
                 ),
                 fallback=fallback,
             )
+            raw_beats = result.get("outline") or fallback["outline"]
+            outline_beats = []
+            for i, beat in enumerate(raw_beats, start=1):
+                norm = _as_dict(
+                    beat,
+                    {"beat": i, "title": f"Part {i}", "summary": "", "duration_s": 80, "mood": "tense"},
+                )
+                outline_beats.append(
+                    {
+                        "beat": int(norm.get("beat", i)),
+                        "title": str(norm.get("title") or f"Part {i}"),
+                        "summary": str(norm.get("summary") or ""),
+                        "duration_s": int(norm.get("duration_s", 80) or 80),
+                        "mood": str(norm.get("mood") or "tense"),
+                    }
+                )
+            tags = result.get("tags") or fallback["tags"]
             outline = {
                 "title": str(result.get("title") or fallback["title"]),
                 "description": str(result.get("description") or fallback["description"]),
-                "tags": result.get("tags") or fallback["tags"],
+                "tags": tags if isinstance(tags, list) else fallback["tags"],
                 "hook": str(result.get("hook") or topic["hook"]),
-                "outline": result.get("outline") or fallback["outline"],
+                "outline": outline_beats,
             }
             return outline
         except Exception as exc:
@@ -256,11 +280,24 @@ class ScriptEngine:
                 ),
                 fallback=fallback,
             )
-            segments = result.get("segments") or fallback["segments"]
+            raw_segments = result.get("segments") or fallback["segments"]
+            default_rates = cfg.get("voices", "rates", {}) or {}
+            segments = []
+            for seg in raw_segments:
+                norm = _as_dict(seg, {"label": "body", "rate": "+0%", "text": ""})
+                label = str(norm.get("label", "body"))
+                segments.append(
+                    {
+                        "label": label,
+                        "rate": str(norm.get("rate") or default_rates.get(label, "+0%")),
+                        "text": str(norm.get("text", "")),
+                    }
+                )
+            total_words = sum(len(s["text"].split()) for s in segments)
             return {
                 "title": str(result.get("title") or outline.get("title", "")),
                 "segments": segments,
-                "total_words": int(result.get("total_words") or sum(len(s.get("text", "").split()) for s in segments)),
+                "total_words": int(result.get("total_words") or total_words),
             }
         except Exception as exc:
             log.warning("build_script failed: %s", exc)
@@ -282,7 +319,30 @@ class ScriptEngine:
                 ),
                 fallback=fallback,
             )
-            scenes = result.get("scenes") or fallback["scenes"]
+            raw_scenes = result.get("scenes") or fallback["scenes"]
+            per_scene = max(2, int(target_s / max(1, len(raw_scenes))))
+            scenes = []
+            for i, sc in enumerate(raw_scenes):
+                norm = _as_dict(
+                    sc,
+                    {
+                        "heading": f"Scene {i + 1}",
+                        "body_text": "",
+                        "mood": "tense",
+                        "duration_s": per_scene,
+                        "narration": "",
+                    },
+                )
+                scenes.append(
+                    {
+                        "index": i,
+                        "heading": str(norm.get("heading") or f"Scene {i + 1}"),
+                        "body_text": str(norm.get("body_text") or ""),
+                        "mood": str(norm.get("mood") or "tense"),
+                        "duration_s": max(2.0, float(norm.get("duration_s", per_scene) or per_scene)),
+                        "narration": str(norm.get("narration") or ""),
+                    }
+                )
             return {"scenes": scenes}
         except Exception as exc:
             log.warning("build_scenes failed: %s", exc)

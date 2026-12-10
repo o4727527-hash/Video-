@@ -19,9 +19,10 @@ output/*.mp3
 output/*.srt
 output/*.png
 output/*.jpg
+output/work/
 data/*.wav
 logs/*.log
-.cache/
+# LLM JSON cache is small and intentionally committed by the workflow (spec: git add .cache/)
 
 # OS / editor
 .DS_Store

@@ -8,6 +8,10 @@ from __future__ import annotations
 
 import datetime
 import sys
+import pathlib as _pathlib
+
+# Allow direct execution: python scripts/main_reels.py (GitHub runner entry)
+sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parents[1]))
 
 from scripts import publisher
 from scripts.audio_engine import build_narration, generate_music, mix_audio
