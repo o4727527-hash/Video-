@@ -1,0 +1,35 @@
+{
+  "title": "The Homeless Man Who Fooled Hitler",
+  "thumb_text": "The Corpse That Fooled Hitler",
+  "description": "British intelligence used the corpse of a homeless man carrying fake invasion plans to trick Hitler into moving his military away from Sicily. Glyndwr Michael's false documents helped the Allies achieve victory with fewer casualties.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WWII",
+    "#MilitaryHistory"
+  ],
+  "topic": "The Corpse That Fooled Hitler - British intelligence dumped a homeless man's corpse carrying fake secret invasion plans into the ocean, successfully tricking Hitler into moving his entire military.",
+  "date": "2026-12-10",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 81.8,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.nationalarchives.gov.uk/education/resources/operation-mincemeat/",
+      "https://www.cwgc.org/find-records/find-war-dead/casualty-details/2642104/glyndwr-michael/"
+    ],
+    "issues": [
+      "The claim that Allies captured Sicily with 'minimal resistance' is inaccurate. The Allied invasion of Sicily (Operation Husky) involved 38 days of hard fighting and resulted in around 29,000 Allied casualties and over 100,000 Axis casualties, though Operation Mincemeat significantly reduced potential casualties and delayed German reinforcements."
+    ]
+  },
+  "qa_score": 8.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Ensure the caption words form a coherent and readable sequence across all frames",
+    "Maintain consistent character proportions and placement relative to the camera angle"
+  ],
+  "publish_ok": true
+}
