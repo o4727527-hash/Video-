@@ -1,0 +1,18 @@
+{
+  "title": "The Great Chain Toss",
+  "description": "In medieval England, a young knight's daring leap against the odds.",
+  "hashtags": [
+    "#history",
+    "#sports",
+    "#endurance"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": []
+  },
+  "duration_seconds": 73.8,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261211_1102/video.mp4",
+  "release_tag": "short-20261211_1102"
+}

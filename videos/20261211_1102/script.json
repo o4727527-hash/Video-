@@ -1,0 +1,616 @@
+{
+  "title": "The Great Chain Toss",
+  "description": "In medieval England, a young knight's daring leap against the odds.",
+  "hashtags": [
+    "#history",
+    "#sports",
+    "#endurance"
+  ],
+  "cast": [
+    {
+      "id": "knight",
+      "color": "#1F7A7A",
+      "hat": "helmet",
+      "prop": "chainmail suit"
+    },
+    {
+      "id": "runner",
+      "color": "#E0AD01",
+      "hat": "beanie",
+      "prop": "long rope"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A knight was given a challenging task.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He had to toss a heavy chain over 200 feet across a field.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 200
+        },
+        {
+          "type": "date_stamp",
+          "text": "feet"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The chain weighed over 100 pounds, making the task even more difficult.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            -2
+          ],
+          "to": [
+            1,
+            0,
+            -2
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight had to leap at the last moment to catch the chain in mid-air.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The chain successfully crossed the field, earning him a great reward.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "jump",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            4,
+            0,
+            -2
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight was given a heavy chain weighing over 100 pounds.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The distance between the fields was 200 feet, twice the length of the knight's arm.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -5
+          ],
+          "to": [
+            0,
+            0,
+            5
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "runner",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "200 feet"
+        }
+      ]
+    },
+    {
+      "text": "The knight needed to leap over the chain with precision, ensuring it crossed safely.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "runner",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "text": "The knight's skill and bravery were put to the test as he made the impossible challenge possible.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "salute",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "resolute"
+        },
+        {
+          "id": "runner",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "text": "Each end of the chain was secured, hanging from the stables.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "serious"
+        },
+        {
+          "id": "runner",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "text": "Weighted with chains, the knight's heavy armor, he set off.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -5
+          ],
+          "to": [
+            0,
+            0,
+            5
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "runner",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "text": "The chain, now in his grasp, heaved towards the opposite field.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "salute",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "resolute"
+        },
+        {
+          "id": "runner",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "text": "Mid-air, he leapt with all the speed he could muster.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Feeling the weight of the chains, he knew the moment was near.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "runner",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's armor clicked as he prepared for the leap.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His muscles tensed, readying himself for the last push.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "runner",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Time seemed to slow as he looked into the distance.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "And just when he thought it would be impossible, he caught the chain.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "runner",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
