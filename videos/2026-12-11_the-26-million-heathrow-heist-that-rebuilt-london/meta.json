@@ -1,0 +1,52 @@
+{
+  "title": "The £26 Million Heathrow Heist That Rebuilt London",
+  "description": "In 1983, a gang broke into a Heathrow airport vault expecting cash but found three tons of solid gold bars instead. The stolen bullion was melted down and laundered into the modern UK economy. Did you know your own ring or necklace might actually contain stolen gold?",
+  "hashtags": [
+    "#truecrime",
+    "#history",
+    "#london",
+    "#heist",
+    "#brinksmat",
+    "#mystery"
+  ],
+  "all_hashtags": [
+    "#truecrime",
+    "#history",
+    "#london",
+    "#heist",
+    "#brinksmat",
+    "#mystery",
+    "#Shorts"
+  ],
+  "type": "true_crime",
+  "style_variant": "security-xray",
+  "duration_s": 66.72,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 0: The Brink's-Mat robbery occurred on November 26, 1983, which is correct.",
+      "Scene 2: They actually expected three million pounds in cash, but found three tons of gold instead.",
+      "Scene 13: The gold was valued at approximately 26 million pounds at the time.",
+      "Scene 22: Kenneth Noye and Brian Robinson were convicted, but Mick McAvoy (Brian McAvoy) received a 25-year sentence, not 20."
+    ],
+    "by": "gemini:gemini-3.5-flash-lite"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Metropolitan Police Flying Squad records, BBC News archives, and official court documents from the 1983 Brink's-Mat robbery.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261211-1732/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": true
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
