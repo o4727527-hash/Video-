@@ -1,0 +1,38 @@
+{
+  "title": "How a Con Man Sold the Eiffel Tower (Twice!)",
+  "thumb_text": "Sold the Eiffel Tower",
+  "description": "In 1925, con artist Victor Lustig convinced scrap metal dealers that the French government was secretly selling the Eiffel Tower. After taking a massive bribe from an ambitious dealer, Lustig fled to Vienna with a suitcase full of cash.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#EiffelTower",
+    "#ConArtist"
+  ],
+  "topic": "The Con That Fooled Paris - In 1925, charismatic con artist Victor Lustig successfully convinced scrap metal dealers that the cash-strapped French government was secretly selling the Eiffel Tower for scrap—and actually pulled it off twice.",
+  "date": "2026-12-11",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 61.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.smithsonianmag.com/history/the-man-who-sold-the-eiffel-tower-twice-721-72/"
+    ],
+    "issues": [
+      "The city of Paris was not running out of money, nor was the Eiffel Tower actually rusting in the specific way described as the premise of an official sale; it was Lustig's fabricated story.",
+      "Lustig met with five scrap metal dealers, but André Poisson is traditionally noted as the main victim rather than one of a group in the exact meeting context described.",
+      "Lustig fled to Vienna, but the amount was a suitcase of cash, and 'millions of francs' is an exaggeration; the exact figures are disputed, though substantial.",
+      "The detail that Lustig returned to Paris 'just months later' to run the exact same scam a second time is historically disputed; most historians agree he pulled off the scam once in 1925, and an attempted repeat later happened in the US or not at all in Paris."
+    ]
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Frame 3 is too closely cropped, cutting off the character's head and face.",
+    "Frame 7 exhibits a glitch where the character's hat appears partially duplicated or detached.",
+    "Some framing choices feel repetitive across consecutive interior shots."
+  ],
+  "publish_ok": false
+}
