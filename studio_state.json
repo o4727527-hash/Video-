@@ -1,5 +1,5 @@
 {
-  "last_type": "what_if",
+  "last_type": "levels",
   "history": [
     {
       "date": "2026-12-10",
@@ -40,6 +40,11 @@
       "date": "2026-12-11",
       "type": "what_if",
       "title": "What If the Moon Vanished Tonight?"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "levels",
+      "title": "The Deadliest Substance on Earth Ranked"
     }
   ],
   "used_titles": [
@@ -50,6 +55,7 @@
     "The X-Ray That Caught a Swallowed $280K Diamond",
     "The Accidental Sentence That Destroyed the Berlin Wall",
     "The £26 Million Heathrow Heist That Rebuilt London",
-    "What If the Moon Vanished Tonight?"
+    "What If the Moon Vanished Tonight?",
+    "The Deadliest Substance on Earth Ranked"
   ]
 }
