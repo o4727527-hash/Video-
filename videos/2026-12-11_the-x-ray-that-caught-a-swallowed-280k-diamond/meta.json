@@ -1,0 +1,50 @@
+{
+  "title": "The X-Ray That Caught a Swallowed $280K Diamond",
+  "description": "In 2015, a thief swapped a giant 6-carat diamond at a Bangkok expo and tried to fly home. When security X-rayed her body, they found something impossible in her stomach. Would you have risked swallowing a diamond for $280,000?",
+  "hashtags": [
+    "#truecrime",
+    "#history",
+    "#heist",
+    "#xray",
+    "#thailand",
+    "#mysteries"
+  ],
+  "all_hashtags": [
+    "#truecrime",
+    "#history",
+    "#heist",
+    "#xray",
+    "#thailand",
+    "#mysteries",
+    "#Shorts"
+  ],
+  "type": "true_crime",
+  "style_variant": "security-xray",
+  "duration_s": 63.85,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 0: An airport scanner did not reveal the diamond; it was only detected later during a hospital X-ray after luggage screening showed nothing.",
+      "Scene 26 & 27: The diamond was genuine, not synthetic. The owner (a Pakistani diamond dealer) positively identified the real 10-million-baht gem after it was extracted."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Bangkok Post and BBC News reporting on the September 2015 Jiang Xulian diamond swallowing heist at the Bangkok Gem & Jewelry Fair.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261211-0831/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": false
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
