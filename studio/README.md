@@ -16,7 +16,7 @@ Workflow: `.github/workflows/motion-studio.yml` (new; the older workflows are un
 Run locally without any key: `python -m studio.run --stub --out /tmp/o --external /path/to/clones` (silent voice, never publishable).
 
 ## Content rotation (`studio/rotation.py`)
-`historical_twist → true_crime → world_event → oddity`, picked from the date and bumped if it equals yesterday's type (`studio_state.json`).
+`how_it_works → what_if → levels → design_story`, picked from the date and bumped if it equals yesterday's type (`studio_state.json`).
 Each script: 150–200 words, 26–32 scenes (one every 2–3 s), hook first, twist last, only true facts (a second LLM pass fact-checks; the video is only publishable when the verdict is VERIFIED or FIXED).
 
 ## The 7 repos, and what each really does here

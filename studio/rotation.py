@@ -3,8 +3,12 @@ import json
 import datetime
 from pathlib import Path
 
-TYPES = ["historical_twist", "true_crime", "world_event", "oddity"]
+TYPES = ["how_it_works", "what_if", "levels", "design_story"]
 LABEL = {
+    "how_it_works": "HOW IT WORKS: explain the hidden mechanism of one everyday or extraordinary thing, step by step (a mechanism explainer with a surprising twist)",
+    "what_if": "WHAT IF...: a real-physics / real-science 'what if' scenario played out stage by stage, from the first second to the consequence nobody expects",
+    "levels": "LEVELS: a ranked list from weakest to deadliest/biggest/most extreme (5-6 levels, each level shown with its own object), ending with the top level as the twist",
+    "design_story": "DESIGN STORY: why a familiar object is built the way it is (a hidden design detail, the problem it solves, the real history behind it)",
     "historical_twist": "Historical true story with a twist",
     "true_crime": "True world crime",
     "world_event": "World event",

@@ -15,13 +15,13 @@ on:
         required: false
         default: ""
         type: choice
-        options: ["", historical_twist, true_crime, world_event, oddity]
+        options: ["", how_it_works, what_if, levels, design_story]
       mode:
-        description: "Look: 2d = flat-vector cartoon, 3d = real 3D (Sculta scenery + three.js toon stage)"
+        description: "Look: 3d = hybrid 3D explainer (hero objects, terrain cutaways, stick cast, flat icons); 2d = flat-vector cartoon only"
         required: false
-        default: "2d"
+        default: "3d"
         type: choice
-        options: ["2d", "3d"]
+        options: ["3d", "2d"]
       stub:
         description: "Offline smoke test (stub script, silent voice, nothing is published)"
         required: false

@@ -166,3 +166,98 @@ def make_sets(script, work, log):
         else:
             out[i] = None
     return out
+
+
+# ---------------------------------------------------------------- hero objects (single detailed object shown on a podium)
+HERO = {
+"can": """x_body = box(0.34,0.16,0.46, z0=0) | bevel(vertical,0.02,2) | bevel(top_rim,0.015,2) | bevel(bottom_rim,0.015,2) | mat("can", color=(0.30,0.36,0.22), metallic=0.35, roughness=0.55)
+x_panel = box(0.24,0.012,0.32, at=(0,-0.082,0.23)) | bevel(all,0.004,1) | mat("panel", color=(0.26,0.32,0.19), metallic=0.35, roughness=0.6)
+x_xa = box(0.30,0.012,0.012, at=(0,-0.09,0.23), rot=(0,35,0)) | mat("emb", color=(0.24,0.30,0.18), metallic=0.35, roughness=0.6)
+x_xb = box(0.30,0.012,0.012, at=(0,-0.09,0.23), rot=(0,-35,0)) | mat("emb2", color=(0.24,0.30,0.18), metallic=0.35, roughness=0.6)
+x_hand = torus(0.07,0.012, at=(0,0,0.5), rot=(90,0,0)) | mat("handle", color=(0.28,0.33,0.2), metallic=0.4, roughness=0.5)
+x_cap = cyl(0.03,0.04, at=(0.11,0,0.49)) | mat("cap", color=(0.55,0.55,0.58), metallic=0.9, roughness=0.3)""",
+"cannon": """x_tube = cyl(0.11,1.1, axis=y, at=(0,0,0.32)) | mat("iron", color=(0.12,0.12,0.14), metallic=0.85, roughness=0.4)
+x_muzzle = torus(0.115,0.025, at=(0,0.52,0.32), rot=(90,0,0)) | mat("iron2", color=(0.16,0.16,0.18), metallic=0.85, roughness=0.4)
+x_knob = sphere(0.07, at=(0,-0.6,0.32)) | mat("iron3", color=(0.14,0.14,0.16), metallic=0.85, roughness=0.4)
+x_carr = box(0.5,0.9,0.12, at=(0,-0.05,0.18)) | bevel(all,0.01,1) | mat("wood", color=(0.45,0.28,0.16), roughness=0.8)
+x_w1 = cyl(0.2,0.08, axis=x, at=(-0.3,-0.05,0.2)) | mat("wheel", color=(0.4,0.25,0.14), roughness=0.8)
+x_w2 = cyl(0.2,0.08, axis=x, at=(0.3,-0.05,0.2)) | mat("wheel2", color=(0.4,0.25,0.14), roughness=0.8)""",
+"ball": """x_ball = sphere(0.3, at=(0,0,0.3)) | mat("iron", color=(0.1,0.1,0.12), metallic=0.9, roughness=0.35)
+x_fuse = cyl(0.015,0.14, at=(0,0,0.66), rot=(0,0,0)) | mat("fuse", color=(0.7,0.55,0.3), roughness=0.9)
+x_spark = sphere(0.03, at=(0,0,0.74)) | mat("spark", color=(1,0.7,0.2), emissive=(1,0.6,0.1))""",
+"barrel": """x_b = revolve([(0.0,0.0),(0.2,0.0),(0.27,0.18),(0.3,0.38),(0.27,0.58),(0.2,0.76),(0.0,0.76)]) | mat("wood", color=(0.5,0.32,0.18), roughness=0.8)
+x_r1 = torus(0.265,0.014, at=(0,0,0.14)) | mat("band", color=(0.2,0.2,0.22), metallic=0.8, roughness=0.4)
+x_r2 = torus(0.298,0.014, at=(0,0,0.38)) | mat("band2", color=(0.2,0.2,0.22), metallic=0.8, roughness=0.4)
+x_r3 = torus(0.265,0.014, at=(0,0,0.62)) | mat("band3", color=(0.2,0.2,0.22), metallic=0.8, roughness=0.4)""",
+"ship": """x_hull = loft([(0.0,[(-0.3,-0.9),(0.3,-0.9),(0.3,0.9),(-0.3,0.9)]),(0.25,[(-0.5,-1.2),(0.5,-1.2),(0.5,1.3),(-0.5,1.3)])]) | mat("hull", color=(0.35,0.2,0.12), roughness=0.8)
+x_m1 = cyl(0.03,1.4, at=(0,0.5,0.95)) | mat("mast", color=(0.3,0.2,0.12), roughness=0.9)
+x_m2 = cyl(0.03,1.2, at=(0,-0.4,0.85)) | mat("mast2", color=(0.3,0.2,0.12), roughness=0.9)
+x_s1 = box(0.7,0.02,0.7, at=(0,0.55,1.0)) | mat("sail", color=(0.93,0.9,0.8), roughness=0.9)
+x_s2 = box(0.6,0.02,0.6, at=(0,-0.35,0.95)) | mat("sail2", color=(0.93,0.9,0.8), roughness=0.9)""",
+"tower": """x_t = cyl(0.25,1.2, at=(0,0,0.6)) | mat("stone", color=(0.78,0.74,0.68), roughness=0.85)
+x_r = cone(0.32,0.0,0.4, at=(0,0,1.4)) | mat("roof", color=(0.6,0.2,0.18), roughness=0.7)
+x_w = box(0.08,0.06,0.18, at=(0,-0.25,0.95)) | mat("window", color=(0.15,0.1,0.1), emissive=(1,0.8,0.4))""",
+"tripod": """x_a = tube([(-0.5,0,0),(0,0,1.0)], r=0.025) | mat("w1", color=(0.5,0.34,0.2), roughness=0.9)
+x_b = tube([(0.5,0,0),(0,0,1.0)], r=0.025) | mat("w2", color=(0.5,0.34,0.2), roughness=0.9)
+x_c = tube([(-0.25,0,0.5),(0.25,0,0.5)], r=0.02) | mat("w3", color=(0.5,0.34,0.2), roughness=0.9)
+x_p = tube([(0,0,1.0),(0,0,0.3)], r=0.006) | mat("string", color=(0.9,0.9,0.85), roughness=0.9)
+x_wt = sphere(0.04, at=(0,0,0.28)) | mat("weight", color=(0.25,0.3,0.35), metallic=0.7, roughness=0.4)""",
+"device": """x_base = box(0.6,0.4,0.12, z0=0) | bevel(all,0.02,2) | mat("base", color=(0.2,0.22,0.28), metallic=0.7, roughness=0.4)
+x_body = cyl(0.17,0.4, at=(0,0,0.32)) | mat("body", color=(0.75,0.77,0.82), metallic=0.85, roughness=0.3)
+x_ring = torus(0.18,0.02, at=(0,0,0.4)) | mat("ring", color=(0.9,0.7,0.2), metallic=0.9, roughness=0.3)
+x_core = sphere(0.09, at=(0,0,0.62)) | mat("core", color=(0.3,0.9,1.0), emissive=(0.2,0.8,1.0))""",
+}
+HERO_KEYS = (("can", ("can", "canister", "jerry", "fuel", "tank", "bottle")), ("cannon", ("cannon", "gun", "artillery", "mortar")), ("ball", ("ball", "bomb", "shell", "grenade", "shot")),
+             ("barrel", ("barrel", "keg", "cask")), ("ship", ("ship", "boat", "galleon", "vessel")), ("tower", ("tower", "lighthouse", "castle", "building")),
+             ("tripod", ("level", "tripod", "frame", "a-frame", "tool")))
+
+
+def hero_template(name=""):
+    n = (name or "").lower()
+    for key, words in HERO_KEYS:
+        if any(w in n for w in words):
+            return HERO[key]
+    return HERO["device"]
+
+
+def make_heroes(script, work, log, repair=None):
+    """script['heroes'] = [{'id','name','code'}] -> {id: 'sets/<hash>.glb'}. LLM code -> one repair attempt -> template fallback."""
+    out, d = {}, Path(work) / "sets"
+    d.mkdir(parents=True, exist_ok=True)
+    for h in (script.get("heroes") or [])[:4]:
+        code, hid = (h.get("code") or "").strip(), h.get("id")
+        cands = [("llm", code)] if code else []
+        built = None
+        for attempt in range(2):
+            for label, src in cands:
+                key = hashlib.md5(src.encode()).hexdigest()[:10]
+                glb = d / f"hero_{key}.glb"
+                try:
+                    ok, msg = build(src, glb)
+                except Exception as e:
+                    ok, msg = False, str(e)[:200]
+                if ok:
+                    built = f"sets/hero_{key}.glb"
+                    log(f"[sculta] hero {hid} ({h.get('name')}): {label} model built ({glb.stat().st_size // 1024} KB)")
+                    break
+                log(f"[sculta] hero {hid}: {label} failed: {msg.strip()[-140:]}")
+                if repair and attempt == 0:
+                    try:
+                        fixed = repair(h.get("name", ""), src, msg)
+                        if fixed:
+                            cands = [("llm-repaired", fixed)]
+                            continue
+                    except Exception as e:
+                        log(f"[sculta] repair failed: {str(e)[:100]}")
+                cands = []
+            if built or not cands:
+                break
+        if not built:
+            src = hero_template(h.get("name", ""))
+            key = hashlib.md5(src.encode()).hexdigest()[:10]
+            glb = d / f"hero_{key}.glb"
+            ok, msg = build(src, glb)
+            built = f"sets/hero_{key}.glb" if ok else None
+            log(f"[sculta] hero {hid}: template '{h.get('name')}' {'built' if ok else 'FAILED ' + msg[-80:]}")
+        out[hid] = built
+    return out

@@ -30,7 +30,7 @@ def main():
     ap.add_argument("--external", default="external")
     ap.add_argument("--work", default="_studio_work")
     ap.add_argument("--type", choices=rotation.TYPES)
-    ap.add_argument("--mode", choices=("2d", "3d"), default=os.getenv("STUDIO_MODE", "2d"), help="2d = flat-vector scenes, 3d = Sculta scenery + three.js stage")
+    ap.add_argument("--mode", choices=("2d", "3d"), default=os.getenv("STUDIO_MODE", "3d"), help="2d = flat-vector scenes, 3d = Sculta scenery + three.js stage")
     ap.add_argument("--max-scenes", type=int, default=0, help="test only: render the first N scenes")
     a = ap.parse_args()
     t0 = time.time()
@@ -99,10 +99,11 @@ def main():
 
     # --- plan, QA stills (redraw bad scenes)
     times = R.plan(sc, tok_times, total, ana["beats"])
-    stage, sets = None, {}
+    stage, sets, heroes = None, {}, {}
     if mode3d == "3d":
         try:
             sets = sculta.make_sets(sc, work, log)
+            heroes = sculta.make_heroes(sc, work, log, repair=lambda n, c, e: S.repair_hero(n, c, e, log)) if sc.get("heroes") else {}
             stage = stage3d.Stage(work / "sets")
         except Exception as e:
             log(f"[mode] 3D stage unavailable ({e.__class__.__name__}: {str(e)[:120]}) - falling back to 2D")
@@ -111,7 +112,7 @@ def main():
     if mode3d == "3d":
         cast_ = R.cast_map(sc)
         plans = [{"seed": 1000 + i * 17, "spec": R.scene_spec(x, cast_)} for i, x in enumerate(sc["scenes"])]
-        qa, sheets = {"scenes": [], "score": 1.0, "redrawn": 0, "mode": "3d"}, []
+        qa, sheets = R.qa3d(sc, plans, stage, heroes, sets, work, log)
     else:
         plans, qa, stills = R.qa_and_fix(sc, log)
         sheets = R.contact_sheets(stills, work / "qa")
@@ -123,7 +124,7 @@ def main():
     R.build_audio(V.read_wav(str(wav), M.SR), bed, cut_times, total, str(mix_wav))
     mp4 = work / "video.mp4"
     libs = {"manim": libs_used["manim"] or True, "pixelfx_root": str(pfx_root) if libs_used["pixelfx"] else None}
-    libs["stage"], libs["sets"] = stage, sets
+    libs["stage"], libs["sets"], libs["heroes"] = stage, sets, heroes
     try:
         first = R.render_video(sc, plans, times, tokens, tok_times, ana["beats"], mix_wav, mp4, style["grade"], libs, work, log)
     finally:

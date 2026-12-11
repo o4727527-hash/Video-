@@ -10,6 +10,10 @@ from pathlib import Path
 
 # which Opuscar styles suit which content type (all exist in styles/)
 STYLE_MAP = {
+    "how_it_works": ["microscope", "sketchnote", "map-explainer", "telestrator", "tilt-shift", "paper-popup"],
+    "what_if": ["news-package", "telestrator", "microscope", "pop-art", "map-explainer", "tilt-shift"],
+    "levels": ["pop-art", "comic-history", "sketchnote", "paper-popup", "vintage-collage"],
+    "design_story": ["sketchnote", "engraving", "vintage-collage", "paper-popup", "microscope"],
     "historical_twist": ["ink-wash", "woodcut", "engraving", "silent-film", "gilded-illumination", "comic-history", "newsreel", "ukiyoe"],
     "true_crime": ["halftone-dossier", "visual-investigation", "scratch-film", "spy-titles", "dark-documentary", "security-xray"],
     "world_event": ["news-package", "map-explainer", "newsreel", "telestrator", "transit-map"],

@@ -11,6 +11,7 @@ from .art.scene import render_scene, OUT_W, OUT_H, font
 from .art.chars import Spec
 from .motion import Look, Particles, render_frame, ease
 from .libs import shotcraft, pixelfx_fx, manim_scene, rapier_scene, blender_special
+from .art.flat import icons as ICO
 from . import music as M, sfx
 
 FPS = 30
@@ -51,7 +52,8 @@ def scene_spec(sc, cast):
         base = cast.get(c.get("id"))
         if base:
             chars.append({"spec": base, "emotion": c.get("emotion", "neutral"), "pose": c.get("pose", "idle")})
-    return {"location": sc["location"], "tod": sc["tod"], "shot": sc["shot"], "characters": chars, "props": sc["props"], "plate": sc.get("plate")}
+    return {"location": sc["location"], "tod": sc["tod"], "shot": sc["shot"], "characters": chars, "props": sc["props"], "plate": sc.get("plate"),
+            "view": sc.get("view", "world"), "hero": sc.get("hero"), "terrain": sc.get("terrain"), "fx3d": sc.get("fx3d") or []}
 
 
 # ---------- QA of stills ----------
@@ -105,6 +107,42 @@ def qa_and_fix(script, log, max_tries=3):
         stills.append(cv2.resize(still, (216, 384)))
     ok = sum(1 for r in report if not r["flags"])
     return plans, {"scenes": report, "score": round(ok / max(1, len(report)), 3), "redrawn": sum(1 for r in report if r["tries"])}, stills
+
+
+def qa3d(script, plans, stage, heroes, sets, work, log):
+    """3D still check: render each scene at u=0.5; scenes that come out blank/flat or error are marked force2d (drawn by the flat engine)."""
+    look = Look()
+    report, stills = [], []
+    cast = cast_map(script)
+    for i, (sc, pl) in enumerate(zip(script["scenes"], plans)):
+        sp = dict(pl["spec"])
+        sp["glb"] = (heroes or {}).get(sp.get("hero")) if sp.get("view") == "hero" else (sets or {}).get(i)
+        if sp.get("view") == "hero" and not sp["glb"]:
+            sp["view"], sp["glb"] = "world", (sets or {}).get(i)
+        sp["heroPhase"] = i * 1.3
+        flags, m = [], {"std": 0, "edges": 0}
+        still = np.zeros((OUT_H, OUT_W, 3), np.uint8)
+        try:
+            stage.load(sp)
+            still = np.array(stage.frame(0.5, 1, False, 0.3, 1.0 + i, "push_in"))
+            g = cv2.cvtColor(cv2.resize(still, (270, 480)), cv2.COLOR_RGB2GRAY)
+            m = {"std": round(float(g.std()), 1), "edges": round(float((cv2.Canny(g, 50, 130) > 0).mean()), 4)}
+            if m["std"] < 14 or m["edges"] < 0.004:
+                flags.append("flat")
+            if float(g.mean()) < 8 or float(g.mean()) > 248:
+                flags.append("blank")
+        except Exception as e:
+            flags.append("error:" + e.__class__.__name__)
+        if flags:
+            pl["force2d"] = True
+            if not pl["spec"].get("characters") and cast:
+                pl["spec"]["characters"] = [{"spec": list(cast.values())[0], "emotion": "neutral", "pose": "idle"}]
+            log(f"[qa3d] scene {i} ({sp.get('view')}) -> 2D fallback {flags}")
+        report.append({"scene": i, "view": sp.get("view"), "force2d": bool(flags), "flags": flags, **m})
+        stills.append(cv2.resize(still, (216, 384)))
+    bad = sum(1 for r in report if r["force2d"])
+    score = 1.0 if bad <= len(report) * 0.35 else round(1 - bad / max(1, len(report)), 3)
+    return {"scenes": report, "score": score, "redrawn": bad, "mode": "3d"}, contact_sheets(stills, Path(work) / "qa")
 
 
 def contact_sheets(stills, out_dir):
@@ -236,9 +274,12 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
                     log(f"[render] scene {scene_idx}: {sc['special']} 3D clip, {len(fr)} frames")
                 else:
                     log(f"[render] scene {scene_idx}: {sc['special']} unavailable, using the 2D scene")
-            if special is None and libs.get("stage"):
+            if special is None and libs.get("stage") and not plans[scene_idx].get("force2d"):
                 sp3 = dict(plans[scene_idx]["spec"])
-                sp3["glb"] = (libs.get("sets") or {}).get(scene_idx)
+                sp3["glb"] = (libs.get("heroes") or {}).get(sp3.get("hero")) if sp3.get("view") == "hero" else (libs.get("sets") or {}).get(scene_idx)
+                if sp3.get("view") == "hero" and not sp3["glb"]:
+                    sp3["view"] = "world"; sp3["glb"] = (libs.get("sets") or {}).get(scene_idx)
+                sp3["heroPhase"] = scene_idx * 1.3
                 sp3["characters"] = [{"spec": c["spec"], "emotion": c.get("emotion", "neutral"), "pose": c.get("pose", "idle")} for c in sp3.get("characters", [])]
                 libs["stage"].load(sp3)
                 cur = {"stage": True}
@@ -288,6 +329,11 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
             fx = pfx_cache.get(sc["fx"])
             if fx:
                 frame = pixelfx_fx.overlay(frame, fx, t - s0 - 0.1, OUT_W // 2, int(OUT_H * 0.40), scale=3, loop=(sc["fx"] == "fire"))
+        if sc.get("icons") or sc.get("level"):
+            try:
+                frame = ICO.apply(np.ascontiguousarray(frame), sc, t - s0, OUT_W, OUT_H)
+            except Exception as e:
+                log(f"[render] overlay failed in scene {scene_idx}: {str(e)[:80]}")
         k = bisect.bisect_right(cap_starts, t) - 1
         if k >= 0 and t < caps[k]["end"] + 0.25:
             frame = draw_caption(frame, sprites[k], t - caps[k]["start"])
