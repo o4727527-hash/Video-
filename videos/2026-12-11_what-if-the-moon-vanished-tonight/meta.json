@@ -1,0 +1,50 @@
+{
+  "title": "What If the Moon Vanished Tonight?",
+  "description": "Earth without the Moon sounds peaceful, but true physics says otherwise. Would you survive the first night?",
+  "hashtags": [
+    "#space",
+    "#physics",
+    "#astronomy",
+    "#science",
+    "#earth",
+    "#whatif"
+  ],
+  "all_hashtags": [
+    "#space",
+    "#physics",
+    "#astronomy",
+    "#science",
+    "#earth",
+    "#whatif",
+    "#Shorts"
+  ],
+  "type": "what_if",
+  "style_variant": "tilt-shift",
+  "duration_s": 68.36,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 3 claims 'absolute darkness' begins immediately, but stars, planets, and airglow still light up the night sky.",
+      "Scene 5 states bird migration navigation fails completely, but migrating birds primarily rely on Earth's magnetic field, stars, and the sun, not exclusively the Moon."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash-lite",
+  "sources_note": "Calculations based on orbital mechanics, tidal physics, and astronomical models published by NASA and ESA.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261211-1819/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": false
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
