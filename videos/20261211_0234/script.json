@@ -1,0 +1,750 @@
+{
+  "title": "The Enigma of the 20th Century: The Cryptic Case of 'Seed 64",
+  "description": "In the twilight of the Cold War, a mysterious cryptographic code was solved, revealing a historical espionage drama that changed the course of history.",
+  "hashtags": [
+    "#history",
+    "#spygame",
+    "#codebreaker"
+  ],
+  "cast": [
+    {
+      "id": "hacker",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "spy",
+      "color": "#FA8072",
+      "hat": "hat",
+      "prop": null
+    },
+    {
+      "id": "analyst",
+      "color": "#1F7A7A",
+      "hat": null,
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1945, a cryptographic code was discovered that challenged the minds of mathematicians worldwide.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The code, 'Seed 6484967', was a part of the Cold War era, where spies and analysts alike were on high alert.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point came when a young hacker, known for their expertise in cryptography, cracked the code.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of 'Seed 6484967' is a testament to the unbreakable bond between mathematics and espionage.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In the 1940s, the United States and the Soviet Union engaged in a complex game of intelligence.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Cryptographic codes like 'Seed 6484967' became a key tool for espionage between the superpowers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "These codes required deep understanding and advanced mathematical skills to decode.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "analyst",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The code, 'Seed 6484967', was a part of the Cold War era, where spies and analysts alike were on high alert.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "analyst",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point came when a young hacker, known for their expertise in cryptography, cracked the code.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "analyst",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point came when a young hacker, known for their expertise in cryptography, cracked the code.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "analyst",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This breakthrough led to a significant shift in the Cold War era's intelligence landscape.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "analyst",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The hacker's methods, which utilized advanced mathematical algorithms, were a testament to their ingenuity and the complex nature of the code they were dealing with.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "analyst",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The discovery of 'Seed 6484967' not only challenged but also changed the way mathematicians and cryptographers viewed the possibilities of cracking codes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hacker",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "joyful"
+        },
+        {
+          "id": "spy",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This incident underscored the importance of both mathematics and espionage in the realm of national security during the Cold War.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The code's discovery pushed mathematicians to think beyond conventional methods.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "analyst",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It showed that even seemingly insurmountable codes could be cracked with the right expertise.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The young hacker's breakthrough, using advanced algorithms, proved that age was irrelevant in the realm of code-breaking.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It highlighted the necessity of collaboration between mathematicians and intelligence agencies in the fight against espionage.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This incident underlined the significance of a cohesive approach between mathematics and espionage in ensuring national security during the Cold War.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "analyst",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "serious"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1950
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}
