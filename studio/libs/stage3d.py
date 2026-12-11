@@ -27,7 +27,7 @@ class Stage:
         self.srv = socketserver.TCPServer(("127.0.0.1", 0), handler)
         threading.Thread(target=self.srv.serve_forever, daemon=True).start()
         self.pw = sync_playwright().start()
-        self.b = self.pw.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+        self.b = self.pw.chromium.launch(args=["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         self.pg = self.b.new_page(viewport={"width": 540, "height": 960}, device_scale_factor=1)
         self.pg.on("pageerror", lambda e: print(f"[stage3d] page error: {str(e)[:160]}"))
         self.pg.goto(f"http://127.0.0.1:{self.srv.server_address[1]}/stage.html", wait_until="load")
@@ -40,7 +40,7 @@ class Stage:
     def frame(self, u, talk, blink, beat, t, kind):
         self.pg.evaluate("a => window.__frame(a)", {"u": float(u), "talk": int(talk), "blink": bool(blink), "beat": float(beat), "t": float(t), "kind": str(kind)})
         png = self.pg.screenshot(type="png")
-        return np.asarray(Image.open(io.BytesIO(png)).convert("RGB").resize((W, H), Image.BICUBIC))
+        return np.array(Image.open(io.BytesIO(png)).convert("RGB").resize((W, H), Image.BICUBIC))
 
     def close(self):
         try:

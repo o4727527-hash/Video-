@@ -30,7 +30,7 @@ def render(kind, seconds, fps=30):
         port = srv.server_address[1]
         frames = []
         with sync_playwright() as p:
-            b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+            b = p.chromium.launch(args=["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
             pg = b.new_page(viewport={"width": W // 2, "height": H // 2}, device_scale_factor=1)
             pg.goto(f"http://127.0.0.1:{port}/index.html?kind={kind}", wait_until="load")
             pg.wait_for_function("window.__ready === true", timeout=60000)

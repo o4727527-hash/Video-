@@ -253,6 +253,7 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
         j = bisect.bisect_right(bt, t) - 1
         phase = t - bt[j] if j >= 0 else 1.0
         cam = shotcraft.to_camera(sc.get("shot_card"))
+        frame = None
         if special is not None:
             frames, _ = special
             fr = frames[min(len(frames) - 1, int((t - s0) * FPS))].copy()
@@ -264,14 +265,20 @@ def render_video(script, plans, scene_times, tokens, tok_times, beats, audio_wav
             if q >= 0 and t < tok_times[q][1] - 0.04:
                 talk = MOUTH[int((t - tok_times[q][0]) * 11) % len(MOUTH)]
             blink = ((t - s0) + scene_idx * 0.37) % 3.1 < 0.13
-            fr = libs["stage"].frame(u, talk, blink, phase, t, cam)
-            for pp in cur_parts:
-                fr = pp.draw(fr, t - s0 + scene_idx)
-            frame = look.apply(fr, fi)
-            fx = pfx_cache.get(sc["fx"])
-            if fx:
-                frame = pixelfx_fx.overlay(frame, fx, t - s0 - 0.1, OUT_W // 2, int(OUT_H * 0.40), scale=3, loop=(sc["fx"] == "fire"))
-        else:
+            try:
+                fr = np.array(libs["stage"].frame(u, talk, blink, phase, t, cam))
+            except Exception as e:  # browser hiccup: redraw this scene with the 2D engine and carry on
+                log(f"[render] 3D stage failed in scene {scene_idx} ({e.__class__.__name__}: {str(e)[:100]}); using 2D for the rest of it")
+                cur = render_scene(plans[scene_idx]["spec"], plans[scene_idx]["seed"])
+                fr = None
+            if fr is not None:
+                for pp in cur_parts:
+                    fr = pp.draw(fr, t - s0 + scene_idx)
+                frame = look.apply(fr, fi)
+                fx = pfx_cache.get(sc["fx"])
+                if fx:
+                    frame = pixelfx_fx.overlay(frame, fx, t - s0 - 0.1, OUT_W // 2, int(OUT_H * 0.40), scale=3, loop=(sc["fx"] == "fire"))
+        if frame is None:
             flash = 0.18 * math.exp(-(t - s0) / 0.05) if cam == "crash_zoom" and fi > 0 else 0.0
             q = bisect.bisect_right(tstarts, t) - 1
             talk = 0
