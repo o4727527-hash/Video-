@@ -1,0 +1,50 @@
+{
+  "title": "The Accidental Sentence That Destroyed the Berlin Wall",
+  "description": "In November 1989, a flustered official misread a memo live on TV and brought down the Iron Curtain. Was it the greatest broadcast mistake in human history?",
+  "hashtags": [
+    "#history",
+    "#berlinwall",
+    "#coldwar",
+    "#worldevents",
+    "#historicalfacts",
+    "#documentary"
+  ],
+  "all_hashtags": [
+    "#history",
+    "#berlinwall",
+    "#coldwar",
+    "#worldevents",
+    "#historicalfacts",
+    "#documentary",
+    "#Shorts"
+  ],
+  "type": "world_event",
+  "style_variant": "map-explainer",
+  "duration_s": 77.01,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 2 claims crossing meant instant death, but over 5,000 people successfully escaped across the Berlin Wall during its 28-year existence.",
+      "Scene 6 describes the document as 'secret government notes', whereas it was an unreleased draft memo of revised travel regulations handed to Schabowski before the press conference."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Documented historical accounts of Günter Schabowski's press conference on November 9, 1989, and Harald Jäger's actions at Bornholmer Straße.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261211-1027/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": true
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
