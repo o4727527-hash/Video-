@@ -1,5 +1,5 @@
 {
-  "last_type": "levels",
+  "last_type": "what_if",
   "history": [
     {
       "date": "2026-12-10",
@@ -45,6 +45,11 @@
       "date": "2026-12-11",
       "type": "levels",
       "title": "The Deadliest Substance on Earth Ranked"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "what_if",
+      "title": "What If Every Clock Stopped Forever?"
     }
   ],
   "used_titles": [
@@ -56,6 +61,7 @@
     "The Accidental Sentence That Destroyed the Berlin Wall",
     "The £26 Million Heathrow Heist That Rebuilt London",
     "What If the Moon Vanished Tonight?",
-    "The Deadliest Substance on Earth Ranked"
+    "The Deadliest Substance on Earth Ranked",
+    "What If Every Clock Stopped Forever?"
   ]
 }

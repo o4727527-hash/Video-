@@ -1,0 +1,47 @@
+{
+  "title": "What If Every Clock Stopped Forever?",
+  "description": "Explore the sudden chaos of a world where timekeeping instantly ceases. How would global infrastructure and daily life survive without a single working clock? Drop a comment on how you would track time.",
+  "hashtags": [
+    "#science",
+    "#physics",
+    "#whatif",
+    "#time",
+    "#engineering",
+    "#future"
+  ],
+  "all_hashtags": [
+    "#science",
+    "#physics",
+    "#whatif",
+    "#time",
+    "#engineering",
+    "#future",
+    "#Shorts"
+  ],
+  "type": "what_if",
+  "style_variant": "tilt-shift",
+  "duration_s": 72.44,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": [],
+    "by": "gemini:gemini-3.5-flash-lite"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash-lite",
+  "sources_note": "Based on real physics of atomic clocks, satellite synchronization, and power grid interdependency.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261211-2248/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": true
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
