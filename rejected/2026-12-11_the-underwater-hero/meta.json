@@ -1,0 +1,41 @@
+{
+  "title": "The Hero Who Dived 30 Times for a Cushion",
+  "thumb_text": "30 Dives For A Cushion",
+  "description": "Soviet champion swimmer Shavarsh Karapetyan dove thirty times into freezing water to rescue passengers from a sunken trolleybus. Despite severe injuries, he saved twenty lives, even risking everything on one grueling dive to retrieve a seat cushion.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#ShavarshKarapetyan",
+    "#Hero",
+    "#Inspiration"
+  ],
+  "topic": "The Underwater Hero - Soviet champion swimmer Shavarsh Karapetyan dove 33 feet into freezing black water 30 times to pull 20 drowning victims from a sunken trolleybus, only to discover one of the bodies he nearly died retrieving was just a seat cushion.",
+  "date": "2026-12-11",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 69.6,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.biography.com/athletes/shavarsh-karapetyan",
+      "https://www.rbth.com/history/326875-shavarsh-karapetyan-heroic-swimmer"
+    ],
+    "issues": [
+      "Shavarsh Karapetyan was 22 years old at the time of the incident on September 16, 1976, as he was born on November 19, 1953."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Environments appear empty, simplistic, and lack detailed visual depth.",
+    "Framing awkwardly crops characters and creates confusing compositions.",
+    "Lighting suffers from severe overexposure, harsh contrast, and render noise.",
+    "Character posing lacks dynamic expression, clear action, and visual effects."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
