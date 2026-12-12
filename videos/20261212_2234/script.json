@@ -1,0 +1,765 @@
+{
+  "title": "The Horse that Talked",
+  "description": "In the early 1900s, a curious colt named Jumbo didn’t just run faster than his peers; he could speak!",
+  "hashtags": [
+    "#history",
+    "#animals",
+    "#forgottenhistory"
+  ],
+  "cast": [
+    {
+      "id": "jumbo",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "scientist",
+      "color": "#FA8072",
+      "hat": "beanie",
+      "prop": "a book"
+    },
+    {
+      "id": "jester",
+      "color": "#2E4A9E",
+      "hat": "helm",
+      "prop": "a quill"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Jumbo, a colt of the royal stud, was renowned for his incredible speed, often clocked at over 35 miles per hour.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "People would gather to see him race and watch in amazement.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The royal court was fascinated by his feats of speed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Jumbo's speed became legendary among both royalty and commoners alike.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His exceptional abilities in both racing and speech captivated everyone he encountered.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Jumbo eagerly accepted the book, taking a deep bite, as he loved the sweet taste of it.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Upon swallowing, Jumbo felt a peculiar sensation in his throat, as if a new voice box had been installed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Slowly, he began to speak, his words sounding clear and melodious, unlike any horse's voice before.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The scientist, initially taken aback, listened in amazement as Jumbo's voice carried through the halls of the royal stables.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Through this new channel of communication, Jumbo's knowledge began to spread, transforming the way people perceived the speed and intelligence of the horse kingdom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "While munching on the book, Jumbo decided to use his newfound voice box to communicate with the scientist, expressing his opinion on the quality of the book.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As soon as the book was finished, Jumbo's curiosity piqued, and he could no longer resist the urge to share his thoughts.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The scientist, intrigued by the sudden change, asked for more details.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "scientist",
+          "action": "idle",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "jester",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Jumbo eagerly took up the book and started talking, his voice becoming clearer with each page he read.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "impressed"
+        },
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "amazed"
+        },
+        {
+          "id": "jester",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The scientist listened intently, realizing the horse's ability to express his opinions on a book he had read, which was both surprising and enlightening.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "jumbo",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "jester",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The rest of the kingdom listened in awe, as the horse not only ran faster but also spoke and wrote, becoming a legend in the history of both running and talking horses.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "impressed"
+        },
+        {
+          "id": "jester",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their admiration for Jumbo's unique talent only increased when they saw him use his newfound abilities to communicate.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "impressed"
+        },
+        {
+          "id": "jester",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of the horse that talked soon spread throughout the kingdom, inspiring others to think outside the box and explore the unknown.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "impressed"
+        },
+        {
+          "id": "jester",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Jumbo's ability to run faster and write a book challenged the boundaries of what was considered possible, turning him into an instant legend.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "jumbo",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            2
+          ],
+          "to": [
+            3,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "jumbo",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            1.5
+          ],
+          "to": [
+            2,
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "jumbo",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            2
+          ],
+          "to": [
+            1,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The event marked a significant moment in history, showcasing how horses, when given the opportunity, could achieve incredible things and share their thoughts with those around them.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            1.5
+          ],
+          "to": [
+            0,
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "jester",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            1.5
+          ],
+          "to": [
+            0,
+            0,
+            1.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

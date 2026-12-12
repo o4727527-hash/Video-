@@ -1,0 +1,20 @@
+{
+  "title": "The Horse that Talked",
+  "description": "In the early 1900s, a curious colt named Jumbo didn’t just run faster than his peers; he could speak!",
+  "hashtags": [
+    "#history",
+    "#animals",
+    "#forgottenhistory"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 134.7,
+  "video_url": null,
+  "release_tag": null
+}
