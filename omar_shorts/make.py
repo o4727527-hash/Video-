@@ -59,7 +59,7 @@ def used_titles():
 def prompt(used, feedback):
     return f"""Write an original English story for a 58-second vertical cartoon Short: one surprising, TRUE, well documented history or science event with a visible physical cause and effect.
 Structure: hook (the absurd fact in one line), setting (year, place), three or four escalating beats, the snap, a deadpan "Luckily... Unluckily..." pair, one physics or logic explanation through an everyday analogy, the rule it created, a callback twist.
-Narration: 10 to 12 scenes, 150 to 165 words IN TOTAL, short spoken sentences, no on-screen text, no channel names.
+Narration: 10 to 12 scenes, 140 to 150 words IN TOTAL, short spoken sentences, no on-screen text, no channel names.
 Do not reuse these titles: {used}
 {feedback}
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...],
@@ -78,12 +78,12 @@ def clean(s):
     return s
 
 
-def story():
-    feedback, used = "", used_titles()
+def story(feedback=""):
+    used = used_titles()
     for _ in range(4):
         s, model = ask(prompt(used, feedback))
         words = sum(len(x["narration"].split()) for x in s.get("scenes", []))
-        if not (8 <= len(s.get("scenes", [])) <= 14 and 135 <= words <= 180):
+        if not (8 <= len(s.get("scenes", [])) <= 14 and 125 <= words <= 160):
             feedback = f"Your last draft had {words} words; obey the scene and word limits."
             continue
         check, _ = ask("Fact-check this narration strictly. Reject invented or unverifiable events, names, years or numbers. "
@@ -150,12 +150,20 @@ def plan():
     import soundfile as sf
     BUILD.mkdir(exist_ok=True)
     get_skill()
-    s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story()
-    voices = speak([x["narration"] for x in s["scenes"]])
-    gap, target = 0.22, 57.5
-    speed = sum(map(len, voices)) / SR / (target - gap * len(voices) - 0.8)
-    if not 0.85 <= speed <= 1.2:
-        sys.exit(f"Narration length is off (speed {speed:.2f} needed); run again.")
+    feedback, speed = "", 0
+    for attempt in range(4):
+        s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
+        voices = speak([x["narration"] for x in s["scenes"]])
+        gap, target = 0.22, 57.5
+        speed = sum(map(len, voices)) / SR / (target - gap * len(voices) - 0.8)
+        if 0.88 <= speed <= 1.15:
+            break
+        words = sum(len(x["narration"].split()) for x in s["scenes"])
+        feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
+                    f"to fill 55-58 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
+        print(f"attempt {attempt + 1}: speed {speed:.2f}, retrying")
+    else:
+        sys.exit(f"Narration length is off (speed {speed:.2f} needed) after 4 tries; nothing will be published.")
     for i, v in enumerate(voices):  # same tempo factor everywhere = one steady voice, 55-60 s exactly
         sf.write(BUILD / "s.wav", v, SR)
         run("ffmpeg", "-y", "-loglevel", "error", "-i", BUILD / "s.wav", "-af", f"atempo={speed:.4f}", BUILD / "r.wav")
