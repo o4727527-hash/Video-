@@ -1,0 +1,21 @@
+{
+  "title": "The Great Plague Pig",
+  "description": "During the Black Death in the 14th century, the plague spread quickly, but a brave pig saved the lives of 400 people in medieval England. Learn the true story of Piggy and the plague with this eye-opening video.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#pigsaving"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "{'text': \"The pig's journey through the plague spread to the entire community.\", 'issue': \"The text is grammatically correct, but the meaning is unclear. It is recommended to modify it to 'The pig's journey through the plague spread to the entire community, leading to a beacon of hope.'\"}",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 84.4,
+  "video_url": null,
+  "release_tag": null
+}

@@ -1,0 +1,557 @@
+{
+  "title": "The Great Plague Pig",
+  "description": "During the Black Death in the 14th century, the plague spread quickly, but a brave pig saved the lives of 400 people in medieval England. Learn the true story of Piggy and the plague with this eye-opening video.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#pigsaving"
+  ],
+  "cast": [
+    {
+      "id": "piggy",
+      "color": "#CC5500",
+      "hat": "tophat",
+      "prop": "box"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The Black Death claimed thousands of lives in medieval England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It devastated the countryside and cities alike.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The disease spread rapidly, often killing within days.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Black Death was one of the deadliest pandemics in history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a time of great suffering and loss for the people of England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Black Death took lives by the thousands in medieval England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A brave pig named Piggy knew something had to be done.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He saw the disease spreading quickly, so he decided to help.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With a box in its mouth and a wheel on its back, Piggy led the way.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "fall",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "frustrated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He became the symbol of hope for the entire community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A box in its mouth and a wheel on its back.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "jump",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With a box in its mouth and a wheel on its back, Piggy led the way.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "kneel",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "worried"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He saw the disease spreading quickly, so he decided to help.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "carry",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12345
+        }
+      ]
+    },
+    {
+      "text": "He became the symbol of hope for the entire community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12345
+        }
+      ]
+    },
+    {
+      "text": "The pig's journey through the plague spread to the entire community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12345
+        }
+      ]
+    },
+    {
+      "text": "The pig led the way with a box in its mouth and a wheel on its back.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12345
+        }
+      ]
+    },
+    {
+      "text": "Every community it passed, they saw hope in Piggy.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12345
+        }
+      ]
+    },
+    {
+      "text": "The townspeople's lives were filled with uncertainty, but Piggy made them believe they could survive.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "salute",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12345
+        }
+      ]
+    },
+    {
+      "text": "Soon, the pig's story became a legend, inspiring people to take action against the plague.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Piggy's journey became a beacon of hope in a time of despair, turning tragedy into a story of resilience.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "piggy",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
