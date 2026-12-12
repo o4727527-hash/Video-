@@ -1,13 +1,12 @@
 {
   "pipeline": "omar-shorts",
-  "title": "The Exploding Whale Incident of 1970",
-  "description": "In 1970, Oregon officials attempted to dispose of a dead sperm whale using dynamite with explosive consequences. The resulting physics lesson reshaped wildlife management policies forever.\n\nSources: Oregon Historical Society Archives; KATU-TV Original Broadcast (November 12, 1970); Guinness World Records - Wildlife Disasters",
+  "title": "The Gimli Glider: The Jet That Ran Out of Fuel",
+  "description": "In 1983, an airliner ran out of fuel mid-flight after a unit conversion mistake. The crew miraculously glided the giant jet onto an abandoned military strip.\n\nSources: Aviation Safety Network - Air Canada Flight 143; Free Fall: The Story of Flight 143 by William Hoffer",
   "hashtags": [
     "#history",
-    "#science",
-    "#physics",
-    "#weirdhistory",
-    "#oregon"
+    "#aviation",
+    "#canada",
+    "#gimliglider"
   ],
   "duration_s": 57.6,
   "publish_ok": true,
@@ -15,7 +14,8 @@
     "verdict": "VERIFIED",
     "issues": []
   },
-  "llm": "gemini-3.5-flash",
-  "folder": "omar_shorts/published/2026-12-12_the-exploding-whale-incident-of-1970",
-  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261212-5/video.mp4"
+  "llm": "gemini-3.8-flash",
+  "topic": "Gimli Glider fuel mix-up, 1983",
+  "folder": "omar_shorts/published/2026-12-12_the-gimli-glider-the-jet-that-ran-out-of-fuel",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261212-8/video.mp4"
 }
