@@ -29,11 +29,12 @@ def ask(prompt):
     errors = []
     key = os.getenv("GEMINI_API_KEY")
     if key:
+        from google import genai
+        client = genai.Client(api_key=key)  # keep a reference: a temporary client gets closed before the request is sent
         for model in ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-flash-latest"]:
             try:
-                from google import genai
-                r = genai.Client(api_key=key).models.generate_content(model=model, contents=prompt, config={"response_mime_type": "application/json"})
-                return json.loads(r.text), model
+                r = client.models.generate_content(model=model, contents=prompt, config={"response_mime_type": "application/json"})
+                return json.loads(re.sub(r"^```(?:json)?|```$", "", r.text.strip()).strip()), model
             except Exception as e:
                 errors.append(f"{model}: {str(e)[:150]}")
     if os.getenv("GITHUB_TOKEN"):
