@@ -101,12 +101,12 @@ jobs:
             if [ "$PUBLISH" = "true" ]; then
               DIR="$(jq -r .folder _omar/meta.json)-${{ github.run_number }}"; MSG="Omar Short: $(jq -r .title _omar/meta.json)"
             else
-              DIR=omar_shorts/tests; MSG="omar test results"
+              DIR=omar_shorts/tests/run-${{ github.run_number }}; MSG="omar test results"
             fi
             mkdir -p "$DIR"; cp _omar/meta.json "$DIR/"
             ffmpeg -y -loglevel error -i _omar/video.mp4 -vf "fps=1/5,scale=270:-1,tile=6x2" -frames:v 1 "$DIR/sheet.jpg"
             git config user.name "omar-bot"; git config user.email "omar-bot@users.noreply.github.com"
             git add "$DIR"; git commit -qm "$MSG"
-            git pull -q --rebase origin main && git push -q; } 2>&1 | tee log.txt
+            for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done; } 2>&1 | tee log.txt
       - if: failure()
         run: bash omar_shorts/report.sh publish
