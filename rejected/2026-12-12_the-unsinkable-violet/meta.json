@@ -1,0 +1,41 @@
+{
+  "title": "She Survived Titanic & Britannic",
+  "thumb_text": "Cheated Death Twice",
+  "description": "Stewardess Violet Jessop miraculously survived the catastrophic sinkings of both the Titanic in 1912 and the Britannic in 1916. After decades of working at sea, she lived out her later years on land, having cheated death in history's most famous disasters.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Titanic",
+    "#VioletJessop"
+  ],
+  "topic": "The Unsinkable Violet - Stewardess Violet Jessop survived the catastrophic sinkings of both the Titanic and the Britannic, only to accidentally break her own nose decades later while frantically slamming her bathroom door shut.",
+  "date": "2026-12-12",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 47.4,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.encyclopedia-titanica.org/titanic-survivor/violet-jessop.html",
+      "https://www.britannica.com/biography/Violet-Jessop"
+    ],
+    "issues": [
+      "The specific details of the bathroom door incident breaking her nose are an anecdotal piece of her later life that is difficult to rigorously verify with primary historical documentation, though widely repeated in popular lore.",
+      "The exact details of her striking her head after jumping from the Britannic and the press nickname 'Miss Unsinkable' are often dramatized or attributed later in popular culture rather than contemporary 1916 press."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Several frames suffer from overexposure and blown-out highlights, particularly the white backgrounds in the tropical and indoor scenes.",
+    "The camera framing is repetitive, showing the exact same character pose and composition across multiple cuts (e.g., center standing).",
+    "Some environments look very sparse and flat, lacking sufficient props or background detail to feel rich and immersive.",
+    "There are severe rendering artifacts or completely black frames at the end of the sequence that need to be removed."
+  ],
+  "preview_score": 3.0,
+  "publish_ok": false
+}
