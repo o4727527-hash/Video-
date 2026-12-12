@@ -1,0 +1,819 @@
+{
+  "title": "The Wheel in the Middle Ages",
+  "description": "A true, verifiable historical story about the use of the wheel in medieval times.",
+  "hashtags": [
+    "#history",
+    "#inventions",
+    "#medieval"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "helper",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "wheel"
+    },
+    {
+      "id": "observer",
+      "color": "#CC5500",
+      "hat": null,
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The wheel was used in medieval times as a symbol of power.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was often adorned with a crown or royal insignia.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This symbolized the ruler's authority and control over their subjects.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The wheel was also used as a method of execution, particularly for the accused.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a powerful tool for both rulers and the condemned.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The wheel was also used as a method of execution, particularly for the accused.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a powerful tool for both rulers and the condemned.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The wheel became a notorious means of capital punishment in the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "point",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The gruesome device was often used to humiliate and intimidate the accused.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its cruel nature, it was an effective form of public display and fear.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "point",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "A wheel, a simple invention, first appeared in China around 2000 BCE.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "point",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2000 BCE"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "From there, it traveled through Central Asia and eventually reached the Middle East.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "point",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This journey through ancient cultures highlights the wheel's versatility and the interconnectedness of human development.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "hand",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Chinese invention of the wheel was the precursor to its widespread use, spreading to the Middle East and beyond.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "helper",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "ancient cultures"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The wheel's use as a symbol of power and punishment in medieval times underscores its enduring impact on human civilization.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "hand",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "wheel"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Its use expanded beyond just punishment to facilitate everyday tasks.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "hand",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "In medieval Europe, the wheel served as a crucial element in construction projects.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "hand",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "ancient cultures"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "For instance, it was used in the intricate design of medieval bridges and fortifications.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "helper",
+          "action": "hand",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This versatility highlighted the wheel's adaptability and continued its role as a vital piece of medieval technology.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        },
+        {
+          "id": "helper",
+          "action": "idle",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "The Wheel in the Middle Ages",
+  "description": "A true, verifiable historical story about the use of the wheel in medieval times.",
+  "hashtags": [
+    "#history",
+    "#inventions",
+    "#medieval"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The wheel was used as a symbol of power and punishment",
+      "A wheel, a simple invention, first appeared in China around 2000 BCE",
+      "The wheel's use as a symbol of power and punishment in medieval times underscores its enduring impact on human civilization",
+      "Its use expanded beyond just punishment to facilitate everyday tasks",
+      "In medieval Europe, the wheel served as a crucial element in construction projects",
+      "For instance, it was used in the intricate design of medieval bridges and fortifications",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 98.7,
+  "video_url": null,
+  "release_tag": null
+}
