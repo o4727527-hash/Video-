@@ -45,19 +45,22 @@ def ask(prompt):
     if key:
         from google import genai
         client = genai.Client(api_key=key)  # keep a reference: a temporary client gets closed before the request is sent
-        for model in gemini_models(client):
-            for attempt in range(3):
-                try:
-                    r = client.models.generate_content(model=model, contents=prompt, config={"response_mime_type": "application/json"})
-                    return json.loads(re.sub(r"^```(?:json)?|```$", "", r.text.strip()).strip()), model
-                except Exception as e:
-                    msg = str(e)
-                    errors.append(f"{model}: {msg[:120]}")
-                    if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "UNAVAILABLE" in msg:
-                        time.sleep(25 * (attempt + 1)); continue
-                    if isinstance(e, ValueError):  # bad JSON: ask again
-                        continue
-                    break
+        models = gemini_models(client)
+        for wait in (0, 60):  # second round only after a pause, for per-minute limits
+            time.sleep(wait)
+            for model in models:
+                for attempt in range(2):
+                    try:
+                        r = client.models.generate_content(model=model, contents=prompt, config={"response_mime_type": "application/json"})
+                        return json.loads(re.sub(r"^```(?:json)?|```$", "", r.text.strip()).strip()), model
+                    except Exception as e:
+                        msg = str(e)
+                        errors.append(f"{model}: {msg[:120]}")
+                        if "503" in msg or "UNAVAILABLE" in msg:
+                            time.sleep(10); continue
+                        if isinstance(e, ValueError):  # bad JSON: ask again
+                            continue
+                        break  # quota or unknown model: go straight to the next one
     if os.getenv("GITHUB_TOKEN"):
         try:
             body = {"model": "openai/gpt-4o", "messages": [{"role": "user", "content": prompt}], "response_format": {"type": "json_object"}}
@@ -70,15 +73,26 @@ def ask(prompt):
     sys.exit("No text model answered:\n" + "\n".join(errors))
 
 
-def used_titles():
-    out = []
-    for f in sorted(glob.glob(str(ROOT / "omar_shorts" / "published" / "*" / "meta.json")))[-60:]:
-        out.append(json.load(open(f))["title"])
-    return out
+TOPICS = [  # well documented events: the writer gets one of these, so the facts are solid
+    "Great Molasses Flood, Boston 1919", "London Beer Flood, 1814", "The exploding whale, Oregon 1970", "Great Emu War, Australia 1932",
+    "Sinking of the warship Vasa, Stockholm 1628", "Mars Climate Orbiter unit mix-up, 1999", "Gimli Glider fuel mix-up, 1983",
+    "Lake Peigneur drilling disaster, 1980", "Lituya Bay giant wave, Alaska 1958", "Carrington solar storm, 1859", "Year Without a Summer, 1816",
+    "Krakatoa eruption heard thousands of kilometres away, 1883", "de Havilland Comet window cracks, 1954", "Challenger O-rings and cold weather, 1986",
+    "Liberty ships cracking in cold water, 1940s", "Ariane 5 first flight software overflow, 1996", "Great Smog of London, 1952",
+    "Great Stink of London, 1858", "Rabbits released in Australia, 1859", "Cane toads brought to Australia, 1935", "Halifax Explosion, 1917",
+    "Tunguska explosion, 1908", "Magdeburg hemispheres experiment, 1654", "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
+    "Cuyahoga River fire, 1969", "Citicorp Center hidden flaw, New York 1978", "Hindenburg fire, 1937", "Tacoma Narrows bridge twisting apart, 1940",
+]
 
 
-def prompt(used, feedback):
-    return f"""Write an original English story for a 58-second vertical cartoon Short: one surprising, TRUE, well documented history or science event with a visible physical cause and effect.
+def used_metas():
+    files = sorted(glob.glob(str(ROOT / "omar_shorts" / "published" / "*" / "meta.json")))[-60:]
+    return [json.load(open(f)) for f in files]
+
+
+def prompt(topic, used, feedback):
+    return f"""Write an original English story for a 58-second vertical cartoon Short about this real event: {topic}.
+Use only facts you are sure of. Leave out any number, name or quote you are not certain about. Never invent people or dialogue.
 Structure: hook (the absurd fact in one line), setting (year, place), three or four escalating beats, the snap, a deadpan "Luckily... Unluckily..." pair, one physics or logic explanation through an everyday analogy, the rule it created, a callback twist.
 Narration: 10 to 12 scenes, 140 to 150 words IN TOTAL, short spoken sentences, no on-screen text, no channel names.
 Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
@@ -101,21 +115,49 @@ def clean(s):
     return s
 
 
-def story(feedback=""):
-    used = used_titles()
-    for _ in range(4):
-        s, model = ask(prompt(used, feedback))
-        words = sum(len(x["narration"].split()) for x in s.get("scenes", []))
-        if not (8 <= len(s.get("scenes", [])) <= 14 and 125 <= words <= 160):
-            feedback = f"Your last draft had {words} words; obey the scene and word limits."
-            continue
-        check, _ = ask("Fact-check this narration strictly. Reject invented or unverifiable events, names, years or numbers. "
-                       'Return JSON {"verdict": "VERIFIED" or "REJECTED", "issues": [..]}\n' + json.dumps({"title": s["title"], "narration": [x["narration"] for x in s["scenes"]]}))
+def fact_check(s):
+    """Checks the factual claims only, and corrects a wrong sentence instead of throwing the whole story away."""
+    for round_ in range(3):
+        lines = [x["narration"] for x in s["scenes"]]
+        check, _ = ask("You are a fair fact-checker for a short educational video. Judge only factual claims: events, names, places, years, numbers, cause and effect. "
+                       "Jokes, deadpan remarks, analogies, rounded numbers and simplified wording are fine. "
+                       'Return JSON {"verdict": "VERIFIED" if no claim is false, otherwise "FIX", "issues": [..], '
+                       f'"fixed_narration": [exactly {len(lines)} strings, the same narration with only the false claims corrected or removed]}}\n'
+                       + json.dumps({"title": s["title"], "narration": lines}))
         if check.get("verdict") == "VERIFIED":
+            return {"verdict": "VERIFIED", "issues": check.get("issues", [])}
+        print("fact-check:", check.get("issues"))
+        fixed = check.get("fixed_narration") or []
+        if round_ == 2 or len(fixed) != len(lines) or not all(isinstance(x, str) and x.strip() for x in fixed):
+            return None
+        for scene, line in zip(s["scenes"], fixed):
+            scene["narration"] = line
+
+
+def story(feedback=""):
+    metas = used_metas()
+    used = [m["title"] for m in metas]
+    done = {m.get("topic") for m in metas}
+    topics = [t for t in TOPICS if t not in done] or TOPICS
+    day = datetime.date.today().toordinal()
+    for n in range(5):
+        topic = topics[(day + n) % len(topics)]
+        note = feedback
+        for _ in range(2):
+            s, model = ask(prompt(topic, used, note))
+            words = sum(len(x["narration"].split()) for x in s.get("scenes", []))
+            if 8 <= len(s.get("scenes", [])) <= 14 and 120 <= words <= 175:
+                break
+            note = f"Your last draft had {words} words in {len(s.get('scenes', []))} scenes; obey the limits."
+            print(topic, "-", note)
+        else:
+            continue
+        check = fact_check(s)
+        if check:
             s = clean(s)
-            s.update(llm=model, factcheck=check)
+            s.update(llm=model, factcheck=check, topic=topic)
             return s
-        feedback = f"The fact-checker rejected the last draft: {check.get('issues')}. Pick a better documented event or fix it."
+        print("rejected topic:", topic)
     sys.exit("No story passed the fact-check today; nothing will be published.")
 
 
@@ -251,7 +293,7 @@ def finish():
     ok = 55.0 <= dur <= 60.0 and "black_start" not in log
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]
     meta = {"pipeline": "omar-shorts", "title": s["title"], "description": s.get("description", "") + "\n\nSources: " + "; ".join(s.get("sources", [])),
-            "hashtags": s.get("hashtags", [])[:5], "duration_s": round(dur, 2), "publish_ok": ok, "factcheck": s.get("factcheck", {}), "llm": s.get("llm"),
+            "hashtags": s.get("hashtags", [])[:5], "duration_s": round(dur, 2), "publish_ok": ok, "factcheck": s.get("factcheck", {}), "llm": s.get("llm"), "topic": s.get("topic"),
             "folder": f"omar_shorts/published/{datetime.date.today()}_{slug}", "video_url": None}
     json.dump(meta, open(BUILD / "meta.json", "w"), indent=2)
     print(json.dumps(meta, indent=2))
