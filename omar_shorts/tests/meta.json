@@ -1,0 +1,21 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Soldier March That Destroyed an Iron Bridge",
+  "description": "In 1831, a battalion of British soldiers accidentally collapsed an iron suspension bridge using mechanical resonance. Their unintended disaster changed military marching rules around the world forever.\n\nSources: Encyclopaedia Britannica - Broughton Suspension Bridge collapse; BBC History - The Broughton Bridge Disaster 1831",
+  "hashtags": [
+    "#history",
+    "#physics",
+    "#science",
+    "#military",
+    "#funfacts"
+  ],
+  "duration_s": 57.6,
+  "publish_ok": true,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "folder": "omar_shorts/published/2026-12-12_the-soldier-march-that-destroyed-an-iron-bridge",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261212-4/video.mp4"
+}
