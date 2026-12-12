@@ -20,15 +20,8 @@ def run(*a, env=None):
 
 
 def get_skill():
-    """The user's skill (cartoon-3d-short) from Google Drive: its templates are the look."""
-    out = BUILD / "skill"
-    if not glob.glob(str(out / "**" / "toon.ts"), recursive=True):
-        url = f"https://drive.usercontent.google.com/download?id={SKILL_ID}&export=download&confirm=t"
-        data = urllib.request.urlopen(url, timeout=180).read()
-        if data[:2] != b"PK":
-            sys.exit("Skill download failed: share the Drive file as 'Anyone with the link'.")
-        zipfile.ZipFile(io.BytesIO(data)).extractall(out)
-    return Path(glob.glob(str(out / "**" / "toon.ts"), recursive=True)[0]).parent
+    """The cartoon-3d-short skill templates (toon, paint, build, ink, lens blur, grade...) are vendored in omar_shorts/tpl."""
+    return HERE / "tpl"
 
 
 # ---------------- story ----------------
