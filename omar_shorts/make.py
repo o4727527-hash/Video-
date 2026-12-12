@@ -8,10 +8,11 @@ ROOT = HERE.parent
 BUILD = ROOT / "_omar"
 FPS, SR = 30, 48000
 SKILL_ID = "1rDePY--RS8wKfg7uHtXH4aNpKm6FRxg4"
-PLACES = ["town", "harbor", "field", "park", "mountain", "room"]
-CAMERAS = ["wide", "medium", "close", "low", "high"]
-LOOKS = ["man", "woman", "kid", "parent", "soldier"]
-ACTIONS = ["stand", "walk", "march", "jump", "fall"]
+PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow"]
+CAMERAS = ["wide", "medium", "close", "low", "high", "orbit", "push"]
+LOOKS = ["man", "woman", "kid", "parent", "soldier", "officer"]
+ACTIONS = ["stand", "walk", "march", "jump", "fall", "run"]
+FXS = ["none", "burst", "stars", "puff", "splash", "ring"]
 EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "relief", "dazed", "pained", "smile"]
 
 
@@ -80,12 +81,13 @@ def prompt(used, feedback):
     return f"""Write an original English story for a 58-second vertical cartoon Short: one surprising, TRUE, well documented history or science event with a visible physical cause and effect.
 Structure: hook (the absurd fact in one line), setting (year, place), three or four escalating beats, the snap, a deadpan "Luckily... Unluckily..." pair, one physics or logic explanation through an everyday analogy, the rule it created, a callback twist.
 Narration: 10 to 12 scenes, 140 to 150 words IN TOTAL, short spoken sentences, no on-screen text, no channel names.
-Do not reuse these titles: {used}
+Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
 {feedback}
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...],
 "scenes": [{{"narration": "...", "place": one of {PLACES}, "time": "day" or "golden", "camera": one of {CAMERAS},
-"characters": [1 to 5 of {{"look": one of {LOOKS}, "expr": one of {EXPRS}, "action": one of {ACTIONS}}}]}}]}}
-Vary camera between consecutive scenes. Keep the same place for consecutive beats that happen together. Match expressions and actions to the narration."""
+"fx": one of {FXS} (an impact or reaction effect for the key moment of the scene; "none" for calm scenes), "fx_at": 0.1 to 0.8 (when in the scene it pops),
+"characters": [2 to 4 of {{"look": one of {LOOKS}, "expr": one of {EXPRS}, "expr2": optional second expression (the reaction, shown in the second half), "action": one of {ACTIONS}}}]}}]}}
+Use 2 to 4 characters in most scenes (a crowd, a rival, a bystander); one character only for a close-up. Use at least 4 different places across the story and 4 different camera moves. Use fx on the snap, the splash, the shock and the twist. Vary camera between consecutive scenes. Keep the same place for consecutive beats that happen together. Match expressions and actions to the narration."""
 
 
 def clean(s):
@@ -93,7 +95,8 @@ def clean(s):
     for sc in s["scenes"]:
         sc["place"], sc["camera"] = pick(sc.get("place"), PLACES), pick(sc.get("camera"), CAMERAS)
         sc["time"] = pick(sc.get("time"), ["day", "golden"])
-        sc["characters"] = [{"look": pick(c.get("look"), LOOKS), "expr": pick(c.get("expr"), EXPRS), "action": pick(c.get("action"), ACTIONS)}
+        sc["fx"], sc["fx_at"] = pick(sc.get("fx"), FXS), min(0.8, max(0.1, float(sc.get("fx_at") or 0.4)))
+        sc["characters"] = [{"look": pick(c.get("look"), LOOKS), "expr": pick(c.get("expr"), EXPRS), "expr2": c.get("expr2") if c.get("expr2") in EXPRS else None, "action": pick(c.get("action"), ACTIONS)}
                             for c in sc.get("characters", [])[:5]] or [{"look": "man", "expr": "neutral", "action": "stand"}]
     return s
 
