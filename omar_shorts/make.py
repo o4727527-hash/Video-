@@ -25,18 +25,38 @@ def get_skill():
 
 
 # ---------------- story ----------------
+def gemini_models(client):
+    """Preferred models first, then every other text 'flash' model this key can use (names change over time)."""
+    order = ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3-flash", "gemini-2.5-flash-lite"]
+    try:
+        found = sorted({m.name.split("/")[-1] for m in client.models.list()
+                        if "generateContent" in (getattr(m, "supported_actions", None) or ["generateContent"])
+                        and "flash" in m.name and not any(x in m.name for x in ("image", "tts", "live", "audio", "embed", "robotics", "computer"))}, reverse=True)
+    except Exception:
+        found = []
+    return list(dict.fromkeys(order + found))[:8]
+
+
 def ask(prompt):
+    import time
     errors = []
     key = os.getenv("GEMINI_API_KEY")
     if key:
         from google import genai
         client = genai.Client(api_key=key)  # keep a reference: a temporary client gets closed before the request is sent
-        for model in ["gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-flash-latest"]:
-            try:
-                r = client.models.generate_content(model=model, contents=prompt, config={"response_mime_type": "application/json"})
-                return json.loads(re.sub(r"^```(?:json)?|```$", "", r.text.strip()).strip()), model
-            except Exception as e:
-                errors.append(f"{model}: {str(e)[:150]}")
+        for model in gemini_models(client):
+            for attempt in range(3):
+                try:
+                    r = client.models.generate_content(model=model, contents=prompt, config={"response_mime_type": "application/json"})
+                    return json.loads(re.sub(r"^```(?:json)?|```$", "", r.text.strip()).strip()), model
+                except Exception as e:
+                    msg = str(e)
+                    errors.append(f"{model}: {msg[:120]}")
+                    if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "UNAVAILABLE" in msg:
+                        time.sleep(25 * (attempt + 1)); continue
+                    if isinstance(e, ValueError):  # bad JSON: ask again
+                        continue
+                    break
     if os.getenv("GITHUB_TOKEN"):
         try:
             body = {"model": "openai/gpt-4o", "messages": [{"role": "user", "content": prompt}], "response_format": {"type": "json_object"}}
@@ -156,7 +176,7 @@ def plan():
         voices = speak([x["narration"] for x in s["scenes"]])
         gap, target = 0.22, 57.5
         speed = sum(map(len, voices)) / SR / (target - gap * len(voices) - 0.8)
-        if 0.88 <= speed <= 1.15:
+        if 0.88 <= speed <= 1.2:
             break
         words = sum(len(x["narration"].split()) for x in s["scenes"])
         feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
