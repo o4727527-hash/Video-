@@ -1,0 +1,112 @@
+name: Omar's YouTube shorts
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # one video a day
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish to YouTube (off = test only)"
+        type: boolean
+        default: true
+      quick:
+        description: "Low-resolution speed test (never publishes)"
+        type: boolean
+        default: false
+  push:
+    paths: [omar_shorts/run.txt]   # commit message starting with "omar publish" publishes
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: omar-shorts
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "omar_shorts" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Story, voice and sound
+        env:
+          GEMINI_API_KEY: ${{ secrets.OMAR_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            pip install -q "kokoro>=0.9.4" soundfile numpy google-genai
+            python omar_shorts/make.py plan; } 2>&1 | tee log.txt
+      - if: failure()
+        run: bash omar_shorts/report.sh plan
+      - uses: actions/upload-artifact@v4
+        with: { name: plan, path: "_omar/story.json\n_omar/mix.wav" }
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "omar_shorts" }
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: _omar }
+      - name: Render
+        env:
+          OMAR_W: ${{ inputs.quick && '360' || '1080' }}
+          OMAR_H: ${{ inputs.quick && '640' || '1920' }}
+        run: |
+          set -o pipefail
+          { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+            pip install -q numpy playwright && python -m playwright install --with-deps chromium
+            (cd omar_shorts && npm install --silent --no-audit --no-fund)
+            python omar_shorts/make.py render ${{ matrix.chunk }} 8; } 2>&1 | tee log.txt
+      - if: failure()
+        run: bash omar_shorts/report.sh render-${{ matrix.chunk }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "chunk-${{ matrix.chunk }}", path: "_omar/chunk_*.mp4" }
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PUBLISH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish && !inputs.quick) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'omar publish')) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "omar_shorts" }
+      - uses: actions/download-artifact@v4
+        with: { name: plan, path: _omar }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "chunk-*", path: _omar, merge-multiple: true }
+      - name: Join, check, release
+        run: |
+          set -o pipefail
+          { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+            pip install -q numpy
+            python omar_shorts/make.py finish
+            TAG="omar-$(date -u +%Y%m%d)-${{ github.run_number }}"
+            FLAG=""; [ "$PUBLISH" = "true" ] || FLAG="--prerelease"
+            gh release create "$TAG" _omar/video.mp4 $FLAG --title "$(jq -r .title _omar/meta.json)" --notes "Omar's YouTube shorts"
+            jq --arg u "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/video.mp4" '.video_url=$u' _omar/meta.json > m && mv m _omar/meta.json
+            if [ "$PUBLISH" = "true" ]; then
+              DIR="$(jq -r .folder _omar/meta.json)-${{ github.run_number }}"; MSG="Omar Short: $(jq -r .title _omar/meta.json)"
+            else
+              DIR=omar_shorts/tests; MSG="omar test results"
+            fi
+            mkdir -p "$DIR"; cp _omar/meta.json "$DIR/"
+            ffmpeg -y -loglevel error -i _omar/video.mp4 -vf "fps=1/5,scale=270:-1,tile=6x2" -frames:v 1 "$DIR/sheet.jpg"
+            git config user.name "omar-bot"; git config user.email "omar-bot@users.noreply.github.com"
+            git add "$DIR"; git commit -qm "$MSG"
+            git pull -q --rebase origin main && git push -q; } 2>&1 | tee log.txt
+      - if: failure()
+        run: bash omar_shorts/report.sh publish
