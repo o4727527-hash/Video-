@@ -1,0 +1,22 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Gimli Glider Fuel Math Blunder",
+  "description": "A passenger jet runs completely out of fuel mid-air due to a metric conversion error. The skilled crew must glide the massive aircraft to a safe emergency landing.\n\nSources: aviation safety reports; historical flight records",
+  "hashtags": [
+    "#history",
+    "#aviation",
+    "#science",
+    "#true",
+    "#shorts"
+  ],
+  "duration_s": 57.5,
+  "publish_ok": true,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Gimli Glider fuel mix-up, 1983",
+  "folder": "omar_shorts/published/2026-12-12_the-gimli-glider-fuel-math-blunder",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261212-12/video.mp4"
+}
