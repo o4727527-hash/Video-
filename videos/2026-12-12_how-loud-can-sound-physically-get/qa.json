@@ -1,0 +1,223 @@
+{
+  "scenes": [
+    {
+      "scene": 0,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 42.8,
+      "edges": 0.0275
+    },
+    {
+      "scene": 1,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 53.1,
+      "edges": 0.0282
+    },
+    {
+      "scene": 2,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 41.3,
+      "edges": 0.0256
+    },
+    {
+      "scene": 3,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 27.0,
+      "edges": 0.0161
+    },
+    {
+      "scene": 4,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 55.1,
+      "edges": 0.0329
+    },
+    {
+      "scene": 5,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 32.2,
+      "edges": 0.0193
+    },
+    {
+      "scene": 6,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 58.9,
+      "edges": 0.0217
+    },
+    {
+      "scene": 7,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 45.9,
+      "edges": 0.0307
+    },
+    {
+      "scene": 8,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 41.5,
+      "edges": 0.0259
+    },
+    {
+      "scene": 9,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 57.9,
+      "edges": 0.0303
+    },
+    {
+      "scene": 10,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 37.8,
+      "edges": 0.0275
+    },
+    {
+      "scene": 11,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 22.9,
+      "edges": 0.0169
+    },
+    {
+      "scene": 12,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 52.9,
+      "edges": 0.0311
+    },
+    {
+      "scene": 13,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 50.2,
+      "edges": 0.0293
+    },
+    {
+      "scene": 14,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 33.0,
+      "edges": 0.0115
+    },
+    {
+      "scene": 15,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 37.1,
+      "edges": 0.0166
+    },
+    {
+      "scene": 16,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 37.3,
+      "edges": 0.0078
+    },
+    {
+      "scene": 17,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 34.8,
+      "edges": 0.0341
+    },
+    {
+      "scene": 18,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 41.8,
+      "edges": 0.0266
+    },
+    {
+      "scene": 19,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 57.5,
+      "edges": 0.0332
+    },
+    {
+      "scene": 20,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 45.5,
+      "edges": 0.0277
+    },
+    {
+      "scene": 21,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 41.3,
+      "edges": 0.0257
+    },
+    {
+      "scene": 22,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 42.2,
+      "edges": 0.027
+    },
+    {
+      "scene": 23,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 44.7,
+      "edges": 0.027
+    },
+    {
+      "scene": 24,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 41.3,
+      "edges": 0.0254
+    },
+    {
+      "scene": 25,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 27.4,
+      "edges": 0.016
+    },
+    {
+      "scene": 26,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 41.7,
+      "edges": 0.0266
+    }
+  ],
+  "score": 1.0,
+  "redrawn": 0,
+  "mode": "3d"
+}

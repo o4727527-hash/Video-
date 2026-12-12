@@ -1,0 +1,49 @@
+{
+  "title": "How Loud Can Sound Physically Get?",
+  "description": "Sound isn't just noise; it is a physical pressure wave pushed through air molecules. Discover the physics wall where sound turns into an explosive shockwave, and tell us the loudest noise you ever heard!",
+  "hashtags": [
+    "#physics",
+    "#science",
+    "#explainer",
+    "#sound",
+    "#facts",
+    "#education"
+  ],
+  "all_hashtags": [
+    "#physics",
+    "#science",
+    "#explainer",
+    "#sound",
+    "#facts",
+    "#education",
+    "#Shorts"
+  ],
+  "type": "levels",
+  "style_variant": "sketchnote",
+  "duration_s": 73.95,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "Scene 7: Eardrum rupture typically occurs at around 150 decibels; 140 decibels is the threshold of pain and immediate risk of hearing loss."
+    ],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Acoustic physics data, CDC noise thresholds, NASA Saturn V acoustic measurements, and Royal Society 1883 Krakatoa eruption reports.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261212-0913/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": true
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}

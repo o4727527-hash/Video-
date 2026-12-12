@@ -1,5 +1,5 @@
 {
-  "last_type": "what_if",
+  "last_type": "levels",
   "history": [
     {
       "date": "2026-12-10",
@@ -50,6 +50,11 @@
       "date": "2026-12-11",
       "type": "what_if",
       "title": "What If Every Clock Stopped Forever?"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "levels",
+      "title": "How Loud Can Sound Physically Get?"
     }
   ],
   "used_titles": [
@@ -62,6 +67,7 @@
     "The £26 Million Heathrow Heist That Rebuilt London",
     "What If the Moon Vanished Tonight?",
     "The Deadliest Substance on Earth Ranked",
-    "What If Every Clock Stopped Forever?"
+    "What If Every Clock Stopped Forever?",
+    "How Loud Can Sound Physically Get?"
   ]
 }
