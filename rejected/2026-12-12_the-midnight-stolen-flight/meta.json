@@ -1,0 +1,39 @@
+{
+  "title": "The Man Who Stole Two Planes to Win a Bar Bet",
+  "thumb_text": "STOLE A PLANE TWICE",
+  "description": "In 1956, Thomas Fitzpatrick stole an airplane from New Jersey and landed it on a narrow Manhattan street to win a drunken bar bet. Two years later, when another patron called him a liar, he stole a second plane and landed it in NYC again.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#NYC",
+    "#CrazyStories",
+    "#AviationHistory"
+  ],
+  "topic": "The Midnight Stolen Flight - In 1956, Tommy Fitzpatrick stole an airplane on a drunken bet to land on a narrow NYC street, then repeated the insane stunt two years later when a bar patron didn't believe him.",
+  "date": "2026-12-12",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 70.5,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.history.com/news/the-man-who-stole-an-airplane-twice-on-a-drunken-bet"
+    ],
+    "issues": []
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Multiple frames are empty with no characters or subject matter present.",
+    "Poor framing causes characters to be awkwardly cut off at scene edges.",
+    "Environments are flat and repetitive, featuring bare grid floors and minimal props.",
+    "Character posing is static with minimal expressive acting or dynamic motion.",
+    "Lack of visual effects, detailed lighting, and environmental depth."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
