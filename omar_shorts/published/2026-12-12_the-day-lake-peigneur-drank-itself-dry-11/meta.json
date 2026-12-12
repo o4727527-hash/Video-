@@ -1,0 +1,22 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Day Lake Peigneur Drank Itself Dry",
+  "description": "In 1980, an oil rig accidentally drilled into an underground salt mine beneath a Louisiana lake. The resulting vortex drained the entire lake and swallowed platforms, barges, and land in hours.\n\nSources: US Geological Survey; Mining Safety and Health Administration; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#disaster",
+    "#louisiana",
+    "#science",
+    "#engineering"
+  ],
+  "duration_s": 57.6,
+  "publish_ok": true,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Lake Peigneur drilling disaster, 1980",
+  "folder": "omar_shorts/published/2026-12-12_the-day-lake-peigneur-drank-itself-dry",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261212-11/video.mp4"
+}
