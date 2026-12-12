@@ -1,0 +1,709 @@
+{
+  "title": "The Little Seed That Broke a World",
+  "description": "The story of a tiny seed that revolutionized medicine and nutrition.",
+  "hashtags": [
+    "#science",
+    "#history",
+    "#breakthrough"
+  ],
+  "cast": [
+    {
+      "id": "seed",
+      "color": "#E99675",
+      "hat": "beanie",
+      "prop": "box"
+    },
+    {
+      "id": "scientist",
+      "color": "#2E4A9E",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "nutritionist",
+      "color": "#1F7A7A",
+      "hat": "cap",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The seed was nestled in a small container, waiting for its chance to bloom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "scientist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "nutritionist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "follow": "seed"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 54209262
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It floated along with the wind, traveling from one place to another.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "scientist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "nutritionist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "follow": "seed"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 54209262
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It was taken to the highest point on Earth, a journey of 54, 209, 262 miles.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "scientist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "nutritionist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "follow": "seed"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 54209262
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This was its purpose, to reach a place that could transform it into a seed of change.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "scientist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "nutritionist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "follow": "seed"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 54209262
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed, unlike any other, was a curiosity, a chance discovery that piqued the interest of scientists.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "scientist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "nutritionist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "follow": "seed"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 54209262
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It was chosen from a container, not a lab, hinting at its extraordinary nature.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "scientist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "nutritionist",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "follow": "seed"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 54209262
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This was the seed that was not ordinary, the beginning of a quest that would revolutionize the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The journey, spanning 54, 209, 262 miles, was a testament to its potential impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This moment was a turning point, where the seed proved that tiny things can indeed make a big difference.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed had been collected at the peak of the Himalayas, its journey taking it through extreme conditions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As it traveled upward, the air grew thinner, the temperature plummeted, and the seed faced unimaginable challenges.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Yet, despite the harsh environment, the little seed found a way to survive, growing into a powerful symbol of resilience.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This discovery was a turning point, as it demonstrated that even the tiniest things can have the most profound impact on the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a moment that would make history, as this seed proved that tiny things can have a big impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a moment that would make history, as this seed proved that tiny things can have a big impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a moment that would make history, as this seed proved that tiny things can have a big impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a moment that would make history, as this seed proved that tiny things can have a big impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a moment that would make history, as this seed proved that tiny things can have a big impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
