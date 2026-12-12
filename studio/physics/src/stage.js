@@ -4,6 +4,7 @@
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+import { makePost } from "./post.js";
 import { makeFigure, applyFace as applyToon, poseFigure as poseToon, TOD, SKIN, HAIR, CLOTH, GROUND, EMO } from "./toon.js";
 
 const W = 540, H = 960;
@@ -12,6 +13,7 @@ renderer.setPixelRatio(1); renderer.setSize(W, H);
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 document.body.appendChild(renderer.domElement);
+const post = makePost(renderer, W, H);
 const pmrem = new THREE.PMREMGenerator(renderer);
 const ENV = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 const loader = new GLTFLoader();
@@ -175,7 +177,7 @@ async function buildHero(s, T) {
   if (s.glb) { const g2 = await loadGLB(s.glb); if (g2) { g2.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; if (o.material) o.material.envMapIntensity = 1.2; } }); const holder = new THREE.Group(); holder.add(g2); fitGLB(g2, s.heroSize || 1.6); scene.add(holder); heroObj = holder; } }
 }
 function buildTerrain(s, T) {
-  const P = s.terrain || {}; const slope = P.slope ?? .5; scene.background = new THREE.Color("#12392a"); scene.fog = new THREE.Fog(new THREE.Color("#12392a"), 20, 60);
+  const P = s.terrain || {}; const slope = P.slope ?? .5; { const cv = document.createElement("canvas"); cv.width = 4; cv.height = 256; const g = cv.getContext("2d"); const gr = g.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, "#4f95e0"); gr.addColorStop(.6, "#bfe3f5"); gr.addColorStop(1, "#f6efd2"); g.fillStyle = gr; g.fillRect(0, 0, 4, 256); const bt = new THREE.CanvasTexture(cv); bt.colorSpace = THREE.SRGBColorSpace; scene.background = bt; } scene.fog = new THREE.Fog(new THREE.Color("#cfe8f0"), 30, 90);
   addLights({ ...T, si: 2.6, amb: 1.0, dir: [-6, 9, 5] }, 12); scene.environment = ENV;
   const Wd = 16, D = 10, surf = (x, z) => slope * (D / 2 - z) * .55 + .15 * Math.sin(x * .55 + z * .4) + .08 * Math.sin(x * 1.3 - z);
   const geo = new THREE.PlaneGeometry(Wd, D, 64, 40); geo.rotateX(-Math.PI / 2); const p = geo.attributes.position;
@@ -243,6 +245,11 @@ window.__frame = ({ u, talk, blink, beat, t, kind }) => {
     f.scale.setScalar((view === "terrain" ? .8 : 1) * (1 + Math.sin(t * 2 + i) * .006));
   });
   updateFx(t);
-  renderer.render(scene, cam);
+  // dutch roll + slow push (reference camera grammar)
+  const roll = kind === "tilt_up" ? .07 * (1 - Math.exp(-5 * u)) : kind === "crash_zoom" ? .05 * Math.exp(-4 * u) : .012 * Math.sin(u * 3.1);
+  cam.rotateZ(roll);
+  const fd = cam.position.distanceTo(new THREE.Vector3(view === "hero" ? 0 : cast.length ? 0 : 0, view === "hero" ? .9 : view === "terrain" ? .3 : 1.7, 0));
+  post.params({ focus: fd, cInf: view === "terrain" ? 3 : view === "hero" ? 5.5 : sh === "wide" ? 4 : 7 });
+  post.render(scene, cam, [...cast, ...fxs]);
   return true;
 };

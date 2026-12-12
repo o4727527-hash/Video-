@@ -207,15 +207,22 @@ x_body = cyl(0.17,0.4, at=(0,0,0.32)) | mat("body", color=(0.75,0.77,0.82), meta
 x_ring = torus(0.18,0.02, at=(0,0,0.4)) | mat("ring", color=(0.9,0.7,0.2), metallic=0.9, roughness=0.3)
 x_core = sphere(0.09, at=(0,0,0.62)) | mat("core", color=(0.3,0.9,1.0), emissive=(0.2,0.8,1.0))""",
 }
-HERO_KEYS = (("can", ("can", "canister", "jerry", "fuel", "tank", "bottle")), ("cannon", ("cannon", "gun", "artillery", "mortar")), ("ball", ("ball", "bomb", "shell", "grenade", "shot")),
+HERO_KEYS = (("cannon", ("cannon", "cannons", "gun", "artillery", "mortar")), ("can", ("can", "canister", "jerrycan", "jerry", "fuel", "tank", "bottle")), ("ball", ("ball", "bomb", "shell", "grenade", "shot")),
              ("barrel", ("barrel", "keg", "cask")), ("ship", ("ship", "boat", "galleon", "vessel")), ("tower", ("tower", "lighthouse", "castle", "building")),
              ("tripod", ("level", "tripod", "frame", "a-frame", "tool")))
 
 
 def hero_template(name=""):
     n = (name or "").lower()
+    import re
+    toks = set(re.findall(r"[a-z]+", n))
+    if n.strip().rstrip("s").endswith("ball") or ("ball" in n and "cannon" not in toks):
+        return HERO["ball"]
+    for key, words in HERO_KEYS:          # whole words first (so "cannon" is not a "can")
+        if any(w in toks for w in words):
+            return HERO[key]
     for key, words in HERO_KEYS:
-        if any(w in n for w in words):
+        if any(w in n for w in words if len(w) > 3):
             return HERO[key]
     return HERO["device"]
 
