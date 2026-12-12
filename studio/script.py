@@ -46,11 +46,11 @@ def prompt(ctype, style, director, vocab, used, feedback="", mode="2d", sculta_s
 For at most 6 scenes where a landmark matters (a ship, tower, bridge, vehicle, building, monument) add an optional "set3d" field with Sculta-Pipe code (max 12 lines, variable names must start with x_, Z up, metres) placing that landmark BEHIND the characters: x in -12..12, y in 6..24, never near the origin (characters stand at the origin and the camera looks toward +y). Always give every object a mat(name,color=(r,g,b)). Language reference:
 {sculta_spec}
 """ if mode == "3d" else ""
-    return f"""You write 60-80 second vertical English YouTube Shorts for an EXPLAINER channel: clean 3D / flat-vector motion graphics that show how things really work (hero 3D objects on a podium, simple white-headed stick-figure people, cutaway terrain, blueprint-style icons and flags).
+    return f"""You write 55-60 second vertical English YouTube Shorts for an EXPLAINER channel: clean 3D / flat-vector motion graphics that show how things really work (hero 3D objects on a podium, simple white-headed stick-figure people, cutaway terrain, blueprint-style icons and flags).
 CONTENT TYPE TODAY: {LABEL[ctype]}.
 STRUCTURE: scene 1 = a hook QUESTION or a shocking claim that works in 2 seconds. Then the mechanism/steps/levels in order (one clear idea per scene, each scene shows exactly what its text says), then a twist, and the LAST scene is a question or surprising fact that makes people comment. For "levels" use level objects {{"n","of","label"}} on every level scene (weakest first).
 RULES: only TRUE, checkable facts (real physics, real numbers, real history, real products); simple words; present tense; short punchy sentences. Never invent statistics. If a number is approximate say "about".
-The voiceover is the concatenation of every scene's "text": it MUST total 150-200 words (target 170) across 26-32 scenes (new scene every 2-3 seconds, 3-9 words each).
+The voiceover is the concatenation of every scene's "text": it MUST total 125-155 words (target 140) across 22-28 scenes (new scene every 2-3 seconds, 3-9 words each).
 VISUAL DIRECTION (this is what makes the video look professional - decide per scene):
 - "view":"hero" = the main object big on a podium with a turntable spin (use for: the object being explained, each level, a part being named). Needs "hero" = an id from "heroes". Use at least 8 hero scenes if the story has an object; reuse the same hero id across scenes (max 4 heroes).
 - "view":"terrain" = a cutaway slope with soil layers, grass, rain and glowing guide lines (use ONLY for land/farming/water-flow/erosion/geology stories, set "terrain").
@@ -121,8 +121,8 @@ def problems(s):
     out = []
     sc = s.get("scenes") or []
     words = sum(len(x.get("text", "").split()) for x in sc)
-    if not 150 <= words <= 200:
-        out.append(f"voiceover has {words} words, need 150-200")
+    if not 125 <= words <= 155:
+        out.append(f"voiceover has {words} words, need 125-155")
     if not 24 <= len(sc) <= 34:
         out.append(f"{len(sc)} scenes, need 26-32")
     ids = {c.get("id") for c in s.get("cast", [])}

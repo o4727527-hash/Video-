@@ -80,12 +80,12 @@ def main():
     tokens = sc["voiceover"].split()
     log(f"script: '{sc['title']}' {len(tokens)} words, {len(sc['scenes'])} scenes")
 
-    # --- voice (Kokoro am_adam); adjust speed once so the video lands in 60-80 s
+    # --- voice (Kokoro am_adam); adjust speed once so the video lands in 55-60 s
     wav = work / "voice.wav"
     speed = 1.0
     dur, engine = V.synth(sc["voiceover"], str(wav), speed=speed, stub=a.stub)
-    if not a.stub and not (62 <= dur + 0.7 <= 78):
-        speed = float(np.clip(dur / 68.0, 0.85, 1.18))
+    if not a.stub and not (55.5 <= dur + 0.7 <= 59.5):
+        speed = float(np.clip(dur / 57.0, 0.8, 1.3))
         dur, engine = V.synth(sc["voiceover"], str(wav), speed=speed)
     log(f"voice: {engine} speed={speed:.2f} duration={dur:.1f}s")
     tok_times, align_engine = V.timings(str(wav), tokens, dur, stub=a.stub)
@@ -132,11 +132,11 @@ def main():
             stage.close()
 
     # --- verdict + files
-    dur_ok = 60 <= total <= 80
+    dur_ok = 55 <= total <= 60
     fact_ok = fact["verdict"] in ("VERIFIED", "FIXED")
     ok = (not a.stub) and engine.startswith("kokoro") and fact_ok and qa["score"] >= 0.85 and dur_ok and not notes
     if not dur_ok:
-        notes.append(f"duration {total:.1f}s outside 60-80 s")
+        notes.append(f"duration {total:.1f}s outside 55-60 s")
     if a.stub:
         notes.append("STUB RUN: never publish")
     folder, meta = P.write(out, sc, ctype, style, qa, fact, engine, total, first, mp4, ok, notes, libs_used, today)

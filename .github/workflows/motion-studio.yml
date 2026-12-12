@@ -1,4 +1,4 @@
-name: Motion Studio - Daily Short
+name: Omar's New year's 2027
 
 # NEW workflow. It does not touch daily.yml / daily_video.yml / make-short-3d.yml or the factory workflows.
 # Pipeline: Gemini script -> fact-check -> Kokoro-82M (am_adam) -> motion engine (7 repos, see studio/README.md)
