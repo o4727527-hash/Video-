@@ -1,0 +1,38 @@
+{
+  "title": "The Spy Who Fooled Hitler With 27 Fake Agents",
+  "thumb_text": "Hitler's Fake Spy",
+  "description": "Juan Pujol García created 27 fake agents to trick Nazi Germany about D-Day, saving thousands of Allied lives. For his unbelievable deception, he earned medals from both the British and the Germans.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WorldWar2",
+    "#DoubleAgent"
+  ],
+  "topic": "The Double Agent Who Won Both Sides' Medals - Juan Pujol García tricked the Nazis about D-Day using a fictional network of 27 fake spies, earning both the German Iron Cross and the British MBE.",
+  "date": "2026-12-12",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 85.7,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.mi5.gov.uk/agent-garbo",
+      "https://www.nationalarchives.gov.uk/education/resources/dday/agent-garbo/"
+    ],
+    "issues": [
+      "The Iron Cross Second Class and the MBE were significant honors, but neither was the 'top medal' of its respective nation (e.g., the Knight's Cross in Germany or the Victoria Cross in the UK).",
+      "Describing him as the 'only person in history to receive top medals' is hyperbolic; it is more accurate to state he was decorated by both the Axis and Allied powers during WWII."
+    ]
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Captions in several frames have black text instead of the required single white caption word.",
+    "Frame 2 character is too small relative to the environment and the curtain background feels somewhat flat.",
+    "Frames 3, 4, and 5 have very plain, repetitive wooden floor backgrounds with minimal depth.",
+    "Frame 8 caption 'Cross.' includes a period, breaking the single-word format."
+  ],
+  "publish_ok": false
+}
