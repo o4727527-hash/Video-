@@ -1,0 +1,22 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When a Molasses Tsunami Flooded Boston",
+  "description": "In 1919, a colossal industrial tank ruptured in Boston, releasing a deadly wave of molasses over the city. The disaster reshaped modern engineering oversight and building regulations across America.\n\nSources: Stephen Puleo, Dark Tide: The Great Boston Molasses Flood of 1919; Library of Congress - Boston Molasses Flood; Scientific American Historical Archives",
+  "hashtags": [
+    "#history",
+    "#boston",
+    "#disaster",
+    "#engineering",
+    "#facts"
+  ],
+  "duration_s": 57.7,
+  "publish_ok": true,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.8-flash",
+  "topic": "Great Molasses Flood, Boston 1919",
+  "folder": "omar_shorts/published/2026-12-12_when-a-molasses-tsunami-flooded-boston",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261212-13/video.mp4"
+}
