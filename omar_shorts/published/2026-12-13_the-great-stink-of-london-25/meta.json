@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Great Stink of London",
+  "description": "Discover how the unbearable summer heat of eighteen fifty-eight brought parliamentary business to a staggering halt in London.\n\nSources: The Great Stink of London by Stephen Halliday; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#london",
+    "#victorian",
+    "#science"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 53.37,
+    "audio_mean_db": -15.9,
+    "caption_frames": "21/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Great Stink of London, 1858",
+  "folder": "omar_shorts/published/2026-12-13_the-great-stink-of-london",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-25/video.mp4"
+}
