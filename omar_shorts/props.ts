@@ -172,8 +172,6 @@ const ZONES: Record<string, [number, number, number, number]> = {
 const BIG = new Set(["tower", "tank", "hut", "wave", "skyscraper", "airship", "whale", "ship", "lighthouse", "smokestack", "rocket", "balloon", "airplane", "mast", "sea_stack", "house", "tent", "dock"]);
 export type Occ = { g: THREE.Object3D; r: number };
 
-const BIG = new Set(["tank", "tower", "rocket", "smokestack", "skyscraper", "ship", "airship", "lighthouse", "whale", "wave", "mast", "airplane", "balloon", "house", "hut"]);
-
 export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
   const r = rng(seed);
   const occ: Occ[] = (root.userData.occ ??= []);
@@ -188,8 +186,7 @@ export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
       const part: PartFn = (geo, mat, x, y, zz, rx = 0, ry = 0, rz = 0) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, zz); m.rotation.set(rx, ry, rz); m.castShadow = m.receiveShadow = true; g.add(m); return m; };
       b(g, part, o, r);
       const left = (z[0] + z[1]) / 2 < 0;
-      const big = BIG.has(o.kind) && !(o.zone ?? "").startsWith("far") ? 1 : 0;
-      g.position.set((z[0] + r() * (z[1] - z[0])) * (big ? 1.5 : 1), 0, (z[2] + r() * (z[3] - z[2])) - (big ? 7 : 0));
+      g.position.set(z[0] + r() * (z[1] - z[0]), 0, z[2] + r() * (z[3] - z[2]));
       g.rotation.y = (o.zone ?? "").startsWith("far") ? 0 : (left ? 0.5 : -0.5) + (r() - 0.5) * 0.4;
       g.scale.setScalar((o.scale ?? 1) * (0.9 + r() * 0.25) * (BIG.has(o.kind) && !zn.startsWith("far") && !zn.startsWith("mid") ? 0.85 : 1));
       root.add(g);
