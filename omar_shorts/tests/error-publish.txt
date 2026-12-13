@@ -1,3 +1,4 @@
+
 Service restarts being deferred:
  systemctl restart hosted-compute-agent.service
 
@@ -8,33 +9,32 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "The Hindenburg Disaster",
-  "description": "A short narration about the fiery 1937 end of the German passenger airship Hindenburg in New Jersey.\n\nSources: Encyclop\u00e6dia Britannica; U.S. National Archives",
+  "title": "The Great Stink of London",
+  "description": "Discover how a terrible Victorian odor forced politicians to finally fix their city's sanitation system. This short recounts the historic event using verified historical facts.\n\nSources: Encyclopaedia Britannica; Parliamentary Archives",
   "hashtags": [
     "#history",
-    "#airship",
-    "#hindenburg",
-    "#1937"
+    "#london",
+    "#victorian",
+    "#science",
+    "#facts"
   ],
-  "duration_s": 57.37,
-  "publish_ok": false,
+  "duration_s": 57.63,
+  "publish_ok": true,
   "qa": {
-    "duration": 57.37,
-    "size_mb": 50.38,
-    "audio_mean_db": -15.7,
-    "caption_frames": "19/22",
-    "shots": 22
+    "duration": 57.63,
+    "size_mb": 49.33,
+    "audio_mean_db": -16.4,
+    "caption_frames": "18/21",
+    "shots": 21
   },
-  "qa_issues": [
-    "audio clips"
-  ],
+  "qa_issues": [],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
   "llm": "gemini-3.5-flash-lite",
-  "topic": "Hindenburg fire, 1937",
-  "folder": "omar_shorts/published/2026-12-13_the-hindenburg-disaster",
+  "topic": "Great Stink of London, 1858",
+  "folder": "omar_shorts/published/2026-12-13_the-great-stink-of-london",
   "video_url": null
 }
-Quality gate failed: audio clips
+a release with the same tag name already exists: omar-20261213-25
