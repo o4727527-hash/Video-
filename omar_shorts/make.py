@@ -389,6 +389,31 @@ Make every world DENSE like a game set: at least 6 props in the near zones (left
 Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words."""
 
 
+KEYWORD_PROPS = [  # words in the narration -> props that must stand in the scene (the LLM often forgets them)
+    (r"whale", ["whale"], None), (r"\bships?\b|\bboats?\b|navy|vessel|pirate|sail", ["ship", "mast"], None), (r"cannon", ["cannon", "cannonballs"], None), (r"balloon|montgolfier", ["balloon"], None),
+    (r"rocket|shuttle|nasa|launch|orbit|apollo|challenger", ["rocket"], None), (r"airship|zeppelin|hindenburg", ["airship"], None), (r"airplane|aircraft|\bplane\b|\bjet\b|glider|pilot|flight", ["airplane"], None),
+    (r"lighthouse", ["lighthouse"], None), (r"castle|\bfort\b|fortress|tower", ["tower"], None), (r"\bfires?\b|flame|burn|blaze", ["campfire"], None), (r"molasses|\boil\b|tank|gas|chemical|reactor|sulfur", ["tank"], "STORAGE"),
+    (r"bomb|explosi|dynamite|gunpowder|\btnt\b", ["bomb", "barrel"], "TNT"), (r"treasure|gold|chest", ["chest"], None), (r"cargo|crate|supplies|shipment", ["crate"], "CARGO"), (r"tent|camp|army|soldier", ["tent"], None),
+    (r"farm|harvest|\bhay\b|crops", ["hay"], None), (r"flood|tsunami|\bwave\b|tidal", ["wave"], None), (r"skyscraper|office|citicorp|city", ["skyscraper"], None), (r"dock|harbou?r|\bport\b|pier", ["dock"], None),
+    (r"bridge", ["rock"], None), (r"stadium|crowd|festival|parade", ["flag"], None), (r"workshop|factory|forge|furnace|foundry", ["hut"], "WORKSHOP"),
+]
+ZONES_NEAR = ["back", "right_back", "left_back", "right", "left"]
+
+
+def add_story_props(worlds, shots):
+    text = " ".join(x["text"] for x in shots).lower()
+    found = []
+    for pat, kinds, label in KEYWORD_PROPS:
+        if re.search(pat, text):
+            found += [(k, label) for k in kinds]
+    for wi, w in enumerate(worlds):
+        have = {p["kind"] for p in w["props"]}
+        for j, (k, label) in enumerate(found[: 4 + wi]):
+            if k not in have:
+                w["props"].append({"kind": k, "zone": ZONES_NEAR[(j + wi) % len(ZONES_NEAR)], "count": 1 if k in ("whale", "ship", "airship", "tower", "balloon", "rocket", "airplane", "tank", "hut", "lighthouse", "wave") else 2,
+                                   "scale": 1.5 if k in ("whale", "airship", "rocket", "tank", "airplane", "hut") else 1.1, "color": None, "color2": None, "label": label})
+
+
 def clean_direction(d, shots):
     """Validates and repairs the director's answer; raises ValueError if it cannot be used."""
     pick = lambda v, ok, dflt=None: v if v in ok else (ok[0] if dflt is None else dflt)
@@ -458,6 +483,11 @@ def clean_direction(d, shots):
                     "shake": num(r.get("shake"), 0, 1, None), "characters": chars, "sfx": sfx, "text": sh["text"]})
     if len({x["camera"] for x in out}) < 5:
         raise ValueError("camera variety too low")
+    add_story_props(worlds, shots)
+    cycle = ["walk", "wave", "jump", "run", "march", "flee", "hammer"]  # nobody stands still for three shots in a row
+    for i, x in enumerate(out):
+        if x["camera"] not in ("close", "extreme_close") and all(c["action"] == "stand" for c in x["characters"]) and (i % 3 != 2):
+            x["characters"][0]["action"] = cycle[i % len(cycle)] if x["characters"][0]["expr"] not in ("sleepy",) else "stand"
     return {"worlds": worlds, "cast": cast, "scenes": out}
 
 

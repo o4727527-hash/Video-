@@ -158,6 +158,8 @@ const BUILDERS: Record<string, (g: THREE.Group, p: PartFn, o: PropSpec, r: () =>
     p(new THREE.BoxGeometry(0.9, 0.7, 2.6), lit("#6b4a2c"), 0, 4.9, 0.5);
   },
   dock(g, p, o) { p(new THREE.BoxGeometry(3, 0.3, 8), lit(o.color ?? "#8a5a3c"), 0, 0.15, 0); for (const sx of [-1, 1]) for (const z of [-3, 0, 3]) p(new THREE.CylinderGeometry(0.15, 0.15, 1.6, 6), lit("#6b4a2c"), sx * 1.4, 0.4, z); },
+  bush(g, p, o, r) { p(new THREE.IcosahedronGeometry(0.7, 1), lit(o.color ?? "#4f9e45"), 0, 0.5, 0).scale.set(1.3, 0.8, 1); p(new THREE.IcosahedronGeometry(0.5, 1), lit(o.color ?? "#5cae4c"), 0.6, 0.35, 0.2); },
+  flower(g, p, o, r) { for (let i = 0; i < 4; i++) { const x = (r() - 0.5) * 0.7, z = (r() - 0.5) * 0.7; p(new THREE.CylinderGeometry(0.02, 0.02, 0.4, 4), lit("#4f9e45"), x, 0.2, z); p(new THREE.SphereGeometry(0.1, 8, 6), flat(["#f2c230", "#e2453c", "#f4f1ea", "#c06ad0"][i]), x, 0.45, z); } },
   ladder(g, p, o) { for (const s of [-1, 1]) p(new THREE.BoxGeometry(0.1, 3, 0.1), lit(WOOD), s * 0.35, 1.5, 0); for (let i = 0; i < 6; i++) p(new THREE.BoxGeometry(0.7, 0.08, 0.08), lit(WOOD), 0, 0.4 + i * 0.5, 0); },
 };
 export const PROP_KINDS = Object.keys(BUILDERS);
@@ -200,4 +202,13 @@ export function extraBase(place: string, g: THREE.Group, r: () => number) {
   const water = new THREE.Mesh(new THREE.PlaneGeometry(700, 700), flat("#1f93c4")); water.rotation.x = -Math.PI / 2; water.position.y = -0.4; g.add(water);
   const sand = new THREE.Mesh(new THREE.CylinderGeometry(22, 25, 0.8, 40), lit("#e7cf98")); sand.position.y = -0.4; sand.receiveShadow = true; g.add(sand);
   return true;
+}
+
+/** small ground clutter so a field never looks bare */
+export function addClutter(root: THREE.Group, place: string, seed: number) {
+  if (["room", "snow", "desert"].includes(place)) return;
+  const kinds = place === "town" || place === "harbor" || place === "ship" || place === "bridge" ? ["crate", "barrel", "rock"] : ["bush", "flower", "rock", "bush"];
+  const list: PropSpec[] = kinds.map((k, i) => ({ kind: k, zone: ["left", "right", "left_back", "right_back"][i % 4], count: 3, scale: k === "flower" ? 1.6 : 0.8 }));
+  list.push({ kind: kinds[0], zone: "scatter", count: 6, scale: 0.9 });
+  addProps(root, list, seed);
 }

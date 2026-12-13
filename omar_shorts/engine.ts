@@ -3,7 +3,7 @@
 import * as THREE from "three";
 import { EffectComposer, RenderPass, EffectPass, ToneMappingEffect, ToneMappingMode } from "postprocessing";
 import { Pen, bodyFront, SKINS, fxBurst, fxSplash, fxPuff, fxStars, fxRing, type Outfit } from "tpl/toon";
-import { addProps, extraBase, makeForeground, type PropSpec } from "./props";
+import { addProps, addClutter, extraBase, makeForeground, type PropSpec } from "./props";
 import { Batch, house } from "tpl/build";
 import { grassHD, cobbleHD, planksHD, cloudHD, rep, rng, CLOUD_DAY, CLOUD_GOLD } from "tpl/paint";
 import { TONE, twoTone, untone } from "tpl/shade";
@@ -135,18 +135,22 @@ const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7
 const INKC = "#241726";
 function fxBoom(g: CanvasRenderingContext2D, u: number, kind: string) {
   g.clearRect(0, 0, 700, 700);
-  const fade = 1, grow = 1 - Math.pow(1 - Math.min(1, u * 1.6), 3);
-  g.globalAlpha = Math.max(0, fade); g.lineJoin = "round";
+  const grow = 1 - Math.pow(1 - Math.min(1, u * 1.6), 3);
+  g.lineJoin = "round";
   const cx = kind === "boom" ? 350 : 250, cy = kind === "boom" ? 360 : 300, R = (kind === "boom" ? 250 : 170) * grow;
-  const blob = (x: number, y: number, r: number, fill: string, w: number) => { g.beginPath(); g.arc(x, y, Math.max(1, r), 0, Math.PI * 2); g.fillStyle = fill; g.fill(); g.lineWidth = w; g.strokeStyle = INKC; g.stroke(); };
-  for (let i = 0; i < 9; i++) { const a = (i / 9) * Math.PI * 2 + 0.4, d = R * (0.55 + 0.25 * Math.sin(i * 2.3)) + u * 40; blob(cx + Math.cos(a) * d, cy + Math.sin(a) * d * 0.9 - u * 60, R * 0.36, i % 2 ? "#7b7487" : "#9a93a8", 8); }
+  // each colour layer is drawn as one merged shape: outline pass first, fill pass on top, so only the outer contour shows
+  const layer = (blobs: [number, number, number][], fill: string, w: number) => {
+    g.fillStyle = INKC; for (const [x, y, r] of blobs) { g.beginPath(); g.arc(x, y, Math.max(1, r) + w, 0, Math.PI * 2); g.fill(); }
+    g.fillStyle = fill; for (const [x, y, r] of blobs) { g.beginPath(); g.arc(x, y, Math.max(1, r), 0, Math.PI * 2); g.fill(); }
+  };
+  const ring = (n: number, d: number, r: number, off = 0, wob = 0.2): [number, number, number][] => Array.from({ length: n }, (_, i) => { const a = (i / n) * Math.PI * 2 + off, dd = d * (1 + wob * Math.sin(i * 2.7)); return [cx + Math.cos(a) * dd, cy + Math.sin(a) * dd * 0.92 - u * 50, r]; });
+  layer(ring(9, R * 0.62 + u * 40, R * 0.38, 0.4), "#8d869c", 9);
   if (kind === "boom") {
-    for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2, d = R * (0.5 + 0.12 * Math.sin(i * 3.1)); blob(cx + Math.cos(a) * d * 0.8, cy + Math.sin(a) * d * 0.8, R * 0.36, "#e8582a", 9); }
-    for (let i = 0; i < 7; i++) { const a = (i / 7) * Math.PI * 2 + 0.3; blob(cx + Math.cos(a) * R * 0.3, cy + Math.sin(a) * R * 0.3, R * 0.3, "#ff9a2e", 7); }
-    blob(cx, cy, R * 0.34, "#ffe27a", 6);
-    if (u < 0.2) { g.globalAlpha = 1 - u / 0.2; blob(cx, cy, R * 1.1, "#fff6d0", 0); }
+    layer(ring(10, R * 0.5, R * 0.36), "#e8582a", 8);
+    layer(ring(7, R * 0.3, R * 0.28, 0.3), "#ff9a2e", 7);
+    layer([[cx, cy - u * 20, R * 0.3]], "#ffe27a", 6);
+    if (u < 0.18) { g.globalAlpha = 1 - u / 0.18; g.fillStyle = "#fff6d0"; g.beginPath(); g.arc(cx, cy, R * 1.05, 0, Math.PI * 2); g.fill(); g.globalAlpha = 1; }
   }
-  g.globalAlpha = 1;
 }
 function fxCard(kind: string) {
   const [cw, ch, w] = FXSIZE[kind];
@@ -190,6 +194,7 @@ function setup(s: Shot, idx: number) {
   }
   const wg = world(place, s.world * 13 + 5);
   addProps(wg, ws.props ?? [], s.world * 31 + 7);
+  addClutter(wg, place, s.world * 17 + 3);
   scene.add(wg);
   const sun = new THREE.DirectionalLight(L.sunCol, L.sunI);
   const el = THREE.MathUtils.degToRad(Math.max(L.el, 18)), az = THREE.MathUtils.degToRad(time === "day" ? 75 : 40);
