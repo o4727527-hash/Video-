@@ -1,4 +1,3 @@
-Service restarts being deferred:
  systemctl restart hosted-compute-agent.service
 
 No containers need to be restarted.
@@ -8,33 +7,34 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "The Day a Harbor Exploded",
-  "description": "A brief look at the catastrophic 1917 Halifax Explosion and its aftermath.\n\nSources: Encyclopaedia Britannica; Canadian War Museum archives",
+  "title": "History's First Air Passengers",
+  "description": "Discover the incredible story of the first hot air balloon passengers in history. Find out how a sheep, duck, and rooster took to the skies in seventeen eighty-three.\n\nSources: Library of Congress; Encyclopedia Britannica",
   "hashtags": [
     "#history",
-    "#halifax",
-    "#1917",
-    "#historicalevents"
+    "#science",
+    "#france",
+    "#flight",
+    "#shorts"
   ],
-  "duration_s": 13.13,
+  "duration_s": 57.4,
   "publish_ok": false,
   "qa": {
-    "duration": 13.13,
-    "size_mb": 16.92,
-    "audio_mean_db": -15.0,
-    "caption_frames": "5/5",
-    "shots": 5
+    "duration": 57.4,
+    "size_mb": 40.73,
+    "audio_mean_db": -17.5,
+    "caption_frames": "16/22",
+    "shots": 22
   },
   "qa_issues": [
-    "audio clips"
+    "captions missing in too many shots (16/22)"
   ],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
   "llm": "gemini-3.5-flash-lite",
-  "topic": "Halifax Explosion, 1917",
-  "folder": "omar_shorts/published/2026-12-13_the-day-a-harbor-exploded",
+  "topic": "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
+  "folder": "omar_shorts/published/2026-12-13_history-s-first-air-passengers",
   "video_url": null
 }
-Quality gate failed: audio clips
+Quality gate failed: captions missing in too many shots (16/22)
