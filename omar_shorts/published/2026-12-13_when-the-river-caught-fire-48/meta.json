@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When the River Caught Fire",
+  "description": "Discover how a heavily polluted Ohio river burst into flames in nineteen sixty-nine. This shocking event helped spark the modern environmental movement.\n\nSources: EPA history archives; Time magazine reports",
+  "hashtags": [
+    "#history",
+    "#environment",
+    "#cleveland",
+    "#cuyahogariver",
+    "#shorts"
+  ],
+  "duration_s": 57.4,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.4,
+    "size_mb": 53.71,
+    "audio_mean_db": -17.0,
+    "caption_frames": "19/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Cuyahoga River fire, 1969",
+  "folder": "omar_shorts/published/2026-12-13_when-the-river-caught-fire",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-48/video.mp4"
+}
