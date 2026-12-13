@@ -1,0 +1,2156 @@
+{
+  "title": "The Day It Rained Blubber",
+  "description": "An Oregon beach cleanup in the seventies involved a stranded whale and a massive pile of dynamite. The resulting explosion sent falling debris everywhere.",
+  "hashtags": [
+    "#history",
+    "#oregon",
+    "#truefacts"
+  ],
+  "sources": [
+    "Oregon Highway Division archives",
+    "KATU news footage"
+  ],
+  "sentences": [
+    "They tried to remove a stranded sea mammal with explosives.",
+    "It happened on an Oregon beach during the seventies.",
+    "Workers placed a massive box of dynamite beneath the carcass.",
+    "Everyone stepped back to watch the strange demolition.",
+    "The heavy blast echoed loudly across the empty shore.",
+    "Chunks of heavy blubber flew high into the air.",
+    "A shower of decaying meat rained down upon the crowd.",
+    "One falling piece completely crushed a parked automobile.",
+    "Luckily nobody on the beach was injured by falling debris.",
+    "Unluckily a nearby car was completely totaled by fat.",
+    "Imagine shaking a heavily carbonated soda bottle too hard.",
+    "The trapped gas simply needed a sudden escape route.",
+    "This disaster created strict new rules for public beach management.",
+    "Authorities now bury large marine mammals instead of blowing them up."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "The exploding whale, Oregon 1970",
+  "worlds": [
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#5b92e5",
+        "mid": "#85b4f2",
+        "hor": "#dce8fa"
+      },
+      "props": [
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#787672",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#8c5830",
+          "color2": null,
+          "label": "DYNAMITE"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 4,
+          "scale": 0.9,
+          "color": "#544335",
+          "color2": null,
+          "label": "FUSE"
+        },
+        {
+          "kind": "fence",
+          "zone": "back",
+          "count": 5,
+          "scale": 1.0,
+          "color": "#b59879",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#ffffff",
+          "color2": null,
+          "label": "BEACH"
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#5e6670",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_right",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#395e38",
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "harbor",
+      "time": "day",
+      "sky": {
+        "top": "#487ab8",
+        "mid": "#729ed9",
+        "hor": "#c8defc"
+      },
+      "props": [
+        {
+          "kind": "cart",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.3,
+          "color": "#734b29",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#4a3c31",
+          "color2": null,
+          "label": "OIL"
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 4,
+          "scale": 0.9,
+          "color": "#9e714b",
+          "color2": null,
+          "label": "PARTS"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#262524",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.6,
+          "color": "#333230",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "wave",
+          "zone": "far_left",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#548bd6",
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#6188bd",
+        "mid": "#95b5df",
+        "hor": "#e3ecfb"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#c2574e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#d6aa5c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#634731",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#ffffff",
+          "color2": null,
+          "label": "OREGON"
+        },
+        {
+          "kind": "tank",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#667078",
+          "color2": null,
+          "label": "SODA"
+        },
+        {
+          "kind": "rock",
+          "zone": "far_right",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#827e77",
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Engineer",
+      "skin": 1,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#cc3333",
+      "pants": "#224488",
+      "boots": "#111111",
+      "hat_color": "#ffcc00",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#111111",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Bystander",
+      "skin": 2,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#448844",
+      "pants": "#885522",
+      "boots": "#332211",
+      "hat_color": "#333333",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Official",
+      "skin": 0,
+      "build": "stout",
+      "hat": "bowler",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#333355",
+      "pants": "#222222",
+      "boots": "#000000",
+      "hat_color": "#111122",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Kid",
+      "skin": 1,
+      "build": "kid",
+      "hat": "beanie",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#ddaa22",
+      "pants": "#336699",
+      "boots": "#443322",
+      "hat_color": "#cc33cc",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.625,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "They tried to remove a stranded sea mammal with"
+    },
+    {
+      "start": 2.625,
+      "end": 5.297,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "explosives. It happened on an"
+    },
+    {
+      "start": 5.297,
+      "end": 7.933,
+      "world": 0,
+      "camera": "side",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "walk",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "Oregon beach during the seventies."
+    },
+    {
+      "start": 7.933,
+      "end": 10.825,
+      "world": 0,
+      "camera": "low",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.3
+        }
+      ],
+      "text": "Workers placed a massive box of dynamite beneath the"
+    },
+    {
+      "start": 10.825,
+      "end": 13.615,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "carcass. Everyone stepped back to"
+    },
+    {
+      "start": 13.615,
+      "end": 15.946,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "watch the strange demolition."
+    },
+    {
+      "start": 15.946,
+      "end": 18.68,
+      "world": 0,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "The heavy blast echoed loudly across the empty"
+    },
+    {
+      "start": 18.68,
+      "end": 21.226,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "shore. Chunks of heavy blubber"
+    },
+    {
+      "start": 21.226,
+      "end": 23.998,
+      "world": 0,
+      "camera": "high",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "flew high into the air. A shower of"
+    },
+    {
+      "start": 23.998,
+      "end": 26.925,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.5,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.5
+        }
+      ],
+      "text": "decaying meat rained down upon the crowd."
+    },
+    {
+      "start": 26.925,
+      "end": 29.364,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "One falling piece completely crushed a parked"
+    },
+    {
+      "start": 29.364,
+      "end": 32.14,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "automobile. Luckily nobody on"
+    },
+    {
+      "start": 32.14,
+      "end": 35.092,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.3
+        }
+      ],
+      "text": "the beach was injured by falling debris."
+    },
+    {
+      "start": 35.092,
+      "end": 38.142,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "Unluckily a nearby car was completely totaled by"
+    },
+    {
+      "start": 38.142,
+      "end": 40.916,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "fat. Imagine shaking a heavily"
+    },
+    {
+      "start": 40.916,
+      "end": 43.711,
+      "world": 2,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "carbonated soda bottle too hard."
+    },
+    {
+      "start": 43.711,
+      "end": 46.238,
+      "world": 2,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "The trapped gas simply needed a sudden escape"
+    },
+    {
+      "start": 46.238,
+      "end": 48.818,
+      "world": 2,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "route. This disaster created"
+    },
+    {
+      "start": 48.818,
+      "end": 51.976,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "strict new rules for public beach"
+    },
+    {
+      "start": 51.976,
+      "end": 55.001,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "bury large marine mammals instead of blowing them up."
+    },
+    {
+      "start": 55.001,
+      "end": 57.633,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "bury large marine mammals instead of blowing them up."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.464,
+      "t1": 0.878,
+      "text": "They tried"
+    },
+    {
+      "t0": 0.878,
+      "t1": 1.353,
+      "text": "to remove"
+    },
+    {
+      "t0": 1.353,
+      "t1": 1.913,
+      "text": "a stranded"
+    },
+    {
+      "t0": 1.913,
+      "t1": 2.473,
+      "text": "sea mammal"
+    },
+    {
+      "t0": 2.473,
+      "t1": 2.595,
+      "text": "with"
+    },
+    {
+      "t0": 2.595,
+      "t1": 4.179,
+      "text": "explosives."
+    },
+    {
+      "t0": 4.475,
+      "t1": 5.011,
+      "text": "It happened"
+    },
+    {
+      "t0": 5.011,
+      "t1": 5.267,
+      "text": "on an"
+    },
+    {
+      "t0": 5.267,
+      "t1": 6.108,
+      "text": "Oregon beach"
+    },
+    {
+      "t0": 6.108,
+      "t1": 6.412,
+      "text": "during the"
+    },
+    {
+      "t0": 6.412,
+      "t1": 7.898,
+      "text": "seventies."
+    },
+    {
+      "t0": 8.188,
+      "t1": 8.87,
+      "text": "Workers placed"
+    },
+    {
+      "t0": 8.87,
+      "t1": 9.431,
+      "text": "a massive"
+    },
+    {
+      "t0": 9.431,
+      "t1": 9.869,
+      "text": "box of"
+    },
+    {
+      "t0": 9.869,
+      "t1": 10.381,
+      "text": "dynamite"
+    },
+    {
+      "t0": 10.381,
+      "t1": 10.795,
+      "text": "beneath the"
+    },
+    {
+      "t0": 10.795,
+      "t1": 12.147,
+      "text": "carcass."
+    },
+    {
+      "t0": 12.44,
+      "t1": 12.879,
+      "text": "Everyone"
+    },
+    {
+      "t0": 12.879,
+      "t1": 13.463,
+      "text": "stepped back"
+    },
+    {
+      "t0": 13.463,
+      "t1": 13.878,
+      "text": "to watch"
+    },
+    {
+      "t0": 13.878,
+      "t1": 14.462,
+      "text": "the strange"
+    },
+    {
+      "t0": 14.462,
+      "t1": 15.912,
+      "text": "demolition."
+    },
+    {
+      "t0": 16.201,
+      "t1": 16.542,
+      "text": "The heavy"
+    },
+    {
+      "t0": 16.542,
+      "t1": 17.419,
+      "text": "blast echoed"
+    },
+    {
+      "t0": 17.419,
+      "t1": 18.211,
+      "text": "loudly across"
+    },
+    {
+      "t0": 18.211,
+      "t1": 18.65,
+      "text": "the empty"
+    },
+    {
+      "t0": 18.65,
+      "t1": 19.867,
+      "text": "shore."
+    },
+    {
+      "t0": 20.185,
+      "t1": 20.551,
+      "text": "Chunks of"
+    },
+    {
+      "t0": 20.551,
+      "t1": 21.196,
+      "text": "heavy blubber"
+    },
+    {
+      "t0": 21.196,
+      "t1": 21.781,
+      "text": "flew high"
+    },
+    {
+      "t0": 21.781,
+      "t1": 22.098,
+      "text": "into the"
+    },
+    {
+      "t0": 22.098,
+      "t1": 23.243,
+      "text": "air."
+    },
+    {
+      "t0": 23.529,
+      "t1": 23.882,
+      "text": "A shower"
+    },
+    {
+      "t0": 23.882,
+      "t1": 24.431,
+      "text": "of decaying"
+    },
+    {
+      "t0": 24.431,
+      "t1": 25.064,
+      "text": "meat rained"
+    },
+    {
+      "t0": 25.064,
+      "t1": 25.515,
+      "text": "down upon"
+    },
+    {
+      "t0": 25.515,
+      "t1": 26.879,
+      "text": "the crowd."
+    },
+    {
+      "t0": 27.191,
+      "t1": 27.8,
+      "text": "One falling"
+    },
+    {
+      "t0": 27.8,
+      "t1": 28.116,
+      "text": "piece"
+    },
+    {
+      "t0": 28.116,
+      "t1": 28.652,
+      "text": "completely"
+    },
+    {
+      "t0": 28.652,
+      "t1": 28.993,
+      "text": "crushed a"
+    },
+    {
+      "t0": 28.993,
+      "t1": 29.334,
+      "text": "parked"
+    },
+    {
+      "t0": 29.334,
+      "t1": 30.833,
+      "text": "automobile."
+    },
+    {
+      "t0": 31.147,
+      "t1": 32.012,
+      "text": "Luckily nobody"
+    },
+    {
+      "t0": 32.012,
+      "t1": 32.195,
+      "text": "on the"
+    },
+    {
+      "t0": 32.195,
+      "t1": 32.792,
+      "text": "beach was"
+    },
+    {
+      "t0": 32.792,
+      "t1": 33.376,
+      "text": "injured by"
+    },
+    {
+      "t0": 33.376,
+      "t1": 35.057,
+      "text": "falling debris."
+    },
+    {
+      "t0": 35.347,
+      "t1": 36.078,
+      "text": "Unluckily a"
+    },
+    {
+      "t0": 36.078,
+      "t1": 36.76,
+      "text": "nearby car"
+    },
+    {
+      "t0": 36.76,
+      "t1": 37.479,
+      "text": "was completely"
+    },
+    {
+      "t0": 37.479,
+      "t1": 38.112,
+      "text": "totaled by"
+    },
+    {
+      "t0": 38.112,
+      "t1": 39.281,
+      "text": "fat."
+    },
+    {
+      "t0": 39.595,
+      "t1": 40.448,
+      "text": "Imagine shaking"
+    },
+    {
+      "t0": 40.448,
+      "t1": 40.886,
+      "text": "a heavily"
+    },
+    {
+      "t0": 40.886,
+      "t1": 41.861,
+      "text": "carbonated soda"
+    },
+    {
+      "t0": 41.861,
+      "t1": 42.445,
+      "text": "bottle too"
+    },
+    {
+      "t0": 42.445,
+      "t1": 43.676,
+      "text": "hard."
+    },
+    {
+      "t0": 43.966,
+      "t1": 44.405,
+      "text": "The trapped"
+    },
+    {
+      "t0": 44.405,
+      "t1": 45.111,
+      "text": "gas simply"
+    },
+    {
+      "t0": 45.111,
+      "t1": 45.489,
+      "text": "needed a"
+    },
+    {
+      "t0": 45.489,
+      "t1": 46.208,
+      "text": "sudden escape"
+    },
+    {
+      "t0": 46.208,
+      "t1": 47.34,
+      "text": "route."
+    },
+    {
+      "t0": 47.631,
+      "t1": 48.337,
+      "text": "This disaster"
+    },
+    {
+      "t0": 48.337,
+      "t1": 49.153,
+      "text": "created strict"
+    },
+    {
+      "t0": 49.153,
+      "t1": 49.872,
+      "text": "new rules"
+    },
+    {
+      "t0": 49.872,
+      "t1": 50.384,
+      "text": "for public"
+    },
+    {
+      "t0": 50.384,
+      "t1": 50.676,
+      "text": "beach"
+    },
+    {
+      "t0": 50.676,
+      "t1": 52.101,
+      "text": "management."
+    },
+    {
+      "t0": 52.413,
+      "t1": 53.217,
+      "text": "Authorities now"
+    },
+    {
+      "t0": 53.217,
+      "t1": 53.874,
+      "text": "bury large"
+    },
+    {
+      "t0": 53.874,
+      "t1": 55.019,
+      "text": "marine mammals"
+    },
+    {
+      "t0": 55.019,
+      "t1": 55.458,
+      "text": "instead of"
+    },
+    {
+      "t0": 55.458,
+      "t1": 55.945,
+      "text": "blowing them"
+    },
+    {
+      "t0": 55.945,
+      "t1": 57.005,
+      "text": "up."
+    }
+  ],
+  "words": [
+    {
+      "w": "They",
+      "t0": 0.494,
+      "t1": 0.64
+    },
+    {
+      "w": "tried",
+      "t0": 0.64,
+      "t1": 0.908
+    },
+    {
+      "w": "to",
+      "t0": 0.908,
+      "t1": 1.005
+    },
+    {
+      "w": "remove",
+      "t0": 1.005,
+      "t1": 1.383
+    },
+    {
+      "w": "a",
+      "t0": 1.383,
+      "t1": 1.444
+    },
+    {
+      "w": "stranded",
+      "t0": 1.444,
+      "t1": 1.943
+    },
+    {
+      "w": "sea",
+      "t0": 1.943,
+      "t1": 2.15
+    },
+    {
+      "w": "mammal",
+      "t0": 2.15,
+      "t1": 2.503
+    },
+    {
+      "w": "with",
+      "t0": 2.503,
+      "t1": 2.625
+    },
+    {
+      "w": "explosives.",
+      "t0": 2.625,
+      "t1": 3.929
+    },
+    {
+      "w": "It",
+      "t0": 4.505,
+      "t1": 4.627
+    },
+    {
+      "w": "happened",
+      "t0": 4.627,
+      "t1": 5.041
+    },
+    {
+      "w": "on",
+      "t0": 5.041,
+      "t1": 5.175
+    },
+    {
+      "w": "an",
+      "t0": 5.175,
+      "t1": 5.297
+    },
+    {
+      "w": "Oregon",
+      "t0": 5.297,
+      "t1": 5.784
+    },
+    {
+      "w": "beach",
+      "t0": 5.784,
+      "t1": 6.138
+    },
+    {
+      "w": "during",
+      "t0": 6.138,
+      "t1": 6.345
+    },
+    {
+      "w": "the",
+      "t0": 6.345,
+      "t1": 6.442
+    },
+    {
+      "w": "seventies.",
+      "t0": 6.442,
+      "t1": 7.648
+    },
+    {
+      "w": "Workers",
+      "t0": 8.218,
+      "t1": 8.608
+    },
+    {
+      "w": "placed",
+      "t0": 8.608,
+      "t1": 8.9
+    },
+    {
+      "w": "a",
+      "t0": 8.9,
+      "t1": 9.01
+    },
+    {
+      "w": "massive",
+      "t0": 9.01,
+      "t1": 9.461
+    },
+    {
+      "w": "box",
+      "t0": 9.461,
+      "t1": 9.814
+    },
+    {
+      "w": "of",
+      "t0": 9.814,
+      "t1": 9.899
+    },
+    {
+      "w": "dynamite",
+      "t0": 9.899,
+      "t1": 10.411
+    },
+    {
+      "w": "beneath",
+      "t0": 10.411,
+      "t1": 10.74
+    },
+    {
+      "w": "the",
+      "t0": 10.74,
+      "t1": 10.825
+    },
+    {
+      "w": "carcass.",
+      "t0": 10.825,
+      "t1": 11.897
+    },
+    {
+      "w": "Everyone",
+      "t0": 12.47,
+      "t1": 12.909
+    },
+    {
+      "w": "stepped",
+      "t0": 12.909,
+      "t1": 13.225
+    },
+    {
+      "w": "back",
+      "t0": 13.225,
+      "t1": 13.493
+    },
+    {
+      "w": "to",
+      "t0": 13.493,
+      "t1": 13.615
+    },
+    {
+      "w": "watch",
+      "t0": 13.615,
+      "t1": 13.908
+    },
+    {
+      "w": "the",
+      "t0": 13.908,
+      "t1": 14.005
+    },
+    {
+      "w": "strange",
+      "t0": 14.005,
+      "t1": 14.492
+    },
+    {
+      "w": "demolition.",
+      "t0": 14.492,
+      "t1": 15.662
+    },
+    {
+      "w": "The",
+      "t0": 16.231,
+      "t1": 16.304
+    },
+    {
+      "w": "heavy",
+      "t0": 16.304,
+      "t1": 16.572
+    },
+    {
+      "w": "blast",
+      "t0": 16.572,
+      "t1": 16.962
+    },
+    {
+      "w": "echoed",
+      "t0": 16.962,
+      "t1": 17.449
+    },
+    {
+      "w": "loudly",
+      "t0": 17.449,
+      "t1": 17.912
+    },
+    {
+      "w": "across",
+      "t0": 17.912,
+      "t1": 18.241
+    },
+    {
+      "w": "the",
+      "t0": 18.241,
+      "t1": 18.375
+    },
+    {
+      "w": "empty",
+      "t0": 18.375,
+      "t1": 18.68
+    },
+    {
+      "w": "shore.",
+      "t0": 18.68,
+      "t1": 19.617
+    },
+    {
+      "w": "Chunks",
+      "t0": 20.215,
+      "t1": 20.496
+    },
+    {
+      "w": "of",
+      "t0": 20.496,
+      "t1": 20.581
+    },
+    {
+      "w": "heavy",
+      "t0": 20.581,
+      "t1": 20.849
+    },
+    {
+      "w": "blubber",
+      "t0": 20.849,
+      "t1": 21.226
+    },
+    {
+      "w": "flew",
+      "t0": 21.226,
+      "t1": 21.567
+    },
+    {
+      "w": "high",
+      "t0": 21.567,
+      "t1": 21.811
+    },
+    {
+      "w": "into",
+      "t0": 21.811,
+      "t1": 21.982
+    },
+    {
+      "w": "the",
+      "t0": 21.982,
+      "t1": 22.128
+    },
+    {
+      "w": "air.",
+      "t0": 22.128,
+      "t1": 22.993
+    },
+    {
+      "w": "A",
+      "t0": 23.559,
+      "t1": 23.644
+    },
+    {
+      "w": "shower",
+      "t0": 23.644,
+      "t1": 23.912
+    },
+    {
+      "w": "of",
+      "t0": 23.912,
+      "t1": 23.998
+    },
+    {
+      "w": "decaying",
+      "t0": 23.998,
+      "t1": 24.461
+    },
+    {
+      "w": "meat",
+      "t0": 24.461,
+      "t1": 24.789
+    },
+    {
+      "w": "rained",
+      "t0": 24.789,
+      "t1": 25.094
+    },
+    {
+      "w": "down",
+      "t0": 25.094,
+      "t1": 25.325
+    },
+    {
+      "w": "upon",
+      "t0": 25.325,
+      "t1": 25.545
+    },
+    {
+      "w": "the",
+      "t0": 25.545,
+      "t1": 25.63
+    },
+    {
+      "w": "crowd.",
+      "t0": 25.63,
+      "t1": 26.629
+    },
+    {
+      "w": "One",
+      "t0": 27.221,
+      "t1": 27.452
+    },
+    {
+      "w": "falling",
+      "t0": 27.452,
+      "t1": 27.83
+    },
+    {
+      "w": "piece",
+      "t0": 27.83,
+      "t1": 28.146
+    },
+    {
+      "w": "completely",
+      "t0": 28.146,
+      "t1": 28.682
+    },
+    {
+      "w": "crushed",
+      "t0": 28.682,
+      "t1": 28.962
+    },
+    {
+      "w": "a",
+      "t0": 28.962,
+      "t1": 29.023
+    },
+    {
+      "w": "parked",
+      "t0": 29.023,
+      "t1": 29.364
+    },
+    {
+      "w": "automobile.",
+      "t0": 29.364,
+      "t1": 30.583
+    },
+    {
+      "w": "Luckily",
+      "t0": 31.177,
+      "t1": 31.543
+    },
+    {
+      "w": "nobody",
+      "t0": 31.543,
+      "t1": 32.042
+    },
+    {
+      "w": "on",
+      "t0": 32.042,
+      "t1": 32.14
+    },
+    {
+      "w": "the",
+      "t0": 32.14,
+      "t1": 32.225
+    },
+    {
+      "w": "beach",
+      "t0": 32.225,
+      "t1": 32.639
+    },
+    {
+      "w": "was",
+      "t0": 32.639,
+      "t1": 32.822
+    },
+    {
+      "w": "injured",
+      "t0": 32.822,
+      "t1": 33.224
+    },
+    {
+      "w": "by",
+      "t0": 33.224,
+      "t1": 33.406
+    },
+    {
+      "w": "falling",
+      "t0": 33.406,
+      "t1": 33.808
+    },
+    {
+      "w": "debris.",
+      "t0": 33.808,
+      "t1": 34.807
+    },
+    {
+      "w": "Unluckily",
+      "t0": 35.377,
+      "t1": 35.998
+    },
+    {
+      "w": "a",
+      "t0": 35.998,
+      "t1": 36.108
+    },
+    {
+      "w": "nearby",
+      "t0": 36.108,
+      "t1": 36.498
+    },
+    {
+      "w": "car",
+      "t0": 36.498,
+      "t1": 36.79
+    },
+    {
+      "w": "was",
+      "t0": 36.79,
+      "t1": 36.936
+    },
+    {
+      "w": "completely",
+      "t0": 36.936,
+      "t1": 37.509
+    },
+    {
+      "w": "totaled",
+      "t0": 37.509,
+      "t1": 37.935
+    },
+    {
+      "w": "by",
+      "t0": 37.935,
+      "t1": 38.142
+    },
+    {
+      "w": "fat.",
+      "t0": 38.142,
+      "t1": 39.031
+    },
+    {
+      "w": "Imagine",
+      "t0": 39.625,
+      "t1": 40.1
+    },
+    {
+      "w": "shaking",
+      "t0": 40.1,
+      "t1": 40.478
+    },
+    {
+      "w": "a",
+      "t0": 40.478,
+      "t1": 40.551
+    },
+    {
+      "w": "heavily",
+      "t0": 40.551,
+      "t1": 40.916
+    },
+    {
+      "w": "carbonated",
+      "t0": 40.916,
+      "t1": 41.562
+    },
+    {
+      "w": "soda",
+      "t0": 41.562,
+      "t1": 41.891
+    },
+    {
+      "w": "bottle",
+      "t0": 41.891,
+      "t1": 42.268
+    },
+    {
+      "w": "too",
+      "t0": 42.268,
+      "t1": 42.475
+    },
+    {
+      "w": "hard.",
+      "t0": 42.475,
+      "t1": 43.426
+    },
+    {
+      "w": "The",
+      "t0": 43.996,
+      "t1": 44.069
+    },
+    {
+      "w": "trapped",
+      "t0": 44.069,
+      "t1": 44.435
+    },
+    {
+      "w": "gas",
+      "t0": 44.435,
+      "t1": 44.812
+    },
+    {
+      "w": "simply",
+      "t0": 44.812,
+      "t1": 45.141
+    },
+    {
+      "w": "needed",
+      "t0": 45.141,
+      "t1": 45.421
+    },
+    {
+      "w": "a",
+      "t0": 45.421,
+      "t1": 45.519
+    },
+    {
+      "w": "sudden",
+      "t0": 45.519,
+      "t1": 45.811
+    },
+    {
+      "w": "escape",
+      "t0": 45.811,
+      "t1": 46.238
+    },
+    {
+      "w": "route.",
+      "t0": 46.238,
+      "t1": 47.09
+    },
+    {
+      "w": "This",
+      "t0": 47.661,
+      "t1": 47.831
+    },
+    {
+      "w": "disaster",
+      "t0": 47.831,
+      "t1": 48.367
+    },
+    {
+      "w": "created",
+      "t0": 48.367,
+      "t1": 48.818
+    },
+    {
+      "w": "strict",
+      "t0": 48.818,
+      "t1": 49.183
+    },
+    {
+      "w": "new",
+      "t0": 49.183,
+      "t1": 49.403
+    },
+    {
+      "w": "rules",
+      "t0": 49.403,
+      "t1": 49.902
+    },
+    {
+      "w": "for",
+      "t0": 49.902,
+      "t1": 50.024
+    },
+    {
+      "w": "public",
+      "t0": 50.024,
+      "t1": 50.414
+    },
+    {
+      "w": "beach",
+      "t0": 50.414,
+      "t1": 50.706
+    },
+    {
+      "w": "management.",
+      "t0": 50.706,
+      "t1": 51.851
+    },
+    {
+      "w": "Authorities",
+      "t0": 52.443,
+      "t1": 53.027
+    },
+    {
+      "w": "now",
+      "t0": 53.027,
+      "t1": 53.247
+    },
+    {
+      "w": "bury",
+      "t0": 53.247,
+      "t1": 53.563
+    },
+    {
+      "w": "large",
+      "t0": 53.563,
+      "t1": 53.904
+    },
+    {
+      "w": "marine",
+      "t0": 53.904,
+      "t1": 54.318
+    },
+    {
+      "w": "mammals",
+      "t0": 54.318,
+      "t1": 55.049
+    },
+    {
+      "w": "instead",
+      "t0": 55.049,
+      "t1": 55.403
+    },
+    {
+      "w": "of",
+      "t0": 55.403,
+      "t1": 55.488
+    },
+    {
+      "w": "blowing",
+      "t0": 55.488,
+      "t1": 55.841
+    },
+    {
+      "w": "them",
+      "t0": 55.841,
+      "t1": 55.975
+    },
+    {
+      "w": "up.",
+      "t0": 55.975,
+      "t1": 56.755
+    }
+  ],
+  "duration": 57.63333333333333
+}

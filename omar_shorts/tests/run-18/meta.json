@@ -1,0 +1,28 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Day It Rained Blubber",
+  "description": "An Oregon beach cleanup in the seventies involved a stranded whale and a massive pile of dynamite. The resulting explosion sent falling debris everywhere.\n\nSources: Oregon Highway Division archives; KATU news footage",
+  "hashtags": [
+    "#history",
+    "#oregon",
+    "#truefacts"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 57.56,
+    "audio_mean_db": -16.4,
+    "caption_frames": "17/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "The exploding whale, Oregon 1970",
+  "folder": "omar_shorts/published/2026-12-13_the-day-it-rained-blubber",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-18/video.mp4"
+}
