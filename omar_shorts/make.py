@@ -1,5 +1,5 @@
 """Omar's YouTube shorts: plan (story + voice + sound), render (one frame chunk), finish (join + QA + metadata)."""
-import base64, datetime, glob, io, json, os, re, subprocess, sys, urllib.request, zipfile
+import base64, datetime, glob, io, json, os, re, subprocess, sys, time, urllib.request, zipfile
 from pathlib import Path
 import numpy as np
 
