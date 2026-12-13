@@ -306,17 +306,51 @@ function caption(t: number) {
     const walking = ch.action === "march" || ch.action === "walk" || ch.action === "run" || ch.action === "flee";
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 600, 1000);
     const mode = walking ? (ch.action === "march" ? "march" : "stroll") : ch.action === "fall" ? "fall" : ch.action === "sit" ? "sit" : "stand";
+    // ---- joints and motion: still a flat 2D drawing, but shoulders, elbows, spine, head and squash behave like a rig ----
+    const yaw = Math.atan2(cam.position.x - x, cam.position.z - z);
+    const partner = n > 1 ? pos[(k + 1) % n] : null;
+    const proj = (ox: number, oz: number) => (ox - x) * Math.cos(yaw) - (oz - z) * Math.sin(yaw);
+    let want = partner ? Math.max(-1, Math.min(1, proj(partner[0], partner[2]) / 1.6)) * 0.85 : 0.3 * Math.sin(local * 0.9 + k);
+    if (ch.action === "walk" || ch.action === "march" || ch.action === "run") want = Math.sign(proj(x + 1, z)) * 0.9;
+    if (ch.action === "flee") want = Math.sign(proj(x + 1, z)) * 0.9;
+    const turn = ease(local / 0.4), facing = want * turn;
+    const expr = (ch.expr2 && p > 0.55 ? ch.expr2 : ch.expr) as any;
+    const st = local + k * 0.37, ph = (local * (ch.action === "march" ? 1 : ch.action === "run" || ch.action === "flee" ? 1.7 : 0.8)) % 1, sgn = Math.sin(2 * Math.PI * ph);
+    let l: [number, number] = [7 + 3 * Math.sin(st * 1.7), 10], r: [number, number] = [7 + 3 * Math.sin(st * 1.9 + 1), 10], tilt = 1.4 * Math.sin(st * 1.1);
+    const gcy = (st * 0.55) % 1;  // a talking gesture every ~2 s: the hand lifts, the elbow follows, the spine leans in
+    if (gcy < 0.3 && !walking) { const g2 = Math.sin((Math.PI * gcy) / 0.3); (k % 2 ? l : r)[0] += 72 * g2; (k % 2 ? l : r)[1] += 38 * g2; tilt += 2.2 * g2 * (k % 2 ? -1 : 1); }
+    const rise = ease(local / 0.18);
+    if (expr === "shock") { l = [10 + 55 * rise, -25 * rise]; r = [10 + 55 * rise, -25 * rise]; tilt = -3 * rise + 1.2 * Math.sin(local * 30) * rise; }
+    else if (expr === "laugh") { l = [22, -82]; r = [22, -82]; tilt = 4 * Math.sin(local * 14); }
+    else if (expr === "nervous") { l = [18, -98]; r = [18, -98]; tilt = 1.5 * Math.sin(local * 17); }
+    else if (expr === "pained" || expr === "dazed") { r = [125, 65]; tilt = 3 * Math.sin(local * 3); }
+    else if (expr === "stern") { l = [24, -102]; r = [24, -102]; }
+    const A = ch.action;
+    if (A === "cheer") { l = [165 + 8 * Math.sin(local * 10), 10]; r = [165 + 8 * Math.sin(local * 10 + 1), 10]; tilt = 2 * Math.sin(local * 10); }
+    else if (A === "panic") { l = [140 + 30 * Math.sin(local * 13), 20 * Math.sin(local * 11)]; r = [140 + 30 * Math.sin(local * 13 + 2), 20 * Math.sin(local * 9)]; tilt = 4 * Math.sin(local * 15); }
+    else if (A === "point") { r = [95 + 4 * Math.sin(local * 3), -6]; tilt = 3 * turn; }
+    else if (A === "shrug") { l = [40, 55 + 8 * Math.sin(local * 5)]; r = [40, 55 + 8 * Math.sin(local * 5)]; }
+    else if (A === "clasp") { l = [18, -96]; r = [18, -96]; }
+    else if (A === "jump") { l = [150, 15]; r = [150, 15]; tilt = 2 * Math.sin(local * 5); }
+    else if (A === "run" || A === "flee") { l = [22 + 38 * sgn, 75]; r = [22 - 38 * sgn, 75]; tilt = 9 * Math.sign(want || 1); }
+    else if (A === "walk") { l = [8 + 22 * sgn, 22]; r = [8 - 22 * sgn, 22]; tilt = 2 * Math.sign(want || 1); }
+    const rifleLike = A === "march";
     bodyFront(new Pen(g), outfitFrom(cast), {
-      expr: ((ch.expr2 && p > 0.55 ? ch.expr2 : ch.expr) as any), mode,
-      phase: walking ? (local * (ch.action === "march" ? 1 : ch.action === "run" || ch.action === "flee" ? 1.7 : 0.8)) % 1 : 0, blink: (local + k * 0.7) % 2.3 < 0.13,
-      seed: ((Number(ch.cast) || 0) + 1) * 3 + 1, headTilt: Math.sin(local * 2.2 + k) * 0.04,
-      wave: ch.action === "wave" ? 0.5 + 0.5 * Math.sin(local * 9) : undefined,
-      prop: ch.action === "hammer" ? (["hammer", 0.5 + 0.5 * Math.sin(local * 7)] as any) : null,
+      expr, mode, phase: walking ? ph : 0, blink: (local + k * 0.7) % 2.3 < 0.13,
+      seed: ((Number(ch.cast) || 0) + 1) * 3 + 1, headTilt: Math.sin(local * 2.2 + k) * 0.04 + 0.05 * facing, facing, look: facing, tilt,
+      wave: A === "wave" ? 0.5 + 0.5 * Math.sin(local * 9) : undefined,
+      prop: A === "hammer" ? (["hammer", 0.5 + 0.5 * Math.sin(local * 7)] as any) : null,
+      pose: rifleLike || A === "wave" || A === "hammer" ? (A === "wave" || A === "hammer" ? { l } : undefined) : { l, r },
     });
     c.tex.needsUpdate = true;
-    const breathe = 1 + Math.sin(local * 3 + k) * 0.006;
-    c.m.scale.set(sc, sc * breathe, 1); c.m.position.set(x, 1.026 * sc * breathe + lift, z);
-    c.m.rotation.y = Math.atan2(cam.position.x - x, cam.position.z - z);
+    // squash and stretch + a pop when something shocking happens
+    const breathe = 1 + Math.sin(local * 3 + k) * 0.007;
+    let sx = 1, sy = breathe;
+    if (A === "jump") { const jph = local * 5 + k, lf = Math.abs(Math.sin(jph)); sy *= lf < 0.08 ? 0.88 : 1 + 0.1 * Math.abs(Math.cos(jph)); sx = 1 / Math.sqrt(sy / breathe); }
+    if (expr === "shock") { const pop = 1 + 0.1 * Math.exp(-local * 7); sx *= pop; sy *= pop; }
+    if (expr === "laugh") sy *= 1 + 0.025 * Math.sin(local * 20);
+    c.m.scale.set(sc * sx, sc * sy, 1); c.m.position.set(x, 1.026 * sc * sy + lift, z);
+    c.m.rotation.y = yaw;
     c.shadow.scale.set(sc, 0.55 * sc, 1); c.shadow.position.set(x, 0.05, z);
   });
 

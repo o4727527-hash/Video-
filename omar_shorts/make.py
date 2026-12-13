@@ -10,7 +10,7 @@ FPS, SR = 30, 48000
 SKILL_ID = "1rDePY--RS8wKfg7uHtXH4aNpKm6FRxg4"
 PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island"]
 CAMERAS = ["wide", "medium", "close", "extreme_close", "low", "high", "orbit", "push", "pull", "whip", "pov", "side"]
-ACTIONS = ["stand", "walk", "march", "jump", "fall", "run", "flee", "wave", "sit", "hammer"]
+ACTIONS = ["stand", "walk", "march", "jump", "fall", "run", "flee", "wave", "sit", "hammer", "cheer", "panic", "point", "shrug", "clasp"]
 FXS = ["none", "burst", "stars", "puff", "splash", "ring", "boom", "smoke"]
 EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "relief", "dazed", "pained", "smile"]
 SLOTS = ["far_left", "left", "center", "right", "far_right", "back_left", "back_right", "back"]
@@ -386,7 +386,7 @@ Return ONE JSON object: {{
 Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Prefer outdoor or place-specific worlds (a launch pad = field or desert with a rocket and tanks, a harbour = harbor with dock and ships); use "room" only for real indoor scenes and then fill it with computer, shelf, whiteboard (with a short label), table, lamp. Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
 Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, pov with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
 Make every world DENSE like a game set: at least 6 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
-Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words."""
+Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words: the characters are rigged, so use cheer, panic, point, shrug, clasp, jump, run and flee for real physical acting, and vary actions between consecutive shots."""
 
 
 KEYWORD_PROPS = [  # words in the narration -> props that must stand in the scene (the LLM often forgets them)
