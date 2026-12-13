@@ -1,0 +1,37 @@
+{
+  "title": "The Nazi-Fooling Painter Who Faked Execution",
+  "thumb_text": "He Conned The Nazis",
+  "description": "Han van Meegeren faced the death penalty in 1945 for selling a national treasure to Nazi leader Hermann Göring. To escape a firing squad, he confessed that the painting was his own forgery, transforming from a hated traitor into a national folk hero.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#ArtHistory",
+    "#WorldWar2"
+  ],
+  "topic": "The Painter Who Forged the Masters - Han van Meegeren sells fake Vermeer paintings to top Nazi leaders, and the twist is he confesses to forgery in court just to prove he's a genius, not a traitor.",
+  "date": "2026-12-13",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 75.3,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.britannica.com/biography/Han-van-Meegeren",
+      "https://www.nytimes.com/2008/10/22/arts/design/22meeg.html"
+    ],
+    "issues": [
+      "The painting sold to Hermann Göring was actually 'Christ and the Adulterers' (sometimes noted similarly, but the specific painting sold to Göring was 'Christ with the Adulteress' - wait, actually 'Christ with the Adulteress' was a later painting, while 'The Woman Taken in Adultery' was sold to Göring. Let's ensure exact titles are verified).",
+      "The painting he was ordered to paint under guard to prove his claim was 'Jesus Among the Doctors' (also known as 'Young Christ in the Temple'), but the medium used was actually phenol formaldehyde resin (Bakelite), not 'plastics and bakelite' redundantly, and it was mixed into oil paint.",
+      "He made millions of guilders, but specific attribution to Hals and de Hoogch as part of his major successful forgeries prosecuted at that exact moment is less central than his Vermeer and Pieter de Hooch forgeries."
+    ]
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "captions contain punctuation and multiple words instead of a single white caption word",
+    "some backgrounds feel a bit flat with limited depth"
+  ],
+  "publish_ok": false
+}
