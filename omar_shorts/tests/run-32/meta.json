@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Year Without a Summer",
+  "description": "Discover how a massive volcanic eruption created a freezing global summer in eighteen sixteen.\n\nSources: Encyclopaedia Britannica; Global Volcanism Program",
+  "hashtags": [
+    "#history",
+    "#weather",
+    "#science",
+    "#eighteensixteen"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 57.29,
+    "audio_mean_db": -16.5,
+    "caption_frames": "20/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Year Without a Summer, 1816",
+  "folder": "omar_shorts/published/2026-12-13_the-year-without-a-summer",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-32/video.mp4"
+}
