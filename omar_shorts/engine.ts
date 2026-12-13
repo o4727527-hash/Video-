@@ -2,7 +2,8 @@
 // Reuses the skill's template modules (downloaded at run time, aliased as "tpl").
 import * as THREE from "three";
 import { EffectComposer, RenderPass, EffectPass, ToneMappingEffect, ToneMappingMode } from "postprocessing";
-import { Pen, bodyFront, townsfolk, soldier, KID, PARENT, OFFICER, fxBurst, fxSplash, fxPuff, fxStars, fxRing } from "tpl/toon";
+import { Pen, bodyFront, SKINS, fxBurst, fxSplash, fxPuff, fxStars, fxRing, type Outfit } from "tpl/toon";
+import { addProps, extraBase, makeForeground, type PropSpec } from "./props";
 import { Batch, house } from "tpl/build";
 import { grassHD, cobbleHD, planksHD, cloudHD, rep, rng, CLOUD_DAY, CLOUD_GOLD } from "tpl/paint";
 import { TONE, twoTone, untone } from "tpl/shade";
@@ -11,8 +12,10 @@ import { InkPass, NOINK } from "tpl/ink";
 import { LensBlur } from "tpl/lensblur";
 import { GradeEffect, GRADES } from "tpl/grade";
 
-type Char = { look: string; expr: string; expr2?: string; action: string };
-type Scene = { fx?: string; fx_at?: number; place: string; time: "day" | "golden"; camera: string; characters: Char[]; start: number; end: number };
+type Char = { cast: number; expr: string; expr2?: string; action: string; slot?: string; scale?: number };
+type Shot = { start: number; end: number; world: number; camera: string; foreground?: string; focus?: number; shake?: number; dutch?: number; fx?: string; fx_at?: number; characters: Char[] };
+type WorldSpec = { place: string; time: "day" | "golden"; ground?: string; sky?: { top: string; mid: string; hor: string }; props: PropSpec[] };
+type Spec = { worlds: WorldSpec[]; cast: any[]; scenes: Shot[]; caps: { t0: number; t1: number; text: string }[] };
 
 const W = innerWidth, H = innerHeight;
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
@@ -25,6 +28,7 @@ const mesh = (g: THREE.Group, geo: THREE.BufferGeometry, mat: THREE.Material, x:
 
 function world(place: string, seed: number) {
   const g = new THREE.Group(), r = rng(seed);
+  if (extraBase(place, g, r)) return g;
   const groundMat = place === "town" || place === "harbor" ? lit("#ffffff", rep(cobbleHD(), 80, 80))
     : place === "room" || place === "bridge" || place === "ship" ? lit("#ffffff", rep(planksHD(), place === "room" ? 90 : 40, place === "room" ? 90 : 40))
     : place === "desert" ? lit("#e3c488") : place === "snow" ? lit("#eef3fa") : lit("#a9b88f", rep(grassHD(), 80, 80));
@@ -96,8 +100,25 @@ function world(place: string, seed: number) {
   return g;
 }
 
-const outfit = (look: string, i: number) =>
-  look === "soldier" ? soldier(i) : look === "officer" ? OFFICER : look === "kid" ? KID : look === "parent" ? PARENT : townsfolk(look === "woman" ? i * 2 + 1 : i * 2);
+const HATS = new Set(["tricorn", "bandana", "cap", "tophat", "hardhat", "peaked", "helmet", "bowler", "cowboy", "sailor", "chef", "crown", "beret", "beanie", "shako", "shako_tall", "hair", "bonnet"]);
+const hexOk = (v: any, d?: string): string | undefined => (typeof v === "string" && /^#[0-9a-fA-F]{6}$/.test(v) ? v : d);
+
+/** story-driven outfit: every colour / hat / accessory comes from the director's cast list */
+function outfitFrom(c: any): Outfit {
+  const build = ["adult", "stout", "kid"].includes(c.build) ? c.build : "adult";
+  const o: Outfit = { jacket: hexOk(c.jacket, "#3f6fb5")!, pants: hexOk(c.pants, "#3b3f52")!, boots: hexOk(c.boots, "#4a3426")!, build };
+  o.skin = hexOk(c.skin) ?? SKINS[Math.abs(Number(c.skin) || 0) % 4];
+  const hat = HATS.has(c.hat) ? c.hat : null;
+  if (hat) {
+    o.hat = hat;
+    if (hat === "cap") o.cap = hexOk(c.hat_color, "#e2453c");
+    else if (hat === "hair") o.hair = hexOk(c.hat_color ?? c.hair, "#5a3b2a");
+    else if (hat !== "shako" && hat !== "shako_tall") o.hatCol = hexOk(c.hat_color);
+  }
+  o.stripe = hexOk(c.stripe); o.beard = hexOk(c.beard); o.moustache = hexOk(c.moustache); o.scarf = hexOk(c.scarf); o.apron = hexOk(c.apron);
+  o.glasses = !!c.glasses; o.patch = !!c.patch; o.dress = hexOk(c.dress); o.belt = hexOk(c.belt) ?? null;
+  return o;
+}
 
 // ---- flat character cards: 600x1000 canvas, soles at y = 975 ----
 function card() {
@@ -110,7 +131,23 @@ function card() {
   return { g: c.getContext("2d")!, tex, m, shadow };
 }
 
-const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7], splash: [800, 800, 3.2], puff: [300, 300, 1.3], stars: [420, 210, 1.6], ring: [600, 600, 2.4] };
+const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7], splash: [800, 800, 3.2], puff: [300, 300, 1.3], stars: [420, 210, 1.6], ring: [600, 600, 2.4], boom: [700, 700, 4.2], smoke: [500, 500, 2.6] };
+const INKC = "#241726";
+function fxBoom(g: CanvasRenderingContext2D, u: number, kind: string) {
+  g.clearRect(0, 0, 700, 700);
+  const fade = 1 - Math.max(0, (u - 0.65) / 0.35), grow = 1 - Math.pow(1 - Math.min(1, u * 1.6), 3);
+  g.globalAlpha = Math.max(0, fade); g.lineJoin = "round";
+  const cx = kind === "boom" ? 350 : 250, cy = kind === "boom" ? 360 : 300, R = (kind === "boom" ? 250 : 170) * grow;
+  const blob = (x: number, y: number, r: number, fill: string, w: number) => { g.beginPath(); g.arc(x, y, Math.max(1, r), 0, Math.PI * 2); g.fillStyle = fill; g.fill(); g.lineWidth = w; g.strokeStyle = INKC; g.stroke(); };
+  for (let i = 0; i < 9; i++) { const a = (i / 9) * Math.PI * 2 + 0.4, d = R * (0.55 + 0.25 * Math.sin(i * 2.3)) + u * 40; blob(cx + Math.cos(a) * d, cy + Math.sin(a) * d * 0.9 - u * 60, R * 0.36, i % 2 ? "#7b7487" : "#9a93a8", 8); }
+  if (kind === "boom") {
+    for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2, d = R * (0.5 + 0.12 * Math.sin(i * 3.1)); blob(cx + Math.cos(a) * d * 0.8, cy + Math.sin(a) * d * 0.8, R * 0.36, "#e8582a", 9); }
+    for (let i = 0; i < 7; i++) { const a = (i / 7) * Math.PI * 2 + 0.3; blob(cx + Math.cos(a) * R * 0.3, cy + Math.sin(a) * R * 0.3, R * 0.3, "#ff9a2e", 7); }
+    blob(cx, cy, R * 0.34, "#ffe27a", 6);
+    if (u < 0.2) { g.globalAlpha = 1 - u / 0.2; blob(cx, cy, R * 1.1, "#fff6d0", 0); }
+  }
+  g.globalAlpha = 1;
+}
 function fxCard(kind: string) {
   const [cw, ch, w] = FXSIZE[kind];
   const c = document.createElement("canvas"); c.width = cw; c.height = ch;
@@ -127,102 +164,168 @@ const skyMat = new THREE.ShaderMaterial({
   side: THREE.BackSide, depthWrite: false, fog: false,
 });
 
-let built: { fx: ReturnType<typeof fxCard> | null; scene: THREE.Scene; sun: THREE.DirectionalLight; cards: ReturnType<typeof card>[]; composer: EffectComposer; lens: LensBlur; cam: THREE.PerspectiveCamera } | null = null;
+let SPEC: Spec;
+const out = document.createElement("canvas"); out.width = W; out.height = H;
+const og = out.getContext("2d")!;
+let built: { fx: ReturnType<typeof fxCard> | null; scene: THREE.Scene; sun: THREE.DirectionalLight; cards: ReturnType<typeof card>[]; composer: EffectComposer; lens: LensBlur; cam: THREE.PerspectiveCamera; fg: THREE.Group | null } | null = null;
 let current = -1;
+const PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island"];
 
-function setup(s: Scene, idx: number) {
+function setup(s: Shot, idx: number) {
+  const ws = SPEC.worlds[s.world] ?? SPEC.worlds[0];
+  const time: "day" | "golden" = ws.time === "golden" ? "golden" : "day";
+  const place = PLACES.includes(ws.place) ? ws.place : "field";
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(42, W / H, 0.3, 1500);
-  const L = LIGHTS[s.time], K = LOOK[s.time];
+  const L = LIGHTS[time], K = LOOK[time];
   TONE.uLitCol.value.set(...L.lit); TONE.uShadeCol.value.set(...L.shade); TONE.uShadeLift.value.set(...L.lift);
   TONE.uLambert.value = L.lambert; TONE.uSideK.value = L.sideK; TONE.uTerm.value = L.term; TONE.uBounce.value.set(...K.bounce); TONE.uSat.value = K.sat;
   scene.fog = new THREE.Fog(untone(L.fog), L.fogNear, L.fogFar);
-  skyMat.uniforms.a.value.copy(untone(K.sky.c[0])); skyMat.uniforms.b.value.copy(untone(K.sky.c[2])); skyMat.uniforms.c.value.copy(untone(K.sky.c[4]));
+  const sk = ws.sky;
+  skyMat.uniforms.a.value.copy(untone(hexOk(sk?.hor) ?? K.sky.c[0])); skyMat.uniforms.b.value.copy(untone(hexOk(sk?.mid) ?? K.sky.c[2])); skyMat.uniforms.c.value.copy(untone(hexOk(sk?.top) ?? K.sky.c[4]));
   const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 32, 16), skyMat); sky.layers.set(NOINK); scene.add(sky);
-  const r = rng(idx + 5);
+  const r = rng(s.world + 5);
   for (let i = 0; i < 7; i++) {
-    const cl = new THREE.Mesh(new THREE.PlaneGeometry(90, 45), new THREE.MeshBasicMaterial({ map: cloudHD(i % 3, s.time === "day" ? CLOUD_DAY : CLOUD_GOLD), transparent: true, depthWrite: false, fog: false }));
+    const cl = new THREE.Mesh(new THREE.PlaneGeometry(90, 45), new THREE.MeshBasicMaterial({ map: cloudHD(i % 3, time === "day" ? CLOUD_DAY : CLOUD_GOLD), transparent: true, depthWrite: false, fog: false }));
     cl.position.set(-190 + i * 62 + r() * 30, 50 + r() * 100, -330); cl.layers.set(NOINK); scene.add(cl);
   }
-  scene.add(world(s.place, idx * 7 + 3));
+  const wg = world(place, s.world * 13 + 5);
+  addProps(wg, ws.props ?? [], s.world * 31 + 7);
+  scene.add(wg);
   const sun = new THREE.DirectionalLight(L.sunCol, L.sunI);
-  const el = THREE.MathUtils.degToRad(Math.max(L.el, 18)), az = THREE.MathUtils.degToRad(s.time === "day" ? 75 : 40);
+  const el = THREE.MathUtils.degToRad(Math.max(L.el, 18)), az = THREE.MathUtils.degToRad(time === "day" ? 75 : 40);
   sun.position.set(Math.sin(az) * Math.cos(el), Math.sin(el), -Math.cos(az) * Math.cos(el)).multiplyScalar(120);
   sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = L.bias; sun.shadow.normalBias = 0.04;
   Object.assign(sun.shadow.camera, { left: -45, right: 45, top: 45, bottom: -45, far: 300 }); sun.shadow.camera.updateProjectionMatrix();
   scene.add(sun);
   const cards = s.characters.slice(0, 5).map(() => { const c = card(); c.m.material.color.setRGB(...L.charTint); scene.add(c.m, c.shadow); return c; });
+  const fg = s.foreground ? makeForeground(s.foreground) : null;
+  if (fg) scene.add(fg);
   const composer = new EffectComposer(renderer, { frameBufferType: THREE.HalfFloatType, multisampling: 4 });
   const ink = new InkPass(scene, cam), lens = new LensBlur({ maxCoC: 24, nearScale: 1.2 });
   composer.addPass(new RenderPass(scene, cam));
   composer.addPass(ink);
   composer.addPass(new EffectPass(cam, lens.pre));
   composer.addPass(new EffectPass(cam, lens.main));
-  composer.addPass(new EffectPass(cam, new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }), new GradeEffect(GRADES[s.time], 1)));
+  composer.addPass(new EffectPass(cam, new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }), new GradeEffect(GRADES[time], 1)));
   const fx = s.fx && FXSIZE[s.fx] ? fxCard(s.fx) : null;
   if (fx) scene.add(fx.m);
-  built = { fx, scene, sun, cards, composer, lens, cam };
+  built = { fx, scene, sun, cards, composer, lens, cam, fg };
 }
 
 const ease = (u: number) => { const x = Math.min(1, Math.max(0, u)); return x * x * (3 - 2 * x); };
+const SLOT: Record<string, [number, number]> = { far_left: [-2.8, 0], left: [-1.5, 0], center: [0, 0], right: [1.5, 0], far_right: [2.8, 0], back_left: [-1.2, -1.4], back_right: [1.2, -1.4], back: [0, -1.6] };
 
-(window as any).draw = (scenes: Scene[], frame: number) => {
-  const t = frame / 30;
+function caption(t: number) {
+  const c = SPEC.caps.find((k) => t >= k.t0 && t < k.t1);
+  if (!c) return;
+  const size = Math.round(H * 0.056), age = t - c.t0, pop = 1 + 0.2 * Math.max(0, 1 - age / 0.12);
+  og.save(); og.translate(W / 2, H * 0.7);
+  og.font = `900 ${size}px 'Arial Black','Liberation Sans','DejaVu Sans',sans-serif`;
+  const fit = Math.min(1, (W * 0.9) / Math.max(1, og.measureText(c.text).width));
+  og.scale(pop * fit, pop * fit);
+  og.textAlign = "center"; og.textBaseline = "middle"; og.lineJoin = "round";
+  og.lineWidth = size * 0.24; og.strokeStyle = "#000000"; og.strokeText(c.text, 0, 0);
+  og.fillStyle = "#ffffff"; og.fillText(c.text, 0, 0);
+  og.restore();
+}
+
+(window as any).init = (s: Spec) => { SPEC = s; };
+(window as any).draw = (frame: number) => {
+  const t = frame / 30, scenes = SPEC.scenes;
   let i = scenes.findIndex((s) => t < s.end); if (i < 0) i = scenes.length - 1;
   const s = scenes[i];
   if (i !== current) { built?.composer.dispose(); setup(s, i); current = i; }
-  const { cards, composer, lens, cam, fx } = built!;
+  const { cards, composer, lens, cam, fx, fg } = built!;
   const local = t - s.start, p = local / (s.end - s.start), n = cards.length;
 
-  // camera: every hold creeps (no static hold)
-  const e = ease(p);
-  const shots: Record<string, [number[], number[]]> = {
-    wide: [[0, 3.4, 12 - 2 * e], [0, 1.9, -4]],
-    medium: [[0.5 - e, 1.9, 7 - 0.9 * e], [0, 1.35, 0]],
-    close: [[0.25 * e, 1.75, 4.4 - 0.5 * e], [0, 1.55, 0]],
-    low: [[-1.6 + e, 0.8, 7 - e], [0, 1.6, 0]],
-    high: [[2 - 2 * e, 6.5 - e, 10], [0, 0.8, -1]],
-    orbit: [[6.5 * Math.sin(-0.55 + 1.1 * e), 2.0, 6.5 * Math.cos(-0.55 + 1.1 * e)], [0, 1.3, 0]],
-    push: [[0.2, 1.7, 10 - 6.4 * e], [0, 1.5, 0]],
-  };
-  const [pos, look] = shots[s.camera] ?? shots.medium;
-  cam.position.set(pos[0], pos[1], pos[2]); cam.lookAt(look[0], look[1], look[2]);
-
-  cards.forEach((c, k) => {
-    const ch = s.characters[k], g = c.g;
+  // ---- characters: positions first (the camera aims at them) ----
+  const pos: [number, number, number][] = [];
+  cards.forEach((_, k) => {
+    const ch = s.characters[k], sc = Math.min(1.8, Math.max(0.5, ch.scale ?? 1));
     const spread = Math.min(1.15, 3.2 / Math.max(n, 1));
-    let x = (k - (n - 1) / 2) * spread, z = k % 2 ? -0.7 : 0, lift = 0;
-    const walking = ch.action === "march" || ch.action === "walk" || ch.action === "run";
-    if (walking) x += (ch.action === "run" ? -1.6 + 3.2 * p : -0.9 + 1.8 * p);
+    const sl = ch.slot && SLOT[ch.slot];
+    let x = sl ? sl[0] : (k - (n - 1) / 2) * spread, z = sl ? sl[1] : k % 2 ? -0.7 : 0, lift = 0;
+    if (ch.action === "march" || ch.action === "walk") x += ch.action === "walk" ? -0.9 + 1.8 * p : -0.9 + 1.8 * p;
+    if (ch.action === "run") x += -1.6 + 3.2 * p;
+    if (ch.action === "flee") x += -0.6 + 4.2 * ease(p);
     if (ch.action === "jump") lift = Math.abs(Math.sin(local * 5 + k)) * 0.45;
     if (ch.action === "fall") lift = -0.35 * ease((p - 0.4) * 3);
+    pos.push([x, lift, z]);
+  });
+  const fi = Math.min(Math.max(0, s.focus ?? -1), n - 1);
+  const tx = n ? (s.focus !== undefined && s.focus >= 0 ? pos[fi][0] : pos.reduce((a, q) => a + q[0], 0) / n) : 0;
+  const tz = n ? (s.focus !== undefined && s.focus >= 0 ? pos[fi][2] : pos.reduce((a, q) => a + q[2], 0) / n) : 0;
+  const fsc = n ? Math.min(1.8, Math.max(0.5, s.characters[Math.max(0, fi)].scale ?? 1)) : 1;
+
+  // ---- camera: every shot moves (no static hold) ----
+  const e = ease(p);
+  const shots: Record<string, [number[], number[]]> = {
+    wide: [[0, 2.2, 11.5 - 2 * e], [0, 1.2, -3]],
+    medium: [[0.5 - e, 1.8, 6.6 - 0.9 * e], [0, 1.3, 0]],
+    close: [[0.25 * e, 1.7 * fsc, 3.9 - 0.5 * e], [0, 1.5 * fsc, 0]],
+    extreme_close: [[0.1 * e, 1.9 * fsc, 2.5 - 0.4 * e], [0, 1.85 * fsc, 0]],
+    low: [[-1.5 + e, 0.6, 6.2 - e], [0, 1.7, 0]],
+    high: [[1.8 - 1.8 * e, 6.2 - e, 9.5], [0, 0.7, -1]],
+    orbit: [[7 * Math.sin(-0.6 + 1.2 * e), 2.0, 7 * Math.cos(-0.6 + 1.2 * e)], [0, 1.3, 0]],
+    push: [[0.2, 1.7, 10.5 - 7 * e], [0, 1.5, 0]],
+    pull: [[0, 1.6, 3.6 + 5.5 * e], [0, 1.4, 0]],
+    whip: [[0, 1.8, 7.5], [-7 * (1 - ease(p * 2.4)), 1.3, 0]],
+    pov: [[-1.2, 1.0, 5.4 - 0.6 * e], [0.3, 1.4, 0]],
+    side: [[-5 + 10 * e, 1.6, 6.5], [0, 1.4, 0]],
+  };
+  const [cp, lk] = shots[s.camera] ?? shots.medium;
+  let px = tx + cp[0], py = cp[1], pz = tz + cp[2], lx = tx + lk[0], ly = lk[1], lz = tz + lk[2];
+  const fxT = s.start + (s.end - s.start) * Math.min(0.8, Math.max(0.1, s.fx_at ?? 0.4));
+  const shake = (s.shake ?? (s.fx && s.fx !== "none" ? 0.5 : 0)) * (t > fxT ? Math.exp(-(t - fxT) * 5) : 0) * 0.16;
+  if (shake > 0.002) { const sx = Math.sin(t * 61) + Math.sin(t * 43.7), sy = Math.sin(t * 53 + 1) + Math.sin(t * 37.1); px += sx * shake; py += sy * shake; lx += sx * shake * 0.5; ly += sy * shake * 0.5; }
+  cam.position.set(px, py, pz); cam.lookAt(lx, ly, lz);
+  if (s.dutch) cam.rotateZ((s.dutch * Math.PI) / 180);
+  cam.updateMatrixWorld();
+
+  if (fg) {
+    const fwd = new THREE.Vector3(lx - px, ly - py, lz - pz).normalize(), right = new THREE.Vector3().crossVectors(fwd, new THREE.Vector3(0, 1, 0)).normalize();
+    fg.position.copy(cam.position).addScaledVector(fwd, 2.7).addScaledVector(right, -0.85); fg.position.y -= 0.95;
+    fg.scale.setScalar(1.5); fg.lookAt(fg.position.clone().sub(fwd));
+  }
+
+  cards.forEach((c, k) => {
+    const ch = s.characters[k], g = c.g, sc = Math.min(1.8, Math.max(0.5, ch.scale ?? 1)), [x, lift, z] = pos[k];
+    const cast = SPEC.cast[ch.cast] ?? SPEC.cast[0] ?? {};
+    const walking = ch.action === "march" || ch.action === "walk" || ch.action === "run" || ch.action === "flee";
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 600, 1000);
-    bodyFront(new Pen(g), outfit(ch.look, k), {
-      expr: ((ch.expr2 && p > 0.55 ? ch.expr2 : ch.expr) as any), mode: walking ? (ch.action === "march" ? "march" : "stroll") : ch.action === "fall" ? "fall" : "stand",
-      phase: walking ? (local * (ch.action === "march" ? 1 : ch.action === "run" ? 1.7 : 0.8)) % 1 : 0, blink: (local + k * 0.7) % 2.3 < 0.13,
-      seed: k * 3 + 1, headTilt: Math.sin(local * 2.2 + k) * 0.04,
+    const mode = walking ? (ch.action === "march" ? "march" : "stroll") : ch.action === "fall" ? "fall" : ch.action === "sit" ? "sit" : "stand";
+    bodyFront(new Pen(g), outfitFrom(cast), {
+      expr: ((ch.expr2 && p > 0.55 ? ch.expr2 : ch.expr) as any), mode,
+      phase: walking ? (local * (ch.action === "march" ? 1 : ch.action === "run" || ch.action === "flee" ? 1.7 : 0.8)) % 1 : 0, blink: (local + k * 0.7) % 2.3 < 0.13,
+      seed: ((Number(ch.cast) || 0) + 1) * 3 + 1, headTilt: Math.sin(local * 2.2 + k) * 0.04,
+      wave: ch.action === "wave" ? 0.5 + 0.5 * Math.sin(local * 9) : undefined,
+      prop: ch.action === "hammer" ? (["hammer", 0.5 + 0.5 * Math.sin(local * 7)] as any) : null,
     });
     c.tex.needsUpdate = true;
     const breathe = 1 + Math.sin(local * 3 + k) * 0.006;
-    c.m.scale.set(1, breathe, 1); c.m.position.set(x, 1.026 * breathe + lift, z);
+    c.m.scale.set(sc, sc * breathe, 1); c.m.position.set(x, 1.026 * sc * breathe + lift, z);
     c.m.rotation.y = Math.atan2(cam.position.x - x, cam.position.z - z);
-    c.shadow.position.set(x, 0.05, z);
+    c.shadow.scale.set(sc, 0.55 * sc, 1); c.shadow.position.set(x, 0.05, z);
   });
 
   if (fx) {
-    const at = s.start + (s.end - s.start) * Math.min(0.8, Math.max(0.1, s.fx_at ?? 0.4)), u = (t - at) / 0.9;
+    const dur = fx.kind === "boom" || fx.kind === "smoke" ? 1.3 : 0.9, u = (t - fxT) / dur;
     fx.m.visible = u >= 0 && u <= 1;
     if (fx.m.visible) {
-      const pen = new Pen(fx.g); fx.g.setTransform(1, 0, 0, 1, 0, 0); fx.g.clearRect(0, 0, fx.cw, fx.ch);
-      ({ burst: fxBurst, splash: fxSplash, puff: fxPuff, stars: fxStars, ring: fxRing } as any)[fx.kind](pen, u);
+      fx.g.setTransform(1, 0, 0, 1, 0, 0);
+      if (fx.kind === "boom" || fx.kind === "smoke") fxBoom(fx.g, u, fx.kind);
+      else { const pen = new Pen(fx.g); fx.g.clearRect(0, 0, fx.cw, fx.ch); ({ burst: fxBurst, splash: fxSplash, puff: fxPuff, stars: fxStars, ring: fxRing } as any)[fx.kind](pen, u); }
       fx.tex.needsUpdate = true;
-      const c0 = cards[0].m.position, hy = fx.kind === "stars" ? 2.45 : fx.kind === "burst" ? 1.4 : fx.kind === "ring" ? 0.04 : fx.kind === "puff" ? 0.55 : 1.6;
+      const c0 = cards[0]?.m.position ?? new THREE.Vector3(0, 1, 0);
+      const hy = fx.kind === "stars" ? 2.45 : fx.kind === "burst" ? 1.4 : fx.kind === "ring" ? 0.04 : fx.kind === "puff" ? 0.55 : fx.kind === "boom" ? 1.9 : fx.kind === "smoke" ? 1.6 : 1.6;
       fx.m.position.set(c0.x, hy, c0.z + (fx.kind === "ring" ? 0 : 0.35));
       if (fx.kind === "ring") fx.m.rotation.set(-Math.PI / 2, 0, 0); else fx.m.rotation.y = Math.atan2(cam.position.x - c0.x, cam.position.z - c0.z);
     }
   }
-  cam.updateMatrixWorld();
-  lens.focus = cam.position.distanceTo(new THREE.Vector3(0, 1.5, 0));
-  lens.cInf = (s.camera === "close" ? 13 : s.camera === "medium" ? 10 : 0) * (H / 1920);
+  lens.focus = cam.position.distanceTo(new THREE.Vector3(tx, 1.5, tz));
+  lens.cInf = (["close", "extreme_close", "pov"].includes(s.camera) ? 13 : s.camera === "medium" ? 10 : 0) * (H / 1920);
   composer.render(1 / 30);
-  return renderer.domElement.toDataURL("image/jpeg", 0.94);
+  og.clearRect(0, 0, W, H); og.drawImage(renderer.domElement, 0, 0, W, H);
+  caption(t);
+  return out.toDataURL("image/jpeg", 0.94);
 };

@@ -8,12 +8,19 @@ ROOT = HERE.parent
 BUILD = ROOT / "_omar"
 FPS, SR = 30, 48000
 SKILL_ID = "1rDePY--RS8wKfg7uHtXH4aNpKm6FRxg4"
-PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow"]
-CAMERAS = ["wide", "medium", "close", "low", "high", "orbit", "push"]
-LOOKS = ["man", "woman", "kid", "parent", "soldier", "officer"]
-ACTIONS = ["stand", "walk", "march", "jump", "fall", "run"]
-FXS = ["none", "burst", "stars", "puff", "splash", "ring"]
+PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island"]
+CAMERAS = ["wide", "medium", "close", "extreme_close", "low", "high", "orbit", "push", "pull", "whip", "pov", "side"]
+ACTIONS = ["stand", "walk", "march", "jump", "fall", "run", "flee", "wave", "sit", "hammer"]
+FXS = ["none", "burst", "stars", "puff", "splash", "ring", "boom", "smoke"]
 EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "relief", "dazed", "pained", "smile"]
+SLOTS = ["far_left", "left", "center", "right", "far_right", "back_left", "back_right", "back"]
+HATS = ["none", "tricorn", "bandana", "cap", "tophat", "hardhat", "peaked", "helmet", "bowler", "cowboy", "sailor", "chef", "crown", "beret", "beanie", "shako", "hair", "bonnet"]
+PROPS = ["barrel", "crate", "chest", "cannon", "cannonballs", "bomb", "tree", "palm", "house", "hut", "tower", "rock", "sea_stack", "mast", "ship", "flag", "lighthouse", "fence", "bench", "table",
+         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "wave", "ladder"]
+ZONES = ["left", "right", "left_back", "right_back", "back", "mid_left", "mid_right", "far", "far_left", "far_right", "scatter"]
+SFX_KINDS = ["whoosh", "boom", "explosion", "cannon", "splash", "thud", "crash", "clang", "creak", "pop", "zap", "fire", "bell", "ding", "wind", "bubble", "rumble"]
+BUILDS = ["adult", "stout", "kid"]
+HEX = re.compile(r"^#[0-9a-fA-F]{6}$")
 
 
 def run(*a, env=None):
@@ -91,34 +98,19 @@ def used_metas():
 
 
 def prompt(topic, used, feedback):
-    return f"""Write an original English story for a 58-second vertical cartoon Short about this real event: {topic}.
+    return f"""Write an original English narration for a 58-second vertical cartoon Short about this real event: {topic}.
 Use only facts you are sure of. Leave out any number, name or quote you are not certain about. Never invent people or dialogue.
 Structure: hook (the absurd fact in one line), setting (year, place), three or four escalating beats, the snap, a deadpan "Luckily... Unluckily..." pair, one physics or logic explanation through an everyday analogy, the rule it created, a callback twist.
-Narration: 10 to 12 scenes, 140 to 150 words IN TOTAL, short spoken sentences, no on-screen text, no channel names.
+Narration: 14 to 20 short spoken sentences (6 to 14 words each), 140 to 150 words IN TOTAL, plain words a narrator can say, no on-screen text, no channel names, no stage directions.
 Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
 {feedback}
-Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...],
-"scenes": [{{"narration": "...", "place": one of {PLACES}, "time": "day" or "golden", "camera": one of {CAMERAS},
-"fx": one of {FXS} (an impact or reaction effect for the key moment of the scene; "none" for calm scenes), "fx_at": 0.1 to 0.8 (when in the scene it pops),
-"characters": [2 to 4 of {{"look": one of {LOOKS}, "expr": one of {EXPRS}, "expr2": optional second expression (the reaction, shown in the second half), "action": one of {ACTIONS}}}]}}]}}
-Use 2 to 4 characters in most scenes (a crowd, a rival, a bystander); one character only for a close-up. Use at least 4 different places across the story and 4 different camera moves. Use fx on the snap, the splash, the shock and the twist. Vary camera between consecutive scenes. Keep the same place for consecutive beats that happen together. Match expressions and actions to the narration."""
-
-
-def clean(s):
-    pick = lambda v, ok: v if v in ok else ok[0]
-    for sc in s["scenes"]:
-        sc["place"], sc["camera"] = pick(sc.get("place"), PLACES), pick(sc.get("camera"), CAMERAS)
-        sc["time"] = pick(sc.get("time"), ["day", "golden"])
-        sc["fx"], sc["fx_at"] = pick(sc.get("fx"), FXS), min(0.8, max(0.1, float(sc.get("fx_at") or 0.4)))
-        sc["characters"] = [{"look": pick(c.get("look"), LOOKS), "expr": pick(c.get("expr"), EXPRS), "expr2": c.get("expr2") if c.get("expr2") in EXPRS else None, "action": pick(c.get("action"), ACTIONS)}
-                            for c in sc.get("characters", [])[:5]] or [{"look": "man", "expr": "neutral", "action": "stand"}]
-    return s
+Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...], "sentences": ["...", "..."]}}"""
 
 
 def fact_check(s):
     """Checks the factual claims only, and corrects a wrong sentence instead of throwing the whole story away."""
     for round_ in range(3):
-        lines = [x["narration"] for x in s["scenes"]]
+        lines = s["sentences"]
         check, _ = ask("You are a fair fact-checker for a short educational video. Judge only factual claims: events, names, places, years, numbers, cause and effect. "
                        "Jokes, deadpan remarks, analogies, rounded numbers and simplified wording are fine. "
                        'Return JSON {"verdict": "VERIFIED" if no claim is false, otherwise "FIX", "issues": [..], '
@@ -130,8 +122,7 @@ def fact_check(s):
         fixed = check.get("fixed_narration") or []
         if round_ == 2 or len(fixed) != len(lines) or not all(isinstance(x, str) and x.strip() for x in fixed):
             return None
-        for scene, line in zip(s["scenes"], fixed):
-            scene["narration"] = line
+        s["sentences"] = [x.strip() for x in fixed]
 
 
 def story(feedback=""):
@@ -139,42 +130,95 @@ def story(feedback=""):
     used = [m["title"] for m in metas]
     done = {m.get("topic") for m in metas}
     topics = [t for t in TOPICS if t not in done] or TOPICS
-    day = datetime.date.today().toordinal()
+    day = datetime.date.today().toordinal() * 3 + int(os.getenv("GITHUB_RUN_NUMBER", "0"))  # three videos a day: a different topic each run
     for n in range(5):
         topic = topics[(day + n) % len(topics)]
         note = feedback
         for _ in range(2):
             s, model = ask(prompt(topic, used, note))
-            words = sum(len(x["narration"].split()) for x in s.get("scenes", []))
-            if 8 <= len(s.get("scenes", [])) <= 14 and 120 <= words <= 175:
+            sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
+            words = sum(len(x.split()) for x in sents)
+            if 10 <= len(sents) <= 24 and 120 <= words <= 175:
+                s["sentences"] = sents
                 break
-            note = f"Your last draft had {words} words in {len(s.get('scenes', []))} scenes; obey the limits."
+            note = f"Your last draft had {words} words in {len(sents)} sentences; obey the limits."
             print(topic, "-", note)
         else:
             continue
         check = fact_check(s)
         if check:
-            s = clean(s)
             s.update(llm=model, factcheck=check, topic=topic)
             return s
         print("rejected topic:", topic)
     sys.exit("No story passed the fact-check today; nothing will be published.")
 
 
-# ---------------- voice and sound ----------------
+# ---------------- voice, word timing and sound ----------------
+def _tokens_to_words(tokens, offset):
+    words, cur = [], None
+    for tk in tokens or []:
+        txt, ws = getattr(tk, "text", "") or "", getattr(tk, "whitespace", "") or ""
+        st, en = getattr(tk, "start_ts", None), getattr(tk, "end_ts", None)
+        cur = cur or {"w": "", "t0": None, "t1": None}
+        cur["w"] += txt
+        if st is not None and cur["t0"] is None:
+            cur["t0"] = st + offset
+        if en is not None:
+            cur["t1"] = en + offset
+        if ws:
+            words.append(cur); cur = None
+    if cur and cur["w"]:
+        words.append(cur)
+    return words
+
+
+def _spread_words(text, audio, sr):
+    """Fallback timing: the real voiced span of the audio, shared by word length (pauses after commas weigh more)."""
+    a = np.abs(np.asarray(audio, dtype=float))
+    idx = np.where(a > 0.012)[0]
+    lo, hi = (idx[0] / sr, idx[-1] / sr) if len(idx) else (0.0, len(a) / sr)
+    ws = text.split()
+    wt = [len(w) + 2 + (3 if w[-1:] in ",;:" else 0) + (5 if w[-1:] in ".!?" else 0) for w in ws]
+    tot, at, out = float(sum(wt)), lo, []
+    for w, k in zip(ws, wt):
+        d = (hi - lo) * k / tot
+        out.append({"w": w, "t0": at, "t1": at + d}); at += d
+    return out
+
+
 def speak(texts):
-    """One steady voice (Kokoro). OMAR_FAKE_VOICE=1 is only for offline tests."""
+    """One steady voice (Kokoro). Returns [(audio_48k, words[{w,t0,t1}] relative to that sentence's audio)].
+    Word times come from the voice model itself; if it does not report them the voiced span is shared by word length.
+    OMAR_FAKE_VOICE=1 is only for offline tests."""
     import soundfile as sf
+    res = []
     if os.getenv("OMAR_FAKE_VOICE"):
-        return [np.zeros(int(SR * len(t.split()) / 2.9)) for t in texts]
+        for t in texts:
+            a = np.random.default_rng(len(t)).standard_normal(int(SR * len(t.split()) / 2.9)) * 0.1
+            res.append((a, _spread_words(t, a, SR)))
+        return res
     from kokoro import KPipeline
-    pipe, out = KPipeline(lang_code="a"), []
+    pipe = KPipeline(lang_code="a")
     for t in texts:
-        a = np.concatenate([np.asarray(x[2]) for x in pipe(t, voice="am_adam", speed=1.0)])
+        parts, words, off = [], [], 0.0
+        for x in pipe(t, voice="am_adam", speed=1.0):
+            audio = np.asarray(x[2], dtype=float)
+            parts.append(audio)
+            try:
+                words += _tokens_to_words(getattr(x, "tokens", None), off)
+            except Exception as e:
+                print("token timing unavailable:", e)
+            off += len(audio) / 24000
+        a = np.concatenate(parts)
         sf.write(BUILD / "s.wav", a, 24000)
         run("ffmpeg", "-y", "-loglevel", "error", "-i", BUILD / "s.wav", "-ar", SR, "-ac", "1", BUILD / "r.wav")
-        out.append(sf.read(BUILD / "r.wav")[0])
-    return out
+        v = sf.read(BUILD / "r.wav")[0]
+        real = t.split()
+        ok = len(words) == len(real) and all(w["t0"] is not None and w["t1"] is not None for w in words) \
+            and all(words[i]["t0"] <= words[i + 1]["t0"] for i in range(len(words) - 1)) and words and words[-1]["t1"] <= len(a) / 24000 + 0.3
+        words = [{"w": r, "t0": w["t0"], "t1": w["t1"]} for r, w in zip(real, words)] if ok else _spread_words(t, v, SR)
+        res.append((v, words))
+    return res
 
 
 def tone(freq, dur, decay=8.0):
@@ -185,14 +229,71 @@ def tone(freq, dur, decay=8.0):
 def add(track, sound, at, gain):
     i = int(at * SR)
     n = min(len(sound), len(track) - i)
-    if n > 0:
+    if n > 0 and i >= 0:
         track[i:i + n] += sound[:n] * gain
 
 
-def soundtrack(voices, starts, total):
-    """Original march (bass + snare + melody) ducked under the voice, plus a whoosh on every cut."""
+def _lp(x, k):
+    return np.convolve(x, np.ones(k) / k, "same")
+
+
+def sfx_sound(kind, rand):
+    """Small synthesised effects library (peak about 1.0; the mixer sets the level against the voice)."""
+    t = lambda d: np.arange(int(SR * d)) / SR
+    noise = lambda d: rand.standard_normal(int(SR * d))
+    if kind == "boom":
+        x = t(1.4); return (np.sin(2 * np.pi * (28 + 90 * np.exp(-6 * x)) * x) * np.exp(-3 * x) + _lp(noise(1.4), 60) * 2.5 * np.exp(-5 * x)) * 0.9
+    if kind == "explosion":
+        x = t(2.0); return np.tanh((np.sin(2 * np.pi * (24 + 80 * np.exp(-5 * x)) * x) * np.exp(-2 * x) * 1.3 + _lp(noise(2.0), 30) * 3 * np.exp(-3 * x) + noise(2.0) * 0.5 * np.exp(-8 * x)))
+    if kind == "cannon":
+        x = t(1.1); return np.tanh(noise(1.1) * np.exp(-30 * x) * 1.5 + np.sin(2 * np.pi * (35 + 140 * np.exp(-14 * x)) * x) * np.exp(-4 * x) * 1.4 + _lp(noise(1.1), 40) * 2 * np.exp(-5 * x))
+    if kind == "thud":
+        x = t(0.5); return np.sin(2 * np.pi * (45 + 90 * np.exp(-25 * x)) * x) * np.exp(-9 * x)
+    if kind == "crash":
+        x = t(1.0); y = np.zeros_like(x)
+        for at in (0, 0.07, 0.15, 0.24, 0.4):
+            i = int(at * SR); n = min(int(0.2 * SR), len(y) - i); y[i:i + n] += _lp(noise(0.2)[:n], 3) * np.exp(-np.arange(n) / SR * 20)
+        return y * 1.6
+    if kind == "clang":
+        x = t(1.2); return (np.sin(2 * np.pi * 520 * x) + 0.7 * np.sin(2 * np.pi * 1380 * x) + 0.5 * np.sin(2 * np.pi * 2330 * x)) * np.exp(-6 * x) * 0.5
+    if kind == "splash":
+        x = t(1.1); return (noise(1.1) - _lp(noise(1.1), 40)) * np.sin(np.pi * np.clip(x / 1.1, 0, 1)) ** 0.6 * np.exp(-2.5 * x) * 0.7
+    if kind == "whoosh":
+        x = t(0.55); n = noise(0.55); sw = np.sin(np.pi * x / 0.55) ** 2
+        return (_lp(n, 8) * 1.4 + (n - _lp(n, 40)) * 0.3) * sw * 0.9
+    if kind == "creak":
+        x = t(1.0); f = 180 + 60 * np.sin(2 * np.pi * 7 * x) + 120 * x; return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.4 * np.sin(np.pi * x) ** 0.5 * 0.7
+    if kind == "pop":
+        x = t(0.18); return np.sin(2 * np.pi * (300 + 1100 * x / 0.18) * x) * np.exp(-30 * x)
+    if kind == "zap":
+        x = t(0.5); return np.sign(np.sin(2 * np.pi * (1800 * np.exp(-6 * x)) * x)) * np.exp(-6 * x) * 0.5
+    if kind == "fire":
+        x = t(1.4); y = np.zeros_like(x)
+        for i in rand.integers(0, len(y) - 400, 90): y[i:i + 300] += rand.standard_normal(300) * np.linspace(1, 0, 300) ** 2
+        return _lp(y, 3) * np.sin(np.pi * x / 1.4) * 0.8
+    if kind == "bell":
+        x = t(1.8); return (np.sin(2 * np.pi * 880 * x) + 0.5 * np.sin(2 * np.pi * 1760 * x) + 0.3 * np.sin(2 * np.pi * 2640 * x)) * np.exp(-2.4 * x) * 0.5
+    if kind == "ding":
+        x = t(0.7); return np.sin(2 * np.pi * 1320 * x) * np.exp(-6 * x) * 0.8
+    if kind == "wind":
+        x = t(2.0); return _lp(noise(2.0), 60) * 2.2 * np.sin(np.pi * x / 2.0)
+    if kind == "bubble":
+        x = t(0.9); y = np.zeros_like(x)
+        for at, f in ((0.0, 420), (0.18, 560), (0.34, 380), (0.55, 640)):
+            i = int(at * SR); d = np.arange(int(0.12 * SR)) / SR; y[i:i + len(d)] += np.sin(2 * np.pi * (f + 900 * d) * d) * np.exp(-25 * d)
+        return y * 0.7
+    if kind == "rumble":
+        x = t(1.8); return _lp(noise(1.8), 50) * 3 * np.sin(np.pi * x / 1.8) ** 0.7
+    return np.zeros(10)
+
+
+SFX_REL = {"whoosh": 0.45, "creak": 0.5, "wind": 0.4, "bubble": 0.5, "zap": 0.5, "pop": 0.6, "ding": 0.6, "bell": 0.6, "fire": 0.5, "rumble": 0.7, "splash": 0.7, "thud": 0.8, "clang": 0.8}
+
+
+def soundtrack(voice_track, scenes, total):
+    """Voice at full level; effects from the story, whose loudest event sits 20 % below the voice peak; a quiet march bed ducked under the voice."""
     rand = np.random.default_rng(7)
-    music, sfx, voice = (np.zeros(int(total * SR)) for _ in range(3))
+    music, sfx = np.zeros(int(total * SR)), np.zeros(int(total * SR))
     melody = [392, 440, 494, 523, 587, 523, 494, 440]
     for k, at in enumerate(np.arange(0, total, 0.25)):
         if k % 4 == 0:
@@ -201,14 +302,182 @@ def soundtrack(voices, starts, total):
             add(music, rand.standard_normal(int(0.09 * SR)) * np.linspace(1, 0, int(0.09 * SR)) ** 3, at, 0.18)
         if k % 2 == 0:
             add(music, tone(melody[(k // 2) % 8], 0.3, 9), at, 0.14)
-    for i, (v, at) in enumerate(zip(voices, starts)):
-        add(voice, v, at, 1.0)
-        if i:
-            n = int(0.28 * SR)
-            noise = np.convolve(rand.standard_normal(n), np.ones(24) / 24, "same")
-            add(sfx, noise * np.sin(np.linspace(0, np.pi, n)) ** 2, at - 0.2, 0.5)
-    env = np.convolve((np.abs(voice) > 0.01).astype(float), np.ones(2400) / 2400, "same")
-    return voice + music * (0.22 - 0.13 * np.clip(env * 3, 0, 1)) + sfx * 0.35
+    for i, sc in enumerate(scenes):
+        dur = sc["end"] - sc["start"]
+        for e in sc.get("sfx", []):
+            snd = sfx_sound(e["kind"], rand)
+            snd = snd / (np.max(np.abs(snd)) or 1.0)
+            add(sfx, snd, sc["start"] + dur * e["at"], SFX_REL.get(e["kind"], 1.0))
+    vp = float(np.max(np.abs(voice_track))) or 1.0
+    peak = float(np.max(np.abs(sfx)))
+    if peak > 0:
+        sfx *= 0.8 * vp / peak  # effects sit 20 % quieter than the voice; the voice itself is never lowered
+    env = np.convolve((np.abs(voice_track) > 0.01).astype(float), np.ones(2400) / 2400, "same")
+    mix = voice_track + sfx + music * (0.16 - 0.1 * np.clip(env * 3, 0, 1)) * vp
+    return mix
+
+
+def loudness_fix(src, dst):
+    """Two-pass linear loudnorm: the whole mix moves together, so the voice-to-effects ratio stays exactly as mixed."""
+    try:
+        p = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+        m = json.loads(p[p.rindex("{"):p.rindex("}") + 1])
+        af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+        run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", af, "-ar", SR, "-ac", "1", dst)
+    except Exception as e:
+        print("loudness two-pass failed, single pass:", e)
+        run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "loudnorm=I=-14:TP=-1.5", "-ar", SR, "-ac", "1", dst)
+
+
+# ---------------- shots (2-3 s) and captions, both from the real voice timing ----------------
+def cut_shots(words, total):
+    shots, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(w)
+        dur, nxt = cur[-1]["t1"] - cur[0]["t0"], words[i + 1] if i + 1 < len(words) else None
+        last = w["w"][-1:]
+        if nxt is None or (dur >= 2.0 and last in ".!?") or (dur >= 2.3 and last in ",;:") or (nxt["t1"] - cur[0]["t0"] > 2.8 and dur >= 1.0) or nxt["t1"] - cur[0]["t0"] > 3.2:
+            shots.append(cur); cur = []
+    if len(shots) > 1 and shots[-1][-1]["t1"] - shots[-1][0]["t0"] < 1.3 and shots[-1][-1]["t1"] - shots[-2][0]["t0"] <= 3.8:
+        shots[-2] += shots.pop()
+    out = []
+    for k, ws in enumerate(shots):
+        start = 0.0 if k == 0 else (shots[k - 1][-1]["t1"] + ws[0]["t0"]) / 2
+        end = total if k == len(shots) - 1 else (ws[-1]["t1"] + shots[k + 1][0]["t0"]) / 2
+        out.append({"start": round(start, 3), "end": round(end, 3), "text": " ".join(x["w"] for x in ws),
+                    "mid": round((ws[len(ws) // 2]["t0"] + ws[len(ws) // 2]["t1"]) / 2, 3)})
+    return out
+
+
+def captions(words, total):
+    caps, i = [], 0
+    while i < len(words):
+        w = words[i]
+        group = [w]
+        if i + 1 < len(words) and w["w"][-1:] not in ".,;:!?" and len(w["w"]) + len(words[i + 1]["w"]) <= 14:
+            group.append(words[i + 1])
+        caps.append({"t0": max(0.0, group[0]["t0"] - 0.03), "t1": group[-1]["t1"] + 0.25, "text": " ".join(x["w"] for x in group)})
+        i += len(group)
+    for a, b in zip(caps, caps[1:]):
+        a["t1"] = min(a["t1"], b["t0"])
+    caps[-1]["t1"] = min(caps[-1]["t1"], total)
+    return [{"t0": round(c["t0"], 3), "t1": round(c["t1"], 3), "text": c["text"]} for c in caps]
+
+
+# ---------------- director: worlds, cast, camera and effects follow the story ----------------
+def director_prompt(s, shots, feedback):
+    lines = "\n".join(f'{i}: ({x["end"] - x["start"]:.1f}s) {x["text"]}' for i, x in enumerate(shots))
+    return f"""You are the director of a vertical cartoon Short in the style of a premium 3D stickman history channel: a rich low-poly world, expressive big-headed stick characters with distinctive hats and clothes,
+a restless camera and a hit effect on every big moment. Story: "{s['title']}" ({s['topic']}). The narration is already recorded and cut into {len(shots)} shots; design the visuals so that EVERY shot shows what its words say.
+SHOTS:
+{lines}
+{feedback}
+Return ONE JSON object: {{
+"worlds": [3 to 5 worlds that fit the story's real places, each {{"place": one of {PLACES}, "time": "day" or "golden",
+   "sky": optional {{"top": "#hex", "mid": "#hex", "hor": "#hex"}} (a stormy, warm or cold mood),
+   "props": [8 to 12 of {{"kind": one of {PROPS}, "zone": one of {ZONES}, "count": 1 to 6, "scale": 0.6 to 2.0, "color": optional "#hex", "color2": optional "#hex", "label": optional text up to 12 letters for crate, barrel, sign, hut, tank}}]}}],
+"cast": [3 to 6 characters of the story with strong different silhouettes, each {{"name": "...", "jacket": "#hex", "pants": "#hex", "boots": "#hex", "skin": 0 to 3, "build": one of {BUILDS},
+   "hat": one of {HATS}, "hat_color": optional "#hex", "stripe": optional "#hex" (striped shirt), "beard": optional "#hex", "moustache": optional "#hex", "glasses": optional true, "patch": optional true, "scarf": optional "#hex", "apron": optional "#hex"}}],
+"shots": [exactly {len(shots)} items in order, each {{"world": index into worlds, "camera": one of {CAMERAS}, "foreground": optional prop kind seen big at the lens edge (pov shots: "cannon", "barrel", "crate"...),
+   "focus": optional index into this shot's characters, "fx": one of {FXS} (a hit or reaction effect on the key moment, "none" for calm shots), "fx_at": 0.1 to 0.8, "shake": optional 0 to 1 for impacts,
+   "characters": [1 to 4 of {{"cast": index into cast, "expr": one of {EXPRS}, "expr2": optional reaction expression, "action": one of {ACTIONS}, "slot": one of {SLOTS}, "scale": optional 0.6 to 1.6}}],
+   "sfx": [0 to 3 of {{"kind": one of {SFX_KINDS}, "at": 0 to 0.9}}]}}]
+}}
+Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
+Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, pov with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
+Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words."""
+
+
+def clean_direction(d, shots):
+    """Validates and repairs the director's answer; raises ValueError if it cannot be used."""
+    pick = lambda v, ok, dflt=None: v if v in ok else (ok[0] if dflt is None else dflt)
+    hexv = lambda v, dflt=None: v if isinstance(v, str) and HEX.match(v) else dflt
+    num = lambda v, lo, hi, dflt: min(hi, max(lo, float(v))) if isinstance(v, (int, float)) else dflt
+    worlds = []
+    for w in (d.get("worlds") or [])[:6]:
+        props = []
+        for p in (w.get("props") or [])[:14]:
+            if p.get("kind") in PROPS:
+                props.append({"kind": p["kind"], "zone": pick(p.get("zone"), ZONES, "scatter"), "count": int(num(p.get("count"), 1, 6, 1)), "scale": num(p.get("scale"), 0.5, 2.2, 1.0),
+                              "color": hexv(p.get("color")), "color2": hexv(p.get("color2")), "label": re.sub(r"[^A-Za-z0-9 !?\-]", "", str(p.get("label") or ""))[:12] or None})
+        sky = w.get("sky") if isinstance(w.get("sky"), dict) else None
+        sky = {k: hexv(sky.get(k)) for k in ("top", "mid", "hor")} if sky and all(hexv(sky.get(k)) for k in ("top", "mid", "hor")) else None
+        if not any(p["zone"].startswith("far") for p in props):
+            props.append({"kind": "sea_stack" if w.get("place") in ("island", "ship", "harbor") else "tree", "zone": "far", "count": 5, "scale": 1.0, "color": None, "color2": None, "label": None})
+        worlds.append({"place": pick(w.get("place"), PLACES), "time": pick(w.get("time"), ["day", "golden"]), "sky": sky, "props": props})
+    cast = []
+    for c in (d.get("cast") or [])[:7]:
+        o = {"name": str(c.get("name", ""))[:30], "skin": int(num(c.get("skin"), 0, 3, 0)), "build": pick(c.get("build"), BUILDS, "adult"), "hat": pick(c.get("hat"), HATS, "none"),
+             "glasses": bool(c.get("glasses")), "patch": bool(c.get("patch"))}
+        for k, dflt in (("jacket", "#3f6fb5"), ("pants", "#3b3f52"), ("boots", "#4a3426")):
+            o[k] = hexv(c.get(k), dflt)
+        for k in ("hat_color", "stripe", "beard", "moustache", "scarf", "apron"):
+            o[k] = hexv(c.get(k))
+        cast.append(o)
+    if not worlds or len(cast) < 2:
+        raise ValueError("director gave no usable worlds or cast")
+    raw = d.get("shots") or []
+    if len(raw) != len(shots):
+        raise ValueError(f"director returned {len(raw)} shots, {len(shots)} needed")
+    out, prev = [], None
+    for sh, r in zip(shots, raw):
+        cam = pick(r.get("camera"), CAMERAS, "medium")
+        if cam == prev:
+            cam = CAMERAS[(CAMERAS.index(cam) + 3) % len(CAMERAS)]
+        prev = cam
+        chars = []
+        for c in (r.get("characters") or [])[:4]:
+            ci = int(c["cast"]) if isinstance(c.get("cast"), (int, float)) and 0 <= int(c["cast"]) < len(cast) else 0
+            chars.append({"cast": ci, "expr": pick(c.get("expr"), EXPRS), "expr2": c.get("expr2") if c.get("expr2") in EXPRS else None, "action": pick(c.get("action"), ACTIONS),
+                          "slot": c.get("slot") if c.get("slot") in SLOTS else None, "scale": num(c.get("scale"), 0.6, 1.6, 1.0)})
+        if not chars:
+            chars = [{"cast": 0, "expr": "neutral", "expr2": None, "action": "stand", "slot": None, "scale": 1.0}]
+        fx = pick(r.get("fx"), FXS)
+        sfx = [{"kind": e["kind"], "at": num(e.get("at"), 0.0, 0.92, 0.0)} for e in (r.get("sfx") or [])[:3] if isinstance(e, dict) and e.get("kind") in SFX_KINDS]
+        auto = {"burst": "pop", "stars": "ding", "puff": "thud", "splash": "splash", "ring": "zap", "boom": "explosion", "smoke": "rumble"}
+        fx_at = num(r.get("fx_at"), 0.1, 0.8, 0.4)
+        if fx != "none" and not any(e["kind"] == auto[fx] or e["kind"] in ("boom", "explosion", "cannon") for e in sfx):
+            sfx.append({"kind": auto[fx], "at": fx_at})
+        if not any(e["at"] < 0.12 and e["kind"] == "whoosh" for e in sfx) and cam in ("whip", "push", "pull", "orbit"):
+            sfx.append({"kind": "whoosh", "at": 0.0})
+        fg = r.get("foreground") if r.get("foreground") in PROPS else None
+        focus = int(r["focus"]) if isinstance(r.get("focus"), (int, float)) and 0 <= int(r["focus"]) < len(chars) else None
+        out.append({"start": sh["start"], "end": sh["end"], "world": int(num(r.get("world"), 0, len(worlds) - 1, 0)), "camera": cam, "foreground": fg, "focus": focus, "fx": fx, "fx_at": fx_at,
+                    "shake": num(r.get("shake"), 0, 1, None), "characters": chars, "sfx": sfx, "text": sh["text"]})
+    if len({x["camera"] for x in out}) < 5:
+        raise ValueError("camera variety too low")
+    return {"worlds": worlds, "cast": cast, "scenes": out}
+
+
+def default_direction(s, shots):
+    """Safety net so a day is never lost: a generic but complete direction (still story-timed, with captions and sound)."""
+    worlds = [{"place": "field", "time": "day", "sky": None, "props": [{"kind": "tree", "zone": z, "count": 3, "scale": 1.0, "color": None, "color2": None, "label": None} for z in ("left_back", "right_back", "far")] +
+               [{"kind": "rock", "zone": "scatter", "count": 3, "scale": 1.0, "color": None, "color2": None, "label": None}]},
+              {"place": "town", "time": "day", "sky": None, "props": [{"kind": "lamp", "zone": "left", "count": 1, "scale": 1.0, "color": None, "color2": None, "label": None}, {"kind": "house", "zone": "far", "count": 3, "scale": 1.5, "color": None, "color2": None, "label": None}]},
+              {"place": "island", "time": "golden", "sky": None, "props": [{"kind": "palm", "zone": "left_back", "count": 3, "scale": 1.0, "color": None, "color2": None, "label": None}, {"kind": "sea_stack", "zone": "far", "count": 5, "scale": 1.0, "color": None, "color2": None, "label": None}]}]
+    cast = [{"name": "Hero", "skin": 0, "build": "adult", "hat": "cap", "hat_color": "#e2453c", "jacket": "#3f6fb5", "pants": "#3b3f52", "boots": "#4a3426", "glasses": False, "patch": False, "stripe": None, "beard": None, "moustache": None, "scarf": None, "apron": None},
+            {"name": "Friend", "skin": 1, "build": "stout", "hat": "tophat", "jacket": "#8c3b4a", "pants": "#3b3f52", "boots": "#4a3426", "glasses": True, "patch": False, "stripe": None, "beard": None, "moustache": "#4a3020", "scarf": None, "apron": None}]
+    cams = ["wide", "medium", "close", "push", "low", "orbit", "pull", "side", "high", "whip", "extreme_close"]
+    exprs = ["neutral", "shock", "grin", "nervous", "laugh", "dazed"]
+    out = []
+    for i, sh in enumerate(shots):
+        out.append({"start": sh["start"], "end": sh["end"], "world": (i // 4) % 3, "camera": cams[i % len(cams)], "foreground": None, "focus": None, "fx": "burst" if i % 6 == 5 else "none", "fx_at": 0.4, "shake": None,
+                    "characters": [{"cast": 0, "expr": exprs[i % 6], "expr2": None, "action": "stand", "slot": "left", "scale": 1.0}, {"cast": 1, "expr": exprs[(i + 2) % 6], "expr2": None, "action": "stand", "slot": "right", "scale": 1.0}],
+                    "sfx": [{"kind": "whoosh", "at": 0.0}] + ([{"kind": "pop", "at": 0.4}] if i % 6 == 5 else []), "text": sh["text"]})
+    return {"worlds": worlds, "cast": cast, "scenes": out}
+
+
+def direct(s, shots):
+    feedback = ""
+    for attempt in range(3):
+        try:
+            d, _ = ask(director_prompt(s, shots, feedback))
+            return clean_direction(d, shots)
+        except (ValueError, KeyError, TypeError) as e:
+            print(f"director attempt {attempt + 1} unusable: {e}")
+            feedback = f"Your last answer was rejected: {e}. Follow the format exactly: exactly {len(shots)} shots, 3-5 worlds, 3-6 cast members, at least 6 different cameras."
+    print("director failed three times: using the generic direction")
+    return default_direction(s, shots)
 
 
 def plan():
@@ -218,33 +487,37 @@ def plan():
     feedback, speed = "", 0
     for attempt in range(4):
         s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
-        voices = speak([x["narration"] for x in s["scenes"]])
+        takes = speak(s["sentences"])
         gap, target = 0.22, 57.5
-        speed = sum(map(len, voices)) / SR / (target - gap * len(voices) - 0.8)
+        speed = sum(len(a) for a, _ in takes) / SR / (target - gap * len(takes) - 0.8)
         if 0.88 <= speed <= 1.2:
             break
-        words = sum(len(x["narration"].split()) for x in s["scenes"])
+        words = sum(len(x.split()) for x in s["sentences"])
         feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
                     f"to fill 55-58 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
         print(f"attempt {attempt + 1}: speed {speed:.2f}, retrying")
     else:
         sys.exit(f"Narration length is off (speed {speed:.2f} needed) after 4 tries; nothing will be published.")
-    for i, v in enumerate(voices):  # same tempo factor everywhere = one steady voice, 55-60 s exactly
+    voice_parts, words, at = [], [], 0.25
+    for k, (v, ws) in enumerate(takes):  # same tempo factor everywhere = one steady voice, 55-60 s exactly
         sf.write(BUILD / "s.wav", v, SR)
         run("ffmpeg", "-y", "-loglevel", "error", "-i", BUILD / "s.wav", "-af", f"atempo={speed:.4f}", BUILD / "r.wav")
-        voices[i] = sf.read(BUILD / "r.wav")[0]
-    at, starts = 0.25, []
-    for sc, v in zip(s["scenes"], voices):
-        starts.append(at)
-        sc["start"] = max(0.0, at - gap / 2) if starts[1:] else 0.0
-        at += len(v) / SR + gap
+        v2 = sf.read(BUILD / "r.wav")[0]
+        for w in ws:
+            words.append({"w": w["w"], "t0": at + w["t0"] / speed, "t1": at + w["t1"] / speed, "sent": k})
+        voice_parts.append((at, v2))
+        at += len(v2) / SR + gap
     total = round((at + 0.55) * FPS) / FPS
-    for i, sc in enumerate(s["scenes"]):
-        sc["end"] = s["scenes"][i + 1]["start"] if i + 1 < len(s["scenes"]) else total
-    s["duration"] = total
-    sf.write(BUILD / "mix.wav", soundtrack(voices, starts, total), SR)
+    voice = np.zeros(int(total * SR))
+    for t0, v in voice_parts:
+        add(voice, v, t0, 1.0)
+    shots = cut_shots(words, total)
+    d = direct(s, shots)
+    s.update(worlds=d["worlds"], cast=d["cast"], scenes=d["scenes"], caps=captions(words, total), words=[{"w": w["w"], "t0": round(w["t0"], 3), "t1": round(w["t1"], 3)} for w in words], duration=total)
+    sf.write(BUILD / "raw_mix.wav", soundtrack(voice, s["scenes"], total), SR)
+    loudness_fix(BUILD / "raw_mix.wav", BUILD / "mix.wav")
     json.dump(s, open(BUILD / "story.json", "w"), indent=2)
-    print(s["title"], total, "seconds")
+    print(s["title"], total, "seconds,", len(s["scenes"]), "shots,", len(s["caps"]), "captions")
 
 
 # ---------------- picture ----------------
@@ -269,9 +542,10 @@ def render(chunk, chunks):
         pg.set_content("<body style='margin:0'></body>")
         pg.add_script_tag(path=str(BUILD / "engine.js"))
         pg.set_default_timeout(600000)
+        pg.evaluate("(s) => init(s)", {"worlds": s["worlds"], "cast": s["cast"], "scenes": s["scenes"], "caps": s["caps"]})
         for f in range(a, b, int(os.getenv("OMAR_STEP", "1"))):
             try:
-                url = pg.evaluate("([s, f]) => draw(s, f)", [s["scenes"], f])
+                url = pg.evaluate("(f) => draw(f)", f)
             except Exception:
                 sys.exit("Render failed: " + "\n".join(errors[-5:]))
             enc.stdin.write(base64.b64decode(url.split(",")[1]))
@@ -287,18 +561,19 @@ def finish():
     (BUILD / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
     video = BUILD / "video.mp4"
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
-        "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5", "-ar", SR, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", video)
-    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)]))
-    log = subprocess.run(["ffmpeg", "-i", str(video), "-vf", "blackdetect=d=0.4", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
-    ok = 55.0 <= dur <= 60.0 and "black_start" not in log
+        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
+    import qa
+    issues, info = qa.check(video, s, quick=bool(os.getenv("OMAR_W")) and os.getenv("OMAR_W") != "1080", size=(1080, 1920))
+    ok = not issues
+    dur = info["duration"]
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]
     meta = {"pipeline": "omar-shorts", "title": s["title"], "description": s.get("description", "") + "\n\nSources: " + "; ".join(s.get("sources", [])),
-            "hashtags": s.get("hashtags", [])[:5], "duration_s": round(dur, 2), "publish_ok": ok, "factcheck": s.get("factcheck", {}), "llm": s.get("llm"), "topic": s.get("topic"),
+            "hashtags": s.get("hashtags", [])[:5], "duration_s": round(dur, 2), "publish_ok": ok, "qa": info, "qa_issues": issues, "factcheck": s.get("factcheck", {}), "llm": s.get("llm"), "topic": s.get("topic"),
             "folder": f"omar_shorts/published/{datetime.date.today()}_{slug}", "video_url": None}
     json.dump(meta, open(BUILD / "meta.json", "w"), indent=2)
     print(json.dumps(meta, indent=2))
     if not ok:
-        sys.exit("Quality gate failed (duration or black frames).")
+        sys.exit("Quality gate failed: " + "; ".join(issues))
 
 
 if __name__ == "__main__":
