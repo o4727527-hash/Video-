@@ -649,7 +649,7 @@ def finish():
     (BUILD / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
     video = BUILD / "video.mp4"
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
-        "-c:v", "copy", "-af", "alimiter=limit=0.76:level=disabled", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
+        "-c:v", "copy", "-af", "alimiter=limit=0.72:attack=2:release=40:level=disabled,volume=-1dB", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
     import qa
     issues, info = qa.check(video, s, quick=bool(s.get("test")), size=(1080, 1920), expect=(8.0, 16.5) if s.get("test") else (55.0, 60.0))
     ok = not issues
