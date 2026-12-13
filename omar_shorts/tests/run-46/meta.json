@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Impossible Metal Sphere of 1654",
+  "description": "In 1654, two hollow copper hemispheres demonstrated the immense power of atmospheric pressure to a stunned crowd. Teams of horses could not pull the halves apart until a single valve was opened.\n\nSources: Encyclopaedia Britannica - Magdeburg hemispheres; Otto von Guericke, Experimenta Nova (1672)",
+  "hashtags": [
+    "#physics",
+    "#history",
+    "#science",
+    "#stem",
+    "#education"
+  ],
+  "duration_s": 13.7,
+  "publish_ok": true,
+  "qa": {
+    "duration": 13.7,
+    "size_mb": 17.63,
+    "audio_mean_db": -17.3,
+    "caption_frames": "5/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.8-flash",
+  "topic": "Magdeburg hemispheres experiment, 1654",
+  "folder": "omar_shorts/published/2026-12-13_the-impossible-metal-sphere-of-1654",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-46/video.mp4"
+}

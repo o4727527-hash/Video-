@@ -1,0 +1,779 @@
+{
+  "title": "The Impossible Metal Sphere of 1654",
+  "description": "In 1654, two hollow copper hemispheres demonstrated the immense power of atmospheric pressure to a stunned crowd. Teams of horses could not pull the halves apart until a single valve was opened.",
+  "hashtags": [
+    "#physics",
+    "#history",
+    "#science",
+    "#stem",
+    "#education"
+  ],
+  "sources": [
+    "Encyclopaedia Britannica - Magdeburg hemispheres",
+    "Otto von Guericke, Experimenta Nova (1672)"
+  ],
+  "sentences": [
+    "Two hollow metal bowls once defeated sixteen muscular horses without glue.",
+    "In sixteen fifty four, a crowd gathered in Magdeburg.",
+    "The inventor joined two copper hemispheres using a greased leather seal.",
+    "He used a hand pump to remove all inside air.",
+    "Teams of strong horses hitched to each side pulled with fury.",
+    "Dust flew and harnesses groaned, but nothing separated the copper sphere.",
+    "The two halves clung together like one solid piece of metal.",
+    "Luckily, the heavy chains held without snapping under the strain.",
+    "Unluckily, ancient theories claiming vacuums were impossible perished that afternoon.",
+    "Think of a rubber suction cup stuck against a bathroom mirror.",
+    "With no air inside, the surrounding atmosphere pushes inward relentlessly.",
+    "Miles of sky above us press down with immense invisible weight.",
+    "Atmospheric pressure is real, heavy, and constantly crushing against empty space.",
+    "Then someone opened a tiny valve, and the bowls fell apart."
+  ],
+  "llm": "gemini-3.8-flash",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Magdeburg hemispheres experiment, 1654",
+  "test": true,
+  "worlds": [
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#4a90e2",
+        "mid": "#87ceeb",
+        "hor": "#ffebcd"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#8b4513",
+          "color2": null,
+          "label": "INN"
+        },
+        {
+          "kind": "house",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.4,
+          "color": "#a0522d",
+          "color2": null,
+          "label": "SHOP"
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#cd853f",
+          "color2": null,
+          "label": "OIL"
+        },
+        {
+          "kind": "crate",
+          "zone": "mid_right",
+          "count": 4,
+          "scale": 0.7,
+          "color": "#deb887",
+          "color2": null,
+          "label": "PARTS"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#2f4f4f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#d2b48c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 4,
+          "scale": 1.8,
+          "color": "#228b22",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#b8860b",
+          "color2": null,
+          "label": "MAGDEBURG"
+        },
+        {
+          "kind": "cart",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#8b4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#ff7f50",
+        "mid": "#ffdead",
+        "hor": "#ff4500"
+      },
+      "props": [
+        {
+          "kind": "tent",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.6,
+          "color": "#ffffff",
+          "color2": null,
+          "label": "BASE"
+        },
+        {
+          "kind": "hay",
+          "zone": "right",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#ffd700",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "mid_left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#8b4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_right",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#cd853f",
+          "color2": null,
+          "label": "GREASE"
+        },
+        {
+          "kind": "tree",
+          "zone": "far_left",
+          "count": 5,
+          "scale": 2.0,
+          "color": "#2e8b57",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "far",
+          "count": 1,
+          "scale": 2.2,
+          "color": "#bc8f8f",
+          "color2": null,
+          "label": "TEST"
+        },
+        {
+          "kind": "cart",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.3,
+          "color": "#a0522d",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Otto",
+      "skin": 0,
+      "build": "adult",
+      "hat": "tricorn",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#4169e1",
+      "pants": "#2f4f4f",
+      "boots": "#000000",
+      "hat_color": "#191970",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#000000",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Citizen 1",
+      "skin": 1,
+      "build": "stout",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#cd5c5c",
+      "pants": "#8b4513",
+      "boots": "#3b2f2f",
+      "hat_color": "#800000",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Citizen 2",
+      "skin": 2,
+      "build": "adult",
+      "hat": "bowler",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#2e8b57",
+      "pants": "#556b2f",
+      "boots": "#2f4f4f",
+      "hat_color": "#000000",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Assistant",
+      "skin": 0,
+      "build": "kid",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#ff8c00",
+      "pants": "#d2b48c",
+      "boots": "#8b4513",
+      "hat_color": "#ff4500",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": "#ffffff"
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "text": "Two hollow metal bowls once defeated sixteen"
+    },
+    {
+      "start": 3.1,
+      "end": 5.67,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "barrel",
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.3
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.4
+        },
+        {
+          "kind": "rumble",
+          "at": 0.2
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "muscular horses without glue."
+    },
+    {
+      "start": 5.67,
+      "end": 8.589,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "In sixteen fifty four, a crowd gathered in"
+    },
+    {
+      "start": 8.589,
+      "end": 11.255,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        },
+        {
+          "kind": "ding",
+          "at": 0.6
+        }
+      ],
+      "text": "Magdeburg. The inventor joined"
+    },
+    {
+      "start": 11.255,
+      "end": 13.7,
+      "world": 1,
+      "camera": "close",
+      "foreground": "barrel",
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "two copper hemispheres using a greased leather"
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.47,
+      "t1": 0.97,
+      "text": "Two hollow"
+    },
+    {
+      "t0": 0.97,
+      "t1": 1.782,
+      "text": "metal bowls"
+    },
+    {
+      "t0": 1.782,
+      "t1": 2.533,
+      "text": "once defeated"
+    },
+    {
+      "t0": 2.533,
+      "t1": 3.07,
+      "text": "sixteen"
+    },
+    {
+      "t0": 3.07,
+      "t1": 4.02,
+      "text": "muscular horses"
+    },
+    {
+      "t0": 4.02,
+      "t1": 5.625,
+      "text": "without glue."
+    },
+    {
+      "t0": 5.934,
+      "t1": 6.509,
+      "text": "In sixteen"
+    },
+    {
+      "t0": 6.509,
+      "t1": 7.434,
+      "text": "fifty four,"
+    },
+    {
+      "t0": 7.434,
+      "t1": 8.022,
+      "text": "a crowd"
+    },
+    {
+      "t0": 8.022,
+      "t1": 8.559,
+      "text": "gathered in"
+    },
+    {
+      "t0": 8.559,
+      "t1": 10.014,
+      "text": "Magdeburg."
+    },
+    {
+      "t0": 10.3,
+      "t1": 10.85,
+      "text": "The inventor"
+    },
+    {
+      "t0": 10.85,
+      "t1": 11.487,
+      "text": "joined two"
+    },
+    {
+      "t0": 11.487,
+      "t1": 11.85,
+      "text": "copper"
+    },
+    {
+      "t0": 11.85,
+      "t1": 12.525,
+      "text": "hemispheres"
+    },
+    {
+      "t0": 12.525,
+      "t1": 12.912,
+      "text": "using a"
+    },
+    {
+      "t0": 12.912,
+      "t1": 13.662,
+      "text": "greased leather"
+    },
+    {
+      "t0": 13.662,
+      "t1": 13.7,
+      "text": "seal."
+    }
+  ],
+  "words": [
+    {
+      "w": "Two",
+      "t0": 0.5,
+      "t1": 0.7
+    },
+    {
+      "w": "hollow",
+      "t0": 0.7,
+      "t1": 1.0
+    },
+    {
+      "w": "metal",
+      "t0": 1.0,
+      "t1": 1.325
+    },
+    {
+      "w": "bowls",
+      "t0": 1.325,
+      "t1": 1.812
+    },
+    {
+      "w": "once",
+      "t0": 1.812,
+      "t1": 2.1
+    },
+    {
+      "w": "defeated",
+      "t0": 2.1,
+      "t1": 2.562
+    },
+    {
+      "w": "sixteen",
+      "t0": 2.562,
+      "t1": 3.1
+    },
+    {
+      "w": "muscular",
+      "t0": 3.1,
+      "t1": 3.575
+    },
+    {
+      "w": "horses",
+      "t0": 3.575,
+      "t1": 4.05
+    },
+    {
+      "w": "without",
+      "t0": 4.05,
+      "t1": 4.412
+    },
+    {
+      "w": "glue.",
+      "t0": 4.412,
+      "t1": 5.375
+    },
+    {
+      "w": "In",
+      "t0": 5.964,
+      "t1": 6.089
+    },
+    {
+      "w": "sixteen",
+      "t0": 6.089,
+      "t1": 6.539
+    },
+    {
+      "w": "fifty",
+      "t0": 6.539,
+      "t1": 6.852
+    },
+    {
+      "w": "four,",
+      "t0": 6.852,
+      "t1": 7.464
+    },
+    {
+      "w": "a",
+      "t0": 7.464,
+      "t1": 7.577
+    },
+    {
+      "w": "crowd",
+      "t0": 7.577,
+      "t1": 8.052
+    },
+    {
+      "w": "gathered",
+      "t0": 8.052,
+      "t1": 8.464
+    },
+    {
+      "w": "in",
+      "t0": 8.464,
+      "t1": 8.589
+    },
+    {
+      "w": "Magdeburg.",
+      "t0": 8.589,
+      "t1": 9.764
+    },
+    {
+      "w": "The",
+      "t0": 10.33,
+      "t1": 10.43
+    },
+    {
+      "w": "inventor",
+      "t0": 10.43,
+      "t1": 10.88
+    },
+    {
+      "w": "joined",
+      "t0": 10.88,
+      "t1": 11.255
+    },
+    {
+      "w": "two",
+      "t0": 11.255,
+      "t1": 11.517
+    },
+    {
+      "w": "copper",
+      "t0": 11.517,
+      "t1": 11.88
+    },
+    {
+      "w": "hemispheres",
+      "t0": 11.88,
+      "t1": 12.555
+    },
+    {
+      "w": "using",
+      "t0": 12.555,
+      "t1": 12.83
+    },
+    {
+      "w": "a",
+      "t0": 12.83,
+      "t1": 12.942
+    },
+    {
+      "w": "greased",
+      "t0": 12.942,
+      "t1": 13.355
+    },
+    {
+      "w": "leather",
+      "t0": 13.355,
+      "t1": 13.692
+    },
+    {
+      "w": "seal.",
+      "t0": 13.692,
+      "t1": 14.655
+    }
+  ],
+  "duration": 13.7
+}
