@@ -1,0 +1,37 @@
+{
+  "title": "The Man They Could Not Hang",
+  "thumb_text": "Survived 3 Hangings",
+  "description": "In 1884, John Lee survived three separate mechanical failures of the gallows trapdoor at Exeter Prison. Because of these miraculous failures, the Crown commuted his death sentence to life imprisonment.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#JohnLee",
+    "#Execution"
+  ],
+  "topic": "The Executioner's Pardon - John Lee, known as 'The Man They Could Not Hang,' survived three separate mechanical failures of the gallows trapdoor in 1884, leading the Crown to commute his sentence to life imprisonment.",
+  "date": "2026-12-13",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 53.0,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Lee_(English_man)"
+    ],
+    "issues": []
+  },
+  "qa_score": 4.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Add props and richer textures to make the empty, grey room environment visually appealing.",
+    "Fix camera framing to prevent cutting off character faces and heads during extreme close-ups.",
+    "Upgrade floating cloud models to dynamic, stylized VFX for smoke and gas.",
+    "Fix mesh clipping on stick figure limbs and provide missing content for the blank final frame."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
