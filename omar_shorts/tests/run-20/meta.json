@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Why Airplane Windows Are Rounded: The 1954 Comet Flaw",
+  "description": "In 1954, British engineers investigated why the world's first commercial jet airliner suffered catastrophic mid-air breakups. Their findings permanently changed aircraft window design across global aviation.\n\nSources: Encyclopaedia Britannica - de Havilland Comet; UK Civil Aviation Authority Historical Reports",
+  "hashtags": [
+    "#aviation",
+    "#history",
+    "#engineering",
+    "#science",
+    "#planes"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 49.73,
+    "audio_mean_db": -15.7,
+    "caption_frames": "19/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "de Havilland Comet window cracks, 1954",
+  "folder": "omar_shorts/published/2026-12-13_why-airplane-windows-are-rounded-the-1954-comet-fl",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-20/video.mp4"
+}

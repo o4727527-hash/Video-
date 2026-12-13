@@ -1,0 +1,2131 @@
+{
+  "title": "Why Airplane Windows Are Rounded: The 1954 Comet Flaw",
+  "description": "In 1954, British engineers investigated why the world's first commercial jet airliner suffered catastrophic mid-air breakups. Their findings permanently changed aircraft window design across global aviation.",
+  "hashtags": [
+    "#aviation",
+    "#history",
+    "#engineering",
+    "#science",
+    "#planes"
+  ],
+  "sources": [
+    "Encyclopaedia Britannica - de Havilland Comet",
+    "UK Civil Aviation Authority Historical Reports"
+  ],
+  "sentences": [
+    "The world's first jet airliner kept falling from the sky.",
+    "In 1954, British engineers raced to solve the mystery.",
+    "The new Comet plane flew higher than previous aircraft.",
+    "Cabins were pressurized so passengers flew in comfort.",
+    "With each flight, the metal hull expanded like a balloon.",
+    "Stress gathered around the airplane's square windows.",
+    "Suddenly, mid-flight, the metal skin tore wide open.",
+    "Luckily, researchers built a giant water tank for testing.",
+    "Unluckily, tests proved square corners caused the metal cracks.",
+    "Think of tearing paper; sharp corners focus the tearing force.",
+    "Square window frames trapped stress until the metal snapped.",
+    "This discovery changed aviation safety rules forever.",
+    "Today, all passenger planes must use rounded windows.",
+    "Those smooth window curves are keeping your plane safe."
+  ],
+  "llm": "gemini-3.5-flash",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "de Havilland Comet window cracks, 1954",
+  "worlds": [
+    {
+      "place": "mountain",
+      "time": "day",
+      "sky": {
+        "top": "#34495e",
+        "mid": "#7f8c8d",
+        "hor": "#bdc3c7"
+      },
+      "props": [
+        {
+          "kind": "airplane",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#ecf0f1",
+          "color2": null,
+          "label": "COMET"
+        },
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#95a5a6",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#27ae60",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#d35400",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#e67e22",
+          "color2": null,
+          "label": "PARTS"
+        },
+        {
+          "kind": "sign",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#c0392b",
+          "color2": null,
+          "label": "WARNING"
+        },
+        {
+          "kind": "balloon",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#2c3e50",
+        "mid": "#4f5b66",
+        "hor": "#95a5a6"
+      },
+      "props": [
+        {
+          "kind": "tank",
+          "zone": "back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#3498db",
+          "color2": null,
+          "label": "WATER"
+        },
+        {
+          "kind": "table",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#d35400",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#e67e22",
+          "color2": null,
+          "label": "TEST"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#f1c40f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#7f8c8d",
+          "color2": null,
+          "label": "FUEL"
+        },
+        {
+          "kind": "ladder",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#bdc3c7",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "balloon",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "field",
+      "time": "golden",
+      "sky": {
+        "top": "#d35400",
+        "mid": "#e67e22",
+        "hor": "#f1c40f"
+      },
+      "props": [
+        {
+          "kind": "airplane",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#ecf0f1",
+          "color2": null,
+          "label": "JET"
+        },
+        {
+          "kind": "tree",
+          "zone": "left_back",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#27ae60",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#8e44ad",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#d35400",
+          "color2": null,
+          "label": "SAFE"
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.1,
+          "color": "#7f8c8d",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#2980b9",
+          "color2": null,
+          "label": "RULES"
+        },
+        {
+          "kind": "balloon",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Engineer Arthur",
+      "skin": 1,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#2980b9",
+      "pants": "#2c3e50",
+      "boots": "#111111",
+      "hat_color": "#f1c40f",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#2c3e50",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Pilot Bob",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#c0392b",
+      "pants": "#34495e",
+      "boots": "#111111",
+      "hat_color": "#ffffff",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Researcher Clara",
+      "skin": 2,
+      "build": "stout",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#27ae60",
+      "pants": "#16a085",
+      "boots": "#111111",
+      "hat_color": "#8e44ad",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.974,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.5
+        }
+      ],
+      "text": "The world's first jet airliner kept falling from the"
+    },
+    {
+      "start": 2.974,
+      "end": 4.643,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "smoke",
+      "fx_at": 0.3,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        },
+        {
+          "kind": "rumble",
+          "at": 0.3
+        }
+      ],
+      "text": "sky. In"
+    },
+    {
+      "start": 4.643,
+      "end": 7.403,
+      "world": 1,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.6,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "march",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "1954, British engineers raced to"
+    },
+    {
+      "start": 7.403,
+      "end": 10.016,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "run",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.3
+        }
+      ],
+      "text": "solve the mystery. The new Comet"
+    },
+    {
+      "start": 10.016,
+      "end": 12.989,
+      "world": 0,
+      "camera": "low",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "march",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "plane flew higher than previous aircraft."
+    },
+    {
+      "start": 12.989,
+      "end": 15.718,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 1,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Cabins were pressurized so passengers flew in"
+    },
+    {
+      "start": 15.718,
+      "end": 18.037,
+      "world": 0,
+      "camera": "side",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "comfort. With each flight,"
+    },
+    {
+      "start": 18.037,
+      "end": 20.961,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 1,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "the metal hull expanded like a balloon."
+    },
+    {
+      "start": 20.961,
+      "end": 23.239,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.5
+        }
+      ],
+      "text": "Stress gathered around the airplane's square"
+    },
+    {
+      "start": 23.239,
+      "end": 25.902,
+      "world": 0,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 1,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "windows. Suddenly, mid-flight,"
+    },
+    {
+      "start": 25.902,
+      "end": 28.388,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 1,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.6
+        },
+        {
+          "kind": "explosion",
+          "at": 0.6
+        }
+      ],
+      "text": "the metal skin tore wide open."
+    },
+    {
+      "start": 28.388,
+      "end": 31.203,
+      "world": 1,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Luckily, researchers built a giant water tank for"
+    },
+    {
+      "start": 31.203,
+      "end": 33.803,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "testing. Unluckily, tests"
+    },
+    {
+      "start": 33.803,
+      "end": 35.562,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.5
+        }
+      ],
+      "text": "proved square corners caused the metal"
+    },
+    {
+      "start": 35.562,
+      "end": 37.766,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "cracks. Think of tearing"
+    },
+    {
+      "start": 37.766,
+      "end": 39.952,
+      "world": 1,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "paper; sharp corners focus the tearing"
+    },
+    {
+      "start": 39.952,
+      "end": 42.493,
+      "world": 1,
+      "camera": "side",
+      "foreground": null,
+      "focus": null,
+      "fx": "smoke",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "jump",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "rumble",
+          "at": 0.4
+        }
+      ],
+      "text": "force. Square window frames"
+    },
+    {
+      "start": 42.493,
+      "end": 45.149,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "trapped stress until the metal snapped."
+    },
+    {
+      "start": 45.149,
+      "end": 48.074,
+      "world": 2,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "march",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "This discovery changed aviation safety rules"
+    },
+    {
+      "start": 48.074,
+      "end": 52.265,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "flee",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "forever. Today, all passenger"
+    },
+    {
+      "start": 52.265,
+      "end": 55.25,
+      "world": 2,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "Those smooth window curves are keeping your plane safe."
+    },
+    {
+      "start": 55.25,
+      "end": 57.633,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Those smooth window curves are keeping your plane safe."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.464,
+      "t1": 0.928,
+      "text": "The world's"
+    },
+    {
+      "t0": 0.928,
+      "t1": 1.515,
+      "text": "first jet"
+    },
+    {
+      "t0": 1.515,
+      "t1": 2.309,
+      "text": "airliner kept"
+    },
+    {
+      "t0": 2.309,
+      "t1": 2.846,
+      "text": "falling from"
+    },
+    {
+      "t0": 2.846,
+      "t1": 4.213,
+      "text": "the sky."
+    },
+    {
+      "t0": 4.527,
+      "t1": 5.944,
+      "text": "In 1954,"
+    },
+    {
+      "t0": 5.944,
+      "t1": 6.262,
+      "text": "British"
+    },
+    {
+      "t0": 6.262,
+      "t1": 7.239,
+      "text": "engineers raced"
+    },
+    {
+      "t0": 7.239,
+      "t1": 7.715,
+      "text": "to solve"
+    },
+    {
+      "t0": 7.715,
+      "t1": 9.107,
+      "text": "the mystery."
+    },
+    {
+      "t0": 9.399,
+      "t1": 9.644,
+      "text": "The new"
+    },
+    {
+      "t0": 9.644,
+      "t1": 10.364,
+      "text": "Comet plane"
+    },
+    {
+      "t0": 10.364,
+      "t1": 10.95,
+      "text": "flew higher"
+    },
+    {
+      "t0": 10.95,
+      "t1": 11.525,
+      "text": "than previous"
+    },
+    {
+      "t0": 11.525,
+      "t1": 12.953,
+      "text": "aircraft."
+    },
+    {
+      "t0": 13.245,
+      "t1": 13.709,
+      "text": "Cabins were"
+    },
+    {
+      "t0": 13.709,
+      "t1": 14.686,
+      "text": "pressurized so"
+    },
+    {
+      "t0": 14.686,
+      "t1": 15.541,
+      "text": "passengers flew"
+    },
+    {
+      "t0": 15.541,
+      "t1": 16.994,
+      "text": "in comfort."
+    },
+    {
+      "t0": 17.286,
+      "t1": 17.628,
+      "text": "With each"
+    },
+    {
+      "t0": 17.628,
+      "t1": 18.007,
+      "text": "flight,"
+    },
+    {
+      "t0": 18.007,
+      "t1": 18.398,
+      "text": "the metal"
+    },
+    {
+      "t0": 18.398,
+      "t1": 19.338,
+      "text": "hull expanded"
+    },
+    {
+      "t0": 19.338,
+      "t1": 19.582,
+      "text": "like a"
+    },
+    {
+      "t0": 19.582,
+      "t1": 20.913,
+      "text": "balloon."
+    },
+    {
+      "t0": 21.23,
+      "t1": 21.951,
+      "text": "Stress gathered"
+    },
+    {
+      "t0": 21.951,
+      "t1": 22.329,
+      "text": "around the"
+    },
+    {
+      "t0": 22.329,
+      "t1": 22.891,
+      "text": "airplane's"
+    },
+    {
+      "t0": 22.891,
+      "t1": 24.564,
+      "text": "square windows."
+    },
+    {
+      "t0": 24.883,
+      "t1": 25.249,
+      "text": "Suddenly,"
+    },
+    {
+      "t0": 25.249,
+      "t1": 25.872,
+      "text": "mid-flight,"
+    },
+    {
+      "t0": 25.872,
+      "t1": 26.19,
+      "text": "the metal"
+    },
+    {
+      "t0": 26.19,
+      "t1": 26.764,
+      "text": "skin tore"
+    },
+    {
+      "t0": 26.764,
+      "t1": 28.339,
+      "text": "wide open."
+    },
+    {
+      "t0": 28.657,
+      "t1": 29.17,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 29.17,
+      "t1": 29.756,
+      "text": "researchers"
+    },
+    {
+      "t0": 29.756,
+      "t1": 30.086,
+      "text": "built a"
+    },
+    {
+      "t0": 30.086,
+      "t1": 30.807,
+      "text": "giant water"
+    },
+    {
+      "t0": 30.807,
+      "t1": 31.173,
+      "text": "tank for"
+    },
+    {
+      "t0": 31.173,
+      "t1": 32.479,
+      "text": "testing."
+    },
+    {
+      "t0": 32.771,
+      "t1": 33.431,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 33.431,
+      "t1": 34.066,
+      "text": "tests proved"
+    },
+    {
+      "t0": 34.066,
+      "t1": 34.823,
+      "text": "square corners"
+    },
+    {
+      "t0": 34.823,
+      "t1": 35.239,
+      "text": "caused the"
+    },
+    {
+      "t0": 35.239,
+      "t1": 36.862,
+      "text": "metal cracks."
+    },
+    {
+      "t0": 37.15,
+      "t1": 37.369,
+      "text": "Think of"
+    },
+    {
+      "t0": 37.369,
+      "t1": 38.383,
+      "text": "tearing paper;"
+    },
+    {
+      "t0": 38.383,
+      "t1": 39.128,
+      "text": "sharp corners"
+    },
+    {
+      "t0": 39.128,
+      "t1": 39.544,
+      "text": "focus the"
+    },
+    {
+      "t0": 39.544,
+      "t1": 41.143,
+      "text": "tearing force."
+    },
+    {
+      "t0": 41.437,
+      "t1": 42.035,
+      "text": "Square window"
+    },
+    {
+      "t0": 42.035,
+      "t1": 42.78,
+      "text": "frames trapped"
+    },
+    {
+      "t0": 42.78,
+      "t1": 43.428,
+      "text": "stress until"
+    },
+    {
+      "t0": 43.428,
+      "t1": 43.843,
+      "text": "the metal"
+    },
+    {
+      "t0": 43.843,
+      "t1": 45.112,
+      "text": "snapped."
+    },
+    {
+      "t0": 45.406,
+      "t1": 46.175,
+      "text": "This discovery"
+    },
+    {
+      "t0": 46.175,
+      "t1": 46.59,
+      "text": "changed"
+    },
+    {
+      "t0": 46.59,
+      "t1": 47.653,
+      "text": "aviation safety"
+    },
+    {
+      "t0": 47.653,
+      "t1": 49.35,
+      "text": "rules forever."
+    },
+    {
+      "t0": 49.641,
+      "t1": 50.105,
+      "text": "Today,"
+    },
+    {
+      "t0": 50.105,
+      "t1": 50.765,
+      "text": "all passenger"
+    },
+    {
+      "t0": 50.765,
+      "t1": 51.4,
+      "text": "planes must"
+    },
+    {
+      "t0": 51.4,
+      "t1": 52.084,
+      "text": "use rounded"
+    },
+    {
+      "t0": 52.084,
+      "t1": 53.414,
+      "text": "windows."
+    },
+    {
+      "t0": 53.705,
+      "t1": 54.292,
+      "text": "Those smooth"
+    },
+    {
+      "t0": 54.292,
+      "t1": 54.939,
+      "text": "window curves"
+    },
+    {
+      "t0": 54.939,
+      "t1": 55.33,
+      "text": "are keeping"
+    },
+    {
+      "t0": 55.33,
+      "t1": 55.794,
+      "text": "your plane"
+    },
+    {
+      "t0": 55.794,
+      "t1": 57.015,
+      "text": "safe."
+    }
+  ],
+  "words": [
+    {
+      "w": "The",
+      "t0": 0.494,
+      "t1": 0.568
+    },
+    {
+      "w": "world's",
+      "t0": 0.568,
+      "t1": 0.958
+    },
+    {
+      "w": "first",
+      "t0": 0.958,
+      "t1": 1.374
+    },
+    {
+      "w": "jet",
+      "t0": 1.374,
+      "t1": 1.545
+    },
+    {
+      "w": "airliner",
+      "t0": 1.545,
+      "t1": 2.033
+    },
+    {
+      "w": "kept",
+      "t0": 2.033,
+      "t1": 2.339
+    },
+    {
+      "w": "falling",
+      "t0": 2.339,
+      "t1": 2.742
+    },
+    {
+      "w": "from",
+      "t0": 2.742,
+      "t1": 2.876
+    },
+    {
+      "w": "the",
+      "t0": 2.876,
+      "t1": 2.974
+    },
+    {
+      "w": "sky.",
+      "t0": 2.974,
+      "t1": 3.963
+    },
+    {
+      "w": "In",
+      "t0": 4.557,
+      "t1": 4.643
+    },
+    {
+      "w": "1954,",
+      "t0": 4.643,
+      "t1": 5.974
+    },
+    {
+      "w": "British",
+      "t0": 5.974,
+      "t1": 6.292
+    },
+    {
+      "w": "engineers",
+      "t0": 6.292,
+      "t1": 6.939
+    },
+    {
+      "w": "raced",
+      "t0": 6.939,
+      "t1": 7.269
+    },
+    {
+      "w": "to",
+      "t0": 7.269,
+      "t1": 7.403
+    },
+    {
+      "w": "solve",
+      "t0": 7.403,
+      "t1": 7.745
+    },
+    {
+      "w": "the",
+      "t0": 7.745,
+      "t1": 7.831
+    },
+    {
+      "w": "mystery.",
+      "t0": 7.831,
+      "t1": 8.857
+    },
+    {
+      "w": "The",
+      "t0": 9.429,
+      "t1": 9.503
+    },
+    {
+      "w": "new",
+      "t0": 9.503,
+      "t1": 9.674
+    },
+    {
+      "w": "Comet",
+      "t0": 9.674,
+      "t1": 10.016
+    },
+    {
+      "w": "plane",
+      "t0": 10.016,
+      "t1": 10.394
+    },
+    {
+      "w": "flew",
+      "t0": 10.394,
+      "t1": 10.626
+    },
+    {
+      "w": "higher",
+      "t0": 10.626,
+      "t1": 10.98
+    },
+    {
+      "w": "than",
+      "t0": 10.98,
+      "t1": 11.139
+    },
+    {
+      "w": "previous",
+      "t0": 11.139,
+      "t1": 11.555
+    },
+    {
+      "w": "aircraft.",
+      "t0": 11.555,
+      "t1": 12.703
+    },
+    {
+      "w": "Cabins",
+      "t0": 13.275,
+      "t1": 13.629
+    },
+    {
+      "w": "were",
+      "t0": 13.629,
+      "t1": 13.739
+    },
+    {
+      "w": "pressurized",
+      "t0": 13.739,
+      "t1": 14.533
+    },
+    {
+      "w": "so",
+      "t0": 14.533,
+      "t1": 14.716
+    },
+    {
+      "w": "passengers",
+      "t0": 14.716,
+      "t1": 15.29
+    },
+    {
+      "w": "flew",
+      "t0": 15.29,
+      "t1": 15.571
+    },
+    {
+      "w": "in",
+      "t0": 15.571,
+      "t1": 15.718
+    },
+    {
+      "w": "comfort.",
+      "t0": 15.718,
+      "t1": 16.744
+    },
+    {
+      "w": "With",
+      "t0": 17.316,
+      "t1": 17.45
+    },
+    {
+      "w": "each",
+      "t0": 17.45,
+      "t1": 17.658
+    },
+    {
+      "w": "flight,",
+      "t0": 17.658,
+      "t1": 18.037
+    },
+    {
+      "w": "the",
+      "t0": 18.037,
+      "t1": 18.122
+    },
+    {
+      "w": "metal",
+      "t0": 18.122,
+      "t1": 18.428
+    },
+    {
+      "w": "hull",
+      "t0": 18.428,
+      "t1": 18.757
+    },
+    {
+      "w": "expanded",
+      "t0": 18.757,
+      "t1": 19.368
+    },
+    {
+      "w": "like",
+      "t0": 19.368,
+      "t1": 19.551
+    },
+    {
+      "w": "a",
+      "t0": 19.551,
+      "t1": 19.612
+    },
+    {
+      "w": "balloon.",
+      "t0": 19.612,
+      "t1": 20.663
+    },
+    {
+      "w": "Stress",
+      "t0": 21.26,
+      "t1": 21.626
+    },
+    {
+      "w": "gathered",
+      "t0": 21.626,
+      "t1": 21.981
+    },
+    {
+      "w": "around",
+      "t0": 21.981,
+      "t1": 22.249
+    },
+    {
+      "w": "the",
+      "t0": 22.249,
+      "t1": 22.359
+    },
+    {
+      "w": "airplane's",
+      "t0": 22.359,
+      "t1": 22.921
+    },
+    {
+      "w": "square",
+      "t0": 22.921,
+      "t1": 23.239
+    },
+    {
+      "w": "windows.",
+      "t0": 23.239,
+      "t1": 24.314
+    },
+    {
+      "w": "Suddenly,",
+      "t0": 24.913,
+      "t1": 25.279
+    },
+    {
+      "w": "mid-flight,",
+      "t0": 25.279,
+      "t1": 25.902
+    },
+    {
+      "w": "the",
+      "t0": 25.902,
+      "t1": 25.988
+    },
+    {
+      "w": "metal",
+      "t0": 25.988,
+      "t1": 26.22
+    },
+    {
+      "w": "skin",
+      "t0": 26.22,
+      "t1": 26.525
+    },
+    {
+      "w": "tore",
+      "t0": 26.525,
+      "t1": 26.794
+    },
+    {
+      "w": "wide",
+      "t0": 26.794,
+      "t1": 27.136
+    },
+    {
+      "w": "open.",
+      "t0": 27.136,
+      "t1": 28.089
+    },
+    {
+      "w": "Luckily,",
+      "t0": 28.687,
+      "t1": 29.2
+    },
+    {
+      "w": "researchers",
+      "t0": 29.2,
+      "t1": 29.786
+    },
+    {
+      "w": "built",
+      "t0": 29.786,
+      "t1": 30.018
+    },
+    {
+      "w": "a",
+      "t0": 30.018,
+      "t1": 30.116
+    },
+    {
+      "w": "giant",
+      "t0": 30.116,
+      "t1": 30.519
+    },
+    {
+      "w": "water",
+      "t0": 30.519,
+      "t1": 30.837
+    },
+    {
+      "w": "tank",
+      "t0": 30.837,
+      "t1": 31.081
+    },
+    {
+      "w": "for",
+      "t0": 31.081,
+      "t1": 31.203
+    },
+    {
+      "w": "testing.",
+      "t0": 31.203,
+      "t1": 32.229
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 32.801,
+      "t1": 33.461
+    },
+    {
+      "w": "tests",
+      "t0": 33.461,
+      "t1": 33.803
+    },
+    {
+      "w": "proved",
+      "t0": 33.803,
+      "t1": 34.096
+    },
+    {
+      "w": "square",
+      "t0": 34.096,
+      "t1": 34.414
+    },
+    {
+      "w": "corners",
+      "t0": 34.414,
+      "t1": 34.853
+    },
+    {
+      "w": "caused",
+      "t0": 34.853,
+      "t1": 35.183
+    },
+    {
+      "w": "the",
+      "t0": 35.183,
+      "t1": 35.269
+    },
+    {
+      "w": "metal",
+      "t0": 35.269,
+      "t1": 35.562
+    },
+    {
+      "w": "cracks.",
+      "t0": 35.562,
+      "t1": 36.612
+    },
+    {
+      "w": "Think",
+      "t0": 37.18,
+      "t1": 37.314
+    },
+    {
+      "w": "of",
+      "t0": 37.314,
+      "t1": 37.399
+    },
+    {
+      "w": "tearing",
+      "t0": 37.399,
+      "t1": 37.766
+    },
+    {
+      "w": "paper;",
+      "t0": 37.766,
+      "t1": 38.413
+    },
+    {
+      "w": "sharp",
+      "t0": 38.413,
+      "t1": 38.719
+    },
+    {
+      "w": "corners",
+      "t0": 38.719,
+      "t1": 39.158
+    },
+    {
+      "w": "focus",
+      "t0": 39.158,
+      "t1": 39.476
+    },
+    {
+      "w": "the",
+      "t0": 39.476,
+      "t1": 39.574
+    },
+    {
+      "w": "tearing",
+      "t0": 39.574,
+      "t1": 39.952
+    },
+    {
+      "w": "force.",
+      "t0": 39.952,
+      "t1": 40.893
+    },
+    {
+      "w": "Square",
+      "t0": 41.467,
+      "t1": 41.76
+    },
+    {
+      "w": "window",
+      "t0": 41.76,
+      "t1": 42.065
+    },
+    {
+      "w": "frames",
+      "t0": 42.065,
+      "t1": 42.493
+    },
+    {
+      "w": "trapped",
+      "t0": 42.493,
+      "t1": 42.81
+    },
+    {
+      "w": "stress",
+      "t0": 42.81,
+      "t1": 43.238
+    },
+    {
+      "w": "until",
+      "t0": 43.238,
+      "t1": 43.458
+    },
+    {
+      "w": "the",
+      "t0": 43.458,
+      "t1": 43.543
+    },
+    {
+      "w": "metal",
+      "t0": 43.543,
+      "t1": 43.873
+    },
+    {
+      "w": "snapped.",
+      "t0": 43.873,
+      "t1": 44.862
+    },
+    {
+      "w": "This",
+      "t0": 45.436,
+      "t1": 45.607
+    },
+    {
+      "w": "discovery",
+      "t0": 45.607,
+      "t1": 46.205
+    },
+    {
+      "w": "changed",
+      "t0": 46.205,
+      "t1": 46.62
+    },
+    {
+      "w": "aviation",
+      "t0": 46.62,
+      "t1": 47.304
+    },
+    {
+      "w": "safety",
+      "t0": 47.304,
+      "t1": 47.683
+    },
+    {
+      "w": "rules",
+      "t0": 47.683,
+      "t1": 48.074
+    },
+    {
+      "w": "forever.",
+      "t0": 48.074,
+      "t1": 49.1
+    },
+    {
+      "w": "Today,",
+      "t0": 49.671,
+      "t1": 50.135
+    },
+    {
+      "w": "all",
+      "t0": 50.135,
+      "t1": 50.355
+    },
+    {
+      "w": "passenger",
+      "t0": 50.355,
+      "t1": 50.795
+    },
+    {
+      "w": "planes",
+      "t0": 50.795,
+      "t1": 51.234
+    },
+    {
+      "w": "must",
+      "t0": 51.234,
+      "t1": 51.43
+    },
+    {
+      "w": "use",
+      "t0": 51.43,
+      "t1": 51.686
+    },
+    {
+      "w": "rounded",
+      "t0": 51.686,
+      "t1": 52.114
+    },
+    {
+      "w": "windows.",
+      "t0": 52.114,
+      "t1": 53.164
+    },
+    {
+      "w": "Those",
+      "t0": 53.735,
+      "t1": 53.919
+    },
+    {
+      "w": "smooth",
+      "t0": 53.919,
+      "t1": 54.322
+    },
+    {
+      "w": "window",
+      "t0": 54.322,
+      "t1": 54.615
+    },
+    {
+      "w": "curves",
+      "t0": 54.615,
+      "t1": 54.969
+    },
+    {
+      "w": "are",
+      "t0": 54.969,
+      "t1": 55.055
+    },
+    {
+      "w": "keeping",
+      "t0": 55.055,
+      "t1": 55.36
+    },
+    {
+      "w": "your",
+      "t0": 55.36,
+      "t1": 55.47
+    },
+    {
+      "w": "plane",
+      "t0": 55.47,
+      "t1": 55.824
+    },
+    {
+      "w": "safe.",
+      "t0": 55.824,
+      "t1": 56.765
+    }
+  ],
+  "duration": 57.63333333333333
+}
