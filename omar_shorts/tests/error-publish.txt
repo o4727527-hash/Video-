@@ -1,3 +1,4 @@
+ systemctl restart hosted-compute-agent.service
 
 Service restarts being deferred:
  systemctl restart hosted-compute-agent.service
@@ -9,32 +10,34 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "The Hindenburg Disaster",
-  "description": "An original narration of the 1937 Hindenburg airship fire, highlighting the sudden catastrophe and its aftermath.\n\nSources: Encyclopaedia Britannica; Historical aviation records",
+  "title": "How a Few Bunnies Conquered a Continent",
+  "description": "Discover how a simple release of rabbits in the Australian wilderness turned into an ecological disaster. This short narration details the rapid spread and lasting impact of these invasive animals.\n\nSources: National Museum Australia; Encyclopedia Britannica",
   "hashtags": [
     "#history",
-    "#hindenburg",
-    "#aviation",
-    "#1930s",
-    "#documentary"
+    "#australia",
+    "#nature",
+    "#wildlife",
+    "#facts"
   ],
-  "duration_s": 57.67,
-  "publish_ok": true,
+  "duration_s": 12.93,
+  "publish_ok": false,
   "qa": {
-    "duration": 57.67,
-    "size_mb": 47.18,
-    "audio_mean_db": -16.4,
-    "caption_frames": "17/22",
-    "shots": 22
+    "duration": 12.93,
+    "size_mb": 11.04,
+    "audio_mean_db": -15.6,
+    "caption_frames": "5/5",
+    "shots": 5
   },
-  "qa_issues": [],
+  "qa_issues": [
+    "duration 12.9s is outside 55-60 s"
+  ],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
   "llm": "gemini-3.5-flash-lite",
-  "topic": "Hindenburg fire, 1937",
-  "folder": "omar_shorts/published/2026-12-13_the-hindenburg-disaster",
+  "topic": "Rabbits released in Australia, 1859",
+  "folder": "omar_shorts/published/2026-12-13_how-a-few-bunnies-conquered-a-continent",
   "video_url": null
 }
-a release with the same tag name already exists: omar-20261213-40
+Quality gate failed: duration 12.9s is outside 55-60 s
