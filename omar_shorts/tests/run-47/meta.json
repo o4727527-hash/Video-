@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "History's First Aeronauts",
+  "description": "Witness the bizarre 1783 flight of the world's first hot air balloon passengers.\n\nSources: Library of Congress historical records; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#aviation",
+    "#facts"
+  ],
+  "duration_s": 13.37,
+  "publish_ok": true,
+  "qa": {
+    "duration": 13.37,
+    "size_mb": 14.29,
+    "audio_mean_db": -16.1,
+    "caption_frames": "5/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
+  "folder": "omar_shorts/published/2026-12-13_history-s-first-aeronauts",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-47/video.mp4"
+}

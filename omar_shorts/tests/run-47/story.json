@@ -1,0 +1,872 @@
+{
+  "title": "History's First Aeronauts",
+  "description": "Witness the bizarre 1783 flight of the world's first hot air balloon passengers.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#aviation",
+    "#facts"
+  ],
+  "sources": [
+    "Library of Congress historical records",
+    "Encyclopaedia Britannica"
+  ],
+  "sentences": [
+    "Picture history's most confused aviation crew trapped inside a basket.",
+    "People in France gathered to watch a strange flying machine take off.",
+    "The year was seventeen eighty three.",
+    "A sheep stepped up as the heavy weight test subject.",
+    "A duck joined the crew for high altitude endurance checks.",
+    "A rooster tagged along just to see what happened.",
+    "Smoke billowed from the burning straw down below.",
+    "The giant fabric bag puffed up with hot air.",
+    "Suddenly the tether snapped and the beastly crew drifted upward.",
+    "Luckily they soared high above the frightened crowd.",
+    "Unluckily nobody had taught the animals how to land.",
+    "Hot air acts like a stubborn invisible elevator lifting everything in its path.",
+    "This works just like a birthday candle making a paper bag float.",
+    "This wild flight set a permanent rule for future test pilots.",
+    "Send farm animals first before any humans risk their skin.",
+    "The sheep survived but the rooster probably never trusted humans again."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
+  "test": true,
+  "worlds": [
+    {
+      "place": "field",
+      "time": "golden",
+      "sky": {
+        "top": "#4a90e2",
+        "mid": "#f5a623",
+        "hor": "#f8e71c"
+      },
+      "props": [
+        {
+          "kind": "balloon",
+          "zone": "back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#d0021b",
+          "color2": "#f5a623",
+          "label": "MONTG"
+        },
+        {
+          "kind": "fence",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#d0021b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#7b4b2a",
+          "color2": null,
+          "label": "WOOL"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#417505",
+          "color2": null,
+          "label": "STRAW"
+        },
+        {
+          "kind": "hay",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.1,
+          "color": "#f8e71c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tent",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#4a90e2",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#d0021b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 4,
+          "scale": 1.4,
+          "color": "#2e7d32",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cart",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#8b572a",
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#50e3c2",
+        "mid": "#4a90e2",
+        "hor": "#f5a623"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#d0021b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#f8e71c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "far",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#4a90e2",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "left",
+          "count": 4,
+          "scale": 0.9,
+          "color": "#8b572a",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#8b572a",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#7b4b2a",
+          "color2": null,
+          "label": "PARIS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#417505",
+          "color2": null,
+          "label": "WINE"
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#f5a623",
+          "color2": null,
+          "label": "1783"
+        },
+        {
+          "kind": "tree",
+          "zone": "back",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#2e7d32",
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#f5a623",
+        "mid": "#f8e71c",
+        "hor": "#ffffff"
+      },
+      "props": [
+        {
+          "kind": "balloon",
+          "zone": "back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#d0021b",
+          "color2": "#4a90e2",
+          "label": "ROYAL"
+        },
+        {
+          "kind": "ladder",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#8b572a",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#7b4b2a",
+          "color2": null,
+          "label": "GAS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#d0021b",
+          "color2": null,
+          "label": "FIRE"
+        },
+        {
+          "kind": "hay",
+          "zone": "right_back",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#f8e71c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#4a90e2",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tent",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#d0021b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "mid_right",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#f5a623",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#2e7d32",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#d0021b",
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Sheep",
+      "skin": 0,
+      "build": "stout",
+      "hat": "bonnet",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#ffffff",
+      "pants": "#d8d8d8",
+      "boots": "#333333",
+      "hat_color": "#ffb6c1",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Duck",
+      "skin": 1,
+      "build": "kid",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#f8e71c",
+      "pants": "#f5a623",
+      "boots": "#d0021b",
+      "hat_color": "#4a90e2",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Rooster",
+      "skin": 2,
+      "build": "adult",
+      "hat": "tricorn",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#d0021b",
+      "pants": "#4a90e2",
+      "boots": "#f5a623",
+      "hat_color": "#333333",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Frenchman",
+      "skin": 1,
+      "build": "adult",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#4a90e2",
+      "pants": "#ffffff",
+      "boots": "#8b572a",
+      "hat_color": "#d0021b",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#333333",
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.188,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "right",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "Picture history's most confused aviation crew"
+    },
+    {
+      "start": 3.188,
+      "end": 5.43,
+      "world": 0,
+      "camera": "push",
+      "foreground": "crate",
+      "focus": 1,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": 0.1,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.1
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "trapped inside a basket."
+    },
+    {
+      "start": 5.43,
+      "end": 8.097,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.6,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "smile",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.1
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "back_left",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.6
+        }
+      ],
+      "text": "People in France gathered to watch a strange flying"
+    },
+    {
+      "start": 8.097,
+      "end": 10.643,
+      "world": 2,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.3
+        },
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "machine take off. The year was"
+    },
+    {
+      "start": 10.643,
+      "end": 13.366666666666667,
+      "world": 2,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.3,
+      "shake": 0.1,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": "smile",
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.6
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.3
+        },
+        {
+          "kind": "zap",
+          "at": 0.3
+        }
+      ],
+      "text": "seventeen eighty three. A sheep"
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.47,
+      "t1": 0.782,
+      "text": "Picture"
+    },
+    {
+      "t0": 0.782,
+      "t1": 1.47,
+      "text": "history's most"
+    },
+    {
+      "t0": 1.47,
+      "t1": 2.07,
+      "text": "confused"
+    },
+    {
+      "t0": 2.07,
+      "t1": 3.158,
+      "text": "aviation crew"
+    },
+    {
+      "t0": 3.158,
+      "t1": 3.958,
+      "text": "trapped inside"
+    },
+    {
+      "t0": 3.958,
+      "t1": 5.4,
+      "text": "a basket."
+    },
+    {
+      "t0": 5.68,
+      "t1": 6.055,
+      "text": "People in"
+    },
+    {
+      "t0": 6.055,
+      "t1": 6.767,
+      "text": "France gathered"
+    },
+    {
+      "t0": 6.767,
+      "t1": 7.117,
+      "text": "to watch"
+    },
+    {
+      "t0": 7.117,
+      "t1": 7.667,
+      "text": "a strange"
+    },
+    {
+      "t0": 7.667,
+      "t1": 8.48,
+      "text": "flying machine"
+    },
+    {
+      "t0": 8.48,
+      "t1": 9.91,
+      "text": "take off."
+    },
+    {
+      "t0": 10.188,
+      "t1": 10.488,
+      "text": "The year"
+    },
+    {
+      "t0": 10.488,
+      "t1": 11.238,
+      "text": "was seventeen"
+    },
+    {
+      "t0": 11.238,
+      "t1": 12.693,
+      "text": "eighty three."
+    },
+    {
+      "t0": 12.98,
+      "t1": 13.33,
+      "text": "A sheep"
+    },
+    {
+      "t0": 13.33,
+      "t1": 13.367,
+      "text": "stepped"
+    }
+  ],
+  "words": [
+    {
+      "w": "Picture",
+      "t0": 0.5,
+      "t1": 0.812
+    },
+    {
+      "w": "history's",
+      "t0": 0.812,
+      "t1": 1.25
+    },
+    {
+      "w": "most",
+      "t0": 1.25,
+      "t1": 1.5
+    },
+    {
+      "w": "confused",
+      "t0": 1.5,
+      "t1": 2.1
+    },
+    {
+      "w": "aviation",
+      "t0": 2.1,
+      "t1": 2.675
+    },
+    {
+      "w": "crew",
+      "t0": 2.675,
+      "t1": 3.188
+    },
+    {
+      "w": "trapped",
+      "t0": 3.188,
+      "t1": 3.575
+    },
+    {
+      "w": "inside",
+      "t0": 3.575,
+      "t1": 3.987
+    },
+    {
+      "w": "a",
+      "t0": 3.987,
+      "t1": 4.05
+    },
+    {
+      "w": "basket.",
+      "t0": 4.05,
+      "t1": 5.15
+    },
+    {
+      "w": "People",
+      "t0": 5.71,
+      "t1": 5.997
+    },
+    {
+      "w": "in",
+      "t0": 5.997,
+      "t1": 6.085
+    },
+    {
+      "w": "France",
+      "t0": 6.085,
+      "t1": 6.46
+    },
+    {
+      "w": "gathered",
+      "t0": 6.46,
+      "t1": 6.797
+    },
+    {
+      "w": "to",
+      "t0": 6.797,
+      "t1": 6.885
+    },
+    {
+      "w": "watch",
+      "t0": 6.885,
+      "t1": 7.147
+    },
+    {
+      "w": "a",
+      "t0": 7.147,
+      "t1": 7.21
+    },
+    {
+      "w": "strange",
+      "t0": 7.21,
+      "t1": 7.697
+    },
+    {
+      "w": "flying",
+      "t0": 7.697,
+      "t1": 8.097
+    },
+    {
+      "w": "machine",
+      "t0": 8.097,
+      "t1": 8.51
+    },
+    {
+      "w": "take",
+      "t0": 8.51,
+      "t1": 8.76
+    },
+    {
+      "w": "off.",
+      "t0": 8.76,
+      "t1": 9.66
+    },
+    {
+      "w": "The",
+      "t0": 10.218,
+      "t1": 10.293
+    },
+    {
+      "w": "year",
+      "t0": 10.293,
+      "t1": 10.518
+    },
+    {
+      "w": "was",
+      "t0": 10.518,
+      "t1": 10.643
+    },
+    {
+      "w": "seventeen",
+      "t0": 10.643,
+      "t1": 11.268
+    },
+    {
+      "w": "eighty",
+      "t0": 11.268,
+      "t1": 11.555
+    },
+    {
+      "w": "three.",
+      "t0": 11.555,
+      "t1": 12.443
+    },
+    {
+      "w": "A",
+      "t0": 13.01,
+      "t1": 13.097
+    },
+    {
+      "w": "sheep",
+      "t0": 13.097,
+      "t1": 13.36
+    },
+    {
+      "w": "stepped",
+      "t0": 13.36,
+      "t1": 13.672
+    }
+  ],
+  "duration": 13.366666666666667
+}
