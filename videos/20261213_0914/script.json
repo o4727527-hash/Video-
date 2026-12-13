@@ -1,0 +1,539 @@
+{
+  "title": "The 1950s Arctic Survival",
+  "description": "In 1952, British sailor Tom Crean faced extreme conditions in the Arctic, where he survived by building a shelter and relying on his skills and ingenuity.",
+  "hashtags": [
+    "#exploration",
+    "#history",
+    "#survival"
+  ],
+  "cast": [
+    {
+      "id": "crean",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "compass"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "His ship had sailed through treacherous waters.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He arrived in the frozen expanse of the Arctic.",
+      "world": "iceberg",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            10
+          ],
+          "to": [
+            0,
+            0,
+            10
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The temperature dropped to near freezing point.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Snowstorms ravaged the ship, threatening its safety.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "nervous"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Desperate, he and his crew were forced to abandon their vessel.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "nervous"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The harsh conditions tested every skill and resource.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "nervous"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The sailor’s survival instincts were put to the test.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0
+          ],
+          "to": [
+            1.5,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He quickly learned to navigate the icy waters.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0
+          ],
+          "to": [
+            1.5,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Without food, he scavenged for berries and fish.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0
+          ],
+          "to": [
+            1.5,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With minimal supplies, he constructed a makeshift shelter.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0
+          ],
+          "to": [
+            1.5,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Every day became a struggle to survive the extreme cold.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0
+          ],
+          "to": [
+            1.5,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Crean carefully collected dry twigs and small branches. He placed them in a circle, overlapping them to create a sturdy frame.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            0
+          ],
+          "to": [
+            1.5,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Next, he gathered moss and leaves to line the inside of the shelter. This kept the cold out and provided insulation.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With the shelter ready, Crean began to hunt for food. He used a makeshift spear he fashioned from a stick and ice to fish for small fish.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "carry",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "content"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Every day, he would go out to search for berries and roots, using the sun's reflection to find them in the snow.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As the days turned into weeks, Crean's survival skills grew stronger. He learned to identify edible plants and animals in the Arctic environment.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Crean's days turned into weeks as he honed his skills.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His survival became a daily challenge.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "One day, Crean noticed a ship on the horizon.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He had no doubt, but his heart raced with anticipation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "crean",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
