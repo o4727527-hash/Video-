@@ -16,7 +16,7 @@ EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "re
 SLOTS = ["far_left", "left", "center", "right", "far_right", "back_left", "back_right", "back"]
 HATS = ["none", "tricorn", "bandana", "cap", "tophat", "hardhat", "peaked", "helmet", "bowler", "cowboy", "sailor", "chef", "crown", "beret", "beanie", "shako", "hair", "bonnet"]
 PROPS = ["barrel", "crate", "chest", "cannon", "cannonballs", "bomb", "tree", "palm", "house", "hut", "tower", "rock", "sea_stack", "mast", "ship", "flag", "lighthouse", "fence", "bench", "table",
-         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "wave", "ladder", "airship", "dock", "computer", "shelf", "whiteboard"]
+         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "ladder", "airship", "dock", "computer", "shelf", "whiteboard"]
 ZONES = ["left", "right", "left_back", "right_back", "back", "mid_left", "mid_right", "far", "far_left", "far_right", "scatter"]
 SFX_KINDS = ["whoosh", "boom", "explosion", "cannon", "splash", "thud", "crash", "clang", "creak", "pop", "zap", "fire", "bell", "ding", "wind", "bubble", "rumble"]
 BUILDS = ["adult", "stout", "kid"]
@@ -373,7 +373,7 @@ SHOTS:
 {lines}
 {feedback}
 Return ONE JSON object: {{
-"worlds": [3 to 5 worlds that fit the story's real places, each {{"place": one of {PLACES}, "time": "day" or "golden",
+"worlds": [3 to 5 worlds that fit the story's real places, each {{"place": one of {PLACES}, "time": "day" or "golden" (bright saturated daylight like a premium cartoon; never night or dusk),
    "sky": optional {{"top": "#hex", "mid": "#hex", "hor": "#hex"}} (a stormy, warm or cold mood),
    "props": [8 to 12 of {{"kind": one of {PROPS}, "zone": one of {ZONES}, "count": 1 to 6, "scale": 0.6 to 2.0, "color": optional "#hex", "color2": optional "#hex", "label": optional text up to 12 letters for crate, barrel, sign, hut, tank}}]}}],
 "cast": [3 to 6 characters of the story with strong different silhouettes, each {{"name": "...", "jacket": "#hex", "pants": "#hex", "boots": "#hex", "skin": 0 to 3, "build": one of {BUILDS},
@@ -436,7 +436,10 @@ def clean_direction(d, shots):
                 props.append({"kind": fill[j % len(fill)], "zone": zn, "count": 2, "scale": 1.0, "color": None, "color2": None, "label": None})
         if not any(p["zone"].startswith("far") for p in props):
             props.append({"kind": "sea_stack" if w.get("place") in ("island", "ship", "harbor") else "tree", "zone": "far", "count": 5, "scale": 1.0, "color": None, "color2": None, "label": None})
-        worlds.append({"place": pick(w.get("place"), PLACES), "time": pick(w.get("time"), ["day", "golden"]), "sky": sky, "props": props})
+        lum = lambda h: (int(h[1:3], 16) * 0.3 + int(h[3:5], 16) * 0.59 + int(h[5:7], 16) * 0.11)
+        if sky and sum(lum(sky[k]) for k in ("top", "mid", "hor")) / 3 < 120:  # the reference is bright and saturated: dark or night skies are replaced by the daylight default
+            sky = None
+        worlds.append({"place": pick(w.get("place"), PLACES), "time": "day" if len(worlds) % 3 else pick(w.get("time"), ["day", "golden"]), "sky": sky, "props": props})
     cast = []
     for c in (d.get("cast") or [])[:7]:
         o = {"name": str(c.get("name", ""))[:30], "skin": int(num(c.get("skin"), 0, 3, 0)), "build": pick(c.get("build"), BUILDS, "adult"), "hat": pick(c.get("hat"), HATS, "none"),
