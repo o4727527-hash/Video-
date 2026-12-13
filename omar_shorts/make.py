@@ -484,6 +484,24 @@ def clean_direction(d, shots):
         focus = int(r["focus"]) if isinstance(r.get("focus"), (int, float)) and 0 <= int(r["focus"]) < len(chars) else None
         out.append({"start": sh["start"], "end": sh["end"], "world": int(num(r.get("world"), 0, len(worlds) - 1, 0)), "camera": cam, "foreground": fg, "focus": focus, "fx": fx, "fx_at": fx_at,
                     "shake": num(r.get("shake"), 0, 1, None), "characters": chars, "sfx": sfx, "text": sh["text"]})
+    # crowd: wide-ish shots get a third character at the back so the set never feels empty
+    for x in out:
+        if x["camera"] in ("wide", "medium", "orbit", "high", "pull", "side", "push") and len(x["characters"]) < 3 and len(cast) > 2:
+            used = {c["cast"] for c in x["characters"]}
+            extra = next((i for i in range(len(cast)) if i not in used), None)
+            if extra is not None:
+                x["characters"].append({"cast": extra, "expr": "nervous", "expr2": None, "action": "stand", "slot": "back_left" if x["characters"][0].get("slot") != "back_left" else "back_right", "scale": 0.9})
+    # point-of-view shots with a big prop at the lens edge, like the reference (cannon / barrel POV)
+    pov_props = {i: [p["kind"] for p in worlds[x["world"]]["props"] if p["kind"] in ("cannon", "barrel", "crate", "rock", "table", "chest", "bomb", "tree")] for i, x in enumerate(out)}
+    povs = [i for i, x in enumerate(out) if x["camera"] == "pov"]
+    for i in povs:
+        if not out[i]["foreground"] and pov_props[i]:
+            out[i]["foreground"] = pov_props[i][0]
+    for i, x in enumerate(out):
+        if len(povs) >= 3:
+            break
+        if x["camera"] in ("low", "side") and pov_props[i] and i not in povs:
+            x["camera"] = "pov"; x["foreground"] = pov_props[i][0]; povs.append(i)
     if len({x["camera"] for x in out}) < 5:
         raise ValueError("camera variety too low")
     add_story_props(worlds, shots)
