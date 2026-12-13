@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Loudest Sound in Recorded History",
+  "description": "In 1883, the catastrophic eruption of Krakatoa generated the loudest sound ever recorded by humanity. The resulting shockwave was heard thousands of miles away and traveled around the entire globe four times.\n\nSources: Encyclopaedia Britannica - Krakatoa; Nature Journal - The 1883 Eruption of Krakatoa; Royal Society of London Report on the Eruption of Krakatoa (1888)",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#krakatoa",
+    "#geology",
+    "#facts"
+  ],
+  "duration_s": 57.37,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.37,
+    "size_mb": 50.58,
+    "audio_mean_db": -15.9,
+    "caption_frames": "22/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Krakatoa eruption heard thousands of kilometres away, 1883",
+  "folder": "omar_shorts/published/2026-12-13_the-loudest-sound-in-recorded-history",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-19/video.mp4"
+}
