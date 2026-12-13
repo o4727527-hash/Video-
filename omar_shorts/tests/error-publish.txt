@@ -1,4 +1,3 @@
- systemctl restart hosted-compute-agent.service
 
 No containers need to be restarted.
 
@@ -7,34 +6,35 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "The Expensive Mix-Up That Lost a Mars Orbiter",
-  "description": "A historic space mission was lost due to a simple unit conversion error between teams. This costly mistake changed how engineers handle measurements forever.\n\nSources: NASA mishap investigation board report; Encyclopedia Britannica",
+  "title": "The Hindenburg Disaster",
+  "description": "An original narration of the 1937 Hindenburg airship fire and its aftermath. This short examines the tragic end of the luxury passenger airship era.\n\nSources: Encyclopaedia Britannica; U.S. National Archives",
   "hashtags": [
-    "#space",
     "#history",
-    "#science",
-    "#engineering",
-    "#nasa"
+    "#hindenburg",
+    "#aviation",
+    "#1937",
+    "#documentary"
   ],
-  "duration_s": 57.63,
+  "duration_s": 57.67,
   "publish_ok": false,
   "qa": {
-    "duration": 57.63,
-    "size_mb": 33.78,
+    "duration": 57.67,
+    "size_mb": 43.67,
     "audio_mean_db": -16.3,
-    "caption_frames": "19/23",
-    "shots": 23
+    "caption_frames": "15/22",
+    "shots": 22
   },
   "qa_issues": [
-    "audio clips"
+    "audio clips",
+    "captions missing in too many shots (15/22)"
   ],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
   "llm": "gemini-3.5-flash-lite",
-  "topic": "Mars Climate Orbiter unit mix-up, 1999",
-  "folder": "omar_shorts/published/2026-12-13_the-expensive-mix-up-that-lost-a-mars-orbiter",
+  "topic": "Hindenburg fire, 1937",
+  "folder": "omar_shorts/published/2026-12-13_the-hindenburg-disaster",
   "video_url": null
 }
-Quality gate failed: audio clips
+Quality gate failed: audio clips; captions missing in too many shots (15/22)
