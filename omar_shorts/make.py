@@ -524,6 +524,7 @@ def direct(s, shots):
 
 def plan():
     import soundfile as sf
+    T0 = time.time()
     BUILD.mkdir(exist_ok=True)
     get_skill()
     feedback, speed = "", 0
@@ -531,9 +532,15 @@ def plan():
         s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
         takes = speak(s["sentences"])
         gap, target = 0.22, 57.5
-        speed = sum(len(a) for a, _ in takes) / SR / (target - gap * len(takes) - 0.8)
-        if 0.88 <= speed <= 1.2:
+        base = sum(len(a) for a, _ in takes) / SR
+        speed = base / (target - gap * len(takes) - 0.8)
+        if 0.8 <= speed < 0.95:  # a little short: keep a natural pace and spread the missing seconds as breaths between sentences (no rewrite, no new voice)
+            speed = 0.95
+            gap = max(0.22, min(0.8, (target - 0.8 - base / speed) / len(takes)))
+        if 0.95 <= speed <= 1.2:
             break
+        if time.time() - T0 > 20 * 60:
+            sys.exit("Plan is taking too long; stopping so the next attempt starts fresh.")
         words = sum(len(x.split()) for x in s["sentences"])
         feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
                     f"to fill 55-58 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
