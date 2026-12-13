@@ -1,5 +1,5 @@
 {
-  "last_type": "levels",
+  "last_type": "design_story",
   "history": [
     {
       "date": "2026-12-10",
@@ -55,6 +55,11 @@
       "date": "2026-12-12",
       "type": "levels",
       "title": "How Loud Can Sound Physically Get?"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "design_story",
+      "title": "Why Does a Jerrycan Have 3 Handles?"
     }
   ],
   "used_titles": [
@@ -68,6 +73,7 @@
     "What If the Moon Vanished Tonight?",
     "The Deadliest Substance on Earth Ranked",
     "What If Every Clock Stopped Forever?",
-    "How Loud Can Sound Physically Get?"
+    "How Loud Can Sound Physically Get?",
+    "Why Does a Jerrycan Have 3 Handles?"
   ]
 }

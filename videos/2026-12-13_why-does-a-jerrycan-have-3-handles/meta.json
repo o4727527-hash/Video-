@@ -1,0 +1,47 @@
+{
+  "title": "Why Does a Jerrycan Have 3 Handles?",
+  "description": "The secret engineering behind WWII's most brilliant fuel container. Which design detail surprised you the most?",
+  "hashtags": [
+    "#engineering",
+    "#history",
+    "#design",
+    "#ww2",
+    "#tech",
+    "#invention"
+  ],
+  "all_hashtags": [
+    "#engineering",
+    "#history",
+    "#design",
+    "#ww2",
+    "#tech",
+    "#invention",
+    "#Shorts"
+  ],
+  "type": "design_story",
+  "style_variant": "paper-popup",
+  "duration_s": 56.6,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": [],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Historical records from WWII military logistics and German 1937 Wehrmachtskanister patent filings.",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261213-0843/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": true
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
