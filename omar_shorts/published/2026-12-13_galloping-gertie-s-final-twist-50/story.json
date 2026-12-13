@@ -1,0 +1,2472 @@
+{
+  "title": "Galloping Gertie's Final Twist",
+  "description": "Discover how a famous 1940 suspension bridge tore itself apart in the wind. Learn the surprising engineering rules born from its collapse.",
+  "hashtags": [
+    "#history",
+    "#bridge",
+    "#science",
+    "#engineering",
+    "#1940s"
+  ],
+  "sources": [
+    "Encyclopaedia Britannica",
+    "historical bridge failure records"
+  ],
+  "sentences": [
+    "A massive suspension bridge began to twist like a rubber band.",
+    "It happened in Washington state during the year nineteen forty.",
+    "Drivers watched the asphalt roll in bizarre vertical waves.",
+    "Cars abandoned their lanes as the roadway tilted violently sideways.",
+    "The wind kept pushing against the solid steel deck plates.",
+    "Suddenly the center span tore free with a deafening roar.",
+    "Sections crashed into the freezing water far below.",
+    "Luckily no human lives were lost in the sudden disaster.",
+    "Unluckily a lone cocker spaniel perished inside an abandoned vehicle.",
+    "Think of it like blowing air across the edge of paper.",
+    "Steady winds can create invisible forces that feed on themselves.",
+    "This dramatic failure changed how engineers design modern suspension bridges.",
+    "Open steel trusses now replace those old solid plate girders.",
+    "Yet the swaying nickname of Galloping Gertie remains unforgettable today."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Tacoma Narrows bridge twisting apart, 1940",
+  "test": false,
+  "worlds": [
+    {
+      "place": "bridge",
+      "time": "day",
+      "sky": {
+        "top": "#4a76a8",
+        "mid": "#789bc4",
+        "hor": "#b4ccde"
+      },
+      "props": [
+        {
+          "kind": "tower",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#708090",
+          "color2": null,
+          "label": "PIER"
+        },
+        {
+          "kind": "tower",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#708090",
+          "color2": null,
+          "label": "PIER"
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#8b5a2b",
+          "color2": null,
+          "label": "GEAR"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#a0522d",
+          "color2": null,
+          "label": "OIL"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#2f4f4f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#2f4f4f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#cd853f",
+          "color2": null,
+          "label": "TACOMA"
+        },
+        {
+          "kind": "fence",
+          "zone": "scatter",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#696969",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hut",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "WORKSHOP"
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#3b5998",
+        "mid": "#6d8bc4",
+        "hor": "#a2b9e0"
+      },
+      "props": [
+        {
+          "kind": "rock",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#556b2f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 2.0,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#8b4513",
+          "color2": null,
+          "label": "WRECK"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#a0522d",
+          "color2": null,
+          "label": "LOST"
+        },
+        {
+          "kind": "dock",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#deb887",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hay",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hut",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "WORKSHOP"
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#dcdcdc",
+        "mid": "#f5f5f5",
+        "hor": "#ffffff"
+      },
+      "props": [
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#2f4f4f",
+          "color2": null,
+          "label": "CAD"
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#ffffff",
+          "color2": null,
+          "label": "TRUSS"
+        },
+        {
+          "kind": "shelf",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#8b4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#deb887",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#ffffe0",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hut",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "WORKSHOP"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Driver Dan",
+      "skin": 1,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#ff4500",
+      "pants": "#000080",
+      "boots": "#000000",
+      "hat_color": "#ff0000",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Nervous Ned",
+      "skin": 0,
+      "build": "adult",
+      "hat": "none",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#32cd32",
+      "pants": "#4682b4",
+      "boots": "#222222",
+      "hat_color": "#556b2f",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Engineer Emma",
+      "skin": 2,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#4169e1",
+      "pants": "#2f4f4f",
+      "boots": "#111111",
+      "hat_color": "#ffd700",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Corky Pup",
+      "skin": 3,
+      "build": "kid",
+      "hat": "none",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#d2b48c",
+      "pants": "#d2b48c",
+      "boots": "#8b4513",
+      "hat_color": null,
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.201,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        }
+      ],
+      "text": "A massive suspension bridge began to twist like a rubber"
+    },
+    {
+      "start": 3.201,
+      "end": 5.688,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "band. It happened in Washington"
+    },
+    {
+      "start": 5.688,
+      "end": 8.084,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [],
+      "text": "state during the year nineteen forty."
+    },
+    {
+      "start": 8.084,
+      "end": 10.776,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.3
+        }
+      ],
+      "text": "Drivers watched the asphalt roll in bizarre vertical"
+    },
+    {
+      "start": 10.776,
+      "end": 13.008,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.6
+        }
+      ],
+      "text": "waves. Cars abandoned their"
+    },
+    {
+      "start": 13.008,
+      "end": 15.199,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        }
+      ],
+      "text": "lanes as the roadway tilted violently"
+    },
+    {
+      "start": 15.199,
+      "end": 17.855,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "sideways. The wind kept pushing"
+    },
+    {
+      "start": 17.855,
+      "end": 20.238,
+      "world": 0,
+      "camera": "high",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.4
+        }
+      ],
+      "text": "against the solid steel deck plates."
+    },
+    {
+      "start": 20.238,
+      "end": 22.732,
+      "world": 0,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 1,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.1
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Suddenly the center span tore free with a deafening"
+    },
+    {
+      "start": 22.732,
+      "end": 25.488,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.6,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "roar. Sections crashed into the freezing"
+    },
+    {
+      "start": 25.488,
+      "end": 28.159,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "water far below. Luckily no"
+    },
+    {
+      "start": 28.159,
+      "end": 31.202,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [],
+      "text": "human lives were lost in the sudden disaster."
+    },
+    {
+      "start": 31.202,
+      "end": 34.113,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "Unluckily a lone cocker spaniel perished inside an"
+    },
+    {
+      "start": 34.113,
+      "end": 36.782,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "abandoned vehicle. Think of it like blowing"
+    },
+    {
+      "start": 36.782,
+      "end": 39.466,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "air across the edge of paper. Steady"
+    },
+    {
+      "start": 39.466,
+      "end": 41.811,
+      "world": 2,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.3,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.2
+        }
+      ],
+      "text": "winds can create invisible forces that feed on"
+    },
+    {
+      "start": 41.811,
+      "end": 44.58,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.5
+        }
+      ],
+      "text": "themselves. This dramatic failure"
+    },
+    {
+      "start": 44.58,
+      "end": 47.112,
+      "world": 2,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "changed how engineers design modern suspension"
+    },
+    {
+      "start": 47.112,
+      "end": 49.7,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        }
+      ],
+      "text": "bridges. Open steel trusses now"
+    },
+    {
+      "start": 49.7,
+      "end": 52.371,
+      "world": 2,
+      "camera": "side",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.2
+        }
+      ],
+      "text": "replace those old solid plate girders."
+    },
+    {
+      "start": 52.371,
+      "end": 55.207,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "smile",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Yet the swaying nickname of Galloping Gertie remains"
+    },
+    {
+      "start": 55.207,
+      "end": 57.633,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "unforgettable today."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.44,
+      "t1": 0.925,
+      "text": "A massive"
+    },
+    {
+      "t0": 0.925,
+      "t1": 1.508,
+      "text": "suspension"
+    },
+    {
+      "t0": 1.508,
+      "t1": 2.169,
+      "text": "bridge began"
+    },
+    {
+      "t0": 2.169,
+      "t1": 2.642,
+      "text": "to twist"
+    },
+    {
+      "t0": 2.642,
+      "t1": 2.862,
+      "text": "like a"
+    },
+    {
+      "t0": 2.862,
+      "t1": 4.31,
+      "text": "rubber band."
+    },
+    {
+      "t0": 4.568,
+      "t1": 5.008,
+      "text": "It happened"
+    },
+    {
+      "t0": 5.008,
+      "t1": 5.658,
+      "text": "in Washington"
+    },
+    {
+      "t0": 5.658,
+      "t1": 6.231,
+      "text": "state during"
+    },
+    {
+      "t0": 6.231,
+      "t1": 6.506,
+      "text": "the year"
+    },
+    {
+      "t0": 6.506,
+      "t1": 8.063,
+      "text": "nineteen forty."
+    },
+    {
+      "t0": 8.324,
+      "t1": 8.996,
+      "text": "Drivers watched"
+    },
+    {
+      "t0": 8.996,
+      "t1": 9.579,
+      "text": "the asphalt"
+    },
+    {
+      "t0": 9.579,
+      "t1": 10.031,
+      "text": "roll in"
+    },
+    {
+      "t0": 10.031,
+      "t1": 10.372,
+      "text": "bizarre"
+    },
+    {
+      "t0": 10.372,
+      "t1": 11.929,
+      "text": "vertical waves."
+    },
+    {
+      "t0": 12.185,
+      "t1": 12.813,
+      "text": "Cars abandoned"
+    },
+    {
+      "t0": 12.813,
+      "t1": 13.583,
+      "text": "their lanes"
+    },
+    {
+      "t0": 13.583,
+      "t1": 13.814,
+      "text": "as the"
+    },
+    {
+      "t0": 13.814,
+      "t1": 14.684,
+      "text": "roadway tilted"
+    },
+    {
+      "t0": 14.684,
+      "t1": 15.169,
+      "text": "violently"
+    },
+    {
+      "t0": 15.169,
+      "t1": 16.583,
+      "text": "sideways."
+    },
+    {
+      "t0": 16.845,
+      "t1": 17.241,
+      "text": "The wind"
+    },
+    {
+      "t0": 17.241,
+      "t1": 17.825,
+      "text": "kept pushing"
+    },
+    {
+      "t0": 17.825,
+      "t1": 18.177,
+      "text": "against the"
+    },
+    {
+      "t0": 18.177,
+      "t1": 18.827,
+      "text": "solid steel"
+    },
+    {
+      "t0": 18.827,
+      "t1": 20.208,
+      "text": "deck plates."
+    },
+    {
+      "t0": 20.489,
+      "t1": 20.885,
+      "text": "Suddenly the"
+    },
+    {
+      "t0": 20.885,
+      "t1": 21.458,
+      "text": "center span"
+    },
+    {
+      "t0": 21.458,
+      "t1": 22.075,
+      "text": "tore free"
+    },
+    {
+      "t0": 22.075,
+      "t1": 22.284,
+      "text": "with a"
+    },
+    {
+      "t0": 22.284,
+      "t1": 23.808,
+      "text": "deafening roar."
+    },
+    {
+      "t0": 24.093,
+      "t1": 24.545,
+      "text": "Sections"
+    },
+    {
+      "t0": 24.545,
+      "t1": 25.029,
+      "text": "crashed into"
+    },
+    {
+      "t0": 25.029,
+      "t1": 25.458,
+      "text": "the freezing"
+    },
+    {
+      "t0": 25.458,
+      "t1": 26.053,
+      "text": "water far"
+    },
+    {
+      "t0": 26.053,
+      "t1": 27.258,
+      "text": "below."
+    },
+    {
+      "t0": 27.535,
+      "t1": 28.129,
+      "text": "Luckily no"
+    },
+    {
+      "t0": 28.129,
+      "t1": 28.801,
+      "text": "human lives"
+    },
+    {
+      "t0": 28.801,
+      "t1": 29.297,
+      "text": "were lost"
+    },
+    {
+      "t0": 29.297,
+      "t1": 29.462,
+      "text": "in the"
+    },
+    {
+      "t0": 29.462,
+      "t1": 29.781,
+      "text": "sudden"
+    },
+    {
+      "t0": 29.781,
+      "t1": 31.184,
+      "text": "disaster."
+    },
+    {
+      "t0": 31.441,
+      "t1": 32.102,
+      "text": "Unluckily a"
+    },
+    {
+      "t0": 32.102,
+      "t1": 32.718,
+      "text": "lone cocker"
+    },
+    {
+      "t0": 32.718,
+      "t1": 33.214,
+      "text": "spaniel"
+    },
+    {
+      "t0": 33.214,
+      "t1": 34.006,
+      "text": "perished inside"
+    },
+    {
+      "t0": 34.006,
+      "t1": 34.502,
+      "text": "an abandoned"
+    },
+    {
+      "t0": 34.502,
+      "t1": 35.663,
+      "text": "vehicle."
+    },
+    {
+      "t0": 35.926,
+      "t1": 36.113,
+      "text": "Think of"
+    },
+    {
+      "t0": 36.113,
+      "t1": 36.378,
+      "text": "it like"
+    },
+    {
+      "t0": 36.378,
+      "t1": 37.027,
+      "text": "blowing air"
+    },
+    {
+      "t0": 37.027,
+      "t1": 37.468,
+      "text": "across the"
+    },
+    {
+      "t0": 37.468,
+      "t1": 37.754,
+      "text": "edge of"
+    },
+    {
+      "t0": 37.754,
+      "t1": 38.937,
+      "text": "paper."
+    },
+    {
+      "t0": 39.194,
+      "t1": 39.832,
+      "text": "Steady winds"
+    },
+    {
+      "t0": 39.832,
+      "t1": 40.361,
+      "text": "can create"
+    },
+    {
+      "t0": 40.361,
+      "t1": 40.834,
+      "text": "invisible"
+    },
+    {
+      "t0": 40.834,
+      "t1": 41.451,
+      "text": "forces that"
+    },
+    {
+      "t0": 41.451,
+      "t1": 41.781,
+      "text": "feed on"
+    },
+    {
+      "t0": 41.781,
+      "t1": 43.151,
+      "text": "themselves."
+    },
+    {
+      "t0": 43.405,
+      "t1": 44.033,
+      "text": "This dramatic"
+    },
+    {
+      "t0": 44.033,
+      "t1": 44.946,
+      "text": "failure changed"
+    },
+    {
+      "t0": 44.946,
+      "t1": 45.651,
+      "text": "how engineers"
+    },
+    {
+      "t0": 45.651,
+      "t1": 46.51,
+      "text": "design modern"
+    },
+    {
+      "t0": 46.51,
+      "t1": 47.082,
+      "text": "suspension"
+    },
+    {
+      "t0": 47.082,
+      "t1": 48.309,
+      "text": "bridges."
+    },
+    {
+      "t0": 48.569,
+      "t1": 49.097,
+      "text": "Open steel"
+    },
+    {
+      "t0": 49.097,
+      "t1": 49.67,
+      "text": "trusses now"
+    },
+    {
+      "t0": 49.67,
+      "t1": 50.287,
+      "text": "replace those"
+    },
+    {
+      "t0": 50.287,
+      "t1": 50.903,
+      "text": "old solid"
+    },
+    {
+      "t0": 50.903,
+      "t1": 52.35,
+      "text": "plate girders."
+    },
+    {
+      "t0": 52.612,
+      "t1": 52.821,
+      "text": "Yet the"
+    },
+    {
+      "t0": 52.821,
+      "t1": 53.229,
+      "text": "swaying"
+    },
+    {
+      "t0": 53.229,
+      "t1": 53.669,
+      "text": "nickname of"
+    },
+    {
+      "t0": 53.669,
+      "t1": 54.109,
+      "text": "Galloping"
+    },
+    {
+      "t0": 54.109,
+      "t1": 55.177,
+      "text": "Gertie remains"
+    },
+    {
+      "t0": 55.177,
+      "t1": 55.849,
+      "text": "unforgettable"
+    },
+    {
+      "t0": 55.849,
+      "t1": 57.032,
+      "text": "today."
+    }
+  ],
+  "words": [
+    {
+      "w": "A",
+      "t0": 0.47,
+      "t1": 0.547
+    },
+    {
+      "w": "massive",
+      "t0": 0.547,
+      "t1": 0.955
+    },
+    {
+      "w": "suspension",
+      "t0": 0.955,
+      "t1": 1.538
+    },
+    {
+      "w": "bridge",
+      "t0": 1.538,
+      "t1": 1.924
+    },
+    {
+      "w": "began",
+      "t0": 1.924,
+      "t1": 2.199
+    },
+    {
+      "w": "to",
+      "t0": 2.199,
+      "t1": 2.309
+    },
+    {
+      "w": "twist",
+      "t0": 2.309,
+      "t1": 2.672
+    },
+    {
+      "w": "like",
+      "t0": 2.672,
+      "t1": 2.815
+    },
+    {
+      "w": "a",
+      "t0": 2.815,
+      "t1": 2.892
+    },
+    {
+      "w": "rubber",
+      "t0": 2.892,
+      "t1": 3.201
+    },
+    {
+      "w": "band.",
+      "t0": 3.201,
+      "t1": 4.06
+    },
+    {
+      "w": "It",
+      "t0": 4.598,
+      "t1": 4.708
+    },
+    {
+      "w": "happened",
+      "t0": 4.708,
+      "t1": 5.038
+    },
+    {
+      "w": "in",
+      "t0": 5.038,
+      "t1": 5.171
+    },
+    {
+      "w": "Washington",
+      "t0": 5.171,
+      "t1": 5.688
+    },
+    {
+      "w": "state",
+      "t0": 5.688,
+      "t1": 6.095
+    },
+    {
+      "w": "during",
+      "t0": 6.095,
+      "t1": 6.261
+    },
+    {
+      "w": "the",
+      "t0": 6.261,
+      "t1": 6.338
+    },
+    {
+      "w": "year",
+      "t0": 6.338,
+      "t1": 6.536
+    },
+    {
+      "w": "nineteen",
+      "t0": 6.536,
+      "t1": 6.921
+    },
+    {
+      "w": "forty.",
+      "t0": 6.921,
+      "t1": 7.813
+    },
+    {
+      "w": "Drivers",
+      "t0": 8.354,
+      "t1": 8.75
+    },
+    {
+      "w": "watched",
+      "t0": 8.75,
+      "t1": 9.026
+    },
+    {
+      "w": "the",
+      "t0": 9.026,
+      "t1": 9.158
+    },
+    {
+      "w": "asphalt",
+      "t0": 9.158,
+      "t1": 9.609
+    },
+    {
+      "w": "roll",
+      "t0": 9.609,
+      "t1": 9.961
+    },
+    {
+      "w": "in",
+      "t0": 9.961,
+      "t1": 10.061
+    },
+    {
+      "w": "bizarre",
+      "t0": 10.061,
+      "t1": 10.402
+    },
+    {
+      "w": "vertical",
+      "t0": 10.402,
+      "t1": 10.776
+    },
+    {
+      "w": "waves.",
+      "t0": 10.776,
+      "t1": 11.679
+    },
+    {
+      "w": "Cars",
+      "t0": 12.215,
+      "t1": 12.523
+    },
+    {
+      "w": "abandoned",
+      "t0": 12.523,
+      "t1": 12.843
+    },
+    {
+      "w": "their",
+      "t0": 12.843,
+      "t1": 13.008
+    },
+    {
+      "w": "lanes",
+      "t0": 13.008,
+      "t1": 13.613
+    },
+    {
+      "w": "as",
+      "t0": 13.613,
+      "t1": 13.756
+    },
+    {
+      "w": "the",
+      "t0": 13.756,
+      "t1": 13.844
+    },
+    {
+      "w": "roadway",
+      "t0": 13.844,
+      "t1": 14.296
+    },
+    {
+      "w": "tilted",
+      "t0": 14.296,
+      "t1": 14.714
+    },
+    {
+      "w": "violently",
+      "t0": 14.714,
+      "t1": 15.199
+    },
+    {
+      "w": "sideways.",
+      "t0": 15.199,
+      "t1": 16.333
+    },
+    {
+      "w": "The",
+      "t0": 16.875,
+      "t1": 16.963
+    },
+    {
+      "w": "wind",
+      "t0": 16.963,
+      "t1": 17.271
+    },
+    {
+      "w": "kept",
+      "t0": 17.271,
+      "t1": 17.535
+    },
+    {
+      "w": "pushing",
+      "t0": 17.535,
+      "t1": 17.855
+    },
+    {
+      "w": "against",
+      "t0": 17.855,
+      "t1": 18.097
+    },
+    {
+      "w": "the",
+      "t0": 18.097,
+      "t1": 18.207
+    },
+    {
+      "w": "solid",
+      "t0": 18.207,
+      "t1": 18.548
+    },
+    {
+      "w": "steel",
+      "t0": 18.548,
+      "t1": 18.857
+    },
+    {
+      "w": "deck",
+      "t0": 18.857,
+      "t1": 19.077
+    },
+    {
+      "w": "plates.",
+      "t0": 19.077,
+      "t1": 19.958
+    },
+    {
+      "w": "Suddenly",
+      "t0": 20.519,
+      "t1": 20.827
+    },
+    {
+      "w": "the",
+      "t0": 20.827,
+      "t1": 20.915
+    },
+    {
+      "w": "center",
+      "t0": 20.915,
+      "t1": 21.202
+    },
+    {
+      "w": "span",
+      "t0": 21.202,
+      "t1": 21.488
+    },
+    {
+      "w": "tore",
+      "t0": 21.488,
+      "t1": 21.741
+    },
+    {
+      "w": "free",
+      "t0": 21.741,
+      "t1": 22.105
+    },
+    {
+      "w": "with",
+      "t0": 22.105,
+      "t1": 22.226
+    },
+    {
+      "w": "a",
+      "t0": 22.226,
+      "t1": 22.314
+    },
+    {
+      "w": "deafening",
+      "t0": 22.314,
+      "t1": 22.732
+    },
+    {
+      "w": "roar.",
+      "t0": 22.732,
+      "t1": 23.558
+    },
+    {
+      "w": "Sections",
+      "t0": 24.123,
+      "t1": 24.575
+    },
+    {
+      "w": "crashed",
+      "t0": 24.575,
+      "t1": 24.905
+    },
+    {
+      "w": "into",
+      "t0": 24.905,
+      "t1": 25.059
+    },
+    {
+      "w": "the",
+      "t0": 25.059,
+      "t1": 25.136
+    },
+    {
+      "w": "freezing",
+      "t0": 25.136,
+      "t1": 25.488
+    },
+    {
+      "w": "water",
+      "t0": 25.488,
+      "t1": 25.83
+    },
+    {
+      "w": "far",
+      "t0": 25.83,
+      "t1": 26.083
+    },
+    {
+      "w": "below.",
+      "t0": 26.083,
+      "t1": 27.008
+    },
+    {
+      "w": "Luckily",
+      "t0": 27.565,
+      "t1": 27.95
+    },
+    {
+      "w": "no",
+      "t0": 27.95,
+      "t1": 28.159
+    },
+    {
+      "w": "human",
+      "t0": 28.159,
+      "t1": 28.468
+    },
+    {
+      "w": "lives",
+      "t0": 28.468,
+      "t1": 28.831
+    },
+    {
+      "w": "were",
+      "t0": 28.831,
+      "t1": 28.952
+    },
+    {
+      "w": "lost",
+      "t0": 28.952,
+      "t1": 29.327
+    },
+    {
+      "w": "in",
+      "t0": 29.327,
+      "t1": 29.404
+    },
+    {
+      "w": "the",
+      "t0": 29.404,
+      "t1": 29.492
+    },
+    {
+      "w": "sudden",
+      "t0": 29.492,
+      "t1": 29.811
+    },
+    {
+      "w": "disaster.",
+      "t0": 29.811,
+      "t1": 30.934
+    },
+    {
+      "w": "Unluckily",
+      "t0": 31.471,
+      "t1": 32.032
+    },
+    {
+      "w": "a",
+      "t0": 32.032,
+      "t1": 32.132
+    },
+    {
+      "w": "lone",
+      "t0": 32.132,
+      "t1": 32.418
+    },
+    {
+      "w": "cocker",
+      "t0": 32.418,
+      "t1": 32.748
+    },
+    {
+      "w": "spaniel",
+      "t0": 32.748,
+      "t1": 33.244
+    },
+    {
+      "w": "perished",
+      "t0": 33.244,
+      "t1": 33.629
+    },
+    {
+      "w": "inside",
+      "t0": 33.629,
+      "t1": 34.036
+    },
+    {
+      "w": "an",
+      "t0": 34.036,
+      "t1": 34.113
+    },
+    {
+      "w": "abandoned",
+      "t0": 34.113,
+      "t1": 34.532
+    },
+    {
+      "w": "vehicle.",
+      "t0": 34.532,
+      "t1": 35.413
+    },
+    {
+      "w": "Think",
+      "t0": 35.956,
+      "t1": 36.077
+    },
+    {
+      "w": "of",
+      "t0": 36.077,
+      "t1": 36.143
+    },
+    {
+      "w": "it",
+      "t0": 36.143,
+      "t1": 36.209
+    },
+    {
+      "w": "like",
+      "t0": 36.209,
+      "t1": 36.408
+    },
+    {
+      "w": "blowing",
+      "t0": 36.408,
+      "t1": 36.782
+    },
+    {
+      "w": "air",
+      "t0": 36.782,
+      "t1": 37.057
+    },
+    {
+      "w": "across",
+      "t0": 37.057,
+      "t1": 37.376
+    },
+    {
+      "w": "the",
+      "t0": 37.376,
+      "t1": 37.498
+    },
+    {
+      "w": "edge",
+      "t0": 37.498,
+      "t1": 37.707
+    },
+    {
+      "w": "of",
+      "t0": 37.707,
+      "t1": 37.784
+    },
+    {
+      "w": "paper.",
+      "t0": 37.784,
+      "t1": 38.687
+    },
+    {
+      "w": "Steady",
+      "t0": 39.224,
+      "t1": 39.466
+    },
+    {
+      "w": "winds",
+      "t0": 39.466,
+      "t1": 39.862
+    },
+    {
+      "w": "can",
+      "t0": 39.862,
+      "t1": 40.017
+    },
+    {
+      "w": "create",
+      "t0": 40.017,
+      "t1": 40.391
+    },
+    {
+      "w": "invisible",
+      "t0": 40.391,
+      "t1": 40.864
+    },
+    {
+      "w": "forces",
+      "t0": 40.864,
+      "t1": 41.294
+    },
+    {
+      "w": "that",
+      "t0": 41.294,
+      "t1": 41.481
+    },
+    {
+      "w": "feed",
+      "t0": 41.481,
+      "t1": 41.701
+    },
+    {
+      "w": "on",
+      "t0": 41.701,
+      "t1": 41.811
+    },
+    {
+      "w": "themselves.",
+      "t0": 41.811,
+      "t1": 42.901
+    },
+    {
+      "w": "This",
+      "t0": 43.435,
+      "t1": 43.589
+    },
+    {
+      "w": "dramatic",
+      "t0": 43.589,
+      "t1": 44.063
+    },
+    {
+      "w": "failure",
+      "t0": 44.063,
+      "t1": 44.58
+    },
+    {
+      "w": "changed",
+      "t0": 44.58,
+      "t1": 44.976
+    },
+    {
+      "w": "how",
+      "t0": 44.976,
+      "t1": 45.131
+    },
+    {
+      "w": "engineers",
+      "t0": 45.131,
+      "t1": 45.681
+    },
+    {
+      "w": "design",
+      "t0": 45.681,
+      "t1": 46.155
+    },
+    {
+      "w": "modern",
+      "t0": 46.155,
+      "t1": 46.54
+    },
+    {
+      "w": "suspension",
+      "t0": 46.54,
+      "t1": 47.112
+    },
+    {
+      "w": "bridges.",
+      "t0": 47.112,
+      "t1": 48.059
+    },
+    {
+      "w": "Open",
+      "t0": 48.599,
+      "t1": 48.863
+    },
+    {
+      "w": "steel",
+      "t0": 48.863,
+      "t1": 49.127
+    },
+    {
+      "w": "trusses",
+      "t0": 49.127,
+      "t1": 49.502
+    },
+    {
+      "w": "now",
+      "t0": 49.502,
+      "t1": 49.7
+    },
+    {
+      "w": "replace",
+      "t0": 49.7,
+      "t1": 50.096
+    },
+    {
+      "w": "those",
+      "t0": 50.096,
+      "t1": 50.317
+    },
+    {
+      "w": "old",
+      "t0": 50.317,
+      "t1": 50.592
+    },
+    {
+      "w": "solid",
+      "t0": 50.592,
+      "t1": 50.933
+    },
+    {
+      "w": "plate",
+      "t0": 50.933,
+      "t1": 51.175
+    },
+    {
+      "w": "girders.",
+      "t0": 51.175,
+      "t1": 52.1
+    },
+    {
+      "w": "Yet",
+      "t0": 52.642,
+      "t1": 52.763
+    },
+    {
+      "w": "the",
+      "t0": 52.763,
+      "t1": 52.851
+    },
+    {
+      "w": "swaying",
+      "t0": 52.851,
+      "t1": 53.259
+    },
+    {
+      "w": "nickname",
+      "t0": 53.259,
+      "t1": 53.622
+    },
+    {
+      "w": "of",
+      "t0": 53.622,
+      "t1": 53.699
+    },
+    {
+      "w": "Galloping",
+      "t0": 53.699,
+      "t1": 54.139
+    },
+    {
+      "w": "Gertie",
+      "t0": 54.139,
+      "t1": 54.712
+    },
+    {
+      "w": "remains",
+      "t0": 54.712,
+      "t1": 55.207
+    },
+    {
+      "w": "unforgettable",
+      "t0": 55.207,
+      "t1": 55.879
+    },
+    {
+      "w": "today.",
+      "t0": 55.879,
+      "t1": 56.782
+    }
+  ],
+  "duration": 57.63333333333333
+}

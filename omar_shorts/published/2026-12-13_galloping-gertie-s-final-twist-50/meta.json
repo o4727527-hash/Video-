@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Galloping Gertie's Final Twist",
+  "description": "Discover how a famous 1940 suspension bridge tore itself apart in the wind. Learn the surprising engineering rules born from its collapse.\n\nSources: Encyclopaedia Britannica; historical bridge failure records",
+  "hashtags": [
+    "#history",
+    "#bridge",
+    "#science",
+    "#engineering",
+    "#1940s"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 53.2,
+    "audio_mean_db": -17.5,
+    "caption_frames": "19/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Tacoma Narrows bridge twisting apart, 1940",
+  "folder": "omar_shorts/published/2026-12-13_galloping-gertie-s-final-twist",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-50/video.mp4"
+}
