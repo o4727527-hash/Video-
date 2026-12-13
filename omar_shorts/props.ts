@@ -151,7 +151,7 @@ const BUILDERS: Record<string, (g: THREE.Group, p: PartFn, o: PropSpec, r: () =>
     p(new THREE.ConeGeometry(0.6, 2.4, 8), lit(o.color ?? "#6f7d90"), 4.6, 1.5, 0, 0, 0, -Math.PI / 2);
     p(new THREE.BoxGeometry(0.4, 1.8, 0.1), lit(o.color ?? "#6f7d90"), 6.1, 2.3, 0);
   },
-  wave(g, p, o) { p(new THREE.BoxGeometry(8, 3.4, 2.2), flat(o.color ?? "#2c8bbf"), 0, 1.7, 0); p(new THREE.CylinderGeometry(1.2, 1.2, 8, 14, 1, false, 0, Math.PI), flat("#bfeaf5"), 0, 3.5, 0, 0, 0, Math.PI / 2); },
+  wave(g, p, o) { p(new THREE.BoxGeometry(6, 2.6, 1.6), flat(o.color ?? "#2c8bbf"), 0, 1.7, 0); p(new THREE.CylinderGeometry(1.2, 1.2, 8, 14, 1, false, 0, Math.PI), flat("#bfeaf5"), 0, 3.5, 0, 0, 0, Math.PI / 2); },
   airship(g, p, o) {
     p(new THREE.SphereGeometry(1.7, 20, 14), lit(o.color ?? "#cfd3da"), 0, 7, 0).scale.set(1, 0.8, 4.6);
     p(new THREE.BoxGeometry(0.15, 1.8, 1.4), lit(o.color2 ?? "#4a4f5c"), 0, 7.9, -6.6); p(new THREE.BoxGeometry(2.6, 0.15, 1.2), lit(o.color2 ?? "#4a4f5c"), 0, 7, -6.6);
@@ -179,6 +179,7 @@ export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
     const b = BUILDERS[o.kind]; if (!b) continue;
     let zn = o.zone ?? "scatter";
     if (BIG.has(o.kind) && (zn === "left" || zn === "right" || zn === "scatter")) zn = zn === "left" ? "left_back" : zn === "right" ? "right_back" : "back";  // big things never stand in the camera's lane
+    if (o.kind === "wave" && !zn.startsWith("far") && !zn.startsWith("mid")) zn = "mid_right";  // a wall of water never fills the lens
     const z = ZONES[zn] ?? ZONES.scatter, n = Math.min(8, Math.max(1, o.count ?? 1));
     for (let k = 0; k < n; k++) {
       const g = new THREE.Group();
