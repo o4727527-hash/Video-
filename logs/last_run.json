@@ -30,7 +30,9 @@
     "attempt 1: preview score 3.0 (vision ran: True); rules: ['too many scenes without characters; every scene needs characters acting']",
     "attempt 2: preview score 3.0 (vision ran: True); rules: []",
     "attempt 3: preview score 4.0 (vision ran: True); rules: []",
-    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "PLAN CRASH: TypeError('list indices must be integers or slices, not str')"
   ],
   "ideas": [
     {
@@ -41,7 +43,7 @@
     }
   ],
   "date": "2026-12-13",
-  "status": "rejected-by-quality-gate",
-  "topic": "The Executioner's Pardon - John Lee, known as 'The Man They Could Not Hang,' survived three separate mechanical failures of the gallows trapdoor in 1884, leading the Crown to commute his sentence to life imprisonment.",
-  "time_utc": "2026-12-13T11:26:58+00:00"
+  "status": "plan-crashed",
+  "topic": null,
+  "time_utc": "2026-12-13T15:12:16+00:00"
 }
