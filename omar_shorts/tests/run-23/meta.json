@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When a Copy-Paste Error Blew Up a Rocket",
+  "description": "In 1996, the maiden flight of the Ariane 5 rocket ended in disaster just seconds after launch. A tiny software overflow error caused a half-billion-dollar explosion.\n\nSources: Ariane 5 Flight 501 Inquiry Board Official Report (1996); IEEE Software - Software Failure: Ariane 5 Flight 501; European Space Agency Historical Archives",
+  "hashtags": [
+    "#space",
+    "#history",
+    "#tech",
+    "#science",
+    "#coding"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 46.46,
+    "audio_mean_db": -15.9,
+    "caption_frames": "18/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Ariane 5 first flight software overflow, 1996",
+  "folder": "omar_shorts/published/2026-12-13_when-a-copy-paste-error-blew-up-a-rocket",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-23/video.mp4"
+}

@@ -1,0 +1,2419 @@
+{
+  "title": "When a Copy-Paste Error Blew Up a Rocket",
+  "description": "In 1996, the maiden flight of the Ariane 5 rocket ended in disaster just seconds after launch. A tiny software overflow error caused a half-billion-dollar explosion.",
+  "hashtags": [
+    "#space",
+    "#history",
+    "#tech",
+    "#science",
+    "#coding"
+  ],
+  "sources": [
+    "Ariane 5 Flight 501 Inquiry Board Official Report (1996)",
+    "IEEE Software - Software Failure: Ariane 5 Flight 501",
+    "European Space Agency Historical Archives"
+  ],
+  "sentences": [
+    "A giant rocket exploded because of recycled software code.",
+    "In 1996, engineers launched Ariane 5 from French Guiana.",
+    "The engines ignited, sending the craft soaring upward.",
+    "Guidance computers quietly calculated the rocket's position.",
+    "Designers had reused navigation code from an older model.",
+    "But this rocket accelerated much faster than expected.",
+    "Thirty seconds into flight, the navigation math broke.",
+    "Luckily, a backup computer ran at the same time.",
+    "Unluckily, it failed instantly using that same copied code.",
+    "Imagine trying to fit a giant couch into a shoe box.",
+    "The huge number overflowed memory and crashed both computers.",
+    "Without steering, the engines swiveled wildly, breaking the rocket.",
+    "This disaster forced space programs to thoroughly test reused software.",
+    "Half a billion dollars vanished because one number grew too big."
+  ],
+  "llm": "gemini-3.5-flash",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Ariane 5 first flight software overflow, 1996",
+  "worlds": [
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#1a3b5c",
+        "mid": "#4a86e8",
+        "hor": "#9fc5e8"
+      },
+      "props": [
+        {
+          "kind": "rocket",
+          "zone": "back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#e0e0e0",
+          "color2": "#cc0000",
+          "label": "ARIANE 5"
+        },
+        {
+          "kind": "tower",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#555555",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#555555",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "palm",
+          "zone": "far_left",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#274e13",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "palm",
+          "zone": "far_right",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#274e13",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#8f5922",
+          "color2": null,
+          "label": "EQUIPMENT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 2,
+          "scale": 0.7,
+          "color": "#cc0000",
+          "color2": null,
+          "label": "FUEL"
+        },
+        {
+          "kind": "fence",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": "#777777",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#ffff00",
+          "color2": null,
+          "label": "ESA LAUNCH"
+        },
+        {
+          "kind": "rock",
+          "zone": "scatter",
+          "count": 4,
+          "scale": 0.6,
+          "color": "#666666",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#0b1d3a",
+        "mid": "#102a45",
+        "hor": "#1b4066"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "zone": "back",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "left",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#00ffff",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#00ffff",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#444444",
+          "color2": null,
+          "label": "SERVER"
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#444444",
+          "color2": null,
+          "label": "DATA"
+        },
+        {
+          "kind": "sign",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#0055aa",
+          "color2": null,
+          "label": "CONTROL ROOM"
+        },
+        {
+          "kind": "bench",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#222222",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#222222",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "smokestack",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#1a1a1a",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "mountain",
+      "time": "day",
+      "sky": {
+        "top": "#001133",
+        "mid": "#0033aa",
+        "hor": "#3388ff"
+      },
+      "props": [
+        {
+          "kind": "rocket",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#ffffff",
+          "color2": "#cc0000",
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#444455",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far_right",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#444455",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#113311",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "left",
+          "count": 1,
+          "scale": 0.8,
+          "color": "#ffaa00",
+          "color2": null,
+          "label": "ALT 37KM"
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 2,
+          "scale": 0.7,
+          "color": "#555555",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.6,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "scatter",
+          "count": 5,
+          "scale": 0.5,
+          "color": "#555566",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "golden",
+      "sky": {
+        "top": "#3a1c0b",
+        "mid": "#7a3e10",
+        "hor": "#c87d28"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#5c3a21",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "scatter",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#b83b1d",
+          "color2": null,
+          "label": "64-BIT DATA"
+        },
+        {
+          "kind": "crate",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.7,
+          "color": "#2d5e89",
+          "color2": null,
+          "label": "16-BIT MEM"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#ffaa22",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#ffaa22",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#aa2222",
+          "color2": null,
+          "label": "OVERFLOW!"
+        },
+        {
+          "kind": "chest",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#4a2e16",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.7,
+          "color": "#664422",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Jean",
+      "skin": 0,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#0055aa",
+      "pants": "#222222",
+      "boots": "#111111",
+      "hat_color": "#ffcc00",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Pierre",
+      "skin": 1,
+      "build": "adult",
+      "hat": "beanie",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#2e7d32",
+      "pants": "#37474f",
+      "boots": "#1c2a38",
+      "hat_color": "#c62828",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Marie",
+      "skin": 2,
+      "build": "adult",
+      "hat": "peaked",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#c62828",
+      "pants": "#1a237e",
+      "boots": "#000000",
+      "hat_color": "#1a237e",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Luc",
+      "skin": 3,
+      "build": "stout",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#ef6c00",
+      "pants": "#424242",
+      "boots": "#212121",
+      "hat_color": "#ef6c00",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.794,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.4,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.4
+        }
+      ],
+      "text": "A giant rocket exploded because of recycled"
+    },
+    {
+      "start": 2.794,
+      "end": 4.811,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.3
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.2
+        }
+      ],
+      "text": "software code. In"
+    },
+    {
+      "start": 4.811,
+      "end": 7.581,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [],
+      "text": "1996, engineers launched Ariane 5"
+    },
+    {
+      "start": 7.581,
+      "end": 10.074,
+      "world": 0,
+      "camera": "low",
+      "foreground": "barrel",
+      "focus": null,
+      "fx": "smoke",
+      "fx_at": 0.3,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "run",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        },
+        {
+          "kind": "fire",
+          "at": 0.5
+        }
+      ],
+      "text": "from French Guiana. The engines"
+    },
+    {
+      "start": 10.074,
+      "end": 13.139,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "march",
+          "slot": "back_left",
+          "scale": 0.7
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_right",
+          "scale": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "ignited, sending the craft soaring upward."
+    },
+    {
+      "start": 13.139,
+      "end": 15.865,
+      "world": 1,
+      "camera": "side",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "Guidance computers quietly calculated the rocket's"
+    },
+    {
+      "start": 15.865,
+      "end": 18.476,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "position. Designers had reused"
+    },
+    {
+      "start": 18.476,
+      "end": 21.179,
+      "world": 3,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.5
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "navigation code from an older model."
+    },
+    {
+      "start": 21.179,
+      "end": 23.566,
+      "world": 2,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.3,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "But this rocket accelerated much faster than"
+    },
+    {
+      "start": 23.566,
+      "end": 26.072,
+      "world": 1,
+      "camera": "high",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        }
+      ],
+      "text": "expected. Thirty seconds into"
+    },
+    {
+      "start": 26.072,
+      "end": 28.721,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.6,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.6
+        },
+        {
+          "kind": "pop",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "flight, the navigation math broke."
+    },
+    {
+      "start": 28.721,
+      "end": 30.951,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.3
+        }
+      ],
+      "text": "Luckily, a backup computer ran at the same"
+    },
+    {
+      "start": 30.951,
+      "end": 33.442,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "smoke",
+      "fx_at": 0.4,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.3
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "rumble",
+          "at": 0.4
+        }
+      ],
+      "text": "time. Unluckily, it failed"
+    },
+    {
+      "start": 33.442,
+      "end": 36.282,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "instantly using that same copied code."
+    },
+    {
+      "start": 36.282,
+      "end": 38.647,
+      "world": 3,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "Imagine trying to fit a giant couch into a shoe"
+    },
+    {
+      "start": 38.647,
+      "end": 41.345,
+      "world": 3,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "box. The huge number overflowed"
+    },
+    {
+      "start": 41.345,
+      "end": 44.062,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.3
+        },
+        {
+          "kind": "explosion",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "memory and crashed both computers."
+    },
+    {
+      "start": 44.062,
+      "end": 46.688,
+      "world": 2,
+      "camera": "side",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "Without steering, the engines swiveled wildly,"
+    },
+    {
+      "start": 46.688,
+      "end": 49.47,
+      "world": 2,
+      "camera": "low",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 1,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.3
+        }
+      ],
+      "text": "breaking the rocket. This disaster forced"
+    },
+    {
+      "start": 49.47,
+      "end": 51.596,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "march",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "space programs to thoroughly test reused"
+    },
+    {
+      "start": 51.596,
+      "end": 54.252,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 0.9
+        },
+        {
+          "cast": 3,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.3
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "software. Half a billion dollars"
+    },
+    {
+      "start": 54.252,
+      "end": 57.633,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.6,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.6
+        },
+        {
+          "kind": "thud",
+          "at": 0.6
+        }
+      ],
+      "text": "vanished because one number grew too big."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.446,
+      "t1": 0.853,
+      "text": "A giant"
+    },
+    {
+      "t0": 0.853,
+      "t1": 1.871,
+      "text": "rocket exploded"
+    },
+    {
+      "t0": 1.871,
+      "t1": 2.233,
+      "text": "because of"
+    },
+    {
+      "t0": 2.233,
+      "t1": 2.764,
+      "text": "recycled"
+    },
+    {
+      "t0": 2.764,
+      "t1": 4.412,
+      "text": "software code."
+    },
+    {
+      "t0": 4.702,
+      "t1": 5.923,
+      "text": "In 1996,"
+    },
+    {
+      "t0": 5.923,
+      "t1": 6.466,
+      "text": "engineers"
+    },
+    {
+      "t0": 6.466,
+      "t1": 7.178,
+      "text": "launched Ariane"
+    },
+    {
+      "t0": 7.178,
+      "t1": 7.744,
+      "text": "5 from"
+    },
+    {
+      "t0": 7.744,
+      "t1": 9.279,
+      "text": "French Guiana."
+    },
+    {
+      "t0": 9.546,
+      "t1": 10.044,
+      "text": "The engines"
+    },
+    {
+      "t0": 10.044,
+      "t1": 10.79,
+      "text": "ignited,"
+    },
+    {
+      "t0": 10.79,
+      "t1": 11.152,
+      "text": "sending the"
+    },
+    {
+      "t0": 11.152,
+      "t1": 11.898,
+      "text": "craft soaring"
+    },
+    {
+      "t0": 11.898,
+      "t1": 13.105,
+      "text": "upward."
+    },
+    {
+      "t0": 13.392,
+      "t1": 13.754,
+      "text": "Guidance"
+    },
+    {
+      "t0": 13.754,
+      "t1": 14.308,
+      "text": "computers"
+    },
+    {
+      "t0": 14.308,
+      "t1": 14.772,
+      "text": "quietly"
+    },
+    {
+      "t0": 14.772,
+      "t1": 15.428,
+      "text": "calculated the"
+    },
+    {
+      "t0": 15.428,
+      "t1": 15.835,
+      "text": "rocket's"
+    },
+    {
+      "t0": 15.835,
+      "t1": 17.132,
+      "text": "position."
+    },
+    {
+      "t0": 17.405,
+      "t1": 18.016,
+      "text": "Designers had"
+    },
+    {
+      "t0": 18.016,
+      "t1": 18.446,
+      "text": "reused"
+    },
+    {
+      "t0": 18.446,
+      "t1": 19.486,
+      "text": "navigation code"
+    },
+    {
+      "t0": 19.486,
+      "t1": 19.69,
+      "text": "from an"
+    },
+    {
+      "t0": 19.69,
+      "t1": 21.168,
+      "text": "older model."
+    },
+    {
+      "t0": 21.41,
+      "t1": 21.704,
+      "text": "But this"
+    },
+    {
+      "t0": 21.704,
+      "t1": 22.066,
+      "text": "rocket"
+    },
+    {
+      "t0": 22.066,
+      "t1": 22.721,
+      "text": "accelerated"
+    },
+    {
+      "t0": 22.721,
+      "t1": 23.422,
+      "text": "much faster"
+    },
+    {
+      "t0": 23.422,
+      "t1": 24.924,
+      "text": "than expected."
+    },
+    {
+      "t0": 25.216,
+      "t1": 25.838,
+      "text": "Thirty seconds"
+    },
+    {
+      "t0": 25.838,
+      "t1": 26.528,
+      "text": "into flight,"
+    },
+    {
+      "t0": 26.528,
+      "t1": 27.252,
+      "text": "the navigation"
+    },
+    {
+      "t0": 27.252,
+      "t1": 28.685,
+      "text": "math broke."
+    },
+    {
+      "t0": 28.977,
+      "t1": 29.406,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 29.406,
+      "t1": 29.881,
+      "text": "a backup"
+    },
+    {
+      "t0": 29.881,
+      "t1": 30.503,
+      "text": "computer ran"
+    },
+    {
+      "t0": 30.503,
+      "t1": 30.661,
+      "text": "at the"
+    },
+    {
+      "t0": 30.661,
+      "t1": 32.106,
+      "text": "same time."
+    },
+    {
+      "t0": 32.372,
+      "t1": 32.982,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 32.982,
+      "t1": 33.412,
+      "text": "it failed"
+    },
+    {
+      "t0": 33.412,
+      "t1": 34.158,
+      "text": "instantly using"
+    },
+    {
+      "t0": 34.158,
+      "t1": 34.701,
+      "text": "that same"
+    },
+    {
+      "t0": 34.701,
+      "t1": 36.247,
+      "text": "copied code."
+    },
+    {
+      "t0": 36.536,
+      "t1": 37.203,
+      "text": "Imagine trying"
+    },
+    {
+      "t0": 37.203,
+      "t1": 37.407,
+      "text": "to fit"
+    },
+    {
+      "t0": 37.407,
+      "t1": 37.836,
+      "text": "a giant"
+    },
+    {
+      "t0": 37.836,
+      "t1": 38.334,
+      "text": "couch into"
+    },
+    {
+      "t0": 38.334,
+      "t1": 38.617,
+      "text": "a shoe"
+    },
+    {
+      "t0": 38.617,
+      "t1": 39.801,
+      "text": "box."
+    },
+    {
+      "t0": 40.071,
+      "t1": 40.479,
+      "text": "The huge"
+    },
+    {
+      "t0": 40.479,
+      "t1": 40.795,
+      "text": "number"
+    },
+    {
+      "t0": 40.795,
+      "t1": 41.315,
+      "text": "overflowed"
+    },
+    {
+      "t0": 41.315,
+      "t1": 42.039,
+      "text": "memory and"
+    },
+    {
+      "t0": 42.039,
+      "t1": 42.672,
+      "text": "crashed both"
+    },
+    {
+      "t0": 42.672,
+      "t1": 44.038,
+      "text": "computers."
+    },
+    {
+      "t0": 44.306,
+      "t1": 44.623,
+      "text": "Without"
+    },
+    {
+      "t0": 44.623,
+      "t1": 45.109,
+      "text": "steering,"
+    },
+    {
+      "t0": 45.109,
+      "t1": 45.629,
+      "text": "the engines"
+    },
+    {
+      "t0": 45.629,
+      "t1": 46.002,
+      "text": "swiveled"
+    },
+    {
+      "t0": 46.002,
+      "t1": 46.658,
+      "text": "wildly,"
+    },
+    {
+      "t0": 46.658,
+      "t1": 47.088,
+      "text": "breaking the"
+    },
+    {
+      "t0": 47.088,
+      "t1": 48.273,
+      "text": "rocket."
+    },
+    {
+      "t0": 48.535,
+      "t1": 49.18,
+      "text": "This disaster"
+    },
+    {
+      "t0": 49.18,
+      "t1": 49.734,
+      "text": "forced space"
+    },
+    {
+      "t0": 49.734,
+      "t1": 50.356,
+      "text": "programs to"
+    },
+    {
+      "t0": 50.356,
+      "t1": 51.057,
+      "text": "thoroughly test"
+    },
+    {
+      "t0": 51.057,
+      "t1": 51.566,
+      "text": "reused"
+    },
+    {
+      "t0": 51.566,
+      "t1": 52.931,
+      "text": "software."
+    },
+    {
+      "t0": 53.193,
+      "t1": 53.442,
+      "text": "Half a"
+    },
+    {
+      "t0": 53.442,
+      "t1": 54.222,
+      "text": "billion dollars"
+    },
+    {
+      "t0": 54.222,
+      "t1": 54.708,
+      "text": "vanished"
+    },
+    {
+      "t0": 54.708,
+      "t1": 55.206,
+      "text": "because one"
+    },
+    {
+      "t0": 55.206,
+      "t1": 55.692,
+      "text": "number grew"
+    },
+    {
+      "t0": 55.692,
+      "t1": 57.024,
+      "text": "too big."
+    }
+  ],
+  "words": [
+    {
+      "w": "A",
+      "t0": 0.476,
+      "t1": 0.555
+    },
+    {
+      "w": "giant",
+      "t0": 0.555,
+      "t1": 0.883
+    },
+    {
+      "w": "rocket",
+      "t0": 0.883,
+      "t1": 1.245
+    },
+    {
+      "w": "exploded",
+      "t0": 1.245,
+      "t1": 1.901
+    },
+    {
+      "w": "because",
+      "t0": 1.901,
+      "t1": 2.172
+    },
+    {
+      "w": "of",
+      "t0": 2.172,
+      "t1": 2.263
+    },
+    {
+      "w": "recycled",
+      "t0": 2.263,
+      "t1": 2.794
+    },
+    {
+      "w": "software",
+      "t0": 2.794,
+      "t1": 3.28
+    },
+    {
+      "w": "code.",
+      "t0": 3.28,
+      "t1": 4.162
+    },
+    {
+      "w": "In",
+      "t0": 4.732,
+      "t1": 4.811
+    },
+    {
+      "w": "1996,",
+      "t0": 4.811,
+      "t1": 5.953
+    },
+    {
+      "w": "engineers",
+      "t0": 5.953,
+      "t1": 6.496
+    },
+    {
+      "w": "launched",
+      "t0": 6.496,
+      "t1": 6.835
+    },
+    {
+      "w": "Ariane",
+      "t0": 6.835,
+      "t1": 7.208
+    },
+    {
+      "w": "5",
+      "t0": 7.208,
+      "t1": 7.581
+    },
+    {
+      "w": "from",
+      "t0": 7.581,
+      "t1": 7.774
+    },
+    {
+      "w": "French",
+      "t0": 7.774,
+      "t1": 8.079
+    },
+    {
+      "w": "Guiana.",
+      "t0": 8.079,
+      "t1": 9.029
+    },
+    {
+      "w": "The",
+      "t0": 9.576,
+      "t1": 9.689
+    },
+    {
+      "w": "engines",
+      "t0": 9.689,
+      "t1": 10.074
+    },
+    {
+      "w": "ignited,",
+      "t0": 10.074,
+      "t1": 10.82
+    },
+    {
+      "w": "sending",
+      "t0": 10.82,
+      "t1": 11.103
+    },
+    {
+      "w": "the",
+      "t0": 11.103,
+      "t1": 11.182
+    },
+    {
+      "w": "craft",
+      "t0": 11.182,
+      "t1": 11.555
+    },
+    {
+      "w": "soaring",
+      "t0": 11.555,
+      "t1": 11.928
+    },
+    {
+      "w": "upward.",
+      "t0": 11.928,
+      "t1": 12.855
+    },
+    {
+      "w": "Guidance",
+      "t0": 13.422,
+      "t1": 13.784
+    },
+    {
+      "w": "computers",
+      "t0": 13.784,
+      "t1": 14.338
+    },
+    {
+      "w": "quietly",
+      "t0": 14.338,
+      "t1": 14.802
+    },
+    {
+      "w": "calculated",
+      "t0": 14.802,
+      "t1": 15.378
+    },
+    {
+      "w": "the",
+      "t0": 15.378,
+      "t1": 15.458
+    },
+    {
+      "w": "rocket's",
+      "t0": 15.458,
+      "t1": 15.865
+    },
+    {
+      "w": "position.",
+      "t0": 15.865,
+      "t1": 16.882
+    },
+    {
+      "w": "Designers",
+      "t0": 17.435,
+      "t1": 17.865
+    },
+    {
+      "w": "had",
+      "t0": 17.865,
+      "t1": 18.046
+    },
+    {
+      "w": "reused",
+      "t0": 18.046,
+      "t1": 18.476
+    },
+    {
+      "w": "navigation",
+      "t0": 18.476,
+      "t1": 19.233
+    },
+    {
+      "w": "code",
+      "t0": 19.233,
+      "t1": 19.516
+    },
+    {
+      "w": "from",
+      "t0": 19.516,
+      "t1": 19.64
+    },
+    {
+      "w": "an",
+      "t0": 19.64,
+      "t1": 19.72
+    },
+    {
+      "w": "older",
+      "t0": 19.72,
+      "t1": 20.014
+    },
+    {
+      "w": "model.",
+      "t0": 20.014,
+      "t1": 20.918
+    },
+    {
+      "w": "But",
+      "t0": 21.44,
+      "t1": 21.553
+    },
+    {
+      "w": "this",
+      "t0": 21.553,
+      "t1": 21.734
+    },
+    {
+      "w": "rocket",
+      "t0": 21.734,
+      "t1": 22.096
+    },
+    {
+      "w": "accelerated",
+      "t0": 22.096,
+      "t1": 22.751
+    },
+    {
+      "w": "much",
+      "t0": 22.751,
+      "t1": 22.989
+    },
+    {
+      "w": "faster",
+      "t0": 22.989,
+      "t1": 23.452
+    },
+    {
+      "w": "than",
+      "t0": 23.452,
+      "t1": 23.566
+    },
+    {
+      "w": "expected.",
+      "t0": 23.566,
+      "t1": 24.674
+    },
+    {
+      "w": "Thirty",
+      "t0": 25.246,
+      "t1": 25.529
+    },
+    {
+      "w": "seconds",
+      "t0": 25.529,
+      "t1": 25.868
+    },
+    {
+      "w": "into",
+      "t0": 25.868,
+      "t1": 26.072
+    },
+    {
+      "w": "flight,",
+      "t0": 26.072,
+      "t1": 26.558
+    },
+    {
+      "w": "the",
+      "t0": 26.558,
+      "t1": 26.648
+    },
+    {
+      "w": "navigation",
+      "t0": 26.648,
+      "t1": 27.282
+    },
+    {
+      "w": "math",
+      "t0": 27.282,
+      "t1": 27.553
+    },
+    {
+      "w": "broke.",
+      "t0": 27.553,
+      "t1": 28.435
+    },
+    {
+      "w": "Luckily,",
+      "t0": 29.007,
+      "t1": 29.436
+    },
+    {
+      "w": "a",
+      "t0": 29.436,
+      "t1": 29.527
+    },
+    {
+      "w": "backup",
+      "t0": 29.527,
+      "t1": 29.911
+    },
+    {
+      "w": "computer",
+      "t0": 29.911,
+      "t1": 30.318
+    },
+    {
+      "w": "ran",
+      "t0": 30.318,
+      "t1": 30.533
+    },
+    {
+      "w": "at",
+      "t0": 30.533,
+      "t1": 30.601
+    },
+    {
+      "w": "the",
+      "t0": 30.601,
+      "t1": 30.691
+    },
+    {
+      "w": "same",
+      "t0": 30.691,
+      "t1": 30.951
+    },
+    {
+      "w": "time.",
+      "t0": 30.951,
+      "t1": 31.856
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 32.402,
+      "t1": 33.012
+    },
+    {
+      "w": "it",
+      "t0": 33.012,
+      "t1": 33.125
+    },
+    {
+      "w": "failed",
+      "t0": 33.125,
+      "t1": 33.442
+    },
+    {
+      "w": "instantly",
+      "t0": 33.442,
+      "t1": 33.894
+    },
+    {
+      "w": "using",
+      "t0": 33.894,
+      "t1": 34.188
+    },
+    {
+      "w": "that",
+      "t0": 34.188,
+      "t1": 34.437
+    },
+    {
+      "w": "same",
+      "t0": 34.437,
+      "t1": 34.731
+    },
+    {
+      "w": "copied",
+      "t0": 34.731,
+      "t1": 35.104
+    },
+    {
+      "w": "code.",
+      "t0": 35.104,
+      "t1": 35.997
+    },
+    {
+      "w": "Imagine",
+      "t0": 36.566,
+      "t1": 36.973
+    },
+    {
+      "w": "trying",
+      "t0": 36.973,
+      "t1": 37.233
+    },
+    {
+      "w": "to",
+      "t0": 37.233,
+      "t1": 37.312
+    },
+    {
+      "w": "fit",
+      "t0": 37.312,
+      "t1": 37.437
+    },
+    {
+      "w": "a",
+      "t0": 37.437,
+      "t1": 37.527
+    },
+    {
+      "w": "giant",
+      "t0": 37.527,
+      "t1": 37.866
+    },
+    {
+      "w": "couch",
+      "t0": 37.866,
+      "t1": 38.183
+    },
+    {
+      "w": "into",
+      "t0": 38.183,
+      "t1": 38.364
+    },
+    {
+      "w": "a",
+      "t0": 38.364,
+      "t1": 38.454
+    },
+    {
+      "w": "shoe",
+      "t0": 38.454,
+      "t1": 38.647
+    },
+    {
+      "w": "box.",
+      "t0": 38.647,
+      "t1": 39.551
+    },
+    {
+      "w": "The",
+      "t0": 40.101,
+      "t1": 40.192
+    },
+    {
+      "w": "huge",
+      "t0": 40.192,
+      "t1": 40.509
+    },
+    {
+      "w": "number",
+      "t0": 40.509,
+      "t1": 40.825
+    },
+    {
+      "w": "overflowed",
+      "t0": 40.825,
+      "t1": 41.345
+    },
+    {
+      "w": "memory",
+      "t0": 41.345,
+      "t1": 41.945
+    },
+    {
+      "w": "and",
+      "t0": 41.945,
+      "t1": 42.069
+    },
+    {
+      "w": "crashed",
+      "t0": 42.069,
+      "t1": 42.431
+    },
+    {
+      "w": "both",
+      "t0": 42.431,
+      "t1": 42.702
+    },
+    {
+      "w": "computers.",
+      "t0": 42.702,
+      "t1": 43.788
+    },
+    {
+      "w": "Without",
+      "t0": 44.336,
+      "t1": 44.653
+    },
+    {
+      "w": "steering,",
+      "t0": 44.653,
+      "t1": 45.139
+    },
+    {
+      "w": "the",
+      "t0": 45.139,
+      "t1": 45.264
+    },
+    {
+      "w": "engines",
+      "t0": 45.264,
+      "t1": 45.659
+    },
+    {
+      "w": "swiveled",
+      "t0": 45.659,
+      "t1": 46.032
+    },
+    {
+      "w": "wildly,",
+      "t0": 46.032,
+      "t1": 46.688
+    },
+    {
+      "w": "breaking",
+      "t0": 46.688,
+      "t1": 47.039
+    },
+    {
+      "w": "the",
+      "t0": 47.039,
+      "t1": 47.118
+    },
+    {
+      "w": "rocket.",
+      "t0": 47.118,
+      "t1": 48.023
+    },
+    {
+      "w": "This",
+      "t0": 48.565,
+      "t1": 48.724
+    },
+    {
+      "w": "disaster",
+      "t0": 48.724,
+      "t1": 49.21
+    },
+    {
+      "w": "forced",
+      "t0": 49.21,
+      "t1": 49.47
+    },
+    {
+      "w": "space",
+      "t0": 49.47,
+      "t1": 49.764
+    },
+    {
+      "w": "programs",
+      "t0": 49.764,
+      "t1": 50.262
+    },
+    {
+      "w": "to",
+      "t0": 50.262,
+      "t1": 50.386
+    },
+    {
+      "w": "thoroughly",
+      "t0": 50.386,
+      "t1": 50.77
+    },
+    {
+      "w": "test",
+      "t0": 50.77,
+      "t1": 51.087
+    },
+    {
+      "w": "reused",
+      "t0": 51.087,
+      "t1": 51.596
+    },
+    {
+      "w": "software.",
+      "t0": 51.596,
+      "t1": 52.681
+    },
+    {
+      "w": "Half",
+      "t0": 53.223,
+      "t1": 53.415
+    },
+    {
+      "w": "a",
+      "t0": 53.415,
+      "t1": 53.472
+    },
+    {
+      "w": "billion",
+      "t0": 53.472,
+      "t1": 53.856
+    },
+    {
+      "w": "dollars",
+      "t0": 53.856,
+      "t1": 54.252
+    },
+    {
+      "w": "vanished",
+      "t0": 54.252,
+      "t1": 54.738
+    },
+    {
+      "w": "because",
+      "t0": 54.738,
+      "t1": 55.032
+    },
+    {
+      "w": "one",
+      "t0": 55.032,
+      "t1": 55.236
+    },
+    {
+      "w": "number",
+      "t0": 55.236,
+      "t1": 55.485
+    },
+    {
+      "w": "grew",
+      "t0": 55.485,
+      "t1": 55.722
+    },
+    {
+      "w": "too",
+      "t0": 55.722,
+      "t1": 55.914
+    },
+    {
+      "w": "big.",
+      "t0": 55.914,
+      "t1": 56.774
+    }
+  ],
+  "duration": 57.63333333333333
+}
