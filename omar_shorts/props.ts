@@ -169,11 +169,17 @@ const ZONES: Record<string, [number, number, number, number]> = {
   mid_left: [-14, -7, -16, -8], mid_right: [7, 14, -16, -8], far: [-34, 34, -50, -26], far_left: [-50, -16, -70, -36], far_right: [16, 50, -70, -36], scatter: [-16, 16, -30, -6],
 };
 
+const BIG = new Set(["tower", "tank", "hut", "wave", "skyscraper", "airship", "whale", "ship", "lighthouse", "smokestack", "rocket", "balloon", "airplane", "mast", "sea_stack", "house", "tent", "dock"]);
+export type Occ = { g: THREE.Object3D; r: number };
+
 export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
   const r = rng(seed);
+  const occ: Occ[] = (root.userData.occ ??= []);
   for (const o of props) {
     const b = BUILDERS[o.kind]; if (!b) continue;
-    const z = ZONES[o.zone ?? "scatter"] ?? ZONES.scatter, n = Math.min(8, Math.max(1, o.count ?? 1));
+    let zn = o.zone ?? "scatter";
+    if (BIG.has(o.kind) && (zn === "left" || zn === "right" || zn === "scatter")) zn = zn === "left" ? "left_back" : zn === "right" ? "right_back" : "back";  // big things never stand in the camera's lane
+    const z = ZONES[zn] ?? ZONES.scatter, n = Math.min(8, Math.max(1, o.count ?? 1));
     for (let k = 0; k < n; k++) {
       const g = new THREE.Group();
       const part: PartFn = (geo, mat, x, y, zz, rx = 0, ry = 0, rz = 0) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, zz); m.rotation.set(rx, ry, rz); m.castShadow = m.receiveShadow = true; g.add(m); return m; };
@@ -181,8 +187,11 @@ export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
       const left = (z[0] + z[1]) / 2 < 0;
       g.position.set(z[0] + r() * (z[1] - z[0]), 0, z[2] + r() * (z[3] - z[2]));
       g.rotation.y = (o.zone ?? "").startsWith("far") ? 0 : (left ? 0.5 : -0.5) + (r() - 0.5) * 0.4;
-      g.scale.setScalar((o.scale ?? 1) * (0.9 + r() * 0.25));
+      g.scale.setScalar((o.scale ?? 1) * (0.9 + r() * 0.25) * (BIG.has(o.kind) && !zn.startsWith("far") && !zn.startsWith("mid") ? 0.85 : 1));
       root.add(g);
+      g.updateMatrixWorld(true);
+      const bb = new THREE.Box3().setFromObject(g), sz = bb.getSize(new THREE.Vector3());
+      if (!zn.startsWith("far")) occ.push({ g, r: Math.max(sz.x, sz.z) * 0.45 });
     }
   }
 }

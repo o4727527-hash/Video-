@@ -3,7 +3,7 @@
 import * as THREE from "three";
 import { EffectComposer, RenderPass, EffectPass, ToneMappingEffect, ToneMappingMode } from "postprocessing";
 import { Pen, bodyFront, SKINS, fxBurst, fxSplash, fxPuff, fxStars, fxRing, type Outfit } from "tpl/toon";
-import { addProps, addClutter, extraBase, makeForeground, type PropSpec } from "./props";
+import { addProps, addClutter, extraBase, makeForeground, type PropSpec, type Occ } from "./props";
 import { Batch, house } from "tpl/build";
 import { grassHD, cobbleHD, planksHD, cloudHD, rep, rng, CLOUD_DAY, CLOUD_GOLD } from "tpl/paint";
 import { TONE, twoTone, untone } from "tpl/shade";
@@ -171,7 +171,7 @@ const skyMat = new THREE.ShaderMaterial({
 let SPEC: Spec;
 const out = document.createElement("canvas"); out.width = W; out.height = H;
 const og = out.getContext("2d")!;
-let built: { fx: ReturnType<typeof fxCard> | null; scene: THREE.Scene; sun: THREE.DirectionalLight; cards: ReturnType<typeof card>[]; composer: EffectComposer; lens: LensBlur; cam: THREE.PerspectiveCamera; fg: THREE.Group | null } | null = null;
+let built: { fx: ReturnType<typeof fxCard> | null; scene: THREE.Scene; sun: THREE.DirectionalLight; cards: ReturnType<typeof card>[]; composer: EffectComposer; lens: LensBlur; cam: THREE.PerspectiveCamera; fg: THREE.Group | null; occ: Occ[] } | null = null;
 let current = -1;
 const PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island"];
 
@@ -214,7 +214,7 @@ function setup(s: Shot, idx: number) {
   composer.addPass(new EffectPass(cam, new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }), new GradeEffect(GRADES[time], 1)));
   const fx = s.fx && FXSIZE[s.fx] ? fxCard(s.fx) : null;
   if (fx) scene.add(fx.m);
-  built = { fx, scene, sun, cards, composer, lens, cam, fg };
+  built = { fx, scene, sun, cards, composer, lens, cam, fg, occ: wg.userData.occ ?? [] };
 }
 
 const ease = (u: number) => { const x = Math.min(1, Math.max(0, u)); return x * x * (3 - 2 * x); };
@@ -240,7 +240,7 @@ function caption(t: number) {
   let i = scenes.findIndex((s) => t < s.end); if (i < 0) i = scenes.length - 1;
   const s = scenes[i];
   if (i !== current) { built?.composer.dispose(); setup(s, i); current = i; }
-  const { cards, composer, lens, cam, fx, fg } = built!;
+  const { cards, composer, lens, cam, fx, fg, occ } = built!;
   const local = t - s.start, p = local / (s.end - s.start), n = cards.length;
 
   // ---- characters: positions first (the camera aims at them) ----
@@ -286,6 +286,13 @@ function caption(t: number) {
   cam.position.set(px, py, pz); cam.lookAt(lx, ly, lz);
   if (s.dutch) cam.rotateZ((s.dutch * Math.PI) / 180);
   cam.updateMatrixWorld();
+  // anything standing between the lens and the actors is hidden for this frame, so no giant slab ever fills the picture
+  const A = cam.position, B = new THREE.Vector3(tx, 1.4, tz), AB = B.clone().sub(A), L2 = AB.lengthSq();
+  for (const o of occ) {
+    const tt = Math.min(1, Math.max(0, o.g.position.clone().setY(1.4).sub(A).dot(AB) / L2));
+    const q = A.clone().addScaledVector(AB, tt), d = q.distanceTo(o.g.position.clone().setY(1.4));
+    o.g.visible = !(tt > 0.02 && tt < 0.98 && d < o.r + 0.6) && !(A.distanceTo(o.g.position) < o.r + 1.5);
+  }
 
   if (fg) {
     const fwd = new THREE.Vector3(lx - px, ly - py, lz - pz).normalize(), right = new THREE.Vector3().crossVectors(fwd, new THREE.Vector3(0, 1, 0)).normalize();
