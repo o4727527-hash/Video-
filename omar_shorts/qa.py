@@ -14,14 +14,14 @@ def _frame(video, t, w=108, h=192):
     return np.frombuffer(r.stdout, np.uint8).reshape(h, w, 3).astype(float)
 
 
-def check(video, story, quick=False, size=(1080, 1920)):
+def check(video, story, quick=False, size=(1080, 1920), expect=(55.0, 60.0)):
     issues, info = [], {}
     pr = json.loads(_run(["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=codec_type,width,height,r_frame_rate,duration", "-of", "json", str(video)]).stdout)
     streams = {x["codec_type"]: x for x in pr.get("streams", [])}
     dur, nbytes = float(pr["format"]["duration"]), int(pr["format"]["size"])
     info.update(duration=round(dur, 2), size_mb=round(nbytes / 1e6, 2))
-    if not 55.0 <= dur <= 60.0:
-        issues.append(f"duration {dur:.1f}s is outside 55-60 s")
+    if not expect[0] <= dur <= expect[1]:
+        issues.append(f"duration {dur:.1f}s is outside {expect[0]:g}-{expect[1]:g} s")
     if "video" not in streams or "audio" not in streams:
         issues.append("missing video or audio stream"); return issues, info
     adur = float(streams["audio"].get("duration") or dur)

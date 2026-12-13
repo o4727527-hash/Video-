@@ -502,7 +502,7 @@ def clean_direction(d, shots):
             break
         if x["camera"] in ("low", "side") and pov_props[i] and i not in povs:
             x["camera"] = "pov"; x["foreground"] = pov_props[i][0]; povs.append(i)
-    if len({x["camera"] for x in out}) < 5:
+    if len({x["camera"] for x in out}) < min(5, len(out)):
         raise ValueError("camera variety too low")
     add_story_props(worlds, shots)
     cycle = ["walk", "wave", "jump", "run", "march", "flee", "hammer"]  # nobody stands still for three shots in a row
@@ -546,13 +546,17 @@ def direct(s, shots):
 def plan():
     import soundfile as sf
     T0 = time.time()
+    TEST = float(os.getenv("OMAR_TEST_SECONDS") or 0)
     BUILD.mkdir(exist_ok=True)
     get_skill()
     feedback, speed = "", 0
     for attempt in range(4):
         s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
-        takes = speak(s["sentences"])
+        takes = speak(s["sentences"][:7] if TEST else s["sentences"])
         gap, target = 0.22, 57.5
+        if TEST:  # quick test: natural pace, no length rules (only the first 12 s are built)
+            speed = 1.0
+            break
         base = sum(len(a) for a, _ in takes) / SR
         speed = base / (target - gap * len(takes) - 0.8)
         if 0.8 <= speed < 0.95:  # a little short: keep a natural pace and spread the missing seconds as breaths between sentences (no rewrite, no new voice)
@@ -582,6 +586,19 @@ def plan():
     for t0, v in voice_parts:
         add(voice, v, t0, 1.0)
     shots = cut_shots(words, total)
+    if TEST:  # keep only the first shots up to ~TEST seconds, cut at a shot boundary
+        keep = []
+        for sh in shots:
+            keep.append(sh)
+            if sh["end"] >= TEST:
+                break
+        shots = keep
+        total = round(shots[-1]["end"] * FPS) / FPS
+        shots[-1]["end"] = total
+        words = [w for w in words if w["t0"] < total]
+        voice = voice[:int(total * SR)].copy()
+        fade = min(len(voice), int(0.15 * SR))
+        voice[-fade:] *= np.linspace(1, 0, fade)
     d = direct(s, shots)
     s.update(worlds=d["worlds"], cast=d["cast"], scenes=d["scenes"], caps=captions(words, total), words=[{"w": w["w"], "t0": round(w["t0"], 3), "t1": round(w["t1"], 3)} for w in words], duration=total)
     sf.write(BUILD / "raw_mix.wav", soundtrack(voice, s["scenes"], total), SR)
@@ -633,7 +650,7 @@ def finish():
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "copy", "-af", "alimiter=limit=0.76:level=disabled", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
     import qa
-    issues, info = qa.check(video, s, quick=bool(os.getenv("OMAR_W")) and os.getenv("OMAR_W") != "1080", size=(1080, 1920))
+    issues, info = qa.check(video, s, quick=bool(os.getenv("OMAR_W")) and os.getenv("OMAR_W") != "1080", size=(1080, 1920), expect=(8.0, 16.5) if os.getenv("OMAR_W") and os.getenv("OMAR_W") != "1080" else (55.0, 60.0))
     ok = not issues
     dur = info["duration"]
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]
