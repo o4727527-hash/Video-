@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Sky Was Not Supposed to Burn",
+  "description": "A short animated narration about the tragic 1937 Hindenburg disaster, explaining the physics of lifting gas and the safety rules it forever changed.\n\nSources: Encyclopaedia Britannica; US National Archives",
+  "hashtags": [
+    "#history",
+    "#hindenburg",
+    "#documentary",
+    "#aviation",
+    "#animation"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 37.67,
+    "audio_mean_db": -16.0,
+    "caption_frames": "18/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Hindenburg fire, 1937",
+  "folder": "omar_shorts/published/2026-12-13_the-sky-was-not-supposed-to-burn",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-40/video.mp4"
+}
