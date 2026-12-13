@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Galloping Gertie's Last Dance",
+  "description": "Witness the dramatic collapse of the Tacoma Narrows Bridge in nineteen forty. Learn how a mild breeze tore apart a massive suspension bridge.\n\nSources: Encyclopaedia Britannica; Historical engineering archives",
+  "hashtags": [
+    "#history",
+    "#bridge",
+    "#science",
+    "#shorts"
+  ],
+  "duration_s": 57.33,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.33,
+    "size_mb": 52.77,
+    "audio_mean_db": -16.0,
+    "caption_frames": "17/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Tacoma Narrows bridge twisting apart, 1940",
+  "folder": "omar_shorts/published/2026-12-13_galloping-gertie-s-last-dance",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-16/video.mp4"
+}
