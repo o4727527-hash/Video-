@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Billion Dollar Glitch",
+  "description": "A quick look at the expensive software crash of a famous rocket's maiden flight. It explores how a tiny number conversion error caused total destruction.\n\nSources: ESA Ariane 5 Flight 501 Inquiry Board Report",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#space",
+    "#tech",
+    "#engineering"
+  ],
+  "duration_s": 57.4,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.4,
+    "size_mb": 40.62,
+    "audio_mean_db": -16.1,
+    "caption_frames": "17/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Ariane 5 first flight software overflow, 1996",
+  "folder": "omar_shorts/published/2026-12-13_the-billion-dollar-glitch",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-36/video.mp4"
+}
