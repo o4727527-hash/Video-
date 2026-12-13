@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Deadly London Beer Flood of 1814",
+  "description": "In 1814, a massive vat rupture unleashed a destructive wave of porter through the streets of London. The tragic industrial disaster permanently reshaped brewery engineering and safety regulations.\n\nSources: Encyclopaedia Britannica - London Beer Flood; The History Press - The London Beer Flood of 1814",
+  "hashtags": [
+    "#history",
+    "#london",
+    "#historyfacts",
+    "#weirdhistory",
+    "#beerhistory"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 35.07,
+    "audio_mean_db": -16.3,
+    "caption_frames": "18/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.8-flash",
+  "topic": "London Beer Flood, 1814",
+  "folder": "omar_shorts/published/2026-12-13_the-deadly-london-beer-flood-of-1814",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-17/video.mp4"
+}
