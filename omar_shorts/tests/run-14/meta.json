@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Hindenburg Disaster",
+  "description": "A brief look at the tragic end of the famous airship in New Jersey. Discover how this fiery accident changed global aviation forever.\n\nSources: Encyclopaedia Britannica; National Archives historical records",
+  "hashtags": [
+    "#history",
+    "#aviation",
+    "#hindenburg",
+    "#1937",
+    "#documentary"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 59.03,
+    "audio_mean_db": -16.1,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Hindenburg fire, 1937",
+  "folder": "omar_shorts/published/2026-12-13_the-hindenburg-disaster",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-14/video.mp4"
+}
