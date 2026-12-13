@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Cold Truth of Challenger",
+  "description": "An exploration of the fatal rubber seal failure during the 1986 space shuttle launch.\n\nSources: Rogers Commission Report; NASA Historical Archives",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#space",
+    "#engineering"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 40.05,
+    "audio_mean_db": -16.0,
+    "caption_frames": "20/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Challenger O-rings and cold weather, 1986",
+  "folder": "omar_shorts/published/2026-12-13_the-cold-truth-of-challenger",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-21/video.mp4"
+}
