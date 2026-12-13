@@ -320,13 +320,13 @@ def soundtrack(voice_track, scenes, total):
 def loudness_fix(src, dst):
     """Two-pass linear loudnorm: the whole mix moves together, so the voice-to-effects ratio stays exactly as mixed."""
     try:
-        p = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+        p = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-af", "loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
         m = json.loads(p[p.rindex("{"):p.rindex("}") + 1])
-        af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+        af = (f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
         run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", af, "-ar", SR, "-ac", "1", dst)
     except Exception as e:
         print("loudness two-pass failed, single pass:", e)
-        run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "loudnorm=I=-14:TP=-1.5", "-ar", SR, "-ac", "1", dst)
+        run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", "loudnorm=I=-14:TP=-2.0", "-ar", SR, "-ac", "1", dst)
 
 
 # ---------------- shots (2-3 s) and captions, both from the real voice timing ----------------
@@ -573,7 +573,7 @@ def finish():
     (BUILD / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
     video = BUILD / "video.mp4"
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
-        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
+        "-c:v", "copy", "-af", "alimiter=limit=0.89:level=disabled", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
     import qa
     issues, info = qa.check(video, s, quick=bool(os.getenv("OMAR_W")) and os.getenv("OMAR_W") != "1080", size=(1080, 1920))
     ok = not issues

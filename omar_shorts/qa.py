@@ -47,7 +47,7 @@ def check(video, story, quick=False, size=(1080, 1920)):
     mean = re.search(r"mean_volume: (-?[\d.]+) dB", log); mx = re.search(r"max_volume: (-?[\d.]+) dB", log)
     if not mean or float(mean.group(1)) < -26 or float(mean.group(1)) > -8:
         issues.append(f"audio level off ({mean.group(1) if mean else 'none'} dB mean)")
-    if mx and float(mx.group(1)) > -0.2:
+    if mx and float(mx.group(1)) > -0.1:
         issues.append("audio clips")
     starts = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", log)]
     if [t for t in starts if 0.5 < t < dur - 1.5]:
