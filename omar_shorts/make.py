@@ -480,7 +480,7 @@ def clean_direction(d, shots):
             sfx.append({"kind": auto[fx], "at": fx_at})
         if not any(e["at"] < 0.12 and e["kind"] == "whoosh" for e in sfx) and cam in ("whip", "push", "pull", "orbit"):
             sfx.append({"kind": "whoosh", "at": 0.0})
-        fg = r.get("foreground") if r.get("foreground") in PROPS else None
+        fg = r.get("foreground") if r.get("foreground") in ("cannon", "barrel", "crate", "chest", "cannonballs", "bomb", "rock", "bench", "sign", "lamp", "ladder") else None
         focus = int(r["focus"]) if isinstance(r.get("focus"), (int, float)) and 0 <= int(r["focus"]) < len(chars) else None
         out.append({"start": sh["start"], "end": sh["end"], "world": int(num(r.get("world"), 0, len(worlds) - 1, 0)), "camera": cam, "foreground": fg, "focus": focus, "fx": fx, "fx_at": fx_at,
                     "shake": num(r.get("shake"), 0, 1, None), "characters": chars, "sfx": sfx, "text": sh["text"]})

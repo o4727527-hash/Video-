@@ -302,7 +302,10 @@ function caption(t: number) {
   if (fg) {
     const fwd = new THREE.Vector3(lx - px, ly - py, lz - pz).normalize(), right = new THREE.Vector3().crossVectors(fwd, new THREE.Vector3(0, 1, 0)).normalize();
     fg.position.copy(cam.position).addScaledVector(fwd, 2.7).addScaledVector(right, -0.85); fg.position.y -= 0.95;
-    fg.scale.setScalar(1.5); fg.lookAt(fg.position.clone().sub(fwd));
+    fg.scale.setScalar(1); fg.updateMatrixWorld(true);
+    const fsz = new THREE.Box3().setFromObject(fg).getSize(new THREE.Vector3()), fm = Math.max(fsz.x, fsz.y, fsz.z);
+    fg.scale.setScalar(Math.min(1.5, 1.6 / Math.max(0.2, fm)));  // a lens-edge prop is never bigger than ~1.6 m
+    fg.lookAt(fg.position.clone().sub(fwd));
   }
 
   cards.forEach((c, k) => {
