@@ -600,6 +600,7 @@ def plan():
         fade = min(len(voice), int(0.15 * SR))
         voice[-fade:] *= np.linspace(1, 0, fade)
     d = direct(s, shots)
+    s["test"] = bool(TEST)
     s.update(worlds=d["worlds"], cast=d["cast"], scenes=d["scenes"], caps=captions(words, total), words=[{"w": w["w"], "t0": round(w["t0"], 3), "t1": round(w["t1"], 3)} for w in words], duration=total)
     sf.write(BUILD / "raw_mix.wav", soundtrack(voice, s["scenes"], total), SR)
     loudness_fix(BUILD / "raw_mix.wav", BUILD / "mix.wav")
@@ -650,7 +651,7 @@ def finish():
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "copy", "-af", "alimiter=limit=0.76:level=disabled", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
     import qa
-    issues, info = qa.check(video, s, quick=bool(os.getenv("OMAR_W")) and os.getenv("OMAR_W") != "1080", size=(1080, 1920), expect=(8.0, 16.5) if os.getenv("OMAR_W") and os.getenv("OMAR_W") != "1080" else (55.0, 60.0))
+    issues, info = qa.check(video, s, quick=bool(s.get("test")), size=(1080, 1920), expect=(8.0, 16.5) if s.get("test") else (55.0, 60.0))
     ok = not issues
     dur = info["duration"]
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]
