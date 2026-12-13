@@ -1,4 +1,7 @@
 
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
 No containers need to be restarted.
 
 No user sessions are running outdated binaries.
@@ -7,27 +10,24 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
   "title": "The Hindenburg Disaster",
-  "description": "An original narration of the 1937 Hindenburg airship fire and its aftermath. This short examines the tragic end of the luxury passenger airship era.\n\nSources: Encyclopaedia Britannica; U.S. National Archives",
+  "description": "An original narration of the 1937 Hindenburg airship fire, highlighting the sudden catastrophe and its aftermath.\n\nSources: Encyclopaedia Britannica; Historical aviation records",
   "hashtags": [
     "#history",
     "#hindenburg",
     "#aviation",
-    "#1937",
+    "#1930s",
     "#documentary"
   ],
   "duration_s": 57.67,
-  "publish_ok": false,
+  "publish_ok": true,
   "qa": {
     "duration": 57.67,
-    "size_mb": 43.67,
-    "audio_mean_db": -16.3,
-    "caption_frames": "15/22",
+    "size_mb": 47.18,
+    "audio_mean_db": -16.4,
+    "caption_frames": "17/22",
     "shots": 22
   },
-  "qa_issues": [
-    "audio clips",
-    "captions missing in too many shots (15/22)"
-  ],
+  "qa_issues": [],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
@@ -37,4 +37,4 @@ No VM guests are running outdated hypervisor (qemu) binaries on this host.
   "folder": "omar_shorts/published/2026-12-13_the-hindenburg-disaster",
   "video_url": null
 }
-Quality gate failed: audio clips; captions missing in too many shots (15/22)
+a release with the same tag name already exists: omar-20261213-40
