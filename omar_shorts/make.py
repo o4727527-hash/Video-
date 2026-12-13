@@ -384,8 +384,8 @@ Return ONE JSON object: {{
    "sfx": [0 to 3 of {{"kind": one of {SFX_KINDS}, "at": 0 to 0.9}}]}}]
 }}
 Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Prefer outdoor or place-specific worlds (a launch pad = field or desert with a rocket and tanks, a harbour = harbor with dock and ships); use "room" only for real indoor scenes and then fill it with computer, shelf, whiteboard (with a short label), table, lamp. Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
-Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, pov with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
-Make every world DENSE like a game set: at least 6 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
+Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, at least one pov in every seven shots with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
+Make every world DENSE like a game set: at least 9 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
 Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words: the characters are rigged, so use cheer, panic, point, shrug, clasp, jump, run and flee for real physical acting, and vary actions between consecutive shots."""
 
 
@@ -429,7 +429,7 @@ def clean_direction(d, shots):
         sky = w.get("sky") if isinstance(w.get("sky"), dict) else None
         sky = {k: hexv(sky.get(k)) for k in ("top", "mid", "hor")} if sky and all(hexv(sky.get(k)) for k in ("top", "mid", "hor")) else None
         near = sum(p["count"] for p in props if not p["zone"].startswith("far") and p["zone"] != "scatter")
-        if near < 6:
+        if near < 9:
             fill = {"ship": ["barrel", "crate", "cannon", "chest"], "island": ["palm", "rock", "crate", "barrel"], "town": ["lamp", "bench", "crate", "barrel"], "harbor": ["crate", "barrel", "dock", "lamp"],
                     "room": ["computer", "shelf", "whiteboard", "table", "lamp"], "desert": ["rock", "tent", "crate", "cart"], "snow": ["tree", "rock", "campfire", "crate"]}.get(w.get("place"), ["tree", "rock", "fence", "hay"])
             for j, zn in enumerate(["left", "right", "left_back", "right_back", "back"]):
@@ -478,6 +478,10 @@ def clean_direction(d, shots):
         fx_at = num(r.get("fx_at"), 0.1, 0.8, 0.4)
         if fx != "none" and not any(e["kind"] == auto[fx] or e["kind"] in ("boom", "explosion", "cannon") for e in sfx):
             sfx.append({"kind": auto[fx], "at": fx_at})
+        if len(chars) < 3 and cam in ("wide", "medium", "side", "high", "orbit", "pull", "push") and len(cast) > 2:  # background extras like the crowd in the reference
+            used_ci = {c["cast"] for c in chars}
+            for ci in [i for i in range(len(cast)) if i not in used_ci][: 3 - len(chars)]:
+                chars.append({"cast": ci, "expr": EXPRS[(len(out) + ci) % len(EXPRS)], "expr2": None, "action": ["wave", "cheer", "stand", "shrug"][(len(out) + ci) % 4], "slot": ["back_left", "back_right", "back"][len(chars) % 3], "scale": 0.8})
         if not any(e["at"] < 0.12 and e["kind"] == "whoosh" for e in sfx) and cam in ("whip", "push", "pull", "orbit"):
             sfx.append({"kind": "whoosh", "at": 0.0})
         fg = r.get("foreground") if r.get("foreground") in ("cannon", "barrel", "crate", "chest", "cannonballs", "bomb", "rock", "bench", "sign", "lamp", "ladder") else None
@@ -502,6 +506,14 @@ def clean_direction(d, shots):
             break
         if x["camera"] in ("low", "side") and pov_props[i] and i not in povs:
             x["camera"] = "pov"; x["foreground"] = pov_props[i][0]; povs.append(i)
+    need = max(1, len(out) // 7) - sum(1 for x in out if x["camera"] == "pov" and x["foreground"])  # point-of-view shots with a prop at the lens, like the cannon shots of the reference
+    for x in out:
+        if need <= 0:
+            break
+        if x["camera"] in ("medium", "side", "wide", "low") and not x["foreground"]:
+            place = worlds[x["world"]]["place"]
+            x["camera"], x["foreground"] = "pov", {"ship": "cannon", "island": "barrel", "harbor": "crate", "town": "barrel", "room": "crate"}.get(place, "barrel")
+            need -= 1
     if len({x["camera"] for x in out}) < min(5, len(out)):
         raise ValueError("camera variety too low")
     add_story_props(worlds, shots)

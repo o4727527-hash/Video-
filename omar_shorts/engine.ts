@@ -265,14 +265,14 @@ function caption(t: number) {
   // ---- camera: every shot moves (no static hold) ----
   const e = ease(p);
   const shots: Record<string, [number[], number[]]> = {
-    wide: [[0, 2.1, 9.2 - 1.8 * e], [0, 1.2, -2]],
-    medium: [[0.5 - e, 1.7, 5.4 - 0.8 * e], [0, 1.3, 0]],
+    wide: [[0, 2.0, 8.0 - 1.6 * e], [0, 1.2, -2]],
+    medium: [[0.5 - e, 1.7, 4.7 - 0.7 * e], [0, 1.3, 0]],
     close: [[0.25 * e, 1.7 * fsc, 3.9 - 0.5 * e], [0, 1.5 * fsc, 0]],
     extreme_close: [[0.1 * e, 1.9 * fsc, 2.5 - 0.4 * e], [0, 1.85 * fsc, 0]],
     low: [[-1.4 + e, 0.6, 5.0 - e], [0, 1.7, 0]],
     high: [[1.8 - 1.8 * e, 6.2 - e, 9.5], [0, 0.7, -1]],
     orbit: [[7 * Math.sin(-0.6 + 1.2 * e), 2.0, 7 * Math.cos(-0.6 + 1.2 * e)], [0, 1.3, 0]],
-    push: [[0.2, 1.6, 8.8 - 6 * e], [0, 1.5, 0]],
+    push: [[0.2, 1.6, 7.8 - 5.5 * e], [0, 1.5, 0]],
     pull: [[0, 1.6, 3.6 + 5.5 * e], [0, 1.4, 0]],
     whip: [[0, 1.8, 7.5], [-7 * (1 - ease(p * 2.4)), 1.3, 0]],
     pov: [[-1.2, 1.0, 5.4 - 0.6 * e], [0.3, 1.4, 0]],
@@ -309,7 +309,7 @@ function caption(t: number) {
   }
 
   cards.forEach((c, k) => {
-    const ch = s.characters[k], g = c.g, sc = Math.min(2.0, Math.max(0.5, (ch.scale ?? 1) * 1.15)), [x, lift, z] = pos[k];
+    const ch = s.characters[k], g = c.g, sc = Math.min(2.0, Math.max(0.5, (ch.scale ?? 1) * 1.3)), [x, lift, z] = pos[k];
     const cast = SPEC.cast[ch.cast] ?? SPEC.cast[0] ?? {};
     const walking = ch.action === "march" || ch.action === "walk" || ch.action === "run" || ch.action === "flee";
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 600, 1000);
