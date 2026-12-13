@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Loudest Sound Ever Recorded: Krakatoa 1883",
+  "description": "In 1883, the Krakatoa volcanic eruption produced the loudest sound in recorded history. The cataclysmic atmospheric pressure wave traveled across the globe multiple times.\n\nSources: Royal Society of London - The Eruption of Krakatoa and Subsequent Phenomena (1888); Simon Winchester - Krakatoa: The Day the World Exploded (2003); Encyclopaedia Britannica - Krakatoa",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#geology",
+    "#volcano",
+    "#krakatoa"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 43.27,
+    "audio_mean_db": -15.9,
+    "caption_frames": "18/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.8-flash",
+  "topic": "Krakatoa eruption heard thousands of kilometres away, 1883",
+  "folder": "omar_shorts/published/2026-12-13_the-loudest-sound-ever-recorded-krakatoa-1883",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-33/video.mp4"
+}
