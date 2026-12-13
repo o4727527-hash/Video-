@@ -16,7 +16,7 @@ EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "re
 SLOTS = ["far_left", "left", "center", "right", "far_right", "back_left", "back_right", "back"]
 HATS = ["none", "tricorn", "bandana", "cap", "tophat", "hardhat", "peaked", "helmet", "bowler", "cowboy", "sailor", "chef", "crown", "beret", "beanie", "shako", "hair", "bonnet"]
 PROPS = ["barrel", "crate", "chest", "cannon", "cannonballs", "bomb", "tree", "palm", "house", "hut", "tower", "rock", "sea_stack", "mast", "ship", "flag", "lighthouse", "fence", "bench", "table",
-         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "wave", "ladder"]
+         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "wave", "ladder", "airship", "dock"]
 ZONES = ["left", "right", "left_back", "right_back", "back", "mid_left", "mid_right", "far", "far_left", "far_right", "scatter"]
 SFX_KINDS = ["whoosh", "boom", "explosion", "cannon", "splash", "thud", "crash", "clang", "creak", "pop", "zap", "fire", "bell", "ding", "wind", "bubble", "rumble"]
 BUILDS = ["adult", "stout", "kid"]
@@ -385,6 +385,7 @@ Return ONE JSON object: {{
 }}
 Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
 Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, pov with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
+Make every world DENSE like a game set: at least 6 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
 Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words."""
 
 
@@ -402,6 +403,12 @@ def clean_direction(d, shots):
                               "color": hexv(p.get("color")), "color2": hexv(p.get("color2")), "label": re.sub(r"[^A-Za-z0-9 !?\-]", "", str(p.get("label") or ""))[:12] or None})
         sky = w.get("sky") if isinstance(w.get("sky"), dict) else None
         sky = {k: hexv(sky.get(k)) for k in ("top", "mid", "hor")} if sky and all(hexv(sky.get(k)) for k in ("top", "mid", "hor")) else None
+        near = sum(p["count"] for p in props if not p["zone"].startswith("far") and p["zone"] != "scatter")
+        if near < 6:
+            fill = {"ship": ["barrel", "crate", "cannon", "chest"], "island": ["palm", "rock", "crate", "barrel"], "town": ["lamp", "bench", "crate", "barrel"], "harbor": ["crate", "barrel", "dock", "lamp"],
+                    "room": ["table", "crate", "barrel", "lamp"], "desert": ["rock", "tent", "crate", "cart"], "snow": ["tree", "rock", "campfire", "crate"]}.get(w.get("place"), ["tree", "rock", "fence", "hay"])
+            for j, zn in enumerate(["left", "right", "left_back", "right_back", "back"]):
+                props.append({"kind": fill[j % len(fill)], "zone": zn, "count": 2, "scale": 1.0, "color": None, "color2": None, "label": None})
         if not any(p["zone"].startswith("far") for p in props):
             props.append({"kind": "sea_stack" if w.get("place") in ("island", "ship", "harbor") else "tree", "zone": "far", "count": 5, "scale": 1.0, "color": None, "color2": None, "label": None})
         worlds.append({"place": pick(w.get("place"), PLACES), "time": pick(w.get("time"), ["day", "golden"]), "sky": sky, "props": props})
@@ -432,6 +439,11 @@ def clean_direction(d, shots):
                           "slot": c.get("slot") if c.get("slot") in SLOTS else None, "scale": num(c.get("scale"), 0.6, 1.6, 1.0)})
         if not chars:
             chars = [{"cast": 0, "expr": "neutral", "expr2": None, "action": "stand", "slot": None, "scale": 1.0}]
+        if len(chars) == 1 and cam not in ("close", "extreme_close") and len(cast) > 1:  # a bystander makes the shot feel alive
+            other = (chars[0]["cast"] + 1 + len(out)) % len(cast) or (1 % len(cast))
+            if other == chars[0]["cast"]:
+                other = (other + 1) % len(cast)
+            chars.append({"cast": other, "expr": "shock" if len(out) % 2 else "nervous", "expr2": None, "action": "stand", "slot": "right" if chars[0].get("slot") != "right" else "left", "scale": 0.95})
         fx = pick(r.get("fx"), FXS)
         sfx = [{"kind": e["kind"], "at": num(e.get("at"), 0.0, 0.92, 0.0)} for e in (r.get("sfx") or [])[:3] if isinstance(e, dict) and e.get("kind") in SFX_KINDS]
         auto = {"burst": "pop", "stars": "ding", "puff": "thud", "splash": "splash", "ring": "zap", "boom": "explosion", "smoke": "rumble"}

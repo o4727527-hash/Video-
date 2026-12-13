@@ -135,7 +135,7 @@ const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7
 const INKC = "#241726";
 function fxBoom(g: CanvasRenderingContext2D, u: number, kind: string) {
   g.clearRect(0, 0, 700, 700);
-  const fade = 1 - Math.max(0, (u - 0.65) / 0.35), grow = 1 - Math.pow(1 - Math.min(1, u * 1.6), 3);
+  const fade = 1, grow = 1 - Math.pow(1 - Math.min(1, u * 1.6), 3);
   g.globalAlpha = Math.max(0, fade); g.lineJoin = "round";
   const cx = kind === "boom" ? 350 : 250, cy = kind === "boom" ? 360 : 300, R = (kind === "boom" ? 250 : 170) * grow;
   const blob = (x: number, y: number, r: number, fill: string, w: number) => { g.beginPath(); g.arc(x, y, Math.max(1, r), 0, Math.PI * 2); g.fillStyle = fill; g.fill(); g.lineWidth = w; g.strokeStyle = INKC; g.stroke(); };
@@ -260,14 +260,14 @@ function caption(t: number) {
   // ---- camera: every shot moves (no static hold) ----
   const e = ease(p);
   const shots: Record<string, [number[], number[]]> = {
-    wide: [[0, 2.2, 11.5 - 2 * e], [0, 1.2, -3]],
-    medium: [[0.5 - e, 1.8, 6.6 - 0.9 * e], [0, 1.3, 0]],
+    wide: [[0, 2.1, 9.2 - 1.8 * e], [0, 1.2, -2]],
+    medium: [[0.5 - e, 1.7, 5.4 - 0.8 * e], [0, 1.3, 0]],
     close: [[0.25 * e, 1.7 * fsc, 3.9 - 0.5 * e], [0, 1.5 * fsc, 0]],
     extreme_close: [[0.1 * e, 1.9 * fsc, 2.5 - 0.4 * e], [0, 1.85 * fsc, 0]],
-    low: [[-1.5 + e, 0.6, 6.2 - e], [0, 1.7, 0]],
+    low: [[-1.4 + e, 0.6, 5.0 - e], [0, 1.7, 0]],
     high: [[1.8 - 1.8 * e, 6.2 - e, 9.5], [0, 0.7, -1]],
     orbit: [[7 * Math.sin(-0.6 + 1.2 * e), 2.0, 7 * Math.cos(-0.6 + 1.2 * e)], [0, 1.3, 0]],
-    push: [[0.2, 1.7, 10.5 - 7 * e], [0, 1.5, 0]],
+    push: [[0.2, 1.6, 8.8 - 6 * e], [0, 1.5, 0]],
     pull: [[0, 1.6, 3.6 + 5.5 * e], [0, 1.4, 0]],
     whip: [[0, 1.8, 7.5], [-7 * (1 - ease(p * 2.4)), 1.3, 0]],
     pov: [[-1.2, 1.0, 5.4 - 0.6 * e], [0.3, 1.4, 0]],
@@ -289,7 +289,7 @@ function caption(t: number) {
   }
 
   cards.forEach((c, k) => {
-    const ch = s.characters[k], g = c.g, sc = Math.min(1.8, Math.max(0.5, ch.scale ?? 1)), [x, lift, z] = pos[k];
+    const ch = s.characters[k], g = c.g, sc = Math.min(2.0, Math.max(0.5, (ch.scale ?? 1) * 1.15)), [x, lift, z] = pos[k];
     const cast = SPEC.cast[ch.cast] ?? SPEC.cast[0] ?? {};
     const walking = ch.action === "march" || ch.action === "walk" || ch.action === "run" || ch.action === "flee";
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 600, 1000);
@@ -316,6 +316,7 @@ function caption(t: number) {
       if (fx.kind === "boom" || fx.kind === "smoke") fxBoom(fx.g, u, fx.kind);
       else { const pen = new Pen(fx.g); fx.g.clearRect(0, 0, fx.cw, fx.ch); ({ burst: fxBurst, splash: fxSplash, puff: fxPuff, stars: fxStars, ring: fxRing } as any)[fx.kind](pen, u); }
       fx.tex.needsUpdate = true;
+      (fx.m.material as THREE.MeshBasicMaterial).opacity = fx.kind === "boom" || fx.kind === "smoke" ? 1 - Math.max(0, (u - 0.6) / 0.4) : 1;
       const c0 = cards[0]?.m.position ?? new THREE.Vector3(0, 1, 0);
       const hy = fx.kind === "stars" ? 2.45 : fx.kind === "burst" ? 1.4 : fx.kind === "ring" ? 0.04 : fx.kind === "puff" ? 0.55 : fx.kind === "boom" ? 1.9 : fx.kind === "smoke" ? 1.6 : 1.6;
       fx.m.position.set(c0.x, hy, c0.z + (fx.kind === "ring" ? 0 : 0.35));

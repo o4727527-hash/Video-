@@ -152,6 +152,12 @@ const BUILDERS: Record<string, (g: THREE.Group, p: PartFn, o: PropSpec, r: () =>
     p(new THREE.BoxGeometry(0.4, 1.8, 0.1), lit(o.color ?? "#6f7d90"), 6.1, 2.3, 0);
   },
   wave(g, p, o) { p(new THREE.BoxGeometry(8, 3.4, 2.2), flat(o.color ?? "#2c8bbf"), 0, 1.7, 0); p(new THREE.CylinderGeometry(1.2, 1.2, 8, 14, 1, false, 0, Math.PI), flat("#bfeaf5"), 0, 3.5, 0, 0, 0, Math.PI / 2); },
+  airship(g, p, o) {
+    p(new THREE.SphereGeometry(1.7, 20, 14), lit(o.color ?? "#cfd3da"), 0, 7, 0).scale.set(1, 0.8, 4.6);
+    p(new THREE.BoxGeometry(0.15, 1.8, 1.4), lit(o.color2 ?? "#4a4f5c"), 0, 7.9, -6.6); p(new THREE.BoxGeometry(2.6, 0.15, 1.2), lit(o.color2 ?? "#4a4f5c"), 0, 7, -6.6);
+    p(new THREE.BoxGeometry(0.9, 0.7, 2.6), lit("#6b4a2c"), 0, 4.9, 0.5);
+  },
+  dock(g, p, o) { p(new THREE.BoxGeometry(3, 0.3, 8), lit(o.color ?? "#8a5a3c"), 0, 0.15, 0); for (const sx of [-1, 1]) for (const z of [-3, 0, 3]) p(new THREE.CylinderGeometry(0.15, 0.15, 1.6, 6), lit("#6b4a2c"), sx * 1.4, 0.4, z); },
   ladder(g, p, o) { for (const s of [-1, 1]) p(new THREE.BoxGeometry(0.1, 3, 0.1), lit(WOOD), s * 0.35, 1.5, 0); for (let i = 0; i < 6; i++) p(new THREE.BoxGeometry(0.7, 0.08, 0.08), lit(WOOD), 0, 0.4 + i * 0.5, 0); },
 };
 export const PROP_KINDS = Object.keys(BUILDERS);
