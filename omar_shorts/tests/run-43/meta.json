@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When Australia Invited Cane Toads",
+  "description": "Discover how a well-intentioned plan to save Australian sugarcane crops turned into an ecological disaster. This short narration explores the unintended consequences of introducing cane toads.\n\nSources: Australian Government Department of Agriculture; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#australia",
+    "#nature",
+    "#documentary"
+  ],
+  "duration_s": 12.57,
+  "publish_ok": true,
+  "qa": {
+    "duration": 12.57,
+    "size_mb": 12.31,
+    "audio_mean_db": -16.5,
+    "caption_frames": "4/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Cane toads brought to Australia, 1935",
+  "folder": "omar_shorts/published/2026-12-13_when-australia-invited-cane-toads",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-43/video.mp4"
+}
