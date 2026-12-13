@@ -1,0 +1,20 @@
+{
+  "title": "The Seed of Justice: The True Story of Seed 5377520",
+  "description": "A 1915 incident where an innocent child became a symbol of justice.",
+  "hashtags": [
+    "#crimeandjustice",
+    "#innocent",
+    "#history"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 144.2,
+  "video_url": null,
+  "release_tag": null
+}

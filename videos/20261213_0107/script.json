@@ -1,0 +1,911 @@
+{
+  "title": "The Seed of Justice: The True Story of Seed 5377520",
+  "description": "A 1915 incident where an innocent child became a symbol of justice.",
+  "hashtags": [
+    "#crimeandjustice",
+    "#innocent",
+    "#history"
+  ],
+  "cast": [
+    {
+      "id": "seed1",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "seed2",
+      "color": "#E0AD01",
+      "hat": "beanie",
+      "prop": "box"
+    },
+    {
+      "id": "seed3",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "wheel"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1915, a tiny seed named Seed 5377520 was just a child.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "seed2",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "seed3",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "One day, it sprouted into a young boy who carried the hopes of the entire community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed2",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite being a mere seedling, Seed 5377520 had immense power to transform the lives of others.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed3",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He was named after a seed that once helped change the community's approach towards justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a way, Seed 5377520 was not just a boy, but the seed that bore the fruit of justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed3",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "reflective"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Seed 5377520 was named after a seed that once transformed the community’s understanding of justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "seed2",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was in 1915 when the world was in turmoil.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "seed2",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "seed3",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Though Seed 5377520 was just a child, he possessed extraordinary capabilities.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "seed2",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "seed3",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His story, though little known, holds significant importance in the history of crime and justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "seed2",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "seed3",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite being a mere seedling, Seed 5377520 had immense power to transform the lives of others.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "resigned"
+        },
+        {
+          "id": "seed2",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "resigned"
+        },
+        {
+          "id": "seed3",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "resigned"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed was not just any ordinary seed; it was a precious item that held the potential to break the cycle of crime.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "seed2",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "seed3",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The young Seed 5377520 became a symbol of hope and change, inspiring the community to look beyond the seed's age and consider its profound impact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "seed2",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "seed3",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The event that sparked this transformation involved the community working together to identify a person responsible for a crime, using Seed 5377520's remarkable ability to see through the shadows.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed2",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed3",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The incident not only changed the way the community viewed the young Seed 5377520 but also reinforced the community's belief in the power of unity and collective action to bring justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed2",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed3",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of Seed 5377520 remains a reminder of the importance of community involvement in solving crimes and how even the smallest seeds can grow into symbols of justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed2",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed3",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of Seed 5377520 is lesser-known, but it's an important one in the history of crime and justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed2",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed3",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Its tale serves as a powerful reminder of the impact of unity and collective action in solving crimes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed2",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed3",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The community's involvement in this incident reinforced their belief in the power of community involvement in bringing justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed2",
+          "action": "sit",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "seed3",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of Seed 5377520 remains a testament to the importance of understanding and recognizing the potential of even small acts of courage and determination.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "seed1",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
