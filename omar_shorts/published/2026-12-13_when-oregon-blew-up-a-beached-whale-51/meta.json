@@ -1,0 +1,29 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When Oregon Blew Up a Beached Whale",
+  "description": "Discover the bizarre 1970 event where a coastal town tried to dispose of a whale with dynamite. The resulting explosion rained blubber everywhere.\n\nSources: Oregon historical archives; News reports of the 1970 whale explosion",
+  "hashtags": [
+    "#history",
+    "#oregon",
+    "#wildhistory",
+    "#truehistory"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 50.51,
+    "audio_mean_db": -17.9,
+    "caption_frames": "16/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "The exploding whale, Oregon 1970",
+  "folder": "omar_shorts/published/2026-12-13_when-oregon-blew-up-a-beached-whale",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-51/video.mp4"
+}
