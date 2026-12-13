@@ -16,7 +16,7 @@ EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "re
 SLOTS = ["far_left", "left", "center", "right", "far_right", "back_left", "back_right", "back"]
 HATS = ["none", "tricorn", "bandana", "cap", "tophat", "hardhat", "peaked", "helmet", "bowler", "cowboy", "sailor", "chef", "crown", "beret", "beanie", "shako", "hair", "bonnet"]
 PROPS = ["barrel", "crate", "chest", "cannon", "cannonballs", "bomb", "tree", "palm", "house", "hut", "tower", "rock", "sea_stack", "mast", "ship", "flag", "lighthouse", "fence", "bench", "table",
-         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "wave", "ladder", "airship", "dock"]
+         "lamp", "sign", "tent", "hay", "campfire", "cart", "tank", "smokestack", "skyscraper", "balloon", "rocket", "airplane", "whale", "wave", "ladder", "airship", "dock", "computer", "shelf", "whiteboard"]
 ZONES = ["left", "right", "left_back", "right_back", "back", "mid_left", "mid_right", "far", "far_left", "far_right", "scatter"]
 SFX_KINDS = ["whoosh", "boom", "explosion", "cannon", "splash", "thud", "crash", "clang", "creak", "pop", "zap", "fire", "bell", "ding", "wind", "bubble", "rumble"]
 BUILDS = ["adult", "stout", "kid"]
@@ -383,7 +383,7 @@ Return ONE JSON object: {{
    "characters": [1 to 4 of {{"cast": index into cast, "expr": one of {EXPRS}, "expr2": optional reaction expression, "action": one of {ACTIONS}, "slot": one of {SLOTS}, "scale": optional 0.6 to 1.6}}],
    "sfx": [0 to 3 of {{"kind": one of {SFX_KINDS}, "at": 0 to 0.9}}]}}]
 }}
-Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
+Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Prefer outdoor or place-specific worlds (a launch pad = field or desert with a rocket and tanks, a harbour = harbor with dock and ships); use "room" only for real indoor scenes and then fill it with computer, shelf, whiteboard (with a short label), table, lamp. Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
 Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, pov with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
 Make every world DENSE like a game set: at least 6 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
 Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words."""
@@ -431,7 +431,7 @@ def clean_direction(d, shots):
         near = sum(p["count"] for p in props if not p["zone"].startswith("far") and p["zone"] != "scatter")
         if near < 6:
             fill = {"ship": ["barrel", "crate", "cannon", "chest"], "island": ["palm", "rock", "crate", "barrel"], "town": ["lamp", "bench", "crate", "barrel"], "harbor": ["crate", "barrel", "dock", "lamp"],
-                    "room": ["table", "crate", "barrel", "lamp"], "desert": ["rock", "tent", "crate", "cart"], "snow": ["tree", "rock", "campfire", "crate"]}.get(w.get("place"), ["tree", "rock", "fence", "hay"])
+                    "room": ["computer", "shelf", "whiteboard", "table", "lamp"], "desert": ["rock", "tent", "crate", "cart"], "snow": ["tree", "rock", "campfire", "crate"]}.get(w.get("place"), ["tree", "rock", "fence", "hay"])
             for j, zn in enumerate(["left", "right", "left_back", "right_back", "back"]):
                 props.append({"kind": fill[j % len(fill)], "zone": zn, "count": 2, "scale": 1.0, "color": None, "color2": None, "label": None})
         if not any(p["zone"].startswith("far") for p in props):
