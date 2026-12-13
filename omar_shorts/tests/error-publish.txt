@@ -1,5 +1,3 @@
- systemctl restart hosted-compute-agent.service
-
 Service restarts being deferred:
  systemctl restart hosted-compute-agent.service
 
@@ -10,34 +8,33 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "How a Few Bunnies Conquered a Continent",
-  "description": "Discover how a simple release of rabbits in the Australian wilderness turned into an ecological disaster. This short narration details the rapid spread and lasting impact of these invasive animals.\n\nSources: National Museum Australia; Encyclopedia Britannica",
+  "title": "The Day a Harbor Exploded",
+  "description": "A brief look at the catastrophic 1917 Halifax Explosion and its aftermath.\n\nSources: Encyclopaedia Britannica; Canadian War Museum archives",
   "hashtags": [
     "#history",
-    "#australia",
-    "#nature",
-    "#wildlife",
-    "#facts"
+    "#halifax",
+    "#1917",
+    "#historicalevents"
   ],
-  "duration_s": 12.93,
+  "duration_s": 13.13,
   "publish_ok": false,
   "qa": {
-    "duration": 12.93,
-    "size_mb": 11.04,
-    "audio_mean_db": -15.6,
+    "duration": 13.13,
+    "size_mb": 16.92,
+    "audio_mean_db": -15.0,
     "caption_frames": "5/5",
     "shots": 5
   },
   "qa_issues": [
-    "duration 12.9s is outside 55-60 s"
+    "audio clips"
   ],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
   "llm": "gemini-3.5-flash-lite",
-  "topic": "Rabbits released in Australia, 1859",
-  "folder": "omar_shorts/published/2026-12-13_how-a-few-bunnies-conquered-a-continent",
+  "topic": "Halifax Explosion, 1917",
+  "folder": "omar_shorts/published/2026-12-13_the-day-a-harbor-exploded",
   "video_url": null
 }
-Quality gate failed: duration 12.9s is outside 55-60 s
+Quality gate failed: audio clips
