@@ -1,0 +1,2350 @@
+{
+  "title": "Why 1940s Liberty Ships Snapped in Half",
+  "description": "During World War II, mass-produced Liberty ships began cracking cleanly in half while sailing icy northern waters. The cause was brittle fracture in welded steel exposed to freezing temperatures.",
+  "hashtags": [
+    "#history",
+    "#ww2",
+    "#engineering",
+    "#science",
+    "#ships"
+  ],
+  "sources": [
+    "National Institute of Standards and Technology (NIST) - Liberty Ship Fractures",
+    "Encyclopaedia Britannica - Liberty Ship",
+    "American Society for Metals - Brittle Fracture in WWII Ships"
+  ],
+  "sentences": [
+    "In the 1940s, brand-new ocean ships kept snapping in half.",
+    "During World War Two, shipbuilders needed cheap cargo vessels fast.",
+    "Workers welded steel hull plates together instead of using rivets.",
+    "Soon, hundreds of Liberty ships sailed into icy waters.",
+    "Sharp square hatch corners trapped immense physical stress inside.",
+    "Freezing ocean temperatures turned the tough steel surprisingly brittle.",
+    "Microscopic cracks spread across welds at terrifying speed.",
+    "Suddenly, entire ships cracked completely in two without warning.",
+    "Tragically, these sudden disasters resulted in significant loss of life.",
+    "Unluckily, some ships snapped while resting at quiet docks.",
+    "Steel bends like plastic warm, but shatters like glass cold.",
+    "This outcome created new rules for testing cold metal.",
+    "Engineers also rounded ship corners to stop crack formation.",
+    "Today, cargo ships stay whole in freezing northern seas."
+  ],
+  "llm": "gemini-3.5-flash",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Liberty ships cracking in cold water, 1940s",
+  "worlds": [
+    {
+      "place": "harbor",
+      "time": "day",
+      "sky": {
+        "top": "#3b5998",
+        "mid": "#8b9dc3",
+        "hor": "#dfe3ee"
+      },
+      "props": [
+        {
+          "kind": "dock",
+          "zone": "far",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#8b5a2b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#708090",
+          "color2": null,
+          "label": "LIBERTY"
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#a0522d",
+          "color2": null,
+          "label": "CARGO"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#2f4f4f",
+          "color2": null,
+          "label": "FUEL"
+        },
+        {
+          "kind": "fence",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#8b4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#000000",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "ship",
+      "time": "day",
+      "sky": {
+        "top": "#2c3e50",
+        "mid": "#4ca1af",
+        "hor": "#c4e0e5"
+      },
+      "props": [
+        {
+          "kind": "mast",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#8b4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#cd853f",
+          "color2": null,
+          "label": "STEEL"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#4682b4",
+          "color2": null,
+          "label": "PARTS"
+        },
+        {
+          "kind": "smokestack",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "wave",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#1e90ff",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "dock",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "snow",
+      "time": "day",
+      "sky": {
+        "top": "#192837",
+        "mid": "#486581",
+        "hor": "#829ab1"
+      },
+      "props": [
+        {
+          "kind": "sea_stack",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.6,
+          "color": "#627d98",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#486581",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "wave",
+          "zone": "far",
+          "count": 4,
+          "scale": 1.5,
+          "color": "#00b4d8",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.3,
+          "color": "#708090",
+          "color2": null,
+          "label": "SINK"
+        },
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "dock",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#2d3748",
+        "mid": "#4a5568",
+        "hor": "#718096"
+      },
+      "props": [
+        {
+          "kind": "whiteboard",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#ffffff",
+          "color2": null,
+          "label": "STRESS"
+        },
+        {
+          "kind": "shelf",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#2c3e50",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#1a202c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.3,
+          "color": "#4a5568",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "left",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#ecc94b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "CARGO"
+        },
+        {
+          "kind": "dock",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Captain",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#1a365d",
+      "pants": "#2d3748",
+      "boots": "#000000",
+      "hat_color": "#1a365d",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#ffffff",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Welder",
+      "skin": 1,
+      "build": "stout",
+      "hat": "hardhat",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#dd6b20",
+      "pants": "#4a5568",
+      "boots": "#2d3748",
+      "hat_color": "#ecc94b",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Engineer",
+      "skin": 2,
+      "build": "adult",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#319795",
+      "pants": "#285e61",
+      "boots": "#1a202c",
+      "hat_color": "#2c7a7b",
+      "stripe": null,
+      "beard": "#2d3748",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.218,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "In the 1940s, brand-new ocean ships kept snapping"
+    },
+    {
+      "start": 3.218,
+      "end": 5.85,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "in half. During World War Two,"
+    },
+    {
+      "start": 5.85,
+      "end": 8.714,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.3,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.3
+        }
+      ],
+      "text": "shipbuilders needed cheap cargo vessels fast."
+    },
+    {
+      "start": 8.714,
+      "end": 11.522,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "Workers welded steel hull plates together instead of"
+    },
+    {
+      "start": 11.522,
+      "end": 14.158,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "wave",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "using rivets. Soon, hundreds of"
+    },
+    {
+      "start": 14.158,
+      "end": 16.713,
+      "world": 2,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Liberty ships sailed into icy waters."
+    },
+    {
+      "start": 16.713,
+      "end": 19.378,
+      "world": 2,
+      "camera": "low",
+      "foreground": null,
+      "focus": null,
+      "fx": "ring",
+      "fx_at": 0.6,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.6
+        },
+        {
+          "kind": "zap",
+          "at": 0.6
+        }
+      ],
+      "text": "Sharp square hatch corners trapped immense physical stress"
+    },
+    {
+      "start": 19.378,
+      "end": 21.659,
+      "world": 2,
+      "camera": "side",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "inside. Freezing ocean"
+    },
+    {
+      "start": 21.659,
+      "end": 23.81,
+      "world": 2,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "temperatures turned the tough steel surprisingly"
+    },
+    {
+      "start": 23.81,
+      "end": 26.384,
+      "world": 2,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "brittle. Microscopic cracks spread"
+    },
+    {
+      "start": 26.384,
+      "end": 28.818,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "across welds at terrifying speed."
+    },
+    {
+      "start": 28.818,
+      "end": 31.727,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.2
+        },
+        {
+          "kind": "explosion",
+          "at": 0.2
+        }
+      ],
+      "text": "Suddenly, entire ships cracked completely in two without"
+    },
+    {
+      "start": 31.727,
+      "end": 34.339,
+      "world": 2,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "warning. Tragically, these sudden"
+    },
+    {
+      "start": 34.339,
+      "end": 36.568,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.5
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "disasters resulted in significant loss of"
+    },
+    {
+      "start": 36.568,
+      "end": 39.052,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "life. Unluckily, some ships"
+    },
+    {
+      "start": 39.052,
+      "end": 41.399,
+      "world": 0,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.4,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.4
+        },
+        {
+          "kind": "explosion",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "snapped while resting at quiet docks."
+    },
+    {
+      "start": 41.399,
+      "end": 44.353,
+      "world": 3,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "Steel bends like plastic warm, but shatters like glass"
+    },
+    {
+      "start": 44.353,
+      "end": 46.925,
+      "world": 3,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "cold. This outcome created new"
+    },
+    {
+      "start": 46.925,
+      "end": 49.258,
+      "world": 3,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "rules for testing cold metal."
+    },
+    {
+      "start": 49.258,
+      "end": 51.977,
+      "world": 3,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Engineers also rounded ship corners to stop crack"
+    },
+    {
+      "start": 51.977,
+      "end": 54.745,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "formation. Today, cargo ships stay"
+    },
+    {
+      "start": 54.745,
+      "end": 57.667,
+      "world": 2,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "whole in freezing northern seas."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.441,
+      "t1": 0.562,
+      "text": "In the"
+    },
+    {
+      "t0": 0.562,
+      "t1": 1.566,
+      "text": "1940s,"
+    },
+    {
+      "t0": 1.566,
+      "t1": 2.327,
+      "text": "brand-new ocean"
+    },
+    {
+      "t0": 2.327,
+      "t1": 2.846,
+      "text": "ships kept"
+    },
+    {
+      "t0": 2.846,
+      "t1": 3.287,
+      "text": "snapping in"
+    },
+    {
+      "t0": 3.287,
+      "t1": 4.406,
+      "text": "half."
+    },
+    {
+      "t0": 4.662,
+      "t1": 5.081,
+      "text": "During World"
+    },
+    {
+      "t0": 5.081,
+      "t1": 5.82,
+      "text": "War Two,"
+    },
+    {
+      "t0": 5.82,
+      "t1": 6.339,
+      "text": "shipbuilders"
+    },
+    {
+      "t0": 6.339,
+      "t1": 6.868,
+      "text": "needed cheap"
+    },
+    {
+      "t0": 6.868,
+      "t1": 7.53,
+      "text": "cargo vessels"
+    },
+    {
+      "t0": 7.53,
+      "t1": 8.693,
+      "text": "fast."
+    },
+    {
+      "t0": 8.954,
+      "t1": 9.715,
+      "text": "Workers welded"
+    },
+    {
+      "t0": 9.715,
+      "t1": 10.234,
+      "text": "steel hull"
+    },
+    {
+      "t0": 10.234,
+      "t1": 11.095,
+      "text": "plates together"
+    },
+    {
+      "t0": 11.095,
+      "t1": 11.492,
+      "text": "instead of"
+    },
+    {
+      "t0": 11.492,
+      "t1": 12.985,
+      "text": "using rivets."
+    },
+    {
+      "t0": 13.29,
+      "t1": 13.643,
+      "text": "Soon,"
+    },
+    {
+      "t0": 13.643,
+      "t1": 14.128,
+      "text": "hundreds of"
+    },
+    {
+      "t0": 14.128,
+      "t1": 14.691,
+      "text": "Liberty ships"
+    },
+    {
+      "t0": 14.691,
+      "t1": 15.198,
+      "text": "sailed into"
+    },
+    {
+      "t0": 15.198,
+      "t1": 16.681,
+      "text": "icy waters."
+    },
+    {
+      "t0": 16.965,
+      "t1": 17.406,
+      "text": "Sharp square"
+    },
+    {
+      "t0": 17.406,
+      "t1": 18.024,
+      "text": "hatch corners"
+    },
+    {
+      "t0": 18.024,
+      "t1": 18.664,
+      "text": "trapped immense"
+    },
+    {
+      "t0": 18.664,
+      "t1": 19.348,
+      "text": "physical stress"
+    },
+    {
+      "t0": 19.348,
+      "t1": 20.665,
+      "text": "inside."
+    },
+    {
+      "t0": 20.944,
+      "t1": 21.629,
+      "text": "Freezing ocean"
+    },
+    {
+      "t0": 21.629,
+      "t1": 22.18,
+      "text": "temperatures"
+    },
+    {
+      "t0": 22.18,
+      "t1": 22.522,
+      "text": "turned the"
+    },
+    {
+      "t0": 22.522,
+      "t1": 23.129,
+      "text": "tough steel"
+    },
+    {
+      "t0": 23.129,
+      "t1": 23.78,
+      "text": "surprisingly"
+    },
+    {
+      "t0": 23.78,
+      "t1": 24.909,
+      "text": "brittle."
+    },
+    {
+      "t0": 25.173,
+      "t1": 25.769,
+      "text": "Microscopic"
+    },
+    {
+      "t0": 25.769,
+      "t1": 26.354,
+      "text": "cracks spread"
+    },
+    {
+      "t0": 26.354,
+      "t1": 26.982,
+      "text": "across welds"
+    },
+    {
+      "t0": 26.982,
+      "t1": 27.6,
+      "text": "at terrifying"
+    },
+    {
+      "t0": 27.6,
+      "t1": 28.785,
+      "text": "speed."
+    },
+    {
+      "t0": 29.071,
+      "t1": 29.49,
+      "text": "Suddenly,"
+    },
+    {
+      "t0": 29.49,
+      "t1": 30.24,
+      "text": "entire ships"
+    },
+    {
+      "t0": 30.24,
+      "t1": 30.549,
+      "text": "cracked"
+    },
+    {
+      "t0": 30.549,
+      "t1": 31.156,
+      "text": "completely in"
+    },
+    {
+      "t0": 31.156,
+      "t1": 31.697,
+      "text": "two without"
+    },
+    {
+      "t0": 31.697,
+      "t1": 32.859,
+      "text": "warning."
+    },
+    {
+      "t0": 33.118,
+      "t1": 33.758,
+      "text": "Tragically,"
+    },
+    {
+      "t0": 33.758,
+      "t1": 34.309,
+      "text": "these sudden"
+    },
+    {
+      "t0": 34.309,
+      "t1": 34.993,
+      "text": "disasters"
+    },
+    {
+      "t0": 34.993,
+      "t1": 35.633,
+      "text": "resulted in"
+    },
+    {
+      "t0": 35.633,
+      "t1": 36.163,
+      "text": "significant"
+    },
+    {
+      "t0": 36.163,
+      "t1": 36.538,
+      "text": "loss of"
+    },
+    {
+      "t0": 36.538,
+      "t1": 37.678,
+      "text": "life."
+    },
+    {
+      "t0": 37.94,
+      "t1": 38.558,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 38.558,
+      "t1": 39.022,
+      "text": "some ships"
+    },
+    {
+      "t0": 39.022,
+      "t1": 39.463,
+      "text": "snapped while"
+    },
+    {
+      "t0": 39.463,
+      "t1": 39.882,
+      "text": "resting at"
+    },
+    {
+      "t0": 39.882,
+      "t1": 41.376,
+      "text": "quiet docks."
+    },
+    {
+      "t0": 41.642,
+      "t1": 42.16,
+      "text": "Steel bends"
+    },
+    {
+      "t0": 42.16,
+      "t1": 42.723,
+      "text": "like plastic"
+    },
+    {
+      "t0": 42.723,
+      "t1": 43.208,
+      "text": "warm,"
+    },
+    {
+      "t0": 43.208,
+      "t1": 43.76,
+      "text": "but shatters"
+    },
+    {
+      "t0": 43.76,
+      "t1": 44.323,
+      "text": "like glass"
+    },
+    {
+      "t0": 44.323,
+      "t1": 45.518,
+      "text": "cold."
+    },
+    {
+      "t0": 45.781,
+      "t1": 46.333,
+      "text": "This outcome"
+    },
+    {
+      "t0": 46.333,
+      "t1": 46.895,
+      "text": "created new"
+    },
+    {
+      "t0": 46.895,
+      "t1": 47.414,
+      "text": "rules for"
+    },
+    {
+      "t0": 47.414,
+      "t1": 48.142,
+      "text": "testing cold"
+    },
+    {
+      "t0": 48.142,
+      "t1": 49.239,
+      "text": "metal."
+    },
+    {
+      "t0": 49.498,
+      "t1": 50.336,
+      "text": "Engineers also"
+    },
+    {
+      "t0": 50.336,
+      "t1": 50.866,
+      "text": "rounded ship"
+    },
+    {
+      "t0": 50.866,
+      "t1": 51.373,
+      "text": "corners to"
+    },
+    {
+      "t0": 51.373,
+      "t1": 51.947,
+      "text": "stop crack"
+    },
+    {
+      "t0": 51.947,
+      "t1": 53.286,
+      "text": "formation."
+    },
+    {
+      "t0": 53.545,
+      "t1": 53.876,
+      "text": "Today,"
+    },
+    {
+      "t0": 53.876,
+      "t1": 54.472,
+      "text": "cargo ships"
+    },
+    {
+      "t0": 54.472,
+      "t1": 54.957,
+      "text": "stay whole"
+    },
+    {
+      "t0": 54.957,
+      "t1": 55.487,
+      "text": "in freezing"
+    },
+    {
+      "t0": 55.487,
+      "t1": 57.047,
+      "text": "northern seas."
+    }
+  ],
+  "words": [
+    {
+      "w": "In",
+      "t0": 0.471,
+      "t1": 0.526
+    },
+    {
+      "w": "the",
+      "t0": 0.526,
+      "t1": 0.592
+    },
+    {
+      "w": "1940s,",
+      "t0": 0.592,
+      "t1": 1.596
+    },
+    {
+      "w": "brand-new",
+      "t0": 1.596,
+      "t1": 2.015
+    },
+    {
+      "w": "ocean",
+      "t0": 2.015,
+      "t1": 2.357
+    },
+    {
+      "w": "ships",
+      "t0": 2.357,
+      "t1": 2.633
+    },
+    {
+      "w": "kept",
+      "t0": 2.633,
+      "t1": 2.876
+    },
+    {
+      "w": "snapping",
+      "t0": 2.876,
+      "t1": 3.218
+    },
+    {
+      "w": "in",
+      "t0": 3.218,
+      "t1": 3.317
+    },
+    {
+      "w": "half.",
+      "t0": 3.317,
+      "t1": 4.156
+    },
+    {
+      "w": "During",
+      "t0": 4.692,
+      "t1": 4.89
+    },
+    {
+      "w": "World",
+      "t0": 4.89,
+      "t1": 5.111
+    },
+    {
+      "w": "War",
+      "t0": 5.111,
+      "t1": 5.321
+    },
+    {
+      "w": "Two,",
+      "t0": 5.321,
+      "t1": 5.85
+    },
+    {
+      "w": "shipbuilders",
+      "t0": 5.85,
+      "t1": 6.369
+    },
+    {
+      "w": "needed",
+      "t0": 6.369,
+      "t1": 6.667
+    },
+    {
+      "w": "cheap",
+      "t0": 6.667,
+      "t1": 6.898
+    },
+    {
+      "w": "cargo",
+      "t0": 6.898,
+      "t1": 7.229
+    },
+    {
+      "w": "vessels",
+      "t0": 7.229,
+      "t1": 7.56
+    },
+    {
+      "w": "fast.",
+      "t0": 7.56,
+      "t1": 8.443
+    },
+    {
+      "w": "Workers",
+      "t0": 8.984,
+      "t1": 9.37
+    },
+    {
+      "w": "welded",
+      "t0": 9.37,
+      "t1": 9.745
+    },
+    {
+      "w": "steel",
+      "t0": 9.745,
+      "t1": 10.065
+    },
+    {
+      "w": "hull",
+      "t0": 10.065,
+      "t1": 10.264
+    },
+    {
+      "w": "plates",
+      "t0": 10.264,
+      "t1": 10.573
+    },
+    {
+      "w": "together",
+      "t0": 10.573,
+      "t1": 11.125
+    },
+    {
+      "w": "instead",
+      "t0": 11.125,
+      "t1": 11.445
+    },
+    {
+      "w": "of",
+      "t0": 11.445,
+      "t1": 11.522
+    },
+    {
+      "w": "using",
+      "t0": 11.522,
+      "t1": 11.831
+    },
+    {
+      "w": "rivets.",
+      "t0": 11.831,
+      "t1": 12.735
+    },
+    {
+      "w": "Soon,",
+      "t0": 13.32,
+      "t1": 13.673
+    },
+    {
+      "w": "hundreds",
+      "t0": 13.673,
+      "t1": 14.059
+    },
+    {
+      "w": "of",
+      "t0": 14.059,
+      "t1": 14.158
+    },
+    {
+      "w": "Liberty",
+      "t0": 14.158,
+      "t1": 14.456
+    },
+    {
+      "w": "ships",
+      "t0": 14.456,
+      "t1": 14.721
+    },
+    {
+      "w": "sailed",
+      "t0": 14.721,
+      "t1": 15.008
+    },
+    {
+      "w": "into",
+      "t0": 15.008,
+      "t1": 15.228
+    },
+    {
+      "w": "icy",
+      "t0": 15.228,
+      "t1": 15.526
+    },
+    {
+      "w": "waters.",
+      "t0": 15.526,
+      "t1": 16.431
+    },
+    {
+      "w": "Sharp",
+      "t0": 16.995,
+      "t1": 17.182
+    },
+    {
+      "w": "square",
+      "t0": 17.182,
+      "t1": 17.436
+    },
+    {
+      "w": "hatch",
+      "t0": 17.436,
+      "t1": 17.657
+    },
+    {
+      "w": "corners",
+      "t0": 17.657,
+      "t1": 18.054
+    },
+    {
+      "w": "trapped",
+      "t0": 18.054,
+      "t1": 18.363
+    },
+    {
+      "w": "immense",
+      "t0": 18.363,
+      "t1": 18.694
+    },
+    {
+      "w": "physical",
+      "t0": 18.694,
+      "t1": 19.047
+    },
+    {
+      "w": "stress",
+      "t0": 19.047,
+      "t1": 19.378
+    },
+    {
+      "w": "inside.",
+      "t0": 19.378,
+      "t1": 20.415
+    },
+    {
+      "w": "Freezing",
+      "t0": 20.974,
+      "t1": 21.328
+    },
+    {
+      "w": "ocean",
+      "t0": 21.328,
+      "t1": 21.659
+    },
+    {
+      "w": "temperatures",
+      "t0": 21.659,
+      "t1": 22.21
+    },
+    {
+      "w": "turned",
+      "t0": 22.21,
+      "t1": 22.464
+    },
+    {
+      "w": "the",
+      "t0": 22.464,
+      "t1": 22.552
+    },
+    {
+      "w": "tough",
+      "t0": 22.552,
+      "t1": 22.806
+    },
+    {
+      "w": "steel",
+      "t0": 22.806,
+      "t1": 23.159
+    },
+    {
+      "w": "surprisingly",
+      "t0": 23.159,
+      "t1": 23.81
+    },
+    {
+      "w": "brittle.",
+      "t0": 23.81,
+      "t1": 24.659
+    },
+    {
+      "w": "Microscopic",
+      "t0": 25.203,
+      "t1": 25.799
+    },
+    {
+      "w": "cracks",
+      "t0": 25.799,
+      "t1": 26.152
+    },
+    {
+      "w": "spread",
+      "t0": 26.152,
+      "t1": 26.384
+    },
+    {
+      "w": "across",
+      "t0": 26.384,
+      "t1": 26.681
+    },
+    {
+      "w": "welds",
+      "t0": 26.681,
+      "t1": 27.012
+    },
+    {
+      "w": "at",
+      "t0": 27.012,
+      "t1": 27.101
+    },
+    {
+      "w": "terrifying",
+      "t0": 27.101,
+      "t1": 27.63
+    },
+    {
+      "w": "speed.",
+      "t0": 27.63,
+      "t1": 28.535
+    },
+    {
+      "w": "Suddenly,",
+      "t0": 29.101,
+      "t1": 29.52
+    },
+    {
+      "w": "entire",
+      "t0": 29.52,
+      "t1": 29.994
+    },
+    {
+      "w": "ships",
+      "t0": 29.994,
+      "t1": 30.27
+    },
+    {
+      "w": "cracked",
+      "t0": 30.27,
+      "t1": 30.579
+    },
+    {
+      "w": "completely",
+      "t0": 30.579,
+      "t1": 31.043
+    },
+    {
+      "w": "in",
+      "t0": 31.043,
+      "t1": 31.186
+    },
+    {
+      "w": "two",
+      "t0": 31.186,
+      "t1": 31.418
+    },
+    {
+      "w": "without",
+      "t0": 31.418,
+      "t1": 31.727
+    },
+    {
+      "w": "warning.",
+      "t0": 31.727,
+      "t1": 32.609
+    },
+    {
+      "w": "Tragically,",
+      "t0": 33.148,
+      "t1": 33.788
+    },
+    {
+      "w": "these",
+      "t0": 33.788,
+      "t1": 34.041
+    },
+    {
+      "w": "sudden",
+      "t0": 34.041,
+      "t1": 34.339
+    },
+    {
+      "w": "disasters",
+      "t0": 34.339,
+      "t1": 35.023
+    },
+    {
+      "w": "resulted",
+      "t0": 35.023,
+      "t1": 35.531
+    },
+    {
+      "w": "in",
+      "t0": 35.531,
+      "t1": 35.663
+    },
+    {
+      "w": "significant",
+      "t0": 35.663,
+      "t1": 36.193
+    },
+    {
+      "w": "loss",
+      "t0": 36.193,
+      "t1": 36.469
+    },
+    {
+      "w": "of",
+      "t0": 36.469,
+      "t1": 36.568
+    },
+    {
+      "w": "life.",
+      "t0": 36.568,
+      "t1": 37.428
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 37.97,
+      "t1": 38.588
+    },
+    {
+      "w": "some",
+      "t0": 38.588,
+      "t1": 38.798
+    },
+    {
+      "w": "ships",
+      "t0": 38.798,
+      "t1": 39.052
+    },
+    {
+      "w": "snapped",
+      "t0": 39.052,
+      "t1": 39.372
+    },
+    {
+      "w": "while",
+      "t0": 39.372,
+      "t1": 39.493
+    },
+    {
+      "w": "resting",
+      "t0": 39.493,
+      "t1": 39.824
+    },
+    {
+      "w": "at",
+      "t0": 39.824,
+      "t1": 39.912
+    },
+    {
+      "w": "quiet",
+      "t0": 39.912,
+      "t1": 40.243
+    },
+    {
+      "w": "docks.",
+      "t0": 40.243,
+      "t1": 41.126
+    },
+    {
+      "w": "Steel",
+      "t0": 41.672,
+      "t1": 41.914
+    },
+    {
+      "w": "bends",
+      "t0": 41.914,
+      "t1": 42.19
+    },
+    {
+      "w": "like",
+      "t0": 42.19,
+      "t1": 42.356
+    },
+    {
+      "w": "plastic",
+      "t0": 42.356,
+      "t1": 42.753
+    },
+    {
+      "w": "warm,",
+      "t0": 42.753,
+      "t1": 43.238
+    },
+    {
+      "w": "but",
+      "t0": 43.238,
+      "t1": 43.404
+    },
+    {
+      "w": "shatters",
+      "t0": 43.404,
+      "t1": 43.79
+    },
+    {
+      "w": "like",
+      "t0": 43.79,
+      "t1": 43.988
+    },
+    {
+      "w": "glass",
+      "t0": 43.988,
+      "t1": 44.353
+    },
+    {
+      "w": "cold.",
+      "t0": 44.353,
+      "t1": 45.268
+    },
+    {
+      "w": "This",
+      "t0": 45.811,
+      "t1": 45.966
+    },
+    {
+      "w": "outcome",
+      "t0": 45.966,
+      "t1": 46.363
+    },
+    {
+      "w": "created",
+      "t0": 46.363,
+      "t1": 46.76
+    },
+    {
+      "w": "new",
+      "t0": 46.76,
+      "t1": 46.925
+    },
+    {
+      "w": "rules",
+      "t0": 46.925,
+      "t1": 47.334
+    },
+    {
+      "w": "for",
+      "t0": 47.334,
+      "t1": 47.444
+    },
+    {
+      "w": "testing",
+      "t0": 47.444,
+      "t1": 47.83
+    },
+    {
+      "w": "cold",
+      "t0": 47.83,
+      "t1": 48.172
+    },
+    {
+      "w": "metal.",
+      "t0": 48.172,
+      "t1": 48.989
+    },
+    {
+      "w": "Engineers",
+      "t0": 49.528,
+      "t1": 50.057
+    },
+    {
+      "w": "also",
+      "t0": 50.057,
+      "t1": 50.366
+    },
+    {
+      "w": "rounded",
+      "t0": 50.366,
+      "t1": 50.686
+    },
+    {
+      "w": "ship",
+      "t0": 50.686,
+      "t1": 50.896
+    },
+    {
+      "w": "corners",
+      "t0": 50.896,
+      "t1": 51.293
+    },
+    {
+      "w": "to",
+      "t0": 51.293,
+      "t1": 51.403
+    },
+    {
+      "w": "stop",
+      "t0": 51.403,
+      "t1": 51.69
+    },
+    {
+      "w": "crack",
+      "t0": 51.69,
+      "t1": 51.977
+    },
+    {
+      "w": "formation.",
+      "t0": 51.977,
+      "t1": 53.036
+    },
+    {
+      "w": "Today,",
+      "t0": 53.575,
+      "t1": 53.906
+    },
+    {
+      "w": "cargo",
+      "t0": 53.906,
+      "t1": 54.248
+    },
+    {
+      "w": "ships",
+      "t0": 54.248,
+      "t1": 54.502
+    },
+    {
+      "w": "stay",
+      "t0": 54.502,
+      "t1": 54.745
+    },
+    {
+      "w": "whole",
+      "t0": 54.745,
+      "t1": 54.987
+    },
+    {
+      "w": "in",
+      "t0": 54.987,
+      "t1": 55.12
+    },
+    {
+      "w": "freezing",
+      "t0": 55.12,
+      "t1": 55.517
+    },
+    {
+      "w": "northern",
+      "t0": 55.517,
+      "t1": 55.903
+    },
+    {
+      "w": "seas.",
+      "t0": 55.903,
+      "t1": 56.797
+    }
+  ],
+  "duration": 57.666666666666664
+}

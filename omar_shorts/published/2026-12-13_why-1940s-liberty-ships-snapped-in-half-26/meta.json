@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Why 1940s Liberty Ships Snapped in Half",
+  "description": "During World War II, mass-produced Liberty ships began cracking cleanly in half while sailing icy northern waters. The cause was brittle fracture in welded steel exposed to freezing temperatures.\n\nSources: National Institute of Standards and Technology (NIST) - Liberty Ship Fractures; Encyclopaedia Britannica - Liberty Ship; American Society for Metals - Brittle Fracture in WWII Ships",
+  "hashtags": [
+    "#history",
+    "#ww2",
+    "#engineering",
+    "#science",
+    "#ships"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 39.34,
+    "audio_mean_db": -16.2,
+    "caption_frames": "19/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Liberty ships cracking in cold water, 1940s",
+  "folder": "omar_shorts/published/2026-12-13_why-1940s-liberty-ships-snapped-in-half",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-26/video.mp4"
+}
