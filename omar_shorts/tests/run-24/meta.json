@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Great Smog of London 1952",
+  "description": "In December 1952, a lethal smog enveloped London for five days and claimed thousands of lives. This severe environmental crisis directly inspired the historic Clean Air Act of 1956.\n\nSources: Encyclopaedia Britannica - Great Smog of London; UK Met Office - The Great Smog of 1952",
+  "hashtags": [
+    "#history",
+    "#london",
+    "#science",
+    "#environment",
+    "#disaster"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 70.11,
+    "audio_mean_db": -16.3,
+    "caption_frames": "17/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Great Smog of London, 1952",
+  "folder": "omar_shorts/published/2026-12-13_the-great-smog-of-london-1952",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-24/video.mp4"
+}
