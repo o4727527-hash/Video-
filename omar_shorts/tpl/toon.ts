@@ -430,7 +430,8 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
     if (o.hat === "bandana") { for (let i = 1; i < 6; i++) { const q = arc[Math.floor((arc.length * i) / 6)]; p.dot(q[0], q[1] + 0.09 * HH, 2.3 * u, "#ffffff"); }
       const [kx, ky] = R([[cx + (facing || 1) * 0.55 * W, cut + 0.02 * HH]])[0]; p.ell(kx, ky, 7 * u, 5 * u, col, 1.6 * u); }
     if (o.hat === "peaked") { const [bx, by] = R([[cx, cut - 0.07 * HH]])[0]; p.ell(bx, by, 6 * u, 5 * u, "#e8c45a", 1.6 * u); }
-    if (d.brim) { const [px, py] = R([[cx + 3 * u * facing, cut + 1.5 * u]])[0]; p.ell(px, py, d.brim * u, 0.06 * HH, shade(col, 0.82), ow, 0, 180, (a * 180) / Math.PI); }
+    if (d.brim) { const bc = shade(col, 0.82), pts: P2[] = []; for (let i = 0; i < 28; i++) { const an = (i / 28) * Math.PI * 2; pts.push([cx + 3 * u * facing + Math.cos(an) * d.brim * u, cut - 0.015 * HH + Math.sin(an) * 0.03 * HH]); }
+      const rp = R(pts); p.shadedFill(rp, bc, mul(bc, SH_FELT), light, d.brim * u, 0.3); p.poly(rp, null, ow * 0.9); }
   } else if (o.hat === "tricorn") {
     const col = o.hatCol ?? "#2b2530", yb = crown + 0.34 * HH;
     const brim = R([[cx - 0.66 * W, yb + 3 * u], [cx - 0.3 * W, yb - 0.4 * HH], [cx, yb - 0.2 * HH], [cx + 0.3 * W, yb - 0.4 * HH], [cx + 0.66 * W, yb + 3 * u], [cx + 0.34 * W, yb + 0.1 * HH], [cx - 0.34 * W, yb + 0.1 * HH]]);

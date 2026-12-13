@@ -165,12 +165,14 @@ const BUILDERS: Record<string, (g: THREE.Group, p: PartFn, o: PropSpec, r: () =>
 export const PROP_KINDS = Object.keys(BUILDERS);
 
 const ZONES: Record<string, [number, number, number, number]> = {
-  left: [-6, -3.4, -3, 1], right: [3.4, 6, -3, 1], left_back: [-9, -3.5, -9, -4], right_back: [3.5, 9, -9, -4], back: [-3, 3, -10, -5],
+  left: [-9, -4.6, -4, 0.5], right: [4.6, 9, -4, 0.5], left_back: [-12, -5, -10, -5], right_back: [5, 12, -10, -5], back: [-4, 4, -12, -7],
   mid_left: [-14, -7, -16, -8], mid_right: [7, 14, -16, -8], far: [-34, 34, -50, -26], far_left: [-50, -16, -70, -36], far_right: [16, 50, -70, -36], scatter: [-16, 16, -30, -6],
 };
 
 const BIG = new Set(["tower", "tank", "hut", "wave", "skyscraper", "airship", "whale", "ship", "lighthouse", "smokestack", "rocket", "balloon", "airplane", "mast", "sea_stack", "house", "tent", "dock"]);
 export type Occ = { g: THREE.Object3D; r: number };
+
+const BIG = new Set(["tank", "tower", "rocket", "smokestack", "skyscraper", "ship", "airship", "lighthouse", "whale", "wave", "mast", "airplane", "balloon", "house", "hut"]);
 
 export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
   const r = rng(seed);
@@ -186,7 +188,8 @@ export function addProps(root: THREE.Group, props: PropSpec[], seed: number) {
       const part: PartFn = (geo, mat, x, y, zz, rx = 0, ry = 0, rz = 0) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, zz); m.rotation.set(rx, ry, rz); m.castShadow = m.receiveShadow = true; g.add(m); return m; };
       b(g, part, o, r);
       const left = (z[0] + z[1]) / 2 < 0;
-      g.position.set(z[0] + r() * (z[1] - z[0]), 0, z[2] + r() * (z[3] - z[2]));
+      const big = BIG.has(o.kind) && !(o.zone ?? "").startsWith("far") ? 1 : 0;
+      g.position.set((z[0] + r() * (z[1] - z[0])) * (big ? 1.5 : 1), 0, (z[2] + r() * (z[3] - z[2])) - (big ? 7 : 0));
       g.rotation.y = (o.zone ?? "").startsWith("far") ? 0 : (left ? 0.5 : -0.5) + (r() - 0.5) * 0.4;
       g.scale.setScalar((o.scale ?? 1) * (0.9 + r() * 0.25) * (BIG.has(o.kind) && !zn.startsWith("far") && !zn.startsWith("mid") ? 0.85 : 1));
       root.add(g);
