@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Morning the Sky Exploded in Siberia",
+  "description": "An original narration about the mysterious 1908 Tunguska event in Siberia. It explores how a massive atmospheric explosion flattened millions of trees without leaving a crater.\n\nSources: Encyclopaedia Britannica; NASA Science",
+  "hashtags": [
+    "#history",
+    "#tunguska",
+    "#science",
+    "#mystery",
+    "#space"
+  ],
+  "duration_s": 13.6,
+  "publish_ok": true,
+  "qa": {
+    "duration": 13.6,
+    "size_mb": 10.92,
+    "audio_mean_db": -16.9,
+    "caption_frames": "5/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Tunguska explosion, 1908",
+  "folder": "omar_shorts/published/2026-12-13_the-morning-the-sky-exploded-in-siberia",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-45/video.mp4"
+}
