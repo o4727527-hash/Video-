@@ -1,0 +1,30 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Night the Skies Caught Fire",
+  "description": "An original narration about the massive 1859 solar storm that electrified telegraph lines and mesmerized the world.\n\nSources: NASA historical archives; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#space",
+    "#science",
+    "#education",
+    "#shorts"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 40.04,
+    "audio_mean_db": -15.8,
+    "caption_frames": "19/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Carrington solar storm, 1859",
+  "folder": "omar_shorts/published/2026-12-13_the-night-the-skies-caught-fire",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261213-31/video.mp4"
+}
