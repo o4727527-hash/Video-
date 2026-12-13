@@ -1,0 +1,2572 @@
+{
+  "title": "The Warship Sunk by a Gentle Breeze",
+  "description": "In 1628, Sweden launched the mighty warship Vasa to project naval supremacy across the Baltic. Flawed design and top-heavy vanity caused the flagship to capsize minutes into its maiden voyage.",
+  "hashtags": [
+    "#history",
+    "#navalhistory",
+    "#vasa",
+    "#engineeringfail",
+    "#sweden"
+  ],
+  "sources": [
+    "Vasa Museum Official Historical Archives (Stockholm)",
+    "Vasa I: The Archaeology of a Swedish Warship of 1628 by Carl Olof Cederlund"
+  ],
+  "sentences": [
+    "The deadliest enemy of Sweden\u2019s grandest warship was a light breeze.",
+    "In 1628, the pride of the Swedish fleet launched in Stockholm.",
+    "The king demanded twice as many heavy cannons as normal.",
+    "Builders added a second enclosed gun deck for the firepower.",
+    "They carved hundreds of ornate wooden sculptures high above deck.",
+    "Stability tests failed, but nobody dared question the king\u2019s wish.",
+    "Minutes after sailing, a mild gust tilted the hull sideways.",
+    "Water rushed through open lower gunports and pulled it down.",
+    "Luckily, the ship sank just twenty minutes into the voyage.",
+    "Unluckily, the entire capital watched their flagship drown in harbor.",
+    "Picture balancing heavy bowling balls on a narrow wooden canoe.",
+    "It carried far too much weight above its actual waterline.",
+    "Builders learned that physics must always outrank a monarch\u2019s ambition.",
+    "Today, harbor mud preserved that breezy disaster as a museum."
+  ],
+  "llm": "gemini-3.8-flash",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Sinking of the warship Vasa, Stockholm 1628",
+  "worlds": [
+    {
+      "place": "harbor",
+      "time": "day",
+      "sky": {
+        "top": "#1A237E",
+        "mid": "#42A5F5",
+        "hor": "#E0F7FA"
+      },
+      "props": [
+        {
+          "kind": "dock",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#4E342E",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "far",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#5D4037",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 1.2,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.4,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "left",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#6D4C41",
+          "color2": null,
+          "label": "GUNPOWDER"
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#8D6E63",
+          "color2": null,
+          "label": "VASA1628"
+        },
+        {
+          "kind": "cannon",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#212121",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#0288D1",
+          "color2": "#FBC02D",
+          "label": null
+        },
+        {
+          "kind": "wave",
+          "zone": "scatter",
+          "count": 6,
+          "scale": 0.7,
+          "color": "#80DEEA",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannonballs",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "ship",
+      "time": "day",
+      "sky": {
+        "top": "#0D47A1",
+        "mid": "#29B6F6",
+        "hor": "#B2EBF2"
+      },
+      "props": [
+        {
+          "kind": "mast",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#4E342E",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannon",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#212121",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannon",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#212121",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannonballs",
+          "zone": "mid_right",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#37474F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#5D4037",
+          "color2": null,
+          "label": "SHOT"
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#6D4C41",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ladder",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#8D6E63",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#FBC02D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "wave",
+          "zone": "far_right",
+          "count": 4,
+          "scale": 0.6,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "golden",
+      "sky": null,
+      "props": [
+        {
+          "kind": "table",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#3E2723",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.3,
+          "color": "#4E342E",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#FFF8E1",
+          "color2": null,
+          "label": "PLANS"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#FFD54F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "chest",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#5D4037",
+          "color2": null,
+          "label": "ROYAL"
+        },
+        {
+          "kind": "crate",
+          "zone": "far",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#8D6E63",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannon",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannonballs",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "dock",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#0288D1",
+        "mid": "#81D4FA",
+        "hor": "#E0F7FA"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "far",
+          "count": 4,
+          "scale": 1.4,
+          "color": "#D84315",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "far_right",
+          "count": 1,
+          "scale": 1.6,
+          "color": "#424242",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "dock",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.3,
+          "color": "#5D4037",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "left",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#3E2723",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#212121",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#8D6E63",
+          "color2": null,
+          "label": "MUSEUM"
+        },
+        {
+          "kind": "fence",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#4E342E",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannon",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cannonballs",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Builder",
+      "skin": 1,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#8B4513",
+      "pants": "#D2B48C",
+      "boots": "#3E2723",
+      "hat_color": "#5D4037",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "King",
+      "skin": 0,
+      "build": "adult",
+      "hat": "crown",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#B71C1C",
+      "pants": "#FBC02D",
+      "boots": "#212121",
+      "hat_color": "#FFD700",
+      "stripe": null,
+      "beard": "#FFD700",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Captain",
+      "skin": 2,
+      "build": "adult",
+      "hat": "tricorn",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#0D47A1",
+      "pants": "#ECEFF1",
+      "boots": "#1A237E",
+      "hat_color": "#0D47A1",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Sailor",
+      "skin": 1,
+      "build": "stout",
+      "hat": "sailor",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FFFFFF",
+      "pants": "#1976D2",
+      "boots": "#424242",
+      "hat_color": "#FFFFFF",
+      "stripe": "#1976D2",
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Citizen",
+      "skin": 3,
+      "build": "adult",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#388E3C",
+      "pants": "#795548",
+      "boots": "#3E2723",
+      "hat_color": "#2E7D32",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.184,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "smile",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "The deadliest enemy of Sweden\u2019s grandest warship was a"
+    },
+    {
+      "start": 3.184,
+      "end": 5.023,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "light breeze. In"
+    },
+    {
+      "start": 5.023,
+      "end": 7.736,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.1
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "1628, the pride of the Swedish fleet launched in"
+    },
+    {
+      "start": 7.736,
+      "end": 10.163,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "Stockholm. The king demanded"
+    },
+    {
+      "start": 10.163,
+      "end": 13.07,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "cannon",
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "cannon",
+          "at": 0.4
+        },
+        {
+          "kind": "crash",
+          "at": 0.5
+        }
+      ],
+      "text": "twice as many heavy cannons as normal."
+    },
+    {
+      "start": 13.07,
+      "end": 15.657,
+      "world": 1,
+      "camera": "side",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        }
+      ],
+      "text": "Builders added a second enclosed gun deck for the"
+    },
+    {
+      "start": 15.657,
+      "end": 18.336,
+      "world": 1,
+      "camera": "high",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [],
+      "text": "firepower. They carved hundreds of"
+    },
+    {
+      "start": 18.336,
+      "end": 21.031,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 1,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "ornate wooden sculptures high above deck."
+    },
+    {
+      "start": 21.031,
+      "end": 24.056,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "smoke",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "run",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "rumble",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Stability tests failed, but nobody dared question the king\u2019s"
+    },
+    {
+      "start": 24.056,
+      "end": 26.534,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "wish. Minutes after sailing,"
+    },
+    {
+      "start": 26.534,
+      "end": 29.252,
+      "world": 0,
+      "camera": "low",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.3
+        },
+        {
+          "kind": "creak",
+          "at": 0.5
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "a mild gust tilted the hull sideways."
+    },
+    {
+      "start": 29.252,
+      "end": 31.772,
+      "world": 1,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.5
+        }
+      ],
+      "text": "Water rushed through open lower gunports and pulled it"
+    },
+    {
+      "start": 31.772,
+      "end": 34.47,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "pained",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.4
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "down. Luckily, the ship sank just"
+    },
+    {
+      "start": 34.47,
+      "end": 36.461,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.7,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 4,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.7
+        }
+      ],
+      "text": "twenty minutes into the voyage."
+    },
+    {
+      "start": 36.461,
+      "end": 39.245,
+      "world": 3,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 4,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Unluckily, the entire capital watched their flagship"
+    },
+    {
+      "start": 39.245,
+      "end": 41.817,
+      "world": 0,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bubble",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "drown in harbor. Picture balancing"
+    },
+    {
+      "start": 41.817,
+      "end": 44.709,
+      "world": 2,
+      "camera": "high",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "heavy bowling balls on a narrow wooden canoe."
+    },
+    {
+      "start": 44.709,
+      "end": 47.073,
+      "world": 1,
+      "camera": "low",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [],
+      "text": "It carried far too much weight above its actual"
+    },
+    {
+      "start": 47.073,
+      "end": 49.532,
+      "world": 2,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [],
+      "text": "waterline. Builders learned that"
+    },
+    {
+      "start": 49.532,
+      "end": 51.462,
+      "world": 2,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "physics must always outrank a monarch\u2019s"
+    },
+    {
+      "start": 51.462,
+      "end": 53.999,
+      "world": 3,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 4,
+          "expr": "smile",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "ambition. Today, harbor mud"
+    },
+    {
+      "start": 53.999,
+      "end": 57.667,
+      "world": 3,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "preserved that breezy disaster as a museum."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.441,
+      "t1": 1.036,
+      "text": "The deadliest"
+    },
+    {
+      "t0": 1.036,
+      "t1": 1.466,
+      "text": "enemy of"
+    },
+    {
+      "t0": 1.466,
+      "t1": 1.874,
+      "text": "Sweden\u2019s"
+    },
+    {
+      "t0": 1.874,
+      "t1": 2.337,
+      "text": "grandest"
+    },
+    {
+      "t0": 2.337,
+      "t1": 3.076,
+      "text": "warship was"
+    },
+    {
+      "t0": 3.076,
+      "t1": 3.396,
+      "text": "a light"
+    },
+    {
+      "t0": 3.396,
+      "t1": 4.625,
+      "text": "breeze."
+    },
+    {
+      "t0": 4.883,
+      "t1": 6.118,
+      "text": "In 1628,"
+    },
+    {
+      "t0": 6.118,
+      "t1": 6.482,
+      "text": "the pride"
+    },
+    {
+      "t0": 6.482,
+      "t1": 6.625,
+      "text": "of the"
+    },
+    {
+      "t0": 6.625,
+      "t1": 7.221,
+      "text": "Swedish fleet"
+    },
+    {
+      "t0": 7.221,
+      "t1": 7.706,
+      "text": "launched in"
+    },
+    {
+      "t0": 7.706,
+      "t1": 9.111,
+      "text": "Stockholm."
+    },
+    {
+      "t0": 9.372,
+      "t1": 9.725,
+      "text": "The king"
+    },
+    {
+      "t0": 9.725,
+      "t1": 10.729,
+      "text": "demanded twice"
+    },
+    {
+      "t0": 10.729,
+      "t1": 11.071,
+      "text": "as many"
+    },
+    {
+      "t0": 11.071,
+      "t1": 11.754,
+      "text": "heavy cannons"
+    },
+    {
+      "t0": 11.754,
+      "t1": 13.049,
+      "text": "as normal."
+    },
+    {
+      "t0": 13.311,
+      "t1": 13.939,
+      "text": "Builders added"
+    },
+    {
+      "t0": 13.939,
+      "t1": 14.347,
+      "text": "a second"
+    },
+    {
+      "t0": 14.347,
+      "t1": 15.164,
+      "text": "enclosed gun"
+    },
+    {
+      "t0": 15.164,
+      "t1": 15.549,
+      "text": "deck for"
+    },
+    {
+      "t0": 15.549,
+      "t1": 17.076,
+      "text": "the firepower."
+    },
+    {
+      "t0": 17.336,
+      "t1": 17.799,
+      "text": "They carved"
+    },
+    {
+      "t0": 17.799,
+      "t1": 18.306,
+      "text": "hundreds of"
+    },
+    {
+      "t0": 18.306,
+      "t1": 18.858,
+      "text": "ornate wooden"
+    },
+    {
+      "t0": 18.858,
+      "t1": 19.652,
+      "text": "sculptures high"
+    },
+    {
+      "t0": 19.652,
+      "t1": 21.013,
+      "text": "above deck."
+    },
+    {
+      "t0": 21.269,
+      "t1": 22.041,
+      "text": "Stability tests"
+    },
+    {
+      "t0": 22.041,
+      "t1": 22.582,
+      "text": "failed,"
+    },
+    {
+      "t0": 22.582,
+      "t1": 23.012,
+      "text": "but nobody"
+    },
+    {
+      "t0": 23.012,
+      "t1": 23.662,
+      "text": "dared question"
+    },
+    {
+      "t0": 23.662,
+      "t1": 24.026,
+      "text": "the king\u2019s"
+    },
+    {
+      "t0": 24.026,
+      "t1": 25.144,
+      "text": "wish."
+    },
+    {
+      "t0": 25.401,
+      "t1": 25.886,
+      "text": "Minutes after"
+    },
+    {
+      "t0": 25.886,
+      "t1": 26.504,
+      "text": "sailing,"
+    },
+    {
+      "t0": 26.504,
+      "t1": 26.912,
+      "text": "a mild"
+    },
+    {
+      "t0": 26.912,
+      "t1": 27.507,
+      "text": "gust tilted"
+    },
+    {
+      "t0": 27.507,
+      "t1": 27.816,
+      "text": "the hull"
+    },
+    {
+      "t0": 27.816,
+      "t1": 29.232,
+      "text": "sideways."
+    },
+    {
+      "t0": 29.492,
+      "t1": 30.043,
+      "text": "Water rushed"
+    },
+    {
+      "t0": 30.043,
+      "t1": 30.529,
+      "text": "through open"
+    },
+    {
+      "t0": 30.529,
+      "t1": 31.323,
+      "text": "lower gunports"
+    },
+    {
+      "t0": 31.323,
+      "t1": 31.665,
+      "text": "and pulled"
+    },
+    {
+      "t0": 31.665,
+      "t1": 32.926,
+      "text": "it down."
+    },
+    {
+      "t0": 33.205,
+      "t1": 33.635,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 33.635,
+      "t1": 33.966,
+      "text": "the ship"
+    },
+    {
+      "t0": 33.966,
+      "t1": 34.44,
+      "text": "sank just"
+    },
+    {
+      "t0": 34.44,
+      "t1": 34.959,
+      "text": "twenty minutes"
+    },
+    {
+      "t0": 34.959,
+      "t1": 35.19,
+      "text": "into the"
+    },
+    {
+      "t0": 35.19,
+      "t1": 36.441,
+      "text": "voyage."
+    },
+    {
+      "t0": 36.7,
+      "t1": 37.318,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 37.318,
+      "t1": 37.869,
+      "text": "the entire"
+    },
+    {
+      "t0": 37.869,
+      "t1": 38.575,
+      "text": "capital watched"
+    },
+    {
+      "t0": 38.575,
+      "t1": 39.215,
+      "text": "their flagship"
+    },
+    {
+      "t0": 39.215,
+      "t1": 39.59,
+      "text": "drown in"
+    },
+    {
+      "t0": 39.59,
+      "t1": 40.752,
+      "text": "harbor."
+    },
+    {
+      "t0": 41.015,
+      "t1": 41.323,
+      "text": "Picture"
+    },
+    {
+      "t0": 41.323,
+      "t1": 42.029,
+      "text": "balancing heavy"
+    },
+    {
+      "t0": 42.029,
+      "t1": 42.79,
+      "text": "bowling balls"
+    },
+    {
+      "t0": 42.79,
+      "t1": 42.967,
+      "text": "on a"
+    },
+    {
+      "t0": 42.967,
+      "t1": 43.551,
+      "text": "narrow wooden"
+    },
+    {
+      "t0": 43.551,
+      "t1": 44.691,
+      "text": "canoe."
+    },
+    {
+      "t0": 44.947,
+      "t1": 45.399,
+      "text": "It carried"
+    },
+    {
+      "t0": 45.399,
+      "t1": 45.763,
+      "text": "far too"
+    },
+    {
+      "t0": 45.763,
+      "t1": 46.293,
+      "text": "much weight"
+    },
+    {
+      "t0": 46.293,
+      "t1": 46.657,
+      "text": "above its"
+    },
+    {
+      "t0": 46.657,
+      "t1": 47.043,
+      "text": "actual"
+    },
+    {
+      "t0": 47.043,
+      "t1": 48.425,
+      "text": "waterline."
+    },
+    {
+      "t0": 48.686,
+      "t1": 49.061,
+      "text": "Builders"
+    },
+    {
+      "t0": 49.061,
+      "t1": 49.502,
+      "text": "learned that"
+    },
+    {
+      "t0": 49.502,
+      "t1": 50.053,
+      "text": "physics must"
+    },
+    {
+      "t0": 50.053,
+      "t1": 50.914,
+      "text": "always outrank"
+    },
+    {
+      "t0": 50.914,
+      "t1": 51.432,
+      "text": "a monarch\u2019s"
+    },
+    {
+      "t0": 51.432,
+      "t1": 52.716,
+      "text": "ambition."
+    },
+    {
+      "t0": 52.977,
+      "t1": 53.374,
+      "text": "Today,"
+    },
+    {
+      "t0": 53.374,
+      "t1": 53.969,
+      "text": "harbor mud"
+    },
+    {
+      "t0": 53.969,
+      "t1": 54.642,
+      "text": "preserved that"
+    },
+    {
+      "t0": 54.642,
+      "t1": 55.602,
+      "text": "breezy disaster"
+    },
+    {
+      "t0": 55.602,
+      "t1": 55.756,
+      "text": "as a"
+    },
+    {
+      "t0": 55.756,
+      "t1": 57.029,
+      "text": "museum."
+    }
+  ],
+  "words": [
+    {
+      "w": "The",
+      "t0": 0.471,
+      "t1": 0.57
+    },
+    {
+      "w": "deadliest",
+      "t0": 0.57,
+      "t1": 1.066
+    },
+    {
+      "w": "enemy",
+      "t0": 1.066,
+      "t1": 1.397
+    },
+    {
+      "w": "of",
+      "t0": 1.397,
+      "t1": 1.496
+    },
+    {
+      "w": "Sweden\u2019s",
+      "t0": 1.496,
+      "t1": 1.904
+    },
+    {
+      "w": "grandest",
+      "t0": 1.904,
+      "t1": 2.367
+    },
+    {
+      "w": "warship",
+      "t0": 2.367,
+      "t1": 2.952
+    },
+    {
+      "w": "was",
+      "t0": 2.952,
+      "t1": 3.106
+    },
+    {
+      "w": "a",
+      "t0": 3.106,
+      "t1": 3.184
+    },
+    {
+      "w": "light",
+      "t0": 3.184,
+      "t1": 3.426
+    },
+    {
+      "w": "breeze.",
+      "t0": 3.426,
+      "t1": 4.375
+    },
+    {
+      "w": "In",
+      "t0": 4.913,
+      "t1": 5.023
+    },
+    {
+      "w": "1628,",
+      "t0": 5.023,
+      "t1": 6.148
+    },
+    {
+      "w": "the",
+      "t0": 6.148,
+      "t1": 6.236
+    },
+    {
+      "w": "pride",
+      "t0": 6.236,
+      "t1": 6.512
+    },
+    {
+      "w": "of",
+      "t0": 6.512,
+      "t1": 6.578
+    },
+    {
+      "w": "the",
+      "t0": 6.578,
+      "t1": 6.655
+    },
+    {
+      "w": "Swedish",
+      "t0": 6.655,
+      "t1": 6.997
+    },
+    {
+      "w": "fleet",
+      "t0": 6.997,
+      "t1": 7.251
+    },
+    {
+      "w": "launched",
+      "t0": 7.251,
+      "t1": 7.604
+    },
+    {
+      "w": "in",
+      "t0": 7.604,
+      "t1": 7.736
+    },
+    {
+      "w": "Stockholm.",
+      "t0": 7.736,
+      "t1": 8.861
+    },
+    {
+      "w": "The",
+      "t0": 9.402,
+      "t1": 9.49
+    },
+    {
+      "w": "king",
+      "t0": 9.49,
+      "t1": 9.755
+    },
+    {
+      "w": "demanded",
+      "t0": 9.755,
+      "t1": 10.163
+    },
+    {
+      "w": "twice",
+      "t0": 10.163,
+      "t1": 10.759
+    },
+    {
+      "w": "as",
+      "t0": 10.759,
+      "t1": 10.902
+    },
+    {
+      "w": "many",
+      "t0": 10.902,
+      "t1": 11.101
+    },
+    {
+      "w": "heavy",
+      "t0": 11.101,
+      "t1": 11.376
+    },
+    {
+      "w": "cannons",
+      "t0": 11.376,
+      "t1": 11.784
+    },
+    {
+      "w": "as",
+      "t0": 11.784,
+      "t1": 11.917
+    },
+    {
+      "w": "normal.",
+      "t0": 11.917,
+      "t1": 12.799
+    },
+    {
+      "w": "Builders",
+      "t0": 13.341,
+      "t1": 13.727
+    },
+    {
+      "w": "added",
+      "t0": 13.727,
+      "t1": 13.969
+    },
+    {
+      "w": "a",
+      "t0": 13.969,
+      "t1": 14.058
+    },
+    {
+      "w": "second",
+      "t0": 14.058,
+      "t1": 14.377
+    },
+    {
+      "w": "enclosed",
+      "t0": 14.377,
+      "t1": 14.896
+    },
+    {
+      "w": "gun",
+      "t0": 14.896,
+      "t1": 15.194
+    },
+    {
+      "w": "deck",
+      "t0": 15.194,
+      "t1": 15.48
+    },
+    {
+      "w": "for",
+      "t0": 15.48,
+      "t1": 15.579
+    },
+    {
+      "w": "the",
+      "t0": 15.579,
+      "t1": 15.657
+    },
+    {
+      "w": "firepower.",
+      "t0": 15.657,
+      "t1": 16.826
+    },
+    {
+      "w": "They",
+      "t0": 17.366,
+      "t1": 17.498
+    },
+    {
+      "w": "carved",
+      "t0": 17.498,
+      "t1": 17.829
+    },
+    {
+      "w": "hundreds",
+      "t0": 17.829,
+      "t1": 18.248
+    },
+    {
+      "w": "of",
+      "t0": 18.248,
+      "t1": 18.336
+    },
+    {
+      "w": "ornate",
+      "t0": 18.336,
+      "t1": 18.645
+    },
+    {
+      "w": "wooden",
+      "t0": 18.645,
+      "t1": 18.888
+    },
+    {
+      "w": "sculptures",
+      "t0": 18.888,
+      "t1": 19.428
+    },
+    {
+      "w": "high",
+      "t0": 19.428,
+      "t1": 19.682
+    },
+    {
+      "w": "above",
+      "t0": 19.682,
+      "t1": 19.946
+    },
+    {
+      "w": "deck.",
+      "t0": 19.946,
+      "t1": 20.763
+    },
+    {
+      "w": "Stability",
+      "t0": 21.299,
+      "t1": 21.74
+    },
+    {
+      "w": "tests",
+      "t0": 21.74,
+      "t1": 22.071
+    },
+    {
+      "w": "failed,",
+      "t0": 22.071,
+      "t1": 22.612
+    },
+    {
+      "w": "but",
+      "t0": 22.612,
+      "t1": 22.733
+    },
+    {
+      "w": "nobody",
+      "t0": 22.733,
+      "t1": 23.042
+    },
+    {
+      "w": "dared",
+      "t0": 23.042,
+      "t1": 23.328
+    },
+    {
+      "w": "question",
+      "t0": 23.328,
+      "t1": 23.692
+    },
+    {
+      "w": "the",
+      "t0": 23.692,
+      "t1": 23.77
+    },
+    {
+      "w": "king\u2019s",
+      "t0": 23.77,
+      "t1": 24.056
+    },
+    {
+      "w": "wish.",
+      "t0": 24.056,
+      "t1": 24.894
+    },
+    {
+      "w": "Minutes",
+      "t0": 25.431,
+      "t1": 25.673
+    },
+    {
+      "w": "after",
+      "t0": 25.673,
+      "t1": 25.916
+    },
+    {
+      "w": "sailing,",
+      "t0": 25.916,
+      "t1": 26.534
+    },
+    {
+      "w": "a",
+      "t0": 26.534,
+      "t1": 26.622
+    },
+    {
+      "w": "mild",
+      "t0": 26.622,
+      "t1": 26.942
+    },
+    {
+      "w": "gust",
+      "t0": 26.942,
+      "t1": 27.239
+    },
+    {
+      "w": "tilted",
+      "t0": 27.239,
+      "t1": 27.537
+    },
+    {
+      "w": "the",
+      "t0": 27.537,
+      "t1": 27.614
+    },
+    {
+      "w": "hull",
+      "t0": 27.614,
+      "t1": 27.846
+    },
+    {
+      "w": "sideways.",
+      "t0": 27.846,
+      "t1": 28.982
+    },
+    {
+      "w": "Water",
+      "t0": 29.522,
+      "t1": 29.809
+    },
+    {
+      "w": "rushed",
+      "t0": 29.809,
+      "t1": 30.073
+    },
+    {
+      "w": "through",
+      "t0": 30.073,
+      "t1": 30.261
+    },
+    {
+      "w": "open",
+      "t0": 30.261,
+      "t1": 30.559
+    },
+    {
+      "w": "lower",
+      "t0": 30.559,
+      "t1": 30.801
+    },
+    {
+      "w": "gunports",
+      "t0": 30.801,
+      "t1": 31.353
+    },
+    {
+      "w": "and",
+      "t0": 31.353,
+      "t1": 31.463
+    },
+    {
+      "w": "pulled",
+      "t0": 31.463,
+      "t1": 31.695
+    },
+    {
+      "w": "it",
+      "t0": 31.695,
+      "t1": 31.772
+    },
+    {
+      "w": "down.",
+      "t0": 31.772,
+      "t1": 32.676
+    },
+    {
+      "w": "Luckily,",
+      "t0": 33.235,
+      "t1": 33.665
+    },
+    {
+      "w": "the",
+      "t0": 33.665,
+      "t1": 33.754
+    },
+    {
+      "w": "ship",
+      "t0": 33.754,
+      "t1": 33.996
+    },
+    {
+      "w": "sank",
+      "t0": 33.996,
+      "t1": 34.294
+    },
+    {
+      "w": "just",
+      "t0": 34.294,
+      "t1": 34.47
+    },
+    {
+      "w": "twenty",
+      "t0": 34.47,
+      "t1": 34.735
+    },
+    {
+      "w": "minutes",
+      "t0": 34.735,
+      "t1": 34.989
+    },
+    {
+      "w": "into",
+      "t0": 34.989,
+      "t1": 35.143
+    },
+    {
+      "w": "the",
+      "t0": 35.143,
+      "t1": 35.22
+    },
+    {
+      "w": "voyage.",
+      "t0": 35.22,
+      "t1": 36.191
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 36.73,
+      "t1": 37.348
+    },
+    {
+      "w": "the",
+      "t0": 37.348,
+      "t1": 37.48
+    },
+    {
+      "w": "entire",
+      "t0": 37.48,
+      "t1": 37.899
+    },
+    {
+      "w": "capital",
+      "t0": 37.899,
+      "t1": 38.318
+    },
+    {
+      "w": "watched",
+      "t0": 38.318,
+      "t1": 38.605
+    },
+    {
+      "w": "their",
+      "t0": 38.605,
+      "t1": 38.771
+    },
+    {
+      "w": "flagship",
+      "t0": 38.771,
+      "t1": 39.245
+    },
+    {
+      "w": "drown",
+      "t0": 39.245,
+      "t1": 39.543
+    },
+    {
+      "w": "in",
+      "t0": 39.543,
+      "t1": 39.62
+    },
+    {
+      "w": "harbor.",
+      "t0": 39.62,
+      "t1": 40.502
+    },
+    {
+      "w": "Picture",
+      "t0": 41.045,
+      "t1": 41.353
+    },
+    {
+      "w": "balancing",
+      "t0": 41.353,
+      "t1": 41.817
+    },
+    {
+      "w": "heavy",
+      "t0": 41.817,
+      "t1": 42.059
+    },
+    {
+      "w": "bowling",
+      "t0": 42.059,
+      "t1": 42.434
+    },
+    {
+      "w": "balls",
+      "t0": 42.434,
+      "t1": 42.82
+    },
+    {
+      "w": "on",
+      "t0": 42.82,
+      "t1": 42.908
+    },
+    {
+      "w": "a",
+      "t0": 42.908,
+      "t1": 42.997
+    },
+    {
+      "w": "narrow",
+      "t0": 42.997,
+      "t1": 43.316
+    },
+    {
+      "w": "wooden",
+      "t0": 43.316,
+      "t1": 43.581
+    },
+    {
+      "w": "canoe.",
+      "t0": 43.581,
+      "t1": 44.441
+    },
+    {
+      "w": "It",
+      "t0": 44.977,
+      "t1": 45.087
+    },
+    {
+      "w": "carried",
+      "t0": 45.087,
+      "t1": 45.429
+    },
+    {
+      "w": "far",
+      "t0": 45.429,
+      "t1": 45.683
+    },
+    {
+      "w": "too",
+      "t0": 45.683,
+      "t1": 45.793
+    },
+    {
+      "w": "much",
+      "t0": 45.793,
+      "t1": 46.025
+    },
+    {
+      "w": "weight",
+      "t0": 46.025,
+      "t1": 46.323
+    },
+    {
+      "w": "above",
+      "t0": 46.323,
+      "t1": 46.554
+    },
+    {
+      "w": "its",
+      "t0": 46.554,
+      "t1": 46.687
+    },
+    {
+      "w": "actual",
+      "t0": 46.687,
+      "t1": 47.073
+    },
+    {
+      "w": "waterline.",
+      "t0": 47.073,
+      "t1": 48.175
+    },
+    {
+      "w": "Builders",
+      "t0": 48.716,
+      "t1": 49.091
+    },
+    {
+      "w": "learned",
+      "t0": 49.091,
+      "t1": 49.378
+    },
+    {
+      "w": "that",
+      "t0": 49.378,
+      "t1": 49.532
+    },
+    {
+      "w": "physics",
+      "t0": 49.532,
+      "t1": 49.885
+    },
+    {
+      "w": "must",
+      "t0": 49.885,
+      "t1": 50.083
+    },
+    {
+      "w": "always",
+      "t0": 50.083,
+      "t1": 50.458
+    },
+    {
+      "w": "outrank",
+      "t0": 50.458,
+      "t1": 50.944
+    },
+    {
+      "w": "a",
+      "t0": 50.944,
+      "t1": 51.032
+    },
+    {
+      "w": "monarch\u2019s",
+      "t0": 51.032,
+      "t1": 51.462
+    },
+    {
+      "w": "ambition.",
+      "t0": 51.462,
+      "t1": 52.466
+    },
+    {
+      "w": "Today,",
+      "t0": 53.007,
+      "t1": 53.404
+    },
+    {
+      "w": "harbor",
+      "t0": 53.404,
+      "t1": 53.735
+    },
+    {
+      "w": "mud",
+      "t0": 53.735,
+      "t1": 53.999
+    },
+    {
+      "w": "preserved",
+      "t0": 53.999,
+      "t1": 54.463
+    },
+    {
+      "w": "that",
+      "t0": 54.463,
+      "t1": 54.672
+    },
+    {
+      "w": "breezy",
+      "t0": 54.672,
+      "t1": 55.036
+    },
+    {
+      "w": "disaster",
+      "t0": 55.036,
+      "t1": 55.632
+    },
+    {
+      "w": "as",
+      "t0": 55.632,
+      "t1": 55.731
+    },
+    {
+      "w": "a",
+      "t0": 55.731,
+      "t1": 55.786
+    },
+    {
+      "w": "museum.",
+      "t0": 55.786,
+      "t1": 56.779
+    }
+  ],
+  "duration": 57.666666666666664
+}
