@@ -285,13 +285,18 @@ function caption(t: number) {
   if (shake > 0.002) { const sx = Math.sin(t * 61) + Math.sin(t * 43.7), sy = Math.sin(t * 53 + 1) + Math.sin(t * 37.1); px += sx * shake; py += sy * shake; lx += sx * shake * 0.5; ly += sy * shake * 0.5; }
   cam.position.set(px, py, pz); cam.lookAt(lx, ly, lz);
   if (s.dutch) cam.rotateZ((s.dutch * Math.PI) / 180);
-  cam.updateMatrixWorld();
+  cam.updateMatrixWorld(); cam.matrixWorldInverse.copy(cam.matrixWorld).invert();
+  const fovH = Math.tan(THREE.MathUtils.degToRad(cam.fov / 2)) * cam.aspect;
   // anything standing between the lens and the actors is hidden for this frame, so no giant slab ever fills the picture
   const A = cam.position, B = new THREE.Vector3(tx, 1.4, tz), AB = B.clone().sub(A), L2 = AB.lengthSq();
   for (const o of occ) {
     const tt = Math.min(1, Math.max(0, o.g.position.clone().setY(1.4).sub(A).dot(AB) / L2));
     const q = A.clone().addScaledVector(AB, tt), d = q.distanceTo(o.g.position.clone().setY(1.4));
     o.g.visible = !(tt > 0.02 && tt < 0.98 && d < o.r + 0.6) && !(A.distanceTo(o.g.position) < o.r + 1.5);
+    if (o.g.visible) {  // screen-space check too: a prop nearer than the actors that would cover the middle of the picture goes away
+      const v = new THREE.Vector3(o.g.position.x, 1.4, o.g.position.z).applyMatrix4(cam.matrixWorldInverse), depth = -v.z;
+      if (depth > 0.3 && depth < A.distanceTo(B) * 1.15 && Math.abs(v.x / depth / fovH) - o.r / depth / fovH < 0.55) o.g.visible = false;
+    }
   }
 
   if (fg) {
@@ -362,7 +367,7 @@ function caption(t: number) {
       if (fx.kind === "boom" || fx.kind === "smoke") fxBoom(fx.g, u, fx.kind);
       else { const pen = new Pen(fx.g); fx.g.clearRect(0, 0, fx.cw, fx.ch); ({ burst: fxBurst, splash: fxSplash, puff: fxPuff, stars: fxStars, ring: fxRing } as any)[fx.kind](pen, u); }
       fx.tex.needsUpdate = true;
-      (fx.m.material as THREE.MeshBasicMaterial).opacity = fx.kind === "boom" || fx.kind === "smoke" ? 1 - Math.max(0, (u - 0.6) / 0.4) : 1;
+      (fx.m.material as THREE.MeshBasicMaterial).opacity = fx.kind === "boom" || fx.kind === "smoke" ? 1 - Math.max(0, (u - 0.82) / 0.18) : 1;
       const c0 = cards[0]?.m.position ?? new THREE.Vector3(0, 1, 0);
       const hy = fx.kind === "stars" ? 2.45 : fx.kind === "burst" ? 1.4 : fx.kind === "ring" ? 0.04 : fx.kind === "puff" ? 0.55 : fx.kind === "boom" ? 1.9 : fx.kind === "smoke" ? 1.6 : 1.6;
       fx.m.position.set(c0.x, hy, c0.z + (fx.kind === "ring" ? 0 : 0.35));
