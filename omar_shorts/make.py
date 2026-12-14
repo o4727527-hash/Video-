@@ -80,16 +80,27 @@ def ask(prompt):
     sys.exit("No text model answered:\n" + "\n".join(errors))
 
 
-TOPICS = [  # well documented events: the writer gets one of these, so the facts are solid
-    "Great Molasses Flood, Boston 1919", "London Beer Flood, 1814", "The exploding whale, Oregon 1970", "Great Emu War, Australia 1932",
-    "Sinking of the warship Vasa, Stockholm 1628", "Mars Climate Orbiter unit mix-up, 1999", "Gimli Glider fuel mix-up, 1983",
-    "Lake Peigneur drilling disaster, 1980", "Lituya Bay giant wave, Alaska 1958", "Carrington solar storm, 1859", "Year Without a Summer, 1816",
-    "Krakatoa eruption heard thousands of kilometres away, 1883", "de Havilland Comet window cracks, 1954", "Challenger O-rings and cold weather, 1986",
-    "Liberty ships cracking in cold water, 1940s", "Ariane 5 first flight software overflow, 1996", "Great Smog of London, 1952",
-    "Great Stink of London, 1858", "Rabbits released in Australia, 1859", "Cane toads brought to Australia, 1935", "Halifax Explosion, 1917",
-    "Tunguska explosion, 1908", "Magdeburg hemispheres experiment, 1654", "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
-    "Cuyahoga River fire, 1969", "Citicorp Center hidden flaw, New York 1978", "Hindenburg fire, 1937", "Tacoma Narrows bridge twisting apart, 1940",
+SERIES_TOPICS = {  # three idea types that work (Visual + Shocking Number + Crazy Ending); every topic is well documented, so the writer's facts are solid
+    "Deadly Disasters": ["Great Molasses Flood, Boston 1919", "London Beer Flood, 1814", "The exploding whale, Oregon 1970", "Sinking of the warship Vasa, Stockholm 1628",
+                         "Mars Climate Orbiter unit mix-up, 1999", "Lake Peigneur drilling disaster, 1980", "Lituya Bay giant wave, Alaska 1958", "Carrington solar storm, 1859",
+                         "Year Without a Summer, 1816", "Krakatoa eruption heard thousands of kilometres away, 1883", "de Havilland Comet window cracks, 1954",
+                         "Challenger O-rings and cold weather, 1986", "Liberty ships cracking in cold water, 1940s", "Ariane 5 first flight software overflow, 1996",
+                         "Great Smog of London, 1952", "Great Stink of London, 1858", "Halifax Explosion, 1917", "Tunguska explosion, 1908", "Cuyahoga River fire, 1969",
+                         "Citicorp Center hidden flaw, New York 1978", "Hindenburg fire, 1937", "Tacoma Narrows bridge twisting apart, 1940"],
+    "Impossible Survivors": ["Tsutomu Yamaguchi survived both atomic bombs, 1945", "Vesna Vulovic survived a fall from 10 kilometres, 1972", "Gimli Glider fuel mix-up, 1983",
+                             "Juliane Koepcke survived a plane breaking apart over the Amazon, 1971", "Violet Jessop survived the Olympic, the Titanic and the Britannic",
+                             "Shackleton's Endurance expedition, 1914", "Montgolfier balloon with a sheep, a duck and a rooster, 1783"],
+    "Stupid Wars and Scams": ["Great Emu War, Australia 1932", "Rabbits released in Australia, 1859", "Cane toads brought to Australia, 1935", "Magdeburg hemispheres experiment, 1654",
+                              "Victor Lustig sold the Eiffel Tower twice, 1925", "Pastry War between France and Mexico, 1838", "War of Jenkins' Ear, 1739", "Great Moon Hoax, 1835",
+                              "Cardiff Giant hoax, 1869"],
+}
+TOPICS = [t for ts in SERIES_TOPICS.values() for t in ts]
+SERIES_OF = {t: s for s, ts in SERIES_TOPICS.items() for t in ts}
+HOOKS = [  # five hook formulas, used in turn: short, a death / disaster / shocking number, and a question in the viewer's head
+    ("death", "21 people died because of syrup."), ("impossible", "This man survived BOTH atomic bombs."), ("city", "An entire city was flooded with beer."),
+    ("time", "For 50 years, Boston smelled like molasses."), ("question", "How did a whale explode and destroy a town?"),
 ]
+LOOP = "But the worst part was yet to come."
 
 
 def used_metas():
@@ -97,14 +108,38 @@ def used_metas():
     return [json.load(open(f)) for f in files]
 
 
-def prompt(topic, used, feedback):
-    return f"""Write an original English narration for a 58-second vertical cartoon Short about this real event: {topic}.
+def prompt(topic, used, feedback, hook):
+    return f"""Write an original English narration for a 55-second vertical cartoon Short about this real event: {topic}.
 Use only facts you are sure of. Leave out any number, name or quote you are not certain about. Never invent people or dialogue.
-Structure: hook (the absurd fact in one line), setting (year, place), three or four escalating beats, the snap, a deadpan "Luckily... Unluckily..." pair, one physics or logic explanation through an everyday analogy, the rule it created, a callback twist.
-Narration: 14 to 20 short spoken sentences (6 to 14 words each), 140 to 150 words IN TOTAL, plain words a narrator can say, no on-screen text, no channel names, no stage directions.
+The video is a trap for the swipe: every second has a job. Follow this exact structure, sentence by sentence:
+1. HOOK (sentence 1, spoken in the first 3 seconds, UNDER 12 WORDS): a death, a disaster or a shocking number that makes the viewer ask "how did that happen?". Formula to use now ({hook[0]}): "{hook[1]}" (that is only the pattern; write the hook for THIS event). Never start with "Did you know" or "Imagine".
+2. SETUP (sentences 2-4, up to second 15): answer where, when and who, fast, no long introduction.
+3. CATASTROPHE (up to second 40): the shock. Numbers, deaths, destruction, the thing nobody expects. A NEW fact every ~5 seconds, never stay on the same point. Around the middle of this part write exactly this sentence on its own: "{LOOP}"
+4. ENDING (up to second 52): the snap, a deadpan "Luckily... Unluckily..." pair, one everyday analogy that explains the physics or logic, and a crazy last fact the viewer will want to share. A closing call to action will be added by us: do NOT write any "follow", "subscribe", "like" or "comment" sentence.
+Include at least two precise numbers (deaths, gallons, metres, years of effect...). Plain words a narrator can say, no on-screen text, no channel names, no stage directions.
+Total: 14 to 20 short spoken sentences (5 to 14 words each), 150 to 165 words IN TOTAL (spoken fast).
 Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
 {feedback}
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...], "sentences": ["...", "..."]}}"""
+
+
+def structure_problems(sents):
+    """The strategy rules, checked in code: short shocking hook, open loop, numbers, no begging for subscribers."""
+    bad = []
+    hook = sents[0]
+    if len(hook.split()) >= 12:
+        bad.append(f"the hook has {len(hook.split())} words; it must be under 12")
+    if not re.search(r"\d|\b(died|dead|killed|death|deaths|destroyed|exploded|exploding|flooded|burned|crashed|drowned|sank|survived|million|billion|thousand|hundred)\b", hook, re.I) and "?" not in hook:
+        bad.append("the hook needs a death, a disaster, a shocking number or a shocking question")
+    if re.match(r"\s*(did you know|imagine)", hook, re.I):
+        bad.append('never start with "Did you know" or "Imagine"')
+    if not any(LOOP.lower().rstrip(".") in x.lower() for x in sents):
+        bad.append(f'the open-loop sentence "{LOOP}" is missing')
+    if len(re.findall(r"\d[\d,.]*", " ".join(sents))) < 2:
+        bad.append("use at least two precise numbers written as digits")
+    if re.search(r"\b(subscribe|follow|like and|comment)\b", " ".join(sents), re.I):
+        bad.append("remove any follow / subscribe / like / comment sentence (the call to action is added separately)")
+    return bad
 
 
 def fact_check(s):
@@ -125,29 +160,42 @@ def fact_check(s):
         s["sentences"] = [x.strip() for x in fixed]
 
 
+def make_cta(series, part, kind):
+    return {"series": f"This is Part {part} of {series}. Part {part + 1} is even crazier.",
+            "question": "Would you have survived this? Comment YES or NO.",
+            "character": "Follow for the next crazy story."}[kind]
+
+
 def story(feedback=""):
     metas = used_metas()
     used = [m["title"] for m in metas]
     done = {m.get("topic") for m in metas}
-    topics = [t for t in TOPICS if t not in done] or TOPICS
-    day = datetime.date.today().toordinal() * 3 + int(os.getenv("GITHUB_RUN_NUMBER", "0"))  # three videos a day: a different topic each run
-    for n in range(5):
-        topic = topics[(day + n) % len(topics)]
+    cats = list(SERIES_TOPICS)
+    day = datetime.date.today().toordinal() * 3 + int(os.getenv("GITHUB_RUN_NUMBER", "0"))  # three videos a day: another idea type, hook formula and call to action each run
+    for n in range(6):
+        series = cats[(day + n) % len(cats)]
+        pool = [t for t in SERIES_TOPICS[series] if t not in done] or SERIES_TOPICS[series]
+        topic = pool[(day // len(cats) + n) % len(pool)]
+        hook = HOOKS[(day + n) % len(HOOKS)]
         note = feedback
-        for _ in range(2):
-            s, model = ask(prompt(topic, used, note))
+        for _ in range(3):
+            s, model = ask(prompt(topic, used, note, hook))
             sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
             words = sum(len(x.split()) for x in sents)
-            if 10 <= len(sents) <= 24 and 120 <= words <= 175:
+            problems = structure_problems(sents) if sents else ["no sentences"]
+            if 10 <= len(sents) <= 24 and 135 <= words <= 180 and not problems:
                 s["sentences"] = sents
                 break
-            note = f"Your last draft had {words} words in {len(sents)} sentences; obey the limits."
+            note = f"Your last draft was rejected: {words} words in {len(sents)} sentences; " + "; ".join(problems) + ". Fix all of it and keep the exact structure."
             print(topic, "-", note)
         else:
             continue
         check = fact_check(s)
         if check:
-            s.update(llm=model, factcheck=check, topic=topic)
+            part = 1 + sum(1 for m in metas if m.get("series") == series)
+            kind = ["series", "question", "character"][(day // 1 + n) % 3]
+            s["sentences"] = s["sentences"] + [make_cta(series, part, kind)]
+            s.update(llm=model, factcheck=check, topic=topic, series=series, part=part, cta=kind, hook_formula=hook[0])
             return s
         print("rejected topic:", topic)
     sys.exit("No story passed the fact-check today; nothing will be published.")
@@ -201,7 +249,7 @@ def speak(texts):
     pipe = KPipeline(lang_code="a")
     for t in texts:
         parts, words, off = [], [], 0.0
-        for x in pipe(t, voice="am_adam", speed=1.0):
+        for x in pipe(t, voice="am_adam", speed=1.1):  # 10 % faster than natural: Shorts viewers leave slow narrators
             audio = np.asarray(x[2], dtype=float)
             parts.append(audio)
             try:
@@ -383,6 +431,8 @@ Return ONE JSON object: {{
    "characters": [1 to 4 of {{"cast": index into cast, "expr": one of {EXPRS}, "expr2": optional reaction expression, "action": one of {ACTIONS}, "slot": one of {SLOTS}, "scale": optional 0.6 to 1.6}}],
    "sfx": [0 to 3 of {{"kind": one of {SFX_KINDS}, "at": 0 to 0.9}}]}}]
 }}
+HOOK RULE: the hook is spoken AND shown in the first 3 seconds (shots 0 and 1): a shocked face in close, extreme_close or push together with the shocking image of the event (the blast, the flood, the wreck) and a hit effect and sound in shot 0; a hook that is only heard loses half the viewers.
+ENDING RULE: the very last shot is the hero (cast index 0) in close, grinning and waving at the lens, as he says the closing call to action; the same hero ends every video.
 Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Prefer outdoor or place-specific worlds (a launch pad = field or desert with a rocket and tanks, a harbour = harbor with dock and ships); use "room" only for real indoor scenes and then fill it with computer, shelf, whiteboard (with a short label), table, lamp. Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
 Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, at least one pov in every seven shots with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
 Make every world DENSE like a game set: at least 9 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
@@ -514,6 +564,20 @@ def clean_direction(d, shots):
             place = worlds[x["world"]]["place"]
             x["camera"], x["foreground"] = "pov", {"ship": "cannon", "island": "barrel", "harbor": "crate", "town": "barrel", "room": "crate"}.get(place, "barrel")
             need -= 1
+    if out:  # the hook is heard and seen at the same time, and the same hero closes every video
+        f0 = out[0]
+        f0["characters"][0].update(expr="shock", expr2=None)
+        if f0["camera"] not in ("close", "extreme_close", "push"):
+            f0["camera"] = "push"
+        if f0["fx"] == "none":
+            f0["fx"], f0["fx_at"] = "burst", 0.3
+            f0["sfx"].append({"kind": "pop", "at": 0.3})
+        last = out[-1]
+        if not any(c["cast"] == 0 for c in last["characters"]):
+            last["characters"][0]["cast"] = 0
+        hero = next(c for c in last["characters"] if c["cast"] == 0)
+        hero.update(expr="grin", expr2=None, action="wave", slot="center", scale=1.1)
+        last["camera"], last["focus"] = "close", last["characters"].index(hero)
     if len({x["camera"] for x in out}) < min(5, len(out)):
         raise ValueError("camera variety too low")
     add_story_props(worlds, shots)
@@ -668,7 +732,7 @@ def finish():
     dur = info["duration"]
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]
     meta = {"pipeline": "omar-shorts", "title": s["title"], "description": s.get("description", "") + "\n\nSources: " + "; ".join(s.get("sources", [])),
-            "hashtags": s.get("hashtags", [])[:5], "duration_s": round(dur, 2), "publish_ok": ok, "qa": info, "qa_issues": issues, "factcheck": s.get("factcheck", {}), "llm": s.get("llm"), "topic": s.get("topic"),
+            "hashtags": s.get("hashtags", [])[:5], "duration_s": round(dur, 2), "publish_ok": ok, "qa": info, "qa_issues": issues, "factcheck": s.get("factcheck", {}), "llm": s.get("llm"), "topic": s.get("topic"), "series": s.get("series"), "part": s.get("part"), "cta": s.get("cta"),
             "folder": f"omar_shorts/published/{datetime.date.today()}_{slug}", "video_url": None}
     json.dump(meta, open(BUILD / "meta.json", "w"), indent=2)
     print(json.dumps(meta, indent=2))

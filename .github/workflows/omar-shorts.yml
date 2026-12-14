@@ -2,7 +2,8 @@ name: Here we go 2027
 
 on:
   schedule:
-    - cron: "0 */8 * * *"   # a new video every 8 hours (00:00, 08:00, 16:00 UTC)
+    # three videos a day, started 30 minutes before the US-audience posting slots (Morocco time, UTC+1): published about 17:00, 21:00 and 01:00
+    - cron: "30 15,19,23 * * *"
   workflow_dispatch:
     inputs:
       publish:
