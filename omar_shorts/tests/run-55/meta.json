@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When the Skies Burned Bright",
+  "description": "Discover the incredible story of the 1859 Carrington solar storm that shocked the globe. Learn how solar flares disrupted telegraph lines and lit up the night.\n\nSources: History.com; NASA Science Archives",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#space",
+    "#solarsystem",
+    "#1859"
+  ],
+  "duration_s": 12.6,
+  "publish_ok": true,
+  "qa": {
+    "duration": 12.6,
+    "size_mb": 13.18,
+    "audio_mean_db": -17.2,
+    "caption_frames": "5/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Carrington solar storm, 1859",
+  "series": "Deadly Disasters",
+  "part": 1,
+  "cta": "series",
+  "folder": "omar_shorts/published/2026-12-14_when-the-skies-burned-bright",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261214-55/video.mp4"
+}
