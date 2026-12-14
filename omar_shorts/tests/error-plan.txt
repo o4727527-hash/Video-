@@ -1,15 +1,8 @@
-Carrington solar storm, 1859 - Your last draft was rejected: 161 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 139 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 159 words in 17 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 133 words in 17 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-War of Jenkins' Ear, 1739 - Your last draft was rejected: 144 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-War of Jenkins' Ear, 1739 - Your last draft was rejected: 165 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['Captain Robert Jenkins presented his severed ear to Parliament in 1738, not 1739 (the war was declared in 1739).', 'The number of British deaths from tropical diseases during the conflict was significantly higher than 4,000, particularly at Cartagena de Indias where losses alone were much greater.']
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 2: speed 1.49, retrying
-Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 128 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 177 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 168 words in 14 sentences; the hook has 12 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure./opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
@@ -17,24 +10,31 @@ Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 168 words
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-
-Carrington solar storm, 1859 - Your last draft was rejected: 155 words in 14 sentences; the hook has 12 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Carrington solar storm, 1859 - Your last draft was rejected: 125 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
-Carrington solar storm, 1859 - Your last draft was rejected: 157 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 151 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 151 words in 17 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 164 words in 18 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-War of Jenkins' Ear, 1739 - Your last draft was rejected: 136 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+attempt 1: speed 1.37, retrying
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 140 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Victor Lustig actually returned shortly after (within weeks, not months) to run the exact same scam.', 'The second victim did not realize the truth before police made an arrest; rather, the victim went to the police after Lustig had already fled to Vienna with the money.']
+fact-check: ['Victict Lustig returned to run the exact same scam a second time, but historically he did not successfully sell it a second time because the second victim went to the police.']
+fact-check: ['The primary victim, Andre Poisson, was actually suspicious and reported the crime to the police, unlike the narration stating he was too embarrassed.', "The con artist, Victor Lustig, returned to Paris shortly after the first scam to try it again, but the second victim did report him, leading to the scam's exposure."]
+rejected topic: Victor Lustig sold the Eiffel Tower twice, 1925
+Year Without a Summer, 1816 - Your last draft was rejected: 109 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Year Without a Summer, 1816 - Your last draft was rejected: 166 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Line 5: Rivers did not freeze solid in July, nor were literally all crop fields destroyed, though widespread frosts in July and August severely damaged crops.']
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+attempt 2: speed 1.23, retrying
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 131 words in 15 sentences; . Fix all of it and keep the exact structure.
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 198 words in 16 sentences; the hook has 14 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Lustig returned to Paris just one month later, not six months later.', 'Lustig successfully sold the tower a second time to a different dealer before fleeing to America, rather than the second dealer alerting the police and Lustig fleeing without a sale.']
+fact-check: ['Line 12: Lustig did not successfully sell the Eiffel Tower a second time; the prospective buyer became suspicious and reported him to the police before the transaction was completed, forcing Lustig to flee.']
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 attempt 3: speed 1.36, retrying
-Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 155 words in 13 sentences; the hook has 13 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 146 words in 13 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
-Magdeburg hemispheres experiment, 1654 - Your last draft was rejected: 152 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Carrington solar storm, 1859 - Your last draft was rejected: 112 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Carrington solar storm, 1859 - Your last draft was rejected: 154 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Carrington solar storm, 1859 - Your last draft was rejected: 159 words in 15 sentences; the hook has 13 words; it must be under 12. Fix all of it and keep the exact structure.
-Vesna Vulovic survived a fall from 10 kilometres, 1972 - Your last draft was rejected: 117 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['Twenty-seven other people on board tragically perished is false; 27 people were on board in total and 26 died, meaning 26 perished, not 27.']
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 159 words in 13 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 4: speed 1.23, retrying
-Narration length is off (speed 1.23 needed) after 4 tries; nothing will be published.
+attempt 4: speed 1.36, retrying
+Narration length is off (speed 1.36 needed) after 4 tries; nothing will be published.
