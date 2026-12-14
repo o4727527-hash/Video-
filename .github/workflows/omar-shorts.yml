@@ -75,8 +75,10 @@ jobs:
           OMAR_H: ${{ inputs.quick && '640' || '1920' }}
         run: |
           set -o pipefail
-          { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-            pip install -q numpy playwright && python -m playwright install --with-deps chromium
+          { sudo rm -f /etc/apt/sources.list.d/*microsoft* /etc/apt/sources.list.d/*azure* 2>/dev/null  # that apt source sometimes answers 403 and breaks the install
+            for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 10; done
+            pip install -q numpy playwright
+            for i in 1 2 3; do python -m playwright install --with-deps chromium && break; sleep 15; done
             (cd omar_shorts && npm install --silent --no-audit --no-fund)
             python omar_shorts/make.py render ${{ matrix.chunk }} 8; } 2>&1 | tee log.txt
       - if: failure()
