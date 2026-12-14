@@ -1,3 +1,9 @@
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 113.8 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
@@ -14,27 +20,21 @@
   super().__init__("LSTM", *args, **kwargs)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
+Tsutomu Yamaguchi survived both atomic bombs, 1945 - Your last draft was rejected: 158 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-attempt 1: speed 1.37, retrying
-Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 140 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['Victor Lustig actually returned shortly after (within weeks, not months) to run the exact same scam.', 'The second victim did not realize the truth before police made an arrest; rather, the victim went to the police after Lustig had already fled to Vienna with the money.']
-fact-check: ['Victict Lustig returned to run the exact same scam a second time, but historically he did not successfully sell it a second time because the second victim went to the police.']
-fact-check: ['The primary victim, Andre Poisson, was actually suspicious and reported the crime to the police, unlike the narration stating he was too embarrassed.', "The con artist, Victor Lustig, returned to Paris shortly after the first scam to try it again, but the second victim did report him, leading to the scam's exposure."]
-rejected topic: Victor Lustig sold the Eiffel Tower twice, 1925
-Year Without a Summer, 1816 - Your last draft was rejected: 109 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Year Without a Summer, 1816 - Your last draft was rejected: 166 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['Line 5: Rivers did not freeze solid in July, nor were literally all crop fields destroyed, though widespread frosts in July and August severely damaged crops.']
+attempt 1: speed 1.42, retrying
+Tsutomu Yamaguchi survived both atomic bombs, 1945 - Your last draft was rejected: 129 words in 14 sentences; . Fix all of it and keep the exact structure.
+Tsutomu Yamaguchi survived both atomic bombs, 1945 - Your last draft was rejected: 165 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Tsutomu Yamaguchi survived both atomic bombs, 1945 - Your last draft was rejected: 184 words in 18 sentences; . Fix all of it and keep the exact structure.
+War of Jenkins' Ear, 1739 - Your last draft was rejected: 136 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 2: speed 1.23, retrying
-Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 131 words in 15 sentences; . Fix all of it and keep the exact structure.
-Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 198 words in 16 sentences; the hook has 14 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['Lustig returned to Paris just one month later, not six months later.', 'Lustig successfully sold the tower a second time to a different dealer before fleeing to America, rather than the second dealer alerting the police and Lustig fleeing without a sale.']
-fact-check: ['Line 12: Lustig did not successfully sell the Eiffel Tower a second time; the prospective buyer became suspicious and reported him to the police before the transaction was completed, forcing Lustig to flee.']
+attempt 2: speed 1.34, retrying
+Tsutomu Yamaguchi survived both atomic bombs, 1945 - Your last draft was rejected: 122 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 3: speed 1.36, retrying
-Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 159 words in 13 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+attempt 3: speed 1.38, retrying
+Tsutomu Yamaguchi survived both atomic bombs, 1945 - Your last draft was rejected: 140 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 4: speed 1.36, retrying
-Narration length is off (speed 1.36 needed) after 4 tries; nothing will be published.
+attempt 4: speed 1.34, retrying
+Narration length is off (speed 1.34 needed) after 4 tries; nothing will be published.
