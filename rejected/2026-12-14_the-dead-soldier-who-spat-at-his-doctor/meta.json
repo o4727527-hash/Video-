@@ -1,0 +1,41 @@
+{
+  "title": "The Dead Soldier Who Spat At His Doctor",
+  "thumb_text": "Spitting At Death",
+  "description": "Master Sergeant Roy Benavidez survived 37 wounds to save eight men in Vietnam. Presumed dead, he avoided a body bag by spitting in his doctor's face.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#VietnamWar",
+    "#MedalOfHonor",
+    "#MilitaryHistory"
+  ],
+  "topic": "The Dead Soldier Who Spat at His Doctor - Master Sergeant Roy Benavidez ran into a raging Vietnam firefight armed only with a knife, survived 37 bullet and shrapnel wounds to save eight men, and only prevented being zipped into a body bag by spitting right in the doctor's face.",
+  "date": "2026-12-14",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 76.2,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.cmohs.org/recipients/raul-p-roy-benavidez",
+      "https://www.army.de/medalofhonor/benavidez/"
+    ],
+    "issues": [
+      "Date is slightly off: The action took place on May 2, 1968, but the specific body bag/spit incident happened at a base camp hospital immediately following evacuation.",
+      "Rank is slightly off: He was a Master Sergeant (though promoted later, he was a Staff Sergeant or Sergeant at the time; official Medal of Honor citation lists Master Sergeant for a later assignment, but Staff Sergeant at the time of the action).",
+      "Weapon detail: He grabbed a knife (often reported as a bowie knife) and a medical bag, but did not have a rifle initially.",
+      "Specific wound count and types (bullet to the head, bayonet stabs, holding intestines) are part of the legendary account, but official records state 'at least thirty-seven separate bullet, shrapnel, and bayonet wounds'."
+    ]
+  },
+  "qa_score": 5.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Several frames suffer from extreme close-ups cutting off characters' heads or torsos (frames 1 and 3)",
+    "Captions contain unwanted punctuation and are sometimes formatted as multiple words instead of a single white caption word (frames 1, 4, 5)",
+    "Some framing lacks proper character proportions, leaving characters looking tiny or awkward relative to the background (frame 5)",
+    "Background consistency and depth vary wildly between simple flat walls and detailed 3D floors"
+  ],
+  "publish_ok": false
+}
