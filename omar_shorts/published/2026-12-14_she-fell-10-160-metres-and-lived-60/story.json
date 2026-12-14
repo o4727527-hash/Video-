@@ -1,0 +1,2573 @@
+{
+  "title": "She Fell 10,160 Metres and Lived",
+  "description": "The incredible true story of a flight attendant who survived a massive fall from the sky. Discover how she defied all odds in 1972.",
+  "hashtags": [
+    "#history",
+    "#survivor",
+    "#aviation",
+    "#documentary",
+    "#shorts"
+  ],
+  "sources": [
+    "Guinness World Records",
+    "Air Accident Investigation records"
+  ],
+  "sentences": [
+    "She survived a fall from 10,160 metres without a parachute.",
+    "A flight attendant boarded a commercial aircraft in Europe.",
+    "She was working inside the cabin during a routine flight.",
+    "The year was 1972.",
+    "Suddenly an explosion tore through the aircraft fuselage.",
+    "The plane broke apart high above the ground.",
+    "Almost everyone on board fell toward the earth below.",
+    "Debris rained down across the snowy landscape.",
+    "Nearly every other person on board tragically lost their life.",
+    "But the worst part was yet to come.",
+    "She remained strapped inside a section of the tail.",
+    "She plummeted downward at terminal velocity.",
+    "The impact forces were completely unsurvivable by human limits.",
+    "Luckily she landed on a heavily wooded mountain slope.",
+    "Unluckily she suffered severe fractures across her entire body.",
+    "Falling that far is like hitting a concrete wall at extreme speed.",
+    "She woke up from a coma with zero memory of the crash.",
+    "Would you have survived this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Vesna Vulovic survived a fall from 10 kilometres, 1972",
+  "series": "Impossible Survivors",
+  "part": 1,
+  "cta": "question",
+  "hook_formula": "time",
+  "test": false,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#87CEEB",
+        "mid": "#B0E0E6",
+        "hor": "#E0FFFF"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": "FLIGHT 367"
+        },
+        {
+          "kind": "lamp",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.8,
+          "color": "#FFD700",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#DEB887",
+          "color2": null,
+          "label": "DATA"
+        },
+        {
+          "kind": "barrel",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#A0522D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "skyscraper",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "mountain",
+      "time": "day",
+      "sky": {
+        "top": "#4169E1",
+        "mid": "#87CEEB",
+        "hor": "#B0E0E6"
+      },
+      "props": [
+        {
+          "kind": "airplane",
+          "zone": "far",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#C0C0C0",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 4,
+          "scale": 1.5,
+          "color": "#228B22",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right",
+          "count": 4,
+          "scale": 1.4,
+          "color": "#006400",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "mid_left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#808080",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "mid_right",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#696969",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#8B4513",
+          "color2": null,
+          "label": "WRECK"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#B22222",
+          "color2": null,
+          "label": "FUEL"
+        },
+        {
+          "kind": "fence",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#A0522D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "skyscraper",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "snow",
+      "time": "day",
+      "sky": {
+        "top": "#4682B4",
+        "mid": "#87CEEB",
+        "hor": "#F0F8FF"
+      },
+      "props": [
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.4,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.4,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "back",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#A9A9A9",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#CD853F",
+          "color2": null,
+          "label": "MAIL"
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#CD853F",
+          "color2": null,
+          "label": "CARGO"
+        },
+        {
+          "kind": "sign",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#8B4513",
+          "color2": null,
+          "label": "1972"
+        },
+        {
+          "kind": "tent",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#FF4500",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 0.8,
+          "color": "#FF4500",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "skyscraper",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Vesna",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#000080",
+      "pants": "#000080",
+      "boots": "#000000",
+      "hat_color": "#000080",
+      "stripe": "#FFFFFF",
+      "beard": null,
+      "moustache": null,
+      "scarf": "#FF0000",
+      "apron": null
+    },
+    {
+      "name": "Pilot",
+      "skin": 1,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#333333",
+      "pants": "#333333",
+      "boots": "#000000",
+      "hat_color": "#333333",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Passenger",
+      "skin": 2,
+      "build": "adult",
+      "hat": "beanie",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FFD700",
+      "pants": "#008000",
+      "boots": "#8B4513",
+      "hat_color": "#FF4500",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.107,
+      "world": 1,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.4
+        }
+      ],
+      "text": "She survived a fall from 10,160 metres"
+    },
+    {
+      "start": 3.107,
+      "end": 5.886,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "barrel",
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.2,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        }
+      ],
+      "text": "without a parachute. A flight attendant boarded a"
+    },
+    {
+      "start": 5.886,
+      "end": 8.448,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.1
+        }
+      ],
+      "text": "commercial aircraft in Europe. She was working"
+    },
+    {
+      "start": 8.448,
+      "end": 10.803,
+      "world": 0,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [],
+      "text": "inside the cabin during a routine flight."
+    },
+    {
+      "start": 10.803,
+      "end": 13.784,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "The year was 1972. Suddenly an"
+    },
+    {
+      "start": 13.784,
+      "end": 16.39,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.4,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "explosion tore through the aircraft fuselage."
+    },
+    {
+      "start": 16.39,
+      "end": 19.03,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "smoke",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "The plane broke apart high above the ground."
+    },
+    {
+      "start": 19.03,
+      "end": 22.166,
+      "world": 1,
+      "camera": "high",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "Almost everyone on board fell toward the earth below."
+    },
+    {
+      "start": 22.166,
+      "end": 24.998,
+      "world": 2,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "Debris rained down across the snowy landscape."
+    },
+    {
+      "start": 24.998,
+      "end": 27.667,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [],
+      "text": "Nearly every other person on board tragically lost their"
+    },
+    {
+      "start": 27.667,
+      "end": 29.948,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "life. But the worst part was yet to"
+    },
+    {
+      "start": 29.948,
+      "end": 32.736,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "tree",
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.2
+        }
+      ],
+      "text": "come. She remained strapped inside a section of the"
+    },
+    {
+      "start": 32.736,
+      "end": 35.357,
+      "world": 1,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "text": "tail. She plummeted downward at terminal"
+    },
+    {
+      "start": 35.357,
+      "end": 37.87,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.4
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "velocity. The impact forces were"
+    },
+    {
+      "start": 37.87,
+      "end": 40.391,
+      "world": 1,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.3,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.2
+        },
+        {
+          "kind": "ding",
+          "at": 0.3
+        }
+      ],
+      "text": "completely unsurvivable by human limits."
+    },
+    {
+      "start": 40.391,
+      "end": 43.601,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 1,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "Luckily she landed on a heavily wooded mountain slope."
+    },
+    {
+      "start": 43.601,
+      "end": 46.467,
+      "world": 2,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.4,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.3
+        },
+        {
+          "kind": "zap",
+          "at": 0.4
+        }
+      ],
+      "text": "Unluckily she suffered severe fractures across her entire"
+    },
+    {
+      "start": 46.467,
+      "end": 49.204,
+      "world": 2,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.4
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "body. Falling that far is like hitting a concrete"
+    },
+    {
+      "start": 49.204,
+      "end": 51.771,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "wall at extreme speed. She woke up from a"
+    },
+    {
+      "start": 51.771,
+      "end": 54.093,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.3
+        }
+      ],
+      "text": "coma with zero memory of the crash."
+    },
+    {
+      "start": 54.093,
+      "end": 57.667,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.2,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.1
+        }
+      ],
+      "text": "Would you have survived this? Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.429,
+      "t1": 0.9,
+      "text": "She survived"
+    },
+    {
+      "t0": 0.9,
+      "t1": 1.246,
+      "text": "a fall"
+    },
+    {
+      "t0": 1.246,
+      "t1": 2.585,
+      "text": "from 10,160"
+    },
+    {
+      "t0": 2.585,
+      "t1": 3.349,
+      "text": "metres without"
+    },
+    {
+      "t0": 3.349,
+      "t1": 4.581,
+      "text": "a parachute."
+    },
+    {
+      "t0": 4.809,
+      "t1": 5.092,
+      "text": "A flight"
+    },
+    {
+      "t0": 5.092,
+      "t1": 5.511,
+      "text": "attendant"
+    },
+    {
+      "t0": 5.511,
+      "t1": 5.856,
+      "text": "boarded a"
+    },
+    {
+      "t0": 5.856,
+      "t1": 6.212,
+      "text": "commercial"
+    },
+    {
+      "t0": 6.212,
+      "t1": 6.798,
+      "text": "aircraft in"
+    },
+    {
+      "t0": 6.798,
+      "t1": 7.789,
+      "text": "Europe."
+    },
+    {
+      "t0": 8.01,
+      "t1": 8.177,
+      "text": "She was"
+    },
+    {
+      "t0": 8.177,
+      "t1": 8.732,
+      "text": "working inside"
+    },
+    {
+      "t0": 8.732,
+      "t1": 9.119,
+      "text": "the cabin"
+    },
+    {
+      "t0": 9.119,
+      "t1": 9.37,
+      "text": "during a"
+    },
+    {
+      "t0": 9.37,
+      "t1": 10.801,
+      "text": "routine flight."
+    },
+    {
+      "t0": 11.024,
+      "t1": 11.275,
+      "text": "The year"
+    },
+    {
+      "t0": 11.275,
+      "t1": 13.104,
+      "text": "was 1972."
+    },
+    {
+      "t0": 13.345,
+      "t1": 13.754,
+      "text": "Suddenly an"
+    },
+    {
+      "t0": 13.754,
+      "t1": 14.497,
+      "text": "explosion tore"
+    },
+    {
+      "t0": 14.497,
+      "t1": 14.706,
+      "text": "through the"
+    },
+    {
+      "t0": 14.706,
+      "t1": 15.145,
+      "text": "aircraft"
+    },
+    {
+      "t0": 15.145,
+      "t1": 16.388,
+      "text": "fuselage."
+    },
+    {
+      "t0": 16.612,
+      "t1": 16.967,
+      "text": "The plane"
+    },
+    {
+      "t0": 16.967,
+      "t1": 17.438,
+      "text": "broke apart"
+    },
+    {
+      "t0": 17.438,
+      "t1": 17.878,
+      "text": "high above"
+    },
+    {
+      "t0": 17.878,
+      "t1": 19.026,
+      "text": "the ground."
+    },
+    {
+      "t0": 19.253,
+      "t1": 19.871,
+      "text": "Almost everyone"
+    },
+    {
+      "t0": 19.871,
+      "t1": 20.352,
+      "text": "on board"
+    },
+    {
+      "t0": 20.352,
+      "t1": 20.75,
+      "text": "fell toward"
+    },
+    {
+      "t0": 20.75,
+      "t1": 21.095,
+      "text": "the earth"
+    },
+    {
+      "t0": 21.095,
+      "t1": 22.17,
+      "text": "below."
+    },
+    {
+      "t0": 22.382,
+      "t1": 22.853,
+      "text": "Debris rained"
+    },
+    {
+      "t0": 22.853,
+      "t1": 23.324,
+      "text": "down across"
+    },
+    {
+      "t0": 23.324,
+      "t1": 23.763,
+      "text": "the snowy"
+    },
+    {
+      "t0": 23.763,
+      "t1": 24.985,
+      "text": "landscape."
+    },
+    {
+      "t0": 25.23,
+      "t1": 25.785,
+      "text": "Nearly every"
+    },
+    {
+      "t0": 25.785,
+      "t1": 26.225,
+      "text": "other person"
+    },
+    {
+      "t0": 26.225,
+      "t1": 26.769,
+      "text": "on board"
+    },
+    {
+      "t0": 26.769,
+      "t1": 27.47,
+      "text": "tragically lost"
+    },
+    {
+      "t0": 27.47,
+      "t1": 28.65,
+      "text": "their life."
+    },
+    {
+      "t0": 28.851,
+      "t1": 29.018,
+      "text": "But the"
+    },
+    {
+      "t0": 29.018,
+      "t1": 29.51,
+      "text": "worst part"
+    },
+    {
+      "t0": 29.51,
+      "t1": 29.813,
+      "text": "was yet"
+    },
+    {
+      "t0": 29.813,
+      "t1": 30.91,
+      "text": "to come."
+    },
+    {
+      "t0": 31.157,
+      "t1": 31.555,
+      "text": "She remained"
+    },
+    {
+      "t0": 31.555,
+      "t1": 32.214,
+      "text": "strapped inside"
+    },
+    {
+      "t0": 32.214,
+      "t1": 32.57,
+      "text": "a section"
+    },
+    {
+      "t0": 32.57,
+      "t1": 32.706,
+      "text": "of the"
+    },
+    {
+      "t0": 32.706,
+      "t1": 33.74,
+      "text": "tail."
+    },
+    {
+      "t0": 33.987,
+      "t1": 34.49,
+      "text": "She plummeted"
+    },
+    {
+      "t0": 34.49,
+      "t1": 34.992,
+      "text": "downward at"
+    },
+    {
+      "t0": 34.992,
+      "t1": 35.327,
+      "text": "terminal"
+    },
+    {
+      "t0": 35.327,
+      "t1": 36.549,
+      "text": "velocity."
+    },
+    {
+      "t0": 36.772,
+      "t1": 37.254,
+      "text": "The impact"
+    },
+    {
+      "t0": 37.254,
+      "t1": 37.84,
+      "text": "forces were"
+    },
+    {
+      "t0": 37.84,
+      "t1": 38.3,
+      "text": "completely"
+    },
+    {
+      "t0": 38.3,
+      "t1": 39.074,
+      "text": "unsurvivable by"
+    },
+    {
+      "t0": 39.074,
+      "t1": 40.38,
+      "text": "human limits."
+    },
+    {
+      "t0": 40.622,
+      "t1": 41.082,
+      "text": "Luckily she"
+    },
+    {
+      "t0": 41.082,
+      "t1": 41.637,
+      "text": "landed on"
+    },
+    {
+      "t0": 41.637,
+      "t1": 42.003,
+      "text": "a heavily"
+    },
+    {
+      "t0": 42.003,
+      "t1": 42.599,
+      "text": "wooded mountain"
+    },
+    {
+      "t0": 42.599,
+      "t1": 43.601,
+      "text": "slope."
+    },
+    {
+      "t0": 43.821,
+      "t1": 44.501,
+      "text": "Unluckily she"
+    },
+    {
+      "t0": 44.501,
+      "t1": 45.129,
+      "text": "suffered severe"
+    },
+    {
+      "t0": 45.129,
+      "t1": 45.662,
+      "text": "fractures"
+    },
+    {
+      "t0": 45.662,
+      "t1": 46.05,
+      "text": "across her"
+    },
+    {
+      "t0": 46.05,
+      "t1": 47.449,
+      "text": "entire body."
+    },
+    {
+      "t0": 47.667,
+      "t1": 48.065,
+      "text": "Falling that"
+    },
+    {
+      "t0": 48.065,
+      "t1": 48.347,
+      "text": "far is"
+    },
+    {
+      "t0": 48.347,
+      "t1": 48.682,
+      "text": "like hitting"
+    },
+    {
+      "t0": 48.682,
+      "t1": 49.174,
+      "text": "a concrete"
+    },
+    {
+      "t0": 49.174,
+      "t1": 49.519,
+      "text": "wall at"
+    },
+    {
+      "t0": 49.519,
+      "t1": 51.023,
+      "text": "extreme speed."
+    },
+    {
+      "t0": 51.239,
+      "t1": 51.479,
+      "text": "She woke"
+    },
+    {
+      "t0": 51.479,
+      "t1": 51.689,
+      "text": "up from"
+    },
+    {
+      "t0": 51.689,
+      "t1": 52.076,
+      "text": "a coma"
+    },
+    {
+      "t0": 52.076,
+      "t1": 52.557,
+      "text": "with zero"
+    },
+    {
+      "t0": 52.557,
+      "t1": 52.944,
+      "text": "memory of"
+    },
+    {
+      "t0": 52.944,
+      "t1": 54.093,
+      "text": "the crash."
+    },
+    {
+      "t0": 54.314,
+      "t1": 54.491,
+      "text": "Would you"
+    },
+    {
+      "t0": 54.491,
+      "t1": 55.046,
+      "text": "have survived"
+    },
+    {
+      "t0": 55.046,
+      "t1": 55.402,
+      "text": "this?"
+    },
+    {
+      "t0": 55.402,
+      "t1": 55.988,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 55.988,
+      "t1": 57.063,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "She",
+      "t0": 0.459,
+      "t1": 0.543
+    },
+    {
+      "w": "survived",
+      "t0": 0.543,
+      "t1": 0.93
+    },
+    {
+      "w": "a",
+      "t0": 0.93,
+      "t1": 0.993
+    },
+    {
+      "w": "fall",
+      "t0": 0.993,
+      "t1": 1.276
+    },
+    {
+      "w": "from",
+      "t0": 1.276,
+      "t1": 1.453
+    },
+    {
+      "w": "10,160",
+      "t0": 1.453,
+      "t1": 2.615
+    },
+    {
+      "w": "metres",
+      "t0": 2.615,
+      "t1": 3.107
+    },
+    {
+      "w": "without",
+      "t0": 3.107,
+      "t1": 3.379
+    },
+    {
+      "w": "a",
+      "t0": 3.379,
+      "t1": 3.431
+    },
+    {
+      "w": "parachute.",
+      "t0": 3.431,
+      "t1": 4.331
+    },
+    {
+      "w": "A",
+      "t0": 4.839,
+      "t1": 4.913
+    },
+    {
+      "w": "flight",
+      "t0": 4.913,
+      "t1": 5.122
+    },
+    {
+      "w": "attendant",
+      "t0": 5.122,
+      "t1": 5.541
+    },
+    {
+      "w": "boarded",
+      "t0": 5.541,
+      "t1": 5.834
+    },
+    {
+      "w": "a",
+      "t0": 5.834,
+      "t1": 5.886
+    },
+    {
+      "w": "commercial",
+      "t0": 5.886,
+      "t1": 6.242
+    },
+    {
+      "w": "aircraft",
+      "t0": 6.242,
+      "t1": 6.723
+    },
+    {
+      "w": "in",
+      "t0": 6.723,
+      "t1": 6.828
+    },
+    {
+      "w": "Europe.",
+      "t0": 6.828,
+      "t1": 7.539
+    },
+    {
+      "w": "She",
+      "t0": 8.04,
+      "t1": 8.113
+    },
+    {
+      "w": "was",
+      "t0": 8.113,
+      "t1": 8.207
+    },
+    {
+      "w": "working",
+      "t0": 8.207,
+      "t1": 8.448
+    },
+    {
+      "w": "inside",
+      "t0": 8.448,
+      "t1": 8.762
+    },
+    {
+      "w": "the",
+      "t0": 8.762,
+      "t1": 8.835
+    },
+    {
+      "w": "cabin",
+      "t0": 8.835,
+      "t1": 9.149
+    },
+    {
+      "w": "during",
+      "t0": 9.149,
+      "t1": 9.348
+    },
+    {
+      "w": "a",
+      "t0": 9.348,
+      "t1": 9.4
+    },
+    {
+      "w": "routine",
+      "t0": 9.4,
+      "t1": 9.808
+    },
+    {
+      "w": "flight.",
+      "t0": 9.808,
+      "t1": 10.551
+    },
+    {
+      "w": "The",
+      "t0": 11.054,
+      "t1": 11.117
+    },
+    {
+      "w": "year",
+      "t0": 11.117,
+      "t1": 11.305
+    },
+    {
+      "w": "was",
+      "t0": 11.305,
+      "t1": 11.452
+    },
+    {
+      "w": "1972.",
+      "t0": 11.452,
+      "t1": 12.854
+    },
+    {
+      "w": "Suddenly",
+      "t0": 13.375,
+      "t1": 13.71
+    },
+    {
+      "w": "an",
+      "t0": 13.71,
+      "t1": 13.784
+    },
+    {
+      "w": "explosion",
+      "t0": 13.784,
+      "t1": 14.275
+    },
+    {
+      "w": "tore",
+      "t0": 14.275,
+      "t1": 14.527
+    },
+    {
+      "w": "through",
+      "t0": 14.527,
+      "t1": 14.642
+    },
+    {
+      "w": "the",
+      "t0": 14.642,
+      "t1": 14.736
+    },
+    {
+      "w": "aircraft",
+      "t0": 14.736,
+      "t1": 15.175
+    },
+    {
+      "w": "fuselage.",
+      "t0": 15.175,
+      "t1": 16.138
+    },
+    {
+      "w": "The",
+      "t0": 16.642,
+      "t1": 16.704
+    },
+    {
+      "w": "plane",
+      "t0": 16.704,
+      "t1": 16.997
+    },
+    {
+      "w": "broke",
+      "t0": 16.997,
+      "t1": 17.175
+    },
+    {
+      "w": "apart",
+      "t0": 17.175,
+      "t1": 17.468
+    },
+    {
+      "w": "high",
+      "t0": 17.468,
+      "t1": 17.719
+    },
+    {
+      "w": "above",
+      "t0": 17.719,
+      "t1": 17.908
+    },
+    {
+      "w": "the",
+      "t0": 17.908,
+      "t1": 17.981
+    },
+    {
+      "w": "ground.",
+      "t0": 17.981,
+      "t1": 18.776
+    },
+    {
+      "w": "Almost",
+      "t0": 19.283,
+      "t1": 19.597
+    },
+    {
+      "w": "everyone",
+      "t0": 19.597,
+      "t1": 19.901
+    },
+    {
+      "w": "on",
+      "t0": 19.901,
+      "t1": 20.058
+    },
+    {
+      "w": "board",
+      "t0": 20.058,
+      "t1": 20.382
+    },
+    {
+      "w": "fell",
+      "t0": 20.382,
+      "t1": 20.581
+    },
+    {
+      "w": "toward",
+      "t0": 20.581,
+      "t1": 20.78
+    },
+    {
+      "w": "the",
+      "t0": 20.78,
+      "t1": 20.895
+    },
+    {
+      "w": "earth",
+      "t0": 20.895,
+      "t1": 21.125
+    },
+    {
+      "w": "below.",
+      "t0": 21.125,
+      "t1": 21.92
+    },
+    {
+      "w": "Debris",
+      "t0": 22.412,
+      "t1": 22.663
+    },
+    {
+      "w": "rained",
+      "t0": 22.663,
+      "t1": 22.883
+    },
+    {
+      "w": "down",
+      "t0": 22.883,
+      "t1": 23.071
+    },
+    {
+      "w": "across",
+      "t0": 23.071,
+      "t1": 23.354
+    },
+    {
+      "w": "the",
+      "t0": 23.354,
+      "t1": 23.469
+    },
+    {
+      "w": "snowy",
+      "t0": 23.469,
+      "t1": 23.793
+    },
+    {
+      "w": "landscape.",
+      "t0": 23.793,
+      "t1": 24.735
+    },
+    {
+      "w": "Nearly",
+      "t0": 25.26,
+      "t1": 25.564
+    },
+    {
+      "w": "every",
+      "t0": 25.564,
+      "t1": 25.815
+    },
+    {
+      "w": "other",
+      "t0": 25.815,
+      "t1": 25.972
+    },
+    {
+      "w": "person",
+      "t0": 25.972,
+      "t1": 26.255
+    },
+    {
+      "w": "on",
+      "t0": 26.255,
+      "t1": 26.412
+    },
+    {
+      "w": "board",
+      "t0": 26.412,
+      "t1": 26.799
+    },
+    {
+      "w": "tragically",
+      "t0": 26.799,
+      "t1": 27.228
+    },
+    {
+      "w": "lost",
+      "t0": 27.228,
+      "t1": 27.5
+    },
+    {
+      "w": "their",
+      "t0": 27.5,
+      "t1": 27.667
+    },
+    {
+      "w": "life.",
+      "t0": 27.667,
+      "t1": 28.4
+    },
+    {
+      "w": "But",
+      "t0": 28.881,
+      "t1": 28.975
+    },
+    {
+      "w": "the",
+      "t0": 28.975,
+      "t1": 29.048
+    },
+    {
+      "w": "worst",
+      "t0": 29.048,
+      "t1": 29.299
+    },
+    {
+      "w": "part",
+      "t0": 29.299,
+      "t1": 29.54
+    },
+    {
+      "w": "was",
+      "t0": 29.54,
+      "t1": 29.676
+    },
+    {
+      "w": "yet",
+      "t0": 29.676,
+      "t1": 29.843
+    },
+    {
+      "w": "to",
+      "t0": 29.843,
+      "t1": 29.948
+    },
+    {
+      "w": "come.",
+      "t0": 29.948,
+      "t1": 30.66
+    },
+    {
+      "w": "She",
+      "t0": 31.187,
+      "t1": 31.271
+    },
+    {
+      "w": "remained",
+      "t0": 31.271,
+      "t1": 31.585
+    },
+    {
+      "w": "strapped",
+      "t0": 31.585,
+      "t1": 31.92
+    },
+    {
+      "w": "inside",
+      "t0": 31.92,
+      "t1": 32.244
+    },
+    {
+      "w": "a",
+      "t0": 32.244,
+      "t1": 32.307
+    },
+    {
+      "w": "section",
+      "t0": 32.307,
+      "t1": 32.6
+    },
+    {
+      "w": "of",
+      "t0": 32.6,
+      "t1": 32.663
+    },
+    {
+      "w": "the",
+      "t0": 32.663,
+      "t1": 32.736
+    },
+    {
+      "w": "tail.",
+      "t0": 32.736,
+      "t1": 33.49
+    },
+    {
+      "w": "She",
+      "t0": 34.017,
+      "t1": 34.122
+    },
+    {
+      "w": "plummeted",
+      "t0": 34.122,
+      "t1": 34.52
+    },
+    {
+      "w": "downward",
+      "t0": 34.52,
+      "t1": 34.938
+    },
+    {
+      "w": "at",
+      "t0": 34.938,
+      "t1": 35.022
+    },
+    {
+      "w": "terminal",
+      "t0": 35.022,
+      "t1": 35.357
+    },
+    {
+      "w": "velocity.",
+      "t0": 35.357,
+      "t1": 36.299
+    },
+    {
+      "w": "The",
+      "t0": 36.802,
+      "t1": 36.907
+    },
+    {
+      "w": "impact",
+      "t0": 36.907,
+      "t1": 37.284
+    },
+    {
+      "w": "forces",
+      "t0": 37.284,
+      "t1": 37.765
+    },
+    {
+      "w": "were",
+      "t0": 37.765,
+      "t1": 37.87
+    },
+    {
+      "w": "completely",
+      "t0": 37.87,
+      "t1": 38.33
+    },
+    {
+      "w": "unsurvivable",
+      "t0": 38.33,
+      "t1": 38.958
+    },
+    {
+      "w": "by",
+      "t0": 38.958,
+      "t1": 39.104
+    },
+    {
+      "w": "human",
+      "t0": 39.104,
+      "t1": 39.376
+    },
+    {
+      "w": "limits.",
+      "t0": 39.376,
+      "t1": 40.13
+    },
+    {
+      "w": "Luckily",
+      "t0": 40.652,
+      "t1": 40.986
+    },
+    {
+      "w": "she",
+      "t0": 40.986,
+      "t1": 41.112
+    },
+    {
+      "w": "landed",
+      "t0": 41.112,
+      "t1": 41.572
+    },
+    {
+      "w": "on",
+      "t0": 41.572,
+      "t1": 41.667
+    },
+    {
+      "w": "a",
+      "t0": 41.667,
+      "t1": 41.719
+    },
+    {
+      "w": "heavily",
+      "t0": 41.719,
+      "t1": 42.033
+    },
+    {
+      "w": "wooded",
+      "t0": 42.033,
+      "t1": 42.263
+    },
+    {
+      "w": "mountain",
+      "t0": 42.263,
+      "t1": 42.629
+    },
+    {
+      "w": "slope.",
+      "t0": 42.629,
+      "t1": 43.351
+    },
+    {
+      "w": "Unluckily",
+      "t0": 43.851,
+      "t1": 44.384
+    },
+    {
+      "w": "she",
+      "t0": 44.384,
+      "t1": 44.531
+    },
+    {
+      "w": "suffered",
+      "t0": 44.531,
+      "t1": 44.834
+    },
+    {
+      "w": "severe",
+      "t0": 44.834,
+      "t1": 45.159
+    },
+    {
+      "w": "fractures",
+      "t0": 45.159,
+      "t1": 45.692
+    },
+    {
+      "w": "across",
+      "t0": 45.692,
+      "t1": 45.996
+    },
+    {
+      "w": "her",
+      "t0": 45.996,
+      "t1": 46.08
+    },
+    {
+      "w": "entire",
+      "t0": 46.08,
+      "t1": 46.467
+    },
+    {
+      "w": "body.",
+      "t0": 46.467,
+      "t1": 47.199
+    },
+    {
+      "w": "Falling",
+      "t0": 47.697,
+      "t1": 47.938
+    },
+    {
+      "w": "that",
+      "t0": 47.938,
+      "t1": 48.095
+    },
+    {
+      "w": "far",
+      "t0": 48.095,
+      "t1": 48.293
+    },
+    {
+      "w": "is",
+      "t0": 48.293,
+      "t1": 48.377
+    },
+    {
+      "w": "like",
+      "t0": 48.377,
+      "t1": 48.524
+    },
+    {
+      "w": "hitting",
+      "t0": 48.524,
+      "t1": 48.712
+    },
+    {
+      "w": "a",
+      "t0": 48.712,
+      "t1": 48.764
+    },
+    {
+      "w": "concrete",
+      "t0": 48.764,
+      "t1": 49.204
+    },
+    {
+      "w": "wall",
+      "t0": 49.204,
+      "t1": 49.476
+    },
+    {
+      "w": "at",
+      "t0": 49.476,
+      "t1": 49.549
+    },
+    {
+      "w": "extreme",
+      "t0": 49.549,
+      "t1": 49.947
+    },
+    {
+      "w": "speed.",
+      "t0": 49.947,
+      "t1": 50.773
+    },
+    {
+      "w": "She",
+      "t0": 51.269,
+      "t1": 51.353
+    },
+    {
+      "w": "woke",
+      "t0": 51.353,
+      "t1": 51.509
+    },
+    {
+      "w": "up",
+      "t0": 51.509,
+      "t1": 51.614
+    },
+    {
+      "w": "from",
+      "t0": 51.614,
+      "t1": 51.719
+    },
+    {
+      "w": "a",
+      "t0": 51.719,
+      "t1": 51.771
+    },
+    {
+      "w": "coma",
+      "t0": 51.771,
+      "t1": 52.106
+    },
+    {
+      "w": "with",
+      "t0": 52.106,
+      "t1": 52.263
+    },
+    {
+      "w": "zero",
+      "t0": 52.263,
+      "t1": 52.587
+    },
+    {
+      "w": "memory",
+      "t0": 52.587,
+      "t1": 52.912
+    },
+    {
+      "w": "of",
+      "t0": 52.912,
+      "t1": 52.974
+    },
+    {
+      "w": "the",
+      "t0": 52.974,
+      "t1": 53.048
+    },
+    {
+      "w": "crash.",
+      "t0": 53.048,
+      "t1": 53.843
+    },
+    {
+      "w": "Would",
+      "t0": 54.344,
+      "t1": 54.448
+    },
+    {
+      "w": "you",
+      "t0": 54.448,
+      "t1": 54.521
+    },
+    {
+      "w": "have",
+      "t0": 54.521,
+      "t1": 54.657
+    },
+    {
+      "w": "survived",
+      "t0": 54.657,
+      "t1": 55.076
+    },
+    {
+      "w": "this?",
+      "t0": 55.076,
+      "t1": 55.432
+    },
+    {
+      "w": "Comment",
+      "t0": 55.432,
+      "t1": 55.746
+    },
+    {
+      "w": "YES",
+      "t0": 55.746,
+      "t1": 56.018
+    },
+    {
+      "w": "or",
+      "t0": 56.018,
+      "t1": 56.122
+    },
+    {
+      "w": "NO.",
+      "t0": 56.122,
+      "t1": 56.813
+    }
+  ],
+  "duration": 57.666666666666664
+}
