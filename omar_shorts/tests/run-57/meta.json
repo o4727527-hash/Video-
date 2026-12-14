@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The 1958 Lituya Bay Mega-Tsunami",
+  "description": "Witness the story of the largest wave ever recorded in modern history. Discover the sheer power of nature in Alaska.\n\nSources: United States Geological Survey Professional Paper 354-C; Alaska Department of Natural Resources",
+  "hashtags": [
+    "#history",
+    "#alaska",
+    "#nature",
+    "#science",
+    "#tsunami"
+  ],
+  "duration_s": 14.1,
+  "publish_ok": true,
+  "qa": {
+    "duration": 14.1,
+    "size_mb": 15.79,
+    "audio_mean_db": -17.2,
+    "caption_frames": "4/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Lituya Bay giant wave, Alaska 1958",
+  "series": "Deadly Disasters",
+  "part": 1,
+  "cta": "series",
+  "folder": "omar_shorts/published/2026-12-14_the-1958-lituya-bay-mega-tsunami",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261214-57/video.mp4"
+}
