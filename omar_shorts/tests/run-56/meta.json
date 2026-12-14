@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Man Who Survived Two Atomic Bombs",
+  "description": "Discover the incredible true story of a man who somehow survived both atomic bombings in 1945. Learn how he lived through unimaginable history.\n\nSources: The Times; BBC History; Historical Archives",
+  "hashtags": [
+    "#history",
+    "#wwii",
+    "#historyfacts",
+    "#mindblowing",
+    "#survival"
+  ],
+  "duration_s": 13.33,
+  "publish_ok": true,
+  "qa": {
+    "duration": 13.33,
+    "size_mb": 16.41,
+    "audio_mean_db": -16.6,
+    "caption_frames": "4/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Tsutomu Yamaguchi survived both atomic bombs, 1945",
+  "series": "Impossible Survivors",
+  "part": 1,
+  "cta": "question",
+  "folder": "omar_shorts/published/2026-12-14_the-man-who-survived-two-atomic-bombs",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261214-56/video.mp4"
+}
