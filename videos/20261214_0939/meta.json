@@ -1,0 +1,20 @@
+{
+  "title": "The Forgotten Greek Pioneer",
+  "description": "A Greek inventor from the 1950s invented a portable water purification system that revolutionized drinking water worldwide, 20 years ahead of his time.",
+  "hashtags": [
+    "#history",
+    "#invention",
+    "#science"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The story appears to be fiction and not based on verified historical events or figures."
+    ]
+  },
+  "duration_seconds": 132.5,
+  "video_url": null,
+  "release_tag": null
+}
