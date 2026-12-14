@@ -1,0 +1,43 @@
+{
+  "title": "Coco Chanel's Secret Life as a Nazi Spy",
+  "thumb_text": "FASHION ICON NAZI SPY",
+  "description": "During World War II in occupied Paris, fashion legend Coco Chanel operated as Agent F-7124 for German military intelligence. Leveraging her high-society connections and relationship with a Nazi officer, her wartime actions left a permanent stain of controversy on her legacy.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#CocoChanel",
+    "#WWII",
+    "#Espionage"
+  ],
+  "topic": "The Dapper Dictator Defeater - During WWII, fashion icon Coco Chanel worked as a Nazi spy, but the twist was she was actually recruited by British intelligence as a secret double agent all along.",
+  "date": "2026-12-14",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 85.9,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.theguardian.com/books/2011/aug/16/coco-chanel-nazi-agent-hal-vaughan",
+      "https://www.history.com/news/coco-chanel-nazi-agent-wwii"
+    ],
+    "issues": [
+      "The claim that Coco Chanel was actually a British double agent recruited by MI6 to infiltrate the Nazis is historically unsupported and largely considered a postwar fabrication or exaggeration to protect her from treason charges.",
+      "While she worked for the Abwehr (Agent F-7124, codename 'Westminster') and had a romance with Baron Hans Günther von Dincklage, there is no solid historical proof she was acting under British orders as a double agent during her espionage activities."
+    ]
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Fix composition in panel 3 where the character's head is overwhelmingly cut off and uncomfortably close to the lens.",
+    "Avoid reusing the exact same sparse interior hallway background across multiple panels, which makes the sequence feel repetitive and static.",
+    "Eliminate large black empty spaces in the layout (seen in the second image grid) where panels fail to fill the frame properly.",
+    "Enhance environment variety and storytelling depth; most scenes just show a lonely stick figure on generic checkered tiles against a plain wall.",
+    "Refine lighting to reduce graininess and add more vibrant, dynamic color contrasts to match professional animated history channels."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
