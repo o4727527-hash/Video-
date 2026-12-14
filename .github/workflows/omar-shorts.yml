@@ -2,8 +2,9 @@ name: Here we go 2027
 
 on:
   schedule:
-    # three videos a day, started 30 minutes before the US-audience posting slots (Morocco time, UTC+1): published about 17:00, 21:00 and 01:00
-    - cron: "30 15,19,23 * * *"
+    # three videos a day. Each run starts 45 minutes early (rendering takes ~20 min) and the publish job waits for the exact slot:
+    # 17:00, 21:00 and 01:00 Morocco time (UTC+1 = 16:00, 20:00 and 00:00 UTC)
+    - cron: "15 15,19,23 * * *"
   workflow_dispatch:
     inputs:
       publish:
@@ -89,7 +90,7 @@ jobs:
   publish:
     needs: render
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -105,6 +106,15 @@ jobs:
           { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
             pip install -q numpy
             python omar_shorts/make.py finish
+            if [ "$PUBLISH" = "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then   # hold the video until its exact slot
+              TS=$(date -u -d "$(gh api repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID --jq .run_started_at)" +%s)
+              D0=$(( TS / 86400 * 86400 )); BEST=""; BD=0
+              for c in $((D0-14400)) $D0 $((D0+57600)) $((D0+72000)) $((D0+86400)); do
+                d=$(( c - TS - 1800 )); d=${d#-}; if [ -z "$BEST" ] || [ $d -lt $BD ]; then BEST=$c; BD=$d; fi
+              done
+              W=$(( BEST - $(date -u +%s) )); [ $W -gt 3600 ] && W=3600
+              if [ $W -gt 0 ]; then echo "waiting ${W}s for the posting slot"; sleep $W; fi
+            fi
             TAG="omar-$(date -u +%Y%m%d)-${{ github.run_number }}"
             FLAG=""; [ "$PUBLISH" = "true" ] || FLAG="--prerelease"
             gh release create "$TAG" _omar/video.mp4 $FLAG --title "$(jq -r .title _omar/meta.json)" --notes "Omar's YouTube shorts"
