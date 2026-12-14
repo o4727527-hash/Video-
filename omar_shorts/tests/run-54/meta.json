@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Metric Mix-Up That Destroyed a Mars Probe",
+  "description": "Discover how a simple unit mismatch caused a multi-million dollar spacecraft to burn up in the Martian atmosphere. This rapid narration breaks down the historic 1999 navigation disaster.\n\nSources: NASA Mishap Investigation Board Report; Jet Propulsion Laboratory Archives",
+  "hashtags": [
+    "#space",
+    "#history",
+    "#nasa",
+    "#science",
+    "#engineering"
+  ],
+  "duration_s": 13.6,
+  "publish_ok": true,
+  "qa": {
+    "duration": 13.6,
+    "size_mb": 12.63,
+    "audio_mean_db": -17.6,
+    "caption_frames": "4/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Mars Climate Orbiter unit mix-up, 1999",
+  "series": "Deadly Disasters",
+  "part": 1,
+  "cta": "series",
+  "folder": "omar_shorts/published/2026-12-14_the-metric-mix-up-that-destroyed-a-mars-probe",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261214-54/video.mp4"
+}
