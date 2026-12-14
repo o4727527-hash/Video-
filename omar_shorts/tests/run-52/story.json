@@ -1,0 +1,592 @@
+{
+  "title": "The Unsinkable Woman Who Survived Three Disasters",
+  "description": "Discover the incredible true story of Violet Jessop, a stewardess who survived three major ship collisions. Learn how she lived through history's most famous maritime disasters.",
+  "hashtags": [
+    "#history",
+    "#titanic",
+    "#truehistory",
+    "#survival",
+    "#shorts"
+  ],
+  "sources": [
+    "Titanic Survivor: The Memoirs of Violet Jessop",
+    "Encyclopedia Titanica"
+  ],
+  "sentences": [
+    "How did one woman survive three massive ship disasters?",
+    "Violet Jessop worked as a stewardess on giant ocean liners.",
+    "She lived during the early twentieth century era of luxury travel.",
+    "Her first disaster happened when her ship collided with a warship in 1911.",
+    "The vessel suffered a massive hole but managed to stay afloat.",
+    "Next she boarded the most famous doomed liner in history.",
+    "That ship struck an iceberg and over 1500 people died.",
+    "She escaped into a life raft and watched the vessel sink.",
+    "But the worst part was yet to come.",
+    "During the next global conflict she served on a hospital ship.",
+    "Her third vessel struck a hidden mine and rapidly went down.",
+    "She jumped into the water and survived a severe head injury.",
+    "Luckily she made it safely to the rescue boats.",
+    "Unluckily she still chose to keep working at sea.",
+    "Her life was like dodging falling bricks while standing in a hurricane.",
+    "She eventually retired after working on passenger ships for 42 years.",
+    "Would you have survived this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Violet Jessop survived the Olympic, the Titanic and the Britannic",
+  "series": "Impossible Survivors",
+  "part": 1,
+  "cta": "question",
+  "hook_formula": "question",
+  "test": true,
+  "worlds": [
+    {
+      "place": "field",
+      "time": "day",
+      "sky": null,
+      "props": [
+        {
+          "kind": "tree",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 3,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": null,
+      "props": [
+        {
+          "kind": "lamp",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "far",
+          "count": 3,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "island",
+      "time": "golden",
+      "sky": null,
+      "props": [
+        {
+          "kind": "palm",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Hero",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "hat_color": "#e2453c",
+      "jacket": "#3f6fb5",
+      "pants": "#3b3f52",
+      "boots": "#4a3426",
+      "glasses": false,
+      "patch": false,
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Friend",
+      "skin": 1,
+      "build": "stout",
+      "hat": "tophat",
+      "jacket": "#8c3b4a",
+      "pants": "#3b3f52",
+      "boots": "#4a3426",
+      "glasses": true,
+      "patch": false,
+      "stripe": null,
+      "beard": null,
+      "moustache": "#4a3020",
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.65,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "How did one woman survive three massive ship"
+    },
+    {
+      "start": 2.65,
+      "end": 5.173,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "disasters? Violet Jessop"
+    },
+    {
+      "start": 5.173,
+      "end": 7.198,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "worked as a stewardess on giant ocean"
+    },
+    {
+      "start": 7.198,
+      "end": 9.832,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "liners. She lived during the early"
+    },
+    {
+      "start": 9.832,
+      "end": 12.833333333333334,
+      "world": 1,
+      "camera": "low",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "twentieth century era of luxury travel."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.445,
+      "t1": 0.695,
+      "text": "How did"
+    },
+    {
+      "t0": 0.695,
+      "t1": 1.22,
+      "text": "one woman"
+    },
+    {
+      "t0": 1.22,
+      "t1": 1.945,
+      "text": "survive three"
+    },
+    {
+      "t0": 1.945,
+      "t1": 2.62,
+      "text": "massive ship"
+    },
+    {
+      "t0": 2.62,
+      "t1": 4.1,
+      "text": "disasters?"
+    },
+    {
+      "t0": 4.393,
+      "t1": 5.143,
+      "text": "Violet Jessop"
+    },
+    {
+      "t0": 5.143,
+      "t1": 5.556,
+      "text": "worked as"
+    },
+    {
+      "t0": 5.556,
+      "t1": 6.218,
+      "text": "a stewardess"
+    },
+    {
+      "t0": 6.218,
+      "t1": 6.793,
+      "text": "on giant"
+    },
+    {
+      "t0": 6.793,
+      "t1": 8.423,
+      "text": "ocean liners."
+    },
+    {
+      "t0": 8.715,
+      "t1": 9.14,
+      "text": "She lived"
+    },
+    {
+      "t0": 9.14,
+      "t1": 9.465,
+      "text": "during the"
+    },
+    {
+      "t0": 9.465,
+      "t1": 10.277,
+      "text": "early twentieth"
+    },
+    {
+      "t0": 10.277,
+      "t1": 11.015,
+      "text": "century era"
+    },
+    {
+      "t0": 11.015,
+      "t1": 11.565,
+      "text": "of luxury"
+    },
+    {
+      "t0": 11.565,
+      "t1": 12.82,
+      "text": "travel."
+    }
+  ],
+  "words": [
+    {
+      "w": "How",
+      "t0": 0.475,
+      "t1": 0.588
+    },
+    {
+      "w": "did",
+      "t0": 0.588,
+      "t1": 0.725
+    },
+    {
+      "w": "one",
+      "t0": 0.725,
+      "t1": 0.95
+    },
+    {
+      "w": "woman",
+      "t0": 0.95,
+      "t1": 1.25
+    },
+    {
+      "w": "survive",
+      "t0": 1.25,
+      "t1": 1.712
+    },
+    {
+      "w": "three",
+      "t0": 1.712,
+      "t1": 1.975
+    },
+    {
+      "w": "massive",
+      "t0": 1.975,
+      "t1": 2.413
+    },
+    {
+      "w": "ship",
+      "t0": 2.413,
+      "t1": 2.65
+    },
+    {
+      "w": "disasters?",
+      "t0": 2.65,
+      "t1": 3.85
+    },
+    {
+      "w": "Violet",
+      "t0": 4.423,
+      "t1": 4.798
+    },
+    {
+      "w": "Jessop",
+      "t0": 4.798,
+      "t1": 5.173
+    },
+    {
+      "w": "worked",
+      "t0": 5.173,
+      "t1": 5.473
+    },
+    {
+      "w": "as",
+      "t0": 5.473,
+      "t1": 5.586
+    },
+    {
+      "w": "a",
+      "t0": 5.586,
+      "t1": 5.686
+    },
+    {
+      "w": "stewardess",
+      "t0": 5.686,
+      "t1": 6.248
+    },
+    {
+      "w": "on",
+      "t0": 6.248,
+      "t1": 6.461
+    },
+    {
+      "w": "giant",
+      "t0": 6.461,
+      "t1": 6.823
+    },
+    {
+      "w": "ocean",
+      "t0": 6.823,
+      "t1": 7.198
+    },
+    {
+      "w": "liners.",
+      "t0": 7.198,
+      "t1": 8.173
+    },
+    {
+      "w": "She",
+      "t0": 8.745,
+      "t1": 8.87
+    },
+    {
+      "w": "lived",
+      "t0": 8.87,
+      "t1": 9.17
+    },
+    {
+      "w": "during",
+      "t0": 9.17,
+      "t1": 9.382
+    },
+    {
+      "w": "the",
+      "t0": 9.382,
+      "t1": 9.495
+    },
+    {
+      "w": "early",
+      "t0": 9.495,
+      "t1": 9.832
+    },
+    {
+      "w": "twentieth",
+      "t0": 9.832,
+      "t1": 10.307
+    },
+    {
+      "w": "century",
+      "t0": 10.307,
+      "t1": 10.77
+    },
+    {
+      "w": "era",
+      "t0": 10.77,
+      "t1": 11.045
+    },
+    {
+      "w": "of",
+      "t0": 11.045,
+      "t1": 11.17
+    },
+    {
+      "w": "luxury",
+      "t0": 11.17,
+      "t1": 11.595
+    },
+    {
+      "w": "travel.",
+      "t0": 11.595,
+      "t1": 12.57
+    }
+  ],
+  "duration": 12.833333333333334
+}
