@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Trapped in the Antarctic Ice: The Endurance Survival Story",
+  "description": "In 1914, an expedition to cross Antarctica turned into an epic fight for survival when pack ice crushed their ship. Discover how 28 men survived against all odds in the frozen ocean.\n\nSources: Encyclopaedia Britannica - Imperial Trans-Antarctic Expedition; South Polar Times - Ernest Shackleton Endurance Expedition",
+  "hashtags": [
+    "#history",
+    "#expedition",
+    "#survival",
+    "#antarctica",
+    "#shackleton"
+  ],
+  "duration_s": 57.7,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.7,
+    "size_mb": 38.0,
+    "audio_mean_db": -17.9,
+    "caption_frames": "21/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Shackleton's Endurance expedition, 1914",
+  "series": "Impossible Survivors",
+  "part": 2,
+  "cta": "question",
+  "folder": "omar_shorts/published/2026-12-14_trapped-in-the-antarctic-ice-the-endurance-surviva",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261214-61/video.mp4"
+}
