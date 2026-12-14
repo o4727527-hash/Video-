@@ -84,5 +84,7 @@ def check(video, story, quick=False, size=(1080, 1920), expect=(55.0, 60.0)):
     info["caption_frames"] = f"{with_caps}/{len(ok)}"
     if ok and with_caps < 0.75 * len(ok):
         issues.append(f"captions missing in too many shots ({with_caps}/{len(ok)})")
+    if story.get("director_fallback"):
+        issues.append("the AI director failed, so the generic visuals were used (not good enough to publish)")
     info["shots"] = len(shots)
     return issues, info

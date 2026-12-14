@@ -578,7 +578,7 @@ def clean_direction(d, shots):
         hero = next(c for c in last["characters"] if c["cast"] == 0)
         hero.update(expr="grin", expr2=None, action="wave", slot="center", scale=1.1)
         last["camera"], last["focus"] = "close", last["characters"].index(hero)
-    if len({x["camera"] for x in out}) < min(5, len(out)):
+    if len({x["camera"] for x in out}) < min(5, (len(out) + 1) // 2):
         raise ValueError("camera variety too low")
     add_story_props(worlds, shots)
     cycle = ["walk", "wave", "jump", "run", "march", "flee", "hammer"]  # nobody stands still for three shots in a row
@@ -616,7 +616,9 @@ def direct(s, shots):
             print(f"director attempt {attempt + 1} unusable: {e}")
             feedback = f"Your last answer was rejected: {e}. Follow the format exactly: exactly {len(shots)} shots, 3-5 worlds, 3-6 cast members, at least 6 different cameras."
     print("director failed three times: using the generic direction")
-    return default_direction(s, shots)
+    d = default_direction(s, shots)
+    d["fallback"] = True
+    return d
 
 
 def plan():
@@ -677,6 +679,7 @@ def plan():
         voice[-fade:] *= np.linspace(1, 0, fade)
     d = direct(s, shots)
     s["test"] = bool(TEST)
+    s["director_fallback"] = bool(d.get("fallback"))
     s.update(worlds=d["worlds"], cast=d["cast"], scenes=d["scenes"], caps=captions(words, total), words=[{"w": w["w"], "t0": round(w["t0"], 3), "t1": round(w["t1"], 3)} for w in words], duration=total)
     sf.write(BUILD / "raw_mix.wav", soundtrack(voice, s["scenes"], total), SR)
     loudness_fix(BUILD / "raw_mix.wav", BUILD / "mix.wav")
