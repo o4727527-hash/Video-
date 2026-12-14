@@ -1,0 +1,43 @@
+{
+  "title": "The Astronomer With a Gold Nose & Drunk Moose",
+  "thumb_text": "The Drunk Moose",
+  "description": "16th-century astronomer Tycho Brahe wore a metal prosthetic nose after losing it in a sword duel over math. His eccentric life also included a pet moose that tragically died after getting drunk on beer.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#TychoBrahe",
+    "#HistoricalCuriosities"
+  ],
+  "topic": "The Astronomer With a Metal Nose - Tycho Brahe lost his nose in a sword duel and wore an intricate prosthetic made of gold and silver, but the twist is that his pet moose died by falling down the stairs after getting excessively drunk on beer.",
+  "date": "2026-12-14",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 63.6,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.britannica.com/biography/Tycho-Brahe",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964344/"
+    ],
+    "issues": [
+      "The duel in 1566 was over a mathematical formula, but historical accounts generally attribute the dispute to a disagreement over mathematical formulas and scholarly matters, though specific details vary.",
+      "The exact composition of the prosthetic nose is debated; while popular myth says gold, chemical analysis of his remains suggests a brass/copper-zinc alloy rather than copper, silver, and gold.",
+      "The moose's death is said to have occurred at Landskrona, but historical anecdotes place the event during his time at Hven or related travels, and the exact location of the fatal staircase fall is debated."
+    ]
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "The environment is extremely sparse, flat, and repetitive with untextured grey walls and floors.",
+    "Lighting is very dark, dull, and lacks dynamic range or colorful atmosphere.",
+    "Camera framing is often too distant, leaving the character tiny and lost in the large empty room in several shots.",
+    "The character model suffers from disconnected limbs and lacks rich detailing or polished texturing.",
+    "Subtitles are awkwardly placed and overlap directly with the action or floor."
+  ],
+  "preview_score": 3.0,
+  "publish_ok": false
+}
