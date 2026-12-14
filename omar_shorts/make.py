@@ -9,7 +9,7 @@ BUILD = ROOT / "_omar"
 FPS, SR = 30, 48000
 SKILL_ID = "1rDePY--RS8wKfg7uHtXH4aNpKm6FRxg4"
 PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island"]
-CAMERAS = ["wide", "medium", "close", "extreme_close", "low", "high", "orbit", "push", "pull", "whip", "pov", "side"]
+CAMERAS = ["wide", "medium", "medium_close", "close", "extreme_close", "low", "high", "orbit", "push", "pull", "whip", "pov", "side", "over_shoulder", "three_quarter", "crane_down", "tilt_up"]
 ACTIONS = ["stand", "walk", "march", "jump", "fall", "run", "flee", "wave", "sit", "hammer", "cheer", "panic", "point", "shrug", "clasp"]
 FXS = ["none", "burst", "stars", "puff", "splash", "ring", "boom", "smoke"]
 EXPRS = ["neutral", "stern", "grin", "laugh", "whistle", "nervous", "shock", "relief", "dazed", "pained", "smile"]
@@ -424,7 +424,7 @@ Return ONE JSON object: {{
 "worlds": [3 to 5 worlds that fit the story's real places, each {{"place": one of {PLACES}, "time": "day" or "golden" (bright saturated daylight like a premium cartoon; never night or dusk),
    "sky": optional {{"top": "#hex", "mid": "#hex", "hor": "#hex"}} (a stormy, warm or cold mood),
    "props": [8 to 12 of {{"kind": one of {PROPS}, "zone": one of {ZONES}, "count": 1 to 6, "scale": 0.6 to 2.0, "color": optional "#hex", "color2": optional "#hex", "label": optional text up to 12 letters for crate, barrel, sign, hut, tank}}]}}],
-"cast": [3 to 6 characters of the story with strong different silhouettes, each {{"name": "...", "jacket": "#hex", "pants": "#hex", "boots": "#hex", "skin": 0 to 3, "build": one of {BUILDS},
+"cast": [4 to 6 characters of the story with strong different silhouettes, each {{"name": "...", "jacket": "#hex", "pants": "#hex", "boots": "#hex", "skin": 0 to 3, "build": one of {BUILDS},
    "hat": one of {HATS}, "hat_color": optional "#hex", "stripe": optional "#hex" (striped shirt), "beard": optional "#hex", "moustache": optional "#hex", "glasses": optional true, "patch": optional true, "scarf": optional "#hex", "apron": optional "#hex"}}],
 "shots": [exactly {len(shots)} items in order, each {{"world": index into worlds, "camera": one of {CAMERAS}, "foreground": optional prop kind seen big at the lens edge (pov shots: "cannon", "barrel", "crate"...),
    "focus": optional index into this shot's characters, "fx": one of {FXS} (a hit or reaction effect on the key moment, "none" for calm shots), "fx_at": 0.1 to 0.8, "shake": optional 0 to 1 for impacts,
@@ -434,8 +434,8 @@ Return ONE JSON object: {{
 HOOK RULE: the hook is spoken AND shown in the first 3 seconds (shots 0 and 1): a shocked face in close, extreme_close or push together with the shocking image of the event (the blast, the flood, the wreck) and a hit effect and sound in shot 0; a hook that is only heard loses half the viewers.
 ENDING RULE: the very last shot is the hero (cast index 0) in close, grinning and waving at the lens, as he says the closing call to action; the same hero ends every video.
 Rules: worlds, characters and props must come from the story (a ship story gets a deck, cannons, barrels with labels like GUNPOWDER, sea stacks and a far ship; a lab story gets tanks and signs). Prefer outdoor or place-specific worlds (a launch pad = field or desert with a rocket and tanks, a harbour = harbor with dock and ships); use "room" only for real indoor scenes and then fill it with computer, shelf, whiteboard (with a short label), table, lamp. Never leave a background empty: always put far scenery (far, far_left, far_right) in every world.
-Change the camera on every consecutive shot and use at least 6 different cameras; use close or extreme_close for reactions, at least one pov in every seven shots with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
-Make every world DENSE like a game set: at least 9 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
+Change the camera AND the shot size on every consecutive shot, with at least 8 different cameras across the video, mixing sizes (wide, medium, medium_close, close, extreme_close) and moves; use over_shoulder when two characters talk, tilt_up for a heroic or threatening low angle, crane_down for a reveal of the scene, three_quarter for a slow arc around the action; use close or extreme_close for reactions, at least one pov in every seven shots with a foreground prop for the moment something is fired or thrown, whip for sudden action, push for rising tension, pull for reveals.
+Make every world DENSE like a game set: at least 12 props in the near zones (left, right, left_back, right_back, back) around the action, with counts of 2 to 4 for barrels, crates, trees, rocks, lamps, plus 3 to 5 far props. Use 2 to 4 characters in almost every shot (a crowd, a rival, a bystander reacting); one character only for a close-up.
 Keep one hero character (same cast index) recurring through the story. Put the sound effect exactly on the visual hit (fx_at and sfx.at close together). Match expressions and actions to the words: the characters are rigged, so use cheer, panic, point, shrug, clasp, jump, run and flee for real physical acting, and vary actions between consecutive shots."""
 
 
@@ -479,11 +479,12 @@ def clean_direction(d, shots):
         sky = w.get("sky") if isinstance(w.get("sky"), dict) else None
         sky = {k: hexv(sky.get(k)) for k in ("top", "mid", "hor")} if sky and all(hexv(sky.get(k)) for k in ("top", "mid", "hor")) else None
         near = sum(p["count"] for p in props if not p["zone"].startswith("far") and p["zone"] != "scatter")
-        if near < 9:
+        if near < 12:
             fill = {"ship": ["barrel", "crate", "cannon", "chest"], "island": ["palm", "rock", "crate", "barrel"], "town": ["lamp", "bench", "crate", "barrel"], "harbor": ["crate", "barrel", "dock", "lamp"],
                     "room": ["computer", "shelf", "whiteboard", "table", "lamp"], "desert": ["rock", "tent", "crate", "cart"], "snow": ["tree", "rock", "campfire", "crate"]}.get(w.get("place"), ["tree", "rock", "fence", "hay"])
             for j, zn in enumerate(["left", "right", "left_back", "right_back", "back"]):
                 props.append({"kind": fill[j % len(fill)], "zone": zn, "count": 2, "scale": 1.0, "color": None, "color2": None, "label": None})
+            props.append({"kind": fill[0], "zone": "scatter", "count": 3, "scale": 0.9, "color": None, "color2": None, "label": None})
         if not any(p["zone"].startswith("far") for p in props):
             props.append({"kind": "sea_stack" if w.get("place") in ("island", "ship", "harbor") else "tree", "zone": "far", "count": 5, "scale": 1.0, "color": None, "color2": None, "label": None})
         lum = lambda h: (int(h[1:3], 16) * 0.3 + int(h[3:5], 16) * 0.59 + int(h[5:7], 16) * 0.11)
@@ -528,9 +529,9 @@ def clean_direction(d, shots):
         fx_at = num(r.get("fx_at"), 0.1, 0.8, 0.4)
         if fx != "none" and not any(e["kind"] == auto[fx] or e["kind"] in ("boom", "explosion", "cannon") for e in sfx):
             sfx.append({"kind": auto[fx], "at": fx_at})
-        if len(chars) < 3 and cam in ("wide", "medium", "side", "high", "orbit", "pull", "push") and len(cast) > 2:  # background extras like the crowd in the reference
+        if len(chars) < (4 if cam in ("wide", "high", "orbit", "crane_down", "pull") else 3) and cam in ("wide", "medium", "side", "high", "orbit", "pull", "push", "crane_down", "three_quarter", "medium_close") and len(cast) > 2:  # background extras like the crowd in the reference
             used_ci = {c["cast"] for c in chars}
-            for ci in [i for i in range(len(cast)) if i not in used_ci][: 3 - len(chars)]:
+            for ci in [i for i in range(len(cast)) if i not in used_ci][: (4 if cam in ("wide", "high", "orbit", "crane_down", "pull") else 3) - len(chars)]:
                 chars.append({"cast": ci, "expr": EXPRS[(len(out) + ci) % len(EXPRS)], "expr2": None, "action": ["wave", "cheer", "stand", "shrug"][(len(out) + ci) % 4], "slot": ["back_left", "back_right", "back"][len(chars) % 3], "scale": 0.8})
         if not any(e["at"] < 0.12 and e["kind"] == "whoosh" for e in sfx) and cam in ("whip", "push", "pull", "orbit"):
             sfx.append({"kind": "whoosh", "at": 0.0})
