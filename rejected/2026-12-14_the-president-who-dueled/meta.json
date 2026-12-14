@@ -1,0 +1,41 @@
+{
+  "title": "The US President Who Calmly Committed Murder in a Duel",
+  "thumb_text": "The President Who Dueled",
+  "description": "Before the White House, Andrew Jackson survived a bullet to the chest in a brutal duel, stayed upright, and calmly shot his opponent dead. He carried that same bullet near his heart for the rest of his life.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#AndrewJackson",
+    "#USHistory",
+    "#WildWest"
+  ],
+  "topic": "The President Who Dueled - Andrew Jackson fought a bullet-shattered duel where he calmly took a fatal shot, then calmly murdered his opponent in return.",
+  "date": "2026-12-14",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 73.4,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "Library of Congress - Andrew Jackson's duel with Charles Dickinson",
+      "Tennessee Historical Society records on the Jackson-Dickinson duel"
+    ],
+    "issues": [
+      "The duel took place in Logan County, Kentucky, which is incorrect; it actually took place near the Red River in Logan County, Kentucky? No, the duel occurred in Todd County, Kentucky (historically part of Logan County at the time, but commonly cited as Logan County or near Nashville, Tennessee; specifically on the banks of the Red River in Logan County, now Todd County). Let's check the date: May 30, 1806 is correct.",
+      "Saying Jackson 'calmly murdered his opponent' is sensationalized; it was a legal duel under the code duello, though deadly.",
+      "The bullet did not lodge 'dangerously close to his heart' (it lodged in his chest/ribs and stayed there, but historians debate the exact proximity to the heart, though it remained in his chest for life).",
+      "Blood filling his shoes is a well-known anecdote from the event, but often dramatized."
+    ]
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Frame 3 character is severely cut off at the head and torso.",
+    "Frame 4 and Frame 8 feature ghosting artifacts / motion blur trails that look like rendering glitches rather than smooth animation.",
+    "Frame 5 character is rendered too small in the frame, losing detail.",
+    "Captions include punctuation marks like hyphens and commas which disrupt the clean single-word visual style."
+  ],
+  "publish_ok": false
+}
