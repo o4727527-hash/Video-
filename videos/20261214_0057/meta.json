@@ -1,0 +1,23 @@
+{
+  "title": "The Great Maize Hunt",
+  "description": "In 1580, a Spanish expedition led by Francisco Vázquez de Coronado traveled across the American Southwest in search of the legendary ‘Quitzón River’ and, by extension, the Seven Cities of Gold. What they found instead was the Aztec civilization of central Mexico, where they encountered the Aztecs, the Mayans, and the Olmecs.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The Spanish explorers did not set out from Granada, following a map of the Iberian Peninsula.",
+      "There is no 'Quitzón River' in history, and there is no evidence of Spanish explorers discovering it.",
+      "The 'Great Maize Hunt' is an invention and cannot be verified or fixed.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 183.8,
+  "video_url": null,
+  "release_tag": null
+}

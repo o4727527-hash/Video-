@@ -1,0 +1,1159 @@
+{
+  "title": "The Great Maize Hunt",
+  "description": "In 1580, a Spanish expedition led by Francisco Vázquez de Coronado traveled across the American Southwest in search of the legendary ‘Quitzón River’ and, by extension, the Seven Cities of Gold. What they found instead was the Aztec civilization of central Mexico, where they encountered the Aztecs, the Mayans, and the Olmecs.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime"
+  ],
+  "cast": [
+    {
+      "id": "explorer",
+      "color": "#CC5500",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "aztec",
+      "color": "#1F7A7A",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "mayan",
+      "color": "#2E4A9E",
+      "hat": "tophat",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The Spanish explorers set out from Granada, following a map of the Iberian Peninsula.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Led by Gonzalo Álvarez de Pineda, they crossed the Atlantic Ocean.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a quest to find the legendary Quitzón River, they ventured into the unknown.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Everywhere they went, they encountered the Aztecs, the Mayans, and the Olmecs.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Each culture, rich with history and culture, was a new challenge and a window into the past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their journey was not just physical; it was a journey of the mind, a quest for knowledge and understanding.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As they explored the lands, they discovered not just rivers, but entire civilizations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "aztec",
+          "action": "idle",
+          "from": [
+            1,
+            0,
+            -2
+          ],
+          "to": [
+            1,
+            0,
+            -2
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "mayan",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confident"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 78
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Everywhere they went, they hoped to find clues, maps, or signs of the mythical river.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "carry",
+          "from": [
+            -1,
+            0,
+            -2
+          ],
+          "to": [
+            1,
+            0,
+            -2
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "aztec",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            -2
+          ],
+          "to": [
+            -1,
+            0,
+            -2
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "mayan",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1492"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Yet, the quest was never truly abandoned. Their spirit of discovery remained strong, fueling their journey.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "juggle",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "passionate"
+        },
+        {
+          "id": "aztec",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "reflective"
+        },
+        {
+          "id": "mayan",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "text": "The Spanish Explorers"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Through their relentless pursuit, the Spanish explorers uncovered the true history of the Americas.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "aztec",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "mayan",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "whip_pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 397
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Their story, though lost to time, lives on in the annals of history and continues to inspire those who seek to understand the past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "salute",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "resolute"
+        },
+        {
+          "id": "aztec",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            -2
+          ],
+          "to": [
+            -2,
+            0,
+            -2
+          ],
+          "emotion": "annoyed"
+        },
+        {
+          "id": "mayan",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1519"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Yet, as they set out on this journey, they knew that the Quitzón River was but a distant dream, a mythical place that would forever remain elusive.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            -2
+          ],
+          "to": [
+            1,
+            0,
+            -2
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "aztec",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -2
+          ],
+          "to": [
+            1,
+            0,
+            -2
+          ],
+          "emotion": "reflective"
+        },
+        {
+          "id": "mayan",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confident"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "text": "The Lost River"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Each step forward, each encounter with the past, was a step towards a greater understanding of the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Yet, the true purpose of their journey, the reason behind their quest, was to uncover the remnants of the ancient civilizations that once thrived in the Americas.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the vast expanse between them and the Quitzón River, the explorers were determined to find it.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Each tribe they encountered had its own tales of the ancient civilization that once ruled the land.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tilt"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2023"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Aztecs, with their impressive pyramids and sharp barbels, had their own version of history.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 2
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Mayans, with their brilliant calendar and intricate hieroglyphs, had crafted their own world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Olmecs, with their mysterious artifacts and vibrant murals, had left behind a legacy that was yet to be explored.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "However, their real goal was to find the legendary Quitzón River.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the explorers' intentions, they were met with the remnants of an ancient civilization.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Before they could uncover the great maize hunt, they were faced with the rich tapestry of the Aztecs, Mayans, and Olmecs.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite their quest, they found themselves immersed in the ruins of a past civilization, eager to learn from its wisdom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "True to their Spanish legacy, the explorers were eager to explore the wonders of the Americas.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They continued their journey, marveling at the artifacts and ruins, eager to understand the secrets of the past.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "aztec",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "mayan",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The explorers soon realized that they were not alone in this vast, ancient land.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "aztec",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "mayan",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 10000
+        }
+      ]
+    },
+    {
+      "text": "In the heart of the jungle, they discovered the first traces of maize cultivation, a testament to the ingenuity of the Aztecs, Mayans, and Olmecs.",
+      "world": "camp",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "aztec",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "mayan",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their findings revealed that these ancient civilizations thrived on a diet rich in maize, symbolizing their resilience and the continuous evolution of agriculture.",
+      "world": "palace",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "aztec",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "mayan",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "text": "Ancient Civilizations"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, their stories are preserved in the misty jungles, reminding us of the remarkable legacy that shaped the Americas.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "explorer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "aztec",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "mayan",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1234567890
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}
