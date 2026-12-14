@@ -1,40 +1,40 @@
-Setting up librubberband3:amd64 (4.0.0+dfsg-2ubuntu1) ...
-Setting up libswresample6:amd64 (7:8.0.1-3ubuntu2) ...
-Setting up libjack-jackd2-0:amd64 (1.9.22~dfsg-5build1) ...
-Setting up libsord-0-0:amd64 (0.16.20-1) ...
-Setting up libsratom-0-0:amd64 (0.6.20-1) ...
-Setting up libsndfile1:amd64 (1.2.2-4ubuntu0.26.04.2) ...
-Setting up liblilv-0-0:amd64 (0.26.2-1) ...
-Setting up libpulse0:amd64 (1:17.0+dfsg1-2ubuntu4) ...
-Setting up libspa-0.2-modules:amd64 (1.6.2-1ubuntu1.3) ...
-Setting up libavcodec62:amd64 (7:8.0.1-3ubuntu2) ...
-Setting up libpcaudio0:amd64 (1.3-1build1) ...
-Setting up libpipewire-0.3-0t64:amd64 (1.6.2-1ubuntu1.3) ...
-Setting up libsdl2-classic:amd64 (2.32.10+dfsg-6) ...
-Setting up libavformat62:amd64 (7:8.0.1-3ubuntu2) ...
-Setting up libespeak-ng1:amd64 (1.52.0+dfsg-5build1) ...
-Setting up libavfilter11:amd64 (7:8.0.1-3ubuntu2) ...
-Setting up espeak-ng (1.52.0+dfsg-5build1) ...
-Setting up libsdl2-2.0-0:amd64 (2.32.10+dfsg-6) ...
-Setting up libavdevice62:amd64 (7:8.0.1-3ubuntu2) ...
-Setting up ffmpeg (7:8.0.1-3ubuntu2) ...
-Processing triggers for man-db (2.13.1-1build1) ...
-Not building database; man-db/auto-update is not 'true'.
-Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
-
-Running kernel seems to be up-to-date.
-
-Restarting services...
-
-Service restarts being deferred:
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 144 words in 17 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 214 words in 19 sentences; . Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 158 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 165 words in 17 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 181 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 171 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Year Without a Summer, 1816 - Your last draft was rejected: 114 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Year Without a Summer, 1816 - Your last draft was rejected: 158 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Year Without a Summer, 1816 - Your last draft was rejected: 144 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Air Canada Flight 143 lost fuel in July 1983, but it departed from Montreal heading to Edmonton (via Ottawa).']
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+attempt 1: speed 1.51, retrying
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 159 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 154 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 152 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 135 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Victor Lustig sold the Eiffel Tower twice, 1925 - Your last draft was rejected: 168 words in 17 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Lustig fled to Vienna immediately after the first scam, but he actually fled to Switzerland (specifically Bern).', 'Lustig did not return to Paris weeks later to repeat the scam; he attempted it about a month later after returning from Vienna, not Paris.', 'Lustig did not use 47 fake passports; historical accounts typically note he used multiple aliases, but 47 fake passports is an exaggeration not supported by factual history.']
+fact-check: ['Victor Lustig did not demand heavy bribes for winning a fake auction; he solicited bribes/bids to sell the tower for scrap metal and took a bribe from a single primary victim, Andre Poisson.', 'Lustig did not flee to Switzerland with the stolen bags; he fled to Vienna, Austria.', 'Lustig was not finally arrested abroad by police in a way that implies he was caught for the Eiffel Tower scam after repeating it; he was arrested later in the US for counterfeiting.', 'Selling the landmark twice is factually incorrect as he only successfully pulled off the sale once, though he attempted it a second time.']
+fact-check: ["Lustig fled to Vienna, Austria-Hungary (or Austria), but specifically he fled to Vienna. However, the ransom was not a 'ransom' it was a bribe/payment, and he fled to Vienna. More importantly, his main victim (Andre Poisson) did not stay completely silent out of sheer embarrassment—Poisson went to the police immediately, which is how the authorities found out."]
+rejected topic: Victor Lustig sold the Eiffel Tower twice, 1925
+Year Without a Summer, 1816 - Your last draft was rejected: 110 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Year Without a Summer, 1816 - Your last draft was rejected: 154 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Year Without a Summer, 1816 - Your last draft was rejected: 158 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Gimli Glider fuel mix-up, 1983 - Your last draft was rejected: 150 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Gimli Glider fuel mix-up, 1983 - Your last draft was rejected: 174 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Gimli Glider fuel mix-up, 1983 - Your last draft was rejected: 178 words in 17 sentences; the hook has 13 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Moon Hoax, 1835 - Your last draft was rejected: 130 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Moon Hoax, 1835 - Your last draft was rejected: 206 words in 17 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
+Great Moon Hoax, 1835 - Your last draft was rejected: 142 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Smog of London, 1952 - Your last draft was rejected: 130 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Smog of London, 1952 - Your last draft was rejected: 164 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Smog of London, 1952 - Your last draft was rejected: 144 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 No story passed the fact-check today; nothing will be published.
