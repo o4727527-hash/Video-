@@ -1,0 +1,36 @@
+{
+  "title": "Man Flew a Lawn Chair to 16,000 Feet!",
+  "thumb_text": "16,000 Feet Lawn Chair",
+  "description": "In 1982, truck driver Larry Walters attached 45 weather balloons to a patio chair and unexpectedly shot up to 16,000 feet into commercial airspace. After popping balloons to descend, he landed in power lines and faced FAA safety violations. The famous stunt turned him into a cultural icon and launched his career as a motivational speaker.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#LawnchairLarry",
+    "#AviationHistory"
+  ],
+  "topic": "The Balloon Lawyer - In 1982, an American truck driver attached 45 helium weather balloons to a lawn chair to float over his neighborhood, but accidentally drifted into commercial airspace at 16,000 feet, leading to a surprising FAA fine and a totally unexpected career aftermath.",
+  "date": "2026-12-15",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 97.8,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larry_Walters"
+    ],
+    "issues": []
+  },
+  "qa_score": 4.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Fix detached limbs and ungrounded character positioning.",
+    "Avoid empty frames and awkward extreme close-up cut-offs.",
+    "Improve lighting noise and flat environment geometry."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}

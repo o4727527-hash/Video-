@@ -18,23 +18,34 @@
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
     "storyboard chunk 12 failed: 'list' object has no attribute 'get'",
     "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    "[gemini-3.5-flash-lite] 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "[gemini-3.5-flash] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.5-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-3.1-flash-lite] 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g",
+    "[gemini-2.5-flash-lite] 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
+    "grounded fact-check failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late",
+    "attempt 1: preview score 4.0 (vision ran: True); rules: []",
+    "attempt 2: preview score 4.0 (vision ran: True); rules: []",
+    "storyboard attempt 3 crashed: AttributeError(\"'list' object has no attribute 'get'\")"
   ],
   "ideas": [
     {
-      "title": "The Prisoner Who Walked Out of a Concentration Camp",
+      "title": "The Balloon Lawyer",
       "verdict": "FIXED",
       "method": "model-only",
-      "issues": [
-        "Witold Pilecki entered Auschwitz in September 1940, but the roundup he walked into was actually on September 19, 1940 (though September 1940 is generally correct, precision helps).",
-        "Pilecki used couriers and couriers' routes with written reports, not hidden radios, to transmit data to Warsaw and London.",
-        "The escape date is April 26-27, 1943, and it took place during a night shift at a bakery outside the camp fence, but the exact method of overpowering a guard and cutting a door contains minor dramatiz",
-        "The Allies did not act primarily because they viewed the logistics of bombing Auschwitz as outside their operational capabilities, and while intelligence reports were sometimes met with skepticism reg"
-      ]
+      "issues": []
     }
   ],
   "date": "2026-12-15",
   "status": "rejected-by-quality-gate",
-  "topic": "The Prisoner Who Walked Out of a Concentration Camp - Witold Pilecki voluntarily snuck into Auschwitz to gather intelligence, only to realize the Allies ignored his detailed escape reports.",
-  "time_utc": "2026-12-15T05:33:32+00:00"
+  "topic": "The Balloon Lawyer - In 1982, an American truck driver attached 45 helium weather balloons to a lawn chair to float over his neighborhood, but accidentally drifted into commercial airspace at 16,000 feet, leading to a surprising FAA fine and a totally unexpected career aftermath.",
+  "time_utc": "2026-12-15T12:44:05+00:00"
 }
