@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Sinking of the Vasa Warship",
+  "description": "Discover how a magnificent royal warship sank on its very maiden voyage in Stockholm. Explore the tragic history of the Vasa disaster.\n\nSources: Vasa Museum historical archives; Swedish naval history records",
+  "hashtags": [
+    "#history",
+    "#sweden",
+    "#shipwreck",
+    "#stockholm",
+    "#warship"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 49.27,
+    "audio_mean_db": -17.6,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Sinking of the warship Vasa, Stockholm 1628",
+  "series": "Deadly Disasters",
+  "part": 1,
+  "cta": "series",
+  "folder": "omar_shorts/published/2026-12-15_the-sinking-of-the-vasa-warship",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261215-72/video.mp4"
+}
