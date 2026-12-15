@@ -1,0 +1,25 @@
+{
+  "title": "The Forgotten Siege of Rhodesia",
+  "description": "A true, verifiable historical story about an overlooked conflict in Rhodesia, focusing on the Siege of Bulawayo in 1930, showcasing lesser-known aspects of 1900-1945 history.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The Siege of Bulawayo was a significant event in the history of Rhodesia that took place during the 1930s and was one of the lesser-known conflicts in the region, not the 1900-1945 history.",
+      "The Siege of Bulawayo faced unprecedented challenges during this period and not 1930.",
+      "The siege showcased the diverse challenges faced by the Rhodesian region.",
+      "Rediscovering the forgotten conflicts can provide new insights into the past.",
+      "Every forgotten conflict is a reminder of the diverse experiences that shaped the region's history.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 121.4,
+  "video_url": null,
+  "release_tag": null
+}

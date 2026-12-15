@@ -1,0 +1,1088 @@
+{
+  "title": "The Forgotten Siege of Rhodesia",
+  "description": "A true, verifiable historical story about an overlooked conflict in Rhodesia, focusing on the Siege of Bulawayo in 1930, showcasing lesser-known aspects of 1900-1945 history.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#storytime"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "sidekick",
+      "color": "#FA8072",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "historian",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "During the 1930s, Rhodesia was grappling with various conflicts.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "watch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Among these, the Siege of Bulawayo stood out as one of the lesser-known events.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The siege showcased the diverse challenges faced by the Rhodesian region.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its significance, this conflict has been largely overshadowed by its more famous counterparts.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "watch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Siege of Bulawayo was a testament to the complexities of the period's history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Rediscovering the forgotten conflicts can provide new insights into the past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -4,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Every forgotten conflict is a reminder of the diverse experiences that shaped the region's history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Understanding the Siege of Bulawayo is crucial for piecing together the fragmented picture of 1900-1945 history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "point",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Remembering these events helps to preserve the memory of those who fought for their territories.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sidekick",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "historian",
+          "action": "point",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1900-1945"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Every forgotten conflict is a reminder of the diverse experiences that shaped the region's history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In 1930, the Siege of Bulawayo was a significant event in the history of Rhodesia.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "point",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "sidekick",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This lesser-known conflict showcased the complexities of 1900-1945 history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "sidekick",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 12
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Siege of Bulawayo faced unprecedented challenges during this period.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -5
+          ],
+          "to": [
+            0,
+            0,
+            -5
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "historian",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Understanding this forgotten conflict is crucial for understanding the regional history of the time.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            5
+          ],
+          "to": [
+            0,
+            0,
+            5
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            6
+          ],
+          "to": [
+            0,
+            0,
+            6
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "historian",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            4
+          ],
+          "to": [
+            0,
+            0,
+            4
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Remembering these events helps preserve the memory of those who fought for their territories.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            1,
+            0,
+            -5
+          ],
+          "to": [
+            1,
+            0,
+            -5
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "sit",
+          "from": [
+            1,
+            0,
+            -6
+          ],
+          "to": [
+            1,
+            0,
+            -6
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "historian",
+          "action": "stand",
+          "from": [
+            1,
+            0,
+            -4
+          ],
+          "to": [
+            1,
+            0,
+            -4
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Resupply efforts were hindered by harsh conditions and long distances.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            -5
+          ],
+          "to": [
+            2,
+            0,
+            -5
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "sit",
+          "from": [
+            2,
+            0,
+            -6
+          ],
+          "to": [
+            2,
+            0,
+            -6
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "historian",
+          "action": "stand",
+          "from": [
+            2,
+            0,
+            -4
+          ],
+          "to": [
+            2,
+            0,
+            -4
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "tilt"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Local supplies dwindled as the city's industrial base was depleted.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "jump",
+          "from": [
+            3,
+            0,
+            -5
+          ],
+          "to": [
+            3,
+            0,
+            -5
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "sit",
+          "from": [
+            3,
+            0,
+            -6
+          ],
+          "to": [
+            3,
+            0,
+            -6
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "historian",
+          "action": "stand",
+          "from": [
+            3,
+            0,
+            -4
+          ],
+          "to": [
+            3,
+            0,
+            -4
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Severe shortages of food, water, and medical supplies were a constant threat.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "sit",
+          "from": [
+            4,
+            0,
+            -5
+          ],
+          "to": [
+            4,
+            0,
+            -5
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "sit",
+          "from": [
+            4,
+            0,
+            -6
+          ],
+          "to": [
+            4,
+            0,
+            -6
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "historian",
+          "action": "stand",
+          "from": [
+            4,
+            0,
+            -4
+          ],
+          "to": [
+            4,
+            0,
+            -4
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The city's infrastructure, including its water supply and telegraph system, was damaged.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Urgent need for reinforcements and aid was overlooked by the international community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            0,
+            5,
+            0
+          ],
+          "to": [
+            0,
+            5,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "idle",
+          "from": [
+            0,
+            4,
+            0
+          ],
+          "to": [
+            0,
+            4,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "sit",
+          "from": [
+            0,
+            3,
+            0
+          ],
+          "to": [
+            0,
+            3,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the dire circumstances, the Bulawayo defenders held out for months against the invaders.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of this forgotten conflict is crucial for understanding the regional history of the period.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            0,
+            5,
+            0
+          ],
+          "to": [
+            0,
+            5,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sidekick",
+          "action": "idle",
+          "from": [
+            0,
+            4,
+            0
+          ],
+          "to": [
+            0,
+            4,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "sit",
+          "from": [
+            0,
+            3,
+            0
+          ],
+          "to": [
+            0,
+            3,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
