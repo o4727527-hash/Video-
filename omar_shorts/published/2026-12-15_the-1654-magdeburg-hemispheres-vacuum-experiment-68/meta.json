@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The 1654 Magdeburg Hemispheres Vacuum Experiment",
+  "description": "Witness the legendary 1654 physics demonstration where teams of horses failed to pull apart two sealed metal bowls. Discover how an invisible vacuum created an unstoppable force.\n\nSources: Encyclopaedia Britannica; Historical records of Otto von Guericke",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#physics",
+    "#experiment",
+    "#shorts"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 41.8,
+    "audio_mean_db": -17.4,
+    "caption_frames": "21/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Magdeburg hemispheres experiment, 1654",
+  "series": "Stupid Wars and Scams",
+  "part": 2,
+  "cta": "character",
+  "folder": "omar_shorts/published/2026-12-15_the-1654-magdeburg-hemispheres-vacuum-experiment",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261215-68/video.mp4"
+}
