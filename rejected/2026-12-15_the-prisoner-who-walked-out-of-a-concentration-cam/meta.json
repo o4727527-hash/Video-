@@ -1,0 +1,40 @@
+{
+  "title": "The Man Who Volunteered for Auschwitz",
+  "thumb_text": "He Walked Into Auschwitz",
+  "description": "Polish resistance fighter Witold Pilecki voluntarily entered Auschwitz to organize an underground network and gather intelligence. After escaping in 1943, he wrote a comprehensive report on the atrocities, but the Allies ultimately failed to act on his warnings.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#WW2History",
+    "#Auschwitz",
+    "#WitoldPilecki"
+  ],
+  "topic": "The Prisoner Who Walked Out of a Concentration Camp - Witold Pilecki voluntarily snuck into Auschwitz to gather intelligence, only to realize the Allies ignored his detailed escape reports.",
+  "date": "2026-12-15",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 74.5,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witold_Pilecki",
+      "https://www.auschwitz.org"
+    ],
+    "issues": [
+      "Witold Pilecki entered Auschwitz in September 1940, but the roundup he walked into was actually on September 19, 1940 (though September 1940 is generally correct, precision helps).",
+      "Pilecki used couriers and couriers' routes with written reports, not hidden radios, to transmit data to Warsaw and London.",
+      "The escape date is April 26-27, 1943, and it took place during a night shift at a bakery outside the camp fence, but the exact method of overpowering a guard and cutting a door contains minor dramatizations compared to the historical record of cutting a padlock/hasp at a bakery.",
+      "The Allies did not act primarily because they viewed the logistics of bombing Auschwitz as outside their operational capabilities, and while intelligence reports were sometimes met with skepticism regarding the sheer scale, the direct rejection was more complex involving strategic priorities."
+    ]
+  },
+  "qa_score": 5.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Multiple frames have extremely tiny characters lost in large, mostly empty backgrounds (e.g. frames 2, 3, 5, 8).",
+    "Captions use lowercase words instead of capitalised single words.",
+    "Repetitive background settings used multiple times without enough visual variety."
+  ],
+  "publish_ok": false
+}
