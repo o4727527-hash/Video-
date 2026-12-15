@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Time Australia Lost an Official War to Birds",
+  "description": "In 1932, Australia deployed machine guns to stop thousands of crop-destroying emus. The wild birds outmaneuvered the military, resulting in one of history's most unusual surrenders.\n\nSources: Australian War Memorial; National Museum of Australia; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#australia",
+    "#weirdhistory",
+    "#emuwar",
+    "#historyfacts"
+  ],
+  "duration_s": 57.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.63,
+    "size_mb": 35.1,
+    "audio_mean_db": -17.4,
+    "caption_frames": "16/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Great Emu War, Australia 1932",
+  "series": "Stupid Wars and Scams",
+  "part": 3,
+  "cta": "character",
+  "folder": "omar_shorts/published/2026-12-15_the-time-australia-lost-an-official-war-to-birds",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261215-71/video.mp4"
+}
