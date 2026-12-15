@@ -1,0 +1,740 @@
+{
+  "title": "The Plot to Assassinate King John",
+  "description": "In 1215, a group of barons conspired to assassinate King John of England. A plot led to a failed attempt, sparking the Magna Carta.",
+  "hashtags": [
+    "#history",
+    "#revolutions",
+    "#baronialplot"
+  ],
+  "cast": [
+    {
+      "id": "kingjohn",
+      "color": "#CC5500",
+      "hat": "helmet",
+      "prop": null
+    },
+    {
+      "id": "baron",
+      "color": "#1F7A7A",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "lord",
+      "color": "#2E4A9E",
+      "hat": "tophat",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The king, King John, struggled to rule the kingdom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He faced many challenges and setbacks during his reign.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "fall",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The kingdom was divided, and tensions were high.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He had to navigate a complex political landscape.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "lord",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite his best efforts, King John was unable to achieve peace and stability.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "lord",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In the kingdom, a group of nobles known as barons secretly met.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "baron",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They formed a plan to take over the throne, leaving King John powerless.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their objective: assassinate the king and seize control of the government.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The barons saw King John as a tyrant, one who ignored their demands and ruled too harshly.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plot was meticulously planned, using trusted advisors to infiltrate the royal court.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plot was meticulously prepared, including the selection of the assassin.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The chosen man was a trusted advisor, who had access to the king's inner circle.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The timing was perfect, as the king was away on a diplomatic mission.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "baron",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The moment of the assassination was fraught with tension, with the king barely surviving the attack.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "baron",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The discovery was met with shock and outrage, leading to a swift execution of the conspirators.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "baron",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The signing of the Magna Carta in 1215 was a significant step in securing the king's rights.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "baron",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was signed by King John himself, despite the protests from the barons.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "baron",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Magna Carta laid the foundation for future legal principles, protecting the rights of the subjects against their rulers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "baron",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Its provisions, like the right to a fair trial, have been incorporated into modern legal systems.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "lord",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            -3
+          ],
+          "to": [
+            2,
+            0,
+            -3
+          ],
+          "emotion": "serious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Magna Carta symbolized the beginning of the decline of absolute monarchy and the rise of constitutional monarchy.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "kingjohn",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            -3
+          ],
+          "to": [
+            2,
+            0,
+            -3
+          ],
+          "emotion": "serious"
+        },
+        {
+          "id": "baron",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            -3
+          ],
+          "to": [
+            2,
+            0,
+            -3
+          ],
+          "emotion": "serious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

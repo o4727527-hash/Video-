@@ -1,0 +1,20 @@
+{
+  "title": "The Plot to Assassinate King John",
+  "description": "In 1215, a group of barons conspired to assassinate King John of England. A plot led to a failed attempt, sparking the Magna Carta.",
+  "hashtags": [
+    "#history",
+    "#revolutions",
+    "#baronialplot"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 101.2,
+  "video_url": null,
+  "release_tag": null
+}
