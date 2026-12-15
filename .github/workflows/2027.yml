@@ -64,6 +64,14 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg espeak-ng libsndfile1
 
+      - name: Cache Kokoro & Whisper model weights
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch
+          key: ml-models-2027-${{ runner.os }}-v1
+
       - name: Install Python packages
         run: |
           python -m pip install --upgrade pip
@@ -93,10 +101,10 @@ jobs:
     needs: plan
     if: needs.plan.outputs.ok == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 15
       matrix:
         chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
 
@@ -108,10 +116,10 @@ jobs:
           sparse-checkout: |
             /pipeline_2027/render/
 
-      - name: Setup Node 20
+      - name: Setup Node 22
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
           cache-dependency-path: pipeline_2027/render/package.json
 

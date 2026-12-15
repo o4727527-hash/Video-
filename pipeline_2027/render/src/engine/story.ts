@@ -121,6 +121,7 @@ export type StorySpec = {
   cast: ActorRoleSpec[];
   shots: ShotSpec[];
   analogyShotId: number;
+  captions?: { text: string; a: number; b: number }[];
 };
 
 export const shotAt = (spec: StorySpec, f: number): ShotSpec =>

@@ -34,7 +34,13 @@ MAX_DUR = 60.0
 TARGET_DUR = 57.5
 FPS = 30
 
-MODELS = ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
+MODELS = [
+    "gemini-3.1-flash-lite-preview",
+    "gemini-3.5-flash-lite",
+    "gemini-3-flash-preview",
+    "gemini-3.5-flash",
+    "gemini-4-hydrogen",
+]
 
 ENVIRONMENTS = ["town_bridge", "harbor_sea", "plaza_palace", "park_meadow", "canyon_road"]
 EXPRS = [
@@ -77,8 +83,8 @@ def load_used_topics() -> list[str]:
 
 def call_gemini_json(client: genai.Client, prompt: str, system: str) -> dict[str, Any]:
     last_err: Exception | None = None
-    for model in MODELS:
-        for attempt in range(3):
+    for round_idx in range(3):
+        for model in MODELS:
             try:
                 resp = client.models.generate_content(
                     model=model,
@@ -93,8 +99,8 @@ def call_gemini_json(client: genai.Client, prompt: str, system: str) -> dict[str
                 return json.loads(txt)
             except Exception as e:
                 last_err = e
-                log(f"Gemini call failed ({model}, try {attempt + 1}): {e}")
-                time.sleep(2 * (attempt + 1))
+                log(f"Gemini call failed ({model}, round {round_idx + 1}): {e}")
+                time.sleep(2 + round_idx * 3)
     raise RuntimeError(f"All Gemini calls failed: {last_err}")
 
 
@@ -286,11 +292,37 @@ def compute_beat_timings(beats: dict[str, str], words: list[dict[str, Any]], tot
     return out
 
 
+def build_captions(words: list[dict[str, Any]], total_frames: int) -> list[dict[str, Any]]:
+    captions: list[dict[str, Any]] = []
+    if not words:
+        return captions
+    group: list[dict[str, Any]] = []
+    for i, w in enumerate(words):
+        txt = str(w.get("word", "")).strip()
+        if not txt:
+            continue
+        group.append(w)
+        ends_sentence = txt[-1] in ".!?,;:"
+        if len(group) >= 3 or (len(group) >= 2 and ends_sentence) or i == len(words) - 1:
+            a = max(0, int(round(float(group[0]["start"]) * FPS)))
+            b = min(total_frames - 1, max(a + 4, int(round(float(group[-1]["end"]) * FPS)) + 2))
+            if captions and a <= captions[-1]["b"]:
+                captions[-1]["b"] = max(captions[-1]["a"] + 2, a - 1)
+            captions.append({
+                "text": " ".join(str(x["word"]).strip() for x in group),
+                "a": a,
+                "b": b,
+            })
+            group = []
+    return captions
+
+
 def build_storyboard_spec(
     client: genai.Client,
     story: dict[str, Any],
     beat_windows: list[dict[str, Any]],
     total_dur: float,
+    words: list[dict[str, Any]],
 ) -> dict[str, Any]:
     total_frames = int(round(total_dur * FPS))
     prompt = f"""
@@ -527,6 +559,7 @@ Return strict JSON:
         "cast": cast,
         "shots": shots_out,
         "sfxEvents": sfx_events,
+        "captions": build_captions(words, total_frames),
     }
 
 
@@ -541,7 +574,7 @@ def main() -> int:
     mode = os.getenv("INPUT_MODE", "real").strip().lower()
     want_publish = os.getenv("INPUT_PUBLISH", "true").strip().lower() == "true"
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=45000))
     used = load_used_topics()
 
     chosen: dict[str, Any] | None = None
@@ -590,7 +623,7 @@ def main() -> int:
 
     (PLAN_DIR / "words.json").write_text(json.dumps(words, indent=2, ensure_ascii=False), encoding="utf-8")
     beat_windows = compute_beat_timings(chosen["beats"], words, dur)
-    story_spec = build_storyboard_spec(client, chosen, beat_windows, dur)
+    story_spec = build_storyboard_spec(client, chosen, beat_windows, dur, words)
 
     (PLAN_DIR / "story_spec.json").write_text(json.dumps(story_spec, indent=2, ensure_ascii=False), encoding="utf-8")
     (PLAN_DIR / "script.json").write_text(json.dumps({
@@ -616,7 +649,7 @@ def main() -> int:
     }
     (PLAN_DIR / "meta_draft.json").write_text(json.dumps(meta_draft, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    num_chunks = 6
+    num_chunks = 15
     set_gh_output("ok", "true")
     set_gh_output("publish_ok", "true" if publish_ok else "false")
     set_gh_output("chunks", json.dumps(list(range(num_chunks))))

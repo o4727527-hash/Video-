@@ -27,6 +27,7 @@ console.log(`Rendering chunk ${chunkIdx}/${totalChunks}: frames ${startFrame}..$
 
 const chromiumOptions = {
   gl: "swiftshader",
+  enableMultiProcessOnLinux: true,
 };
 
 const serveUrl = await bundle({
@@ -40,20 +41,23 @@ const composition = await selectComposition({
   chromiumOptions,
 });
 
+let lastPct = -1;
 await renderMedia({
   composition,
   serveUrl,
   codec: "h264",
-  crf: 17,
+  crf: 18,
   outputLocation: path.resolve(outPath),
   inputProps: { storySpec },
   frameRange: [startFrame, endFrame],
-  concurrency: 2,
+  concurrency: 1,
   chromiumOptions,
-  timeoutInMilliseconds: 300000,
+  timeoutInMilliseconds: 180000,
   onProgress: ({ progress }) => {
-    if (Math.round(progress * 100) % 20 === 0) {
-      console.log(`chunk ${chunkIdx} progress: ${Math.round(progress * 100)}%`);
+    const pct = Math.floor(progress * 10) * 10;
+    if (pct > lastPct) {
+      lastPct = pct;
+      console.log(`chunk ${chunkIdx} progress: ${pct}%`);
     }
   },
 });

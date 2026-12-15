@@ -431,7 +431,7 @@ export class StoryWorld {
     this.hemi = new THREE.HemisphereLight("#cfe6ff", "#6c5c8c", 1.1);
     this.sun = new THREE.DirectionalLight("#fff0d6", 2.6);
     this.sun.castShadow = true;
-    this.sun.shadow.mapSize.set(2048, 2048);
+    this.sun.shadow.mapSize.set(1024, 1024);
     R.add(this.hemi, this.sun, this.sun.target);
 
     this.cloudMaps = {
