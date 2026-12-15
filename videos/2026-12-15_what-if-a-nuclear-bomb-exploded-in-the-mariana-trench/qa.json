@@ -1,0 +1,207 @@
+{
+  "scenes": [
+    {
+      "scene": 0,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 56.2,
+      "edges": 0.0211
+    },
+    {
+      "scene": 1,
+      "view": "terrain",
+      "force2d": false,
+      "flags": [],
+      "std": 31.2,
+      "edges": 0.1616
+    },
+    {
+      "scene": 2,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 50.2,
+      "edges": 0.0309
+    },
+    {
+      "scene": 3,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 25.1,
+      "edges": 0.0152
+    },
+    {
+      "scene": 4,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 47.0,
+      "edges": 0.0197
+    },
+    {
+      "scene": 5,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 59.5,
+      "edges": 0.0285
+    },
+    {
+      "scene": 6,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 37.3,
+      "edges": 0.013
+    },
+    {
+      "scene": 7,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 78.7,
+      "edges": 0.0181
+    },
+    {
+      "scene": 8,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 71.3,
+      "edges": 0.0246
+    },
+    {
+      "scene": 9,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 75.5,
+      "edges": 0.0172
+    },
+    {
+      "scene": 10,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 71.0,
+      "edges": 0.0305
+    },
+    {
+      "scene": 11,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 49.9,
+      "edges": 0.0293
+    },
+    {
+      "scene": 12,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 48.4,
+      "edges": 0.0274
+    },
+    {
+      "scene": 13,
+      "view": "terrain",
+      "force2d": false,
+      "flags": [],
+      "std": 33.2,
+      "edges": 0.1494
+    },
+    {
+      "scene": 14,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 50.7,
+      "edges": 0.0276
+    },
+    {
+      "scene": 15,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 50.2,
+      "edges": 0.0311
+    },
+    {
+      "scene": 16,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 29.7,
+      "edges": 0.0365
+    },
+    {
+      "scene": 17,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 26.1,
+      "edges": 0.0203
+    },
+    {
+      "scene": 18,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 42.6,
+      "edges": 0.03
+    },
+    {
+      "scene": 19,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 50.6,
+      "edges": 0.031
+    },
+    {
+      "scene": 20,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 70.4,
+      "edges": 0.0202
+    },
+    {
+      "scene": 21,
+      "view": "world",
+      "force2d": false,
+      "flags": [],
+      "std": 74.9,
+      "edges": 0.0078
+    },
+    {
+      "scene": 22,
+      "view": "terrain",
+      "force2d": false,
+      "flags": [],
+      "std": 35.4,
+      "edges": 0.1398
+    },
+    {
+      "scene": 23,
+      "view": "terrain",
+      "force2d": false,
+      "flags": [],
+      "std": 31.0,
+      "edges": 0.1617
+    },
+    {
+      "scene": 24,
+      "view": "hero",
+      "force2d": false,
+      "flags": [],
+      "std": 60.6,
+      "edges": 0.0225
+    }
+  ],
+  "score": 1.0,
+  "redrawn": 0,
+  "mode": "3d"
+}
