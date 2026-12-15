@@ -1,0 +1,242 @@
+name: "2027"
+
+on:
+  schedule:
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Optional custom true-story topic (leave empty for auto-pick)"
+        required: false
+        default: ""
+      publish:
+        description: "Publish via GitHub Release + commit for Zapier"
+        type: boolean
+        required: false
+        default: true
+      mode:
+        description: "Run mode: real (full Kokoro + 3D Remotion) or smoke"
+        type: choice
+        options:
+          - real
+          - smoke
+        default: real
+
+permissions:
+  contents: write
+
+concurrency:
+  group: workflow-2027
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      ok: ${{ steps.plan.outputs.ok }}
+      publish_ok: ${{ steps.plan.outputs.publish_ok }}
+      chunks: ${{ steps.plan.outputs.chunks }}
+      total_chunks: ${{ steps.plan.outputs.total_chunks }}
+      title: ${{ steps.plan.outputs.title }}
+      duration_seconds: ${{ steps.plan.outputs.duration_seconds }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/videos/
+            !/rejected/
+            !/*.mp4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: pipeline_2027/requirements.txt
+
+      - name: Install system audio tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng libsndfile1
+
+      - name: Install Python packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r pipeline_2027/requirements.txt
+
+      - name: Plan script, fact-check, Kokoro voice (55-60s), Whisper timings & StorySpec
+        id: plan
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_TOPIC: ${{ github.event.inputs.topic || '' }}
+          INPUT_MODE: ${{ github.event.inputs.mode || 'real' }}
+          INPUT_PUBLISH: ${{ (github.event_name != 'workflow_dispatch' || github.event.inputs.publish) && 'true' || 'false' }}
+        run: |
+          python -u pipeline_2027/plan_2027.py
+          python -u pipeline_2027/audio/mix_2027.py
+
+      - name: Upload plan artifact
+        if: steps.plan.outputs.ok == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: plan-2027
+          path: plan/
+          retention-days: 3
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ok == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+
+    steps:
+      - name: Checkout renderer
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pipeline_2027/render/
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: pipeline_2027/render/package.json
+
+      - name: Install Chromium WebGL dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libnss3 libgbm1 libatk-bridge2.0-0 libcups2 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
+            libgl1 libglu1-mesa libegl1 fonts-liberation || true
+
+      - name: Install Remotion & Three.js dependencies
+        working-directory: pipeline_2027/render
+        run: npm install --no-audit --no-fund
+
+      - name: Download plan artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: plan-2027
+          path: plan
+
+      - name: Render 3D cartoon chunk ${{ matrix.chunk }}
+        working-directory: pipeline_2027/render
+        run: |
+          mkdir -p ../../chunks
+          node render_chunk.mjs ../../plan/story_spec.json ${{ matrix.chunk }} ${{ needs.plan.outputs.total_chunks }} ../../chunks/chunk_${{ matrix.chunk }}.mp4
+
+      - name: Upload rendered chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-2027-${{ matrix.chunk }}
+          path: chunks/chunk_${{ matrix.chunk }}.mp4
+          retention-days: 2
+
+  assemble_and_publish:
+    needs: [plan, render]
+    if: ${{ needs.plan.outputs.ok == 'true' && needs.render.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg & QA libs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install numpy pillow
+
+      - name: Download plan & chunks
+        uses: actions/download-artifact@v4
+        with:
+          name: plan-2027
+          path: plan
+
+      - name: Download rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-2027-*
+          merge-multiple: true
+          path: chunks
+
+      - name: Assemble MP4, run QA, and prepare Zapier metadata
+        id: assemble
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python -u pipeline_2027/assemble_and_publish.py
+
+      - name: Publish GitHub Release & commit for Zapier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          MODE=$(python -c "import json; print(json.load(open('out_2027/publish_info.json'))['mode'])")
+          if [ "$MODE" = "smoke" ]; then
+            echo "Smoke mode: skipping Release & git commit."
+            exit 0
+          fi
+          OK=$(python -c "import json; print(json.load(open('out_2027/publish_info.json'))['publish_ok'])")
+          TAG=$(python -c "import json; print(json.load(open('out_2027/publish_info.json'))['tag'])")
+          TITLE=$(python -c "import json; print(json.load(open('out_2027/publish_info.json'))['title'])")
+          if [ "$OK" = "True" ]; then
+            gh release create "$TAG" out_2027/video.mp4 out_2027/thumbnail.jpg \
+              --title "$TITLE" \
+              --notes "2027 Automated Cartoon 3D Short"
+          fi
+          git config user.name "workflow-2027[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos used_topics.json pipeline_2027/used_topics_2027.json
+          git commit -m "2027 Short $(date -u +%F): ${TITLE}" || exit 0
+          git pull --rebase origin "${{ github.ref_name }}" || true
+          git push
+
+      - name: Notify Zapier Webhook (after Release is live)
+        env:
+          ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+        run: |
+          python -u pipeline_2027/assemble_and_publish.py --notify-zapier
+
+      - name: Keep latest 30 short2027 releases
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 200 --json tagName \
+            --jq '[.[] | select(.tagName | startswith("short2027-"))] | .[30:] | .[].tagName' \
+          | while read -r t; do
+              [ -n "$t" ] && gh release delete "$t" --cleanup-tag --yes || true
+            done
+
+      - name: Upload final 2027 video & QA contact sheets
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-2027-output
+          path: |
+            out_2027/video.mp4
+            out_2027/thumbnail.jpg
+            out_2027/qa/
+            plan/cues.md
+          retention-days: 7
+          if-no-files-found: ignore
