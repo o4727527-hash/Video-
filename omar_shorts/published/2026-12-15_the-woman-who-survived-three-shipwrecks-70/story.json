@@ -1,0 +1,2626 @@
+{
+  "title": "The Woman Who Survived Three Shipwrecks",
+  "description": "Discover the incredible true story of Violet Jessop, a stewardess who survived three major ship disasters. Learn how she lived through the impossible.",
+  "hashtags": [
+    "#history",
+    "#titanic",
+    "#survival",
+    "#truestory",
+    "#shorts"
+  ],
+  "sources": [
+    "Titanic survivor accounts",
+    "Historical maritime records"
+  ],
+  "sentences": [
+    "She survived three catastrophic shipwrecks.",
+    "Violet worked as a stewardess on massive ocean liners.",
+    "Her career began on a luxurious floating palace.",
+    "In 1911, it collided with a warship and damaged its hull.",
+    "Next, she boarded the most famous doomed liner in history.",
+    "That ship struck an iceberg and sank, killing 1500 people.",
+    "Violet escaped safely into a lifeboat.",
+    "But the worst part was yet to come.",
+    "She volunteered as a nurse during the next global conflict.",
+    "Her hospital ship struck a hidden mine.",
+    "The vessel sank in under an hour.",
+    "She jumped overboard and survived a severe head injury.",
+    "She managed to survive against all odds.",
+    "Unluckily, she kept returning to sea.",
+    "She survived a combined total of three doomed voyages.",
+    "Like a cat with nine lives, danger simply kept missing her.",
+    "She eventually lived to be 85 years old.",
+    "Would you have survived this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Violet Jessop survived the Olympic, the Titanic and the Britannic",
+  "series": "Impossible Survivors",
+  "part": 3,
+  "cta": "question",
+  "hook_formula": "death",
+  "test": false,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "ship",
+      "time": "day",
+      "sky": {
+        "top": "#3498db",
+        "mid": "#5dade2",
+        "hor": "#ebf5fb"
+      },
+      "props": [
+        {
+          "kind": "mast",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#8c7355",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 4,
+          "scale": 0.9,
+          "color": "#b8860b",
+          "color2": null,
+          "label": "CARGO"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#cd853f",
+          "color2": null,
+          "label": "WATER"
+        },
+        {
+          "kind": "ladder",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#7f8c8d",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "right_back",
+          "count": 5,
+          "scale": 0.8,
+          "color": "#ffffff",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 0.6,
+          "color": "#bdc3c7",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.4,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 0.7,
+          "color": "#f1c40f",
+          "color2": null,
+          "label": "DECK A"
+        }
+      ]
+    },
+    {
+      "place": "harbor",
+      "time": "day",
+      "sky": {
+        "top": "#e67e22",
+        "mid": "#f39c12",
+        "hor": "#f9e79f"
+      },
+      "props": [
+        {
+          "kind": "dock",
+          "zone": "back",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#8b4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.6,
+          "color": "#ecf0f1",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 5,
+          "scale": 0.8,
+          "color": "#d35400",
+          "color2": null,
+          "label": "PORT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#795548",
+          "color2": null,
+          "label": "OIL"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#2c3e50",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lighthouse",
+          "zone": "far_right",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#e74c3c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#566573",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "snow",
+      "time": "day",
+      "sky": {
+        "top": "#85c1e9",
+        "mid": "#aed6f1",
+        "hor": "#d4efdf"
+      },
+      "props": [
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 4,
+          "scale": 1.3,
+          "color": "#abb2b9",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.7,
+          "color": "#2c3e50",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#a04000",
+          "color2": null,
+          "label": "ICE"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#5d6d7e",
+          "color2": null,
+          "label": "RUM"
+        },
+        {
+          "kind": "fence",
+          "zone": "right_back",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#ffffff",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#85929e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#34495e",
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "bridge",
+      "time": "day",
+      "sky": {
+        "top": "#5dade2",
+        "mid": "#85c1e9",
+        "hor": "#d4ac0d"
+      },
+      "props": [
+        {
+          "kind": "tent",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.3,
+          "color": "#e74c3c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 4,
+          "scale": 0.9,
+          "color": "#b9770e",
+          "color2": null,
+          "label": "MED"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#27ae60",
+          "color2": null,
+          "label": "AID"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#34495e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.6,
+          "color": "#1b4f72",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.4,
+          "color": "#566573",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "flag",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#c0392b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Violet",
+      "skin": 1,
+      "build": "adult",
+      "hat": "bonnet",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#1b4f72",
+      "pants": "#2c3e50",
+      "boots": "#000000",
+      "hat_color": "#ffffff",
+      "stripe": "#f1c40f",
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Captain",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#900c3f",
+      "pants": "#1f618d",
+      "boots": "#111111",
+      "hat_color": "#1f618d",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#ffffff",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Sailor",
+      "skin": 2,
+      "build": "stout",
+      "hat": "sailor",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#2e4053",
+      "pants": "#1b2631",
+      "boots": "#000000",
+      "hat_color": "#ffffff",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Passenger",
+      "skin": 1,
+      "build": "adult",
+      "hat": "bowler",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#d35400",
+      "pants": "#784212",
+      "boots": "#222222",
+      "hat_color": "#512e5f",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Nurse",
+      "skin": 0,
+      "build": "adult",
+      "hat": "bandana",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#ffffff",
+      "pants": "#bdc3c7",
+      "boots": "#333333",
+      "hat_color": "#c0392b",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": "#ffffff"
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.971,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.2
+        }
+      ],
+      "text": "She survived three catastrophic shipwrecks."
+    },
+    {
+      "start": 2.971,
+      "end": 5.383,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "cannon",
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "Violet worked as a stewardess on massive ocean"
+    },
+    {
+      "start": 5.383,
+      "end": 7.715,
+      "world": 1,
+      "camera": "three_quarter",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.3
+        }
+      ],
+      "text": "liners. Her career began on a"
+    },
+    {
+      "start": 7.715,
+      "end": 10.073,
+      "world": 1,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "luxurious floating palace. In"
+    },
+    {
+      "start": 10.073,
+      "end": 12.666,
+      "world": 0,
+      "camera": "wide",
+      "foreground": "barrel",
+      "focus": 1,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.6
+        },
+        {
+          "kind": "explosion",
+          "at": 0.6
+        }
+      ],
+      "text": "1911, it collided with a warship and damaged its"
+    },
+    {
+      "start": 12.666,
+      "end": 15.33,
+      "world": 2,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "hull. Next, she boarded the most famous"
+    },
+    {
+      "start": 15.33,
+      "end": 18.085,
+      "world": 2,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "doomed liner in history. That ship struck an"
+    },
+    {
+      "start": 18.085,
+      "end": 21.122,
+      "world": 2,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "splash",
+      "fx_at": 0.4,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.4
+        }
+      ],
+      "text": "iceberg and sank, killing 1500 people."
+    },
+    {
+      "start": 21.122,
+      "end": 23.788,
+      "world": 2,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Violet escaped safely into a lifeboat."
+    },
+    {
+      "start": 23.788,
+      "end": 26.542,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.6
+        },
+        {
+          "kind": "explosion",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "But the worst part was yet to come. She"
+    },
+    {
+      "start": 26.542,
+      "end": 28.484,
+      "world": 3,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 4,
+          "expr": "stern",
+          "expr2": null,
+          "action": "run",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "volunteered as a nurse during the next global"
+    },
+    {
+      "start": 28.484,
+      "end": 31.056,
+      "world": 3,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.3
+        }
+      ],
+      "text": "conflict. Her hospital ship struck a"
+    },
+    {
+      "start": 31.056,
+      "end": 33.736,
+      "world": 3,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 0,
+      "fx": "splash",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "flee",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.5
+        }
+      ],
+      "text": "hidden mine. The vessel sank in under an"
+    },
+    {
+      "start": 33.736,
+      "end": 36.136,
+      "world": 3,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "splash",
+      "fx_at": 0.4,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.4
+        }
+      ],
+      "text": "hour. She jumped overboard and"
+    },
+    {
+      "start": 36.136,
+      "end": 38.689,
+      "world": 3,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.3,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": "relief",
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        },
+        {
+          "kind": "ding",
+          "at": 0.3
+        }
+      ],
+      "text": "survived a severe head injury. She"
+    },
+    {
+      "start": 38.689,
+      "end": 41.153,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "managed to survive against all odds."
+    },
+    {
+      "start": 41.153,
+      "end": 43.79,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "Unluckily, she kept returning to sea."
+    },
+    {
+      "start": 43.79,
+      "end": 46.015,
+      "world": 0,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.4
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "She survived a combined total of three doomed"
+    },
+    {
+      "start": 46.015,
+      "end": 48.277,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "voyages. Like a cat with nine"
+    },
+    {
+      "start": 48.277,
+      "end": 50.953,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "lives, danger simply kept missing her."
+    },
+    {
+      "start": 50.953,
+      "end": 53.972,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "text": "She eventually lived to be 85 years old."
+    },
+    {
+      "start": 53.972,
+      "end": 57.7,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.2,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.2
+        }
+      ],
+      "text": "Would you have survived this? Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.419,
+      "t1": 0.981,
+      "text": "She survived"
+    },
+    {
+      "t0": 0.981,
+      "t1": 1.213,
+      "text": "three"
+    },
+    {
+      "t0": 1.213,
+      "t1": 1.831,
+      "text": "catastrophic"
+    },
+    {
+      "t0": 1.831,
+      "t1": 2.949,
+      "text": "shipwrecks."
+    },
+    {
+      "t0": 3.213,
+      "t1": 3.809,
+      "text": "Violet worked"
+    },
+    {
+      "t0": 3.809,
+      "t1": 3.996,
+      "text": "as a"
+    },
+    {
+      "t0": 3.996,
+      "t1": 4.625,
+      "text": "stewardess on"
+    },
+    {
+      "t0": 4.625,
+      "t1": 5.353,
+      "text": "massive ocean"
+    },
+    {
+      "t0": 5.353,
+      "t1": 6.494,
+      "text": "liners."
+    },
+    {
+      "t0": 6.736,
+      "t1": 7.177,
+      "text": "Her career"
+    },
+    {
+      "t0": 7.177,
+      "t1": 7.63,
+      "text": "began on"
+    },
+    {
+      "t0": 7.63,
+      "t1": 8.27,
+      "text": "a luxurious"
+    },
+    {
+      "t0": 8.27,
+      "t1": 8.612,
+      "text": "floating"
+    },
+    {
+      "t0": 8.612,
+      "t1": 9.73,
+      "text": "palace."
+    },
+    {
+      "t0": 9.966,
+      "t1": 10.959,
+      "text": "In 1911,"
+    },
+    {
+      "t0": 10.959,
+      "t1": 11.456,
+      "text": "it collided"
+    },
+    {
+      "t0": 11.456,
+      "t1": 11.599,
+      "text": "with a"
+    },
+    {
+      "t0": 11.599,
+      "t1": 12.129,
+      "text": "warship and"
+    },
+    {
+      "t0": 12.129,
+      "t1": 12.636,
+      "text": "damaged its"
+    },
+    {
+      "t0": 12.636,
+      "t1": 13.667,
+      "text": "hull."
+    },
+    {
+      "t0": 13.921,
+      "t1": 14.23,
+      "text": "Next,"
+    },
+    {
+      "t0": 14.23,
+      "t1": 14.616,
+      "text": "she boarded"
+    },
+    {
+      "t0": 14.616,
+      "t1": 14.925,
+      "text": "the most"
+    },
+    {
+      "t0": 14.925,
+      "t1": 15.598,
+      "text": "famous doomed"
+    },
+    {
+      "t0": 15.598,
+      "t1": 15.973,
+      "text": "liner in"
+    },
+    {
+      "t0": 15.973,
+      "t1": 17.136,
+      "text": "history."
+    },
+    {
+      "t0": 17.371,
+      "t1": 17.768,
+      "text": "That ship"
+    },
+    {
+      "t0": 17.768,
+      "t1": 18.055,
+      "text": "struck an"
+    },
+    {
+      "t0": 18.055,
+      "t1": 18.596,
+      "text": "iceberg and"
+    },
+    {
+      "t0": 18.596,
+      "t1": 19.114,
+      "text": "sank,"
+    },
+    {
+      "t0": 19.114,
+      "t1": 20.019,
+      "text": "killing 1500"
+    },
+    {
+      "t0": 20.019,
+      "t1": 21.115,
+      "text": "people."
+    },
+    {
+      "t0": 21.348,
+      "t1": 21.977,
+      "text": "Violet escaped"
+    },
+    {
+      "t0": 21.977,
+      "t1": 22.528,
+      "text": "safely into"
+    },
+    {
+      "t0": 22.528,
+      "t1": 23.79,
+      "text": "a lifeboat."
+    },
+    {
+      "t0": 24.006,
+      "t1": 24.182,
+      "text": "But the"
+    },
+    {
+      "t0": 24.182,
+      "t1": 24.701,
+      "text": "worst part"
+    },
+    {
+      "t0": 24.701,
+      "t1": 25.021,
+      "text": "was yet"
+    },
+    {
+      "t0": 25.021,
+      "t1": 26.162,
+      "text": "to come."
+    },
+    {
+      "t0": 26.424,
+      "t1": 27.086,
+      "text": "She volunteered"
+    },
+    {
+      "t0": 27.086,
+      "t1": 27.263,
+      "text": "as a"
+    },
+    {
+      "t0": 27.263,
+      "t1": 27.781,
+      "text": "nurse during"
+    },
+    {
+      "t0": 27.781,
+      "t1": 28.123,
+      "text": "the next"
+    },
+    {
+      "t0": 28.123,
+      "t1": 28.454,
+      "text": "global"
+    },
+    {
+      "t0": 28.454,
+      "t1": 29.683,
+      "text": "conflict."
+    },
+    {
+      "t0": 29.9,
+      "t1": 30.485,
+      "text": "Her hospital"
+    },
+    {
+      "t0": 30.485,
+      "t1": 30.971,
+      "text": "ship struck"
+    },
+    {
+      "t0": 30.971,
+      "t1": 31.268,
+      "text": "a hidden"
+    },
+    {
+      "t0": 31.268,
+      "t1": 32.343,
+      "text": "mine."
+    },
+    {
+      "t0": 32.58,
+      "t1": 33.0,
+      "text": "The vessel"
+    },
+    {
+      "t0": 33.0,
+      "t1": 33.474,
+      "text": "sank in"
+    },
+    {
+      "t0": 33.474,
+      "t1": 33.706,
+      "text": "under an"
+    },
+    {
+      "t0": 33.706,
+      "t1": 34.736,
+      "text": "hour."
+    },
+    {
+      "t0": 35.002,
+      "t1": 35.378,
+      "text": "She jumped"
+    },
+    {
+      "t0": 35.378,
+      "t1": 36.106,
+      "text": "overboard and"
+    },
+    {
+      "t0": 36.106,
+      "t1": 36.624,
+      "text": "survived a"
+    },
+    {
+      "t0": 36.624,
+      "t1": 37.209,
+      "text": "severe head"
+    },
+    {
+      "t0": 37.209,
+      "t1": 38.306,
+      "text": "injury."
+    },
+    {
+      "t0": 38.57,
+      "t1": 39.012,
+      "text": "She managed"
+    },
+    {
+      "t0": 39.012,
+      "t1": 39.53,
+      "text": "to survive"
+    },
+    {
+      "t0": 39.53,
+      "t1": 40.038,
+      "text": "against all"
+    },
+    {
+      "t0": 40.038,
+      "t1": 41.145,
+      "text": "odds."
+    },
+    {
+      "t0": 41.381,
+      "t1": 41.977,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 41.977,
+      "t1": 42.297,
+      "text": "she kept"
+    },
+    {
+      "t0": 42.297,
+      "t1": 42.805,
+      "text": "returning to"
+    },
+    {
+      "t0": 42.805,
+      "t1": 43.78,
+      "text": "sea."
+    },
+    {
+      "t0": 44.021,
+      "t1": 44.451,
+      "text": "She survived"
+    },
+    {
+      "t0": 44.451,
+      "t1": 44.959,
+      "text": "a combined"
+    },
+    {
+      "t0": 44.959,
+      "t1": 45.422,
+      "text": "total of"
+    },
+    {
+      "t0": 45.422,
+      "t1": 45.985,
+      "text": "three doomed"
+    },
+    {
+      "t0": 45.985,
+      "t1": 47.236,
+      "text": "voyages."
+    },
+    {
+      "t0": 47.475,
+      "t1": 47.63,
+      "text": "Like a"
+    },
+    {
+      "t0": 47.63,
+      "t1": 47.983,
+      "text": "cat with"
+    },
+    {
+      "t0": 47.983,
+      "t1": 48.843,
+      "text": "nine lives,"
+    },
+    {
+      "t0": 48.843,
+      "t1": 49.505,
+      "text": "danger simply"
+    },
+    {
+      "t0": 49.505,
+      "t1": 50.024,
+      "text": "kept missing"
+    },
+    {
+      "t0": 50.024,
+      "t1": 50.933,
+      "text": "her."
+    },
+    {
+      "t0": 51.194,
+      "t1": 51.701,
+      "text": "She eventually"
+    },
+    {
+      "t0": 51.701,
+      "t1": 51.999,
+      "text": "lived to"
+    },
+    {
+      "t0": 51.999,
+      "t1": 52.683,
+      "text": "be 85"
+    },
+    {
+      "t0": 52.683,
+      "t1": 53.967,
+      "text": "years old."
+    },
+    {
+      "t0": 54.196,
+      "t1": 54.383,
+      "text": "Would you"
+    },
+    {
+      "t0": 54.383,
+      "t1": 54.968,
+      "text": "have survived"
+    },
+    {
+      "t0": 54.968,
+      "t1": 55.343,
+      "text": "this?"
+    },
+    {
+      "t0": 55.343,
+      "t1": 55.961,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 55.961,
+      "t1": 57.08,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "She",
+      "t0": 0.449,
+      "t1": 0.537
+    },
+    {
+      "w": "survived",
+      "t0": 0.537,
+      "t1": 1.011
+    },
+    {
+      "w": "three",
+      "t0": 1.011,
+      "t1": 1.243
+    },
+    {
+      "w": "catastrophic",
+      "t0": 1.243,
+      "t1": 1.861
+    },
+    {
+      "w": "shipwrecks.",
+      "t0": 1.861,
+      "t1": 2.699
+    },
+    {
+      "w": "Violet",
+      "t0": 3.243,
+      "t1": 3.596
+    },
+    {
+      "w": "worked",
+      "t0": 3.596,
+      "t1": 3.839
+    },
+    {
+      "w": "as",
+      "t0": 3.839,
+      "t1": 3.938
+    },
+    {
+      "w": "a",
+      "t0": 3.938,
+      "t1": 4.026
+    },
+    {
+      "w": "stewardess",
+      "t0": 4.026,
+      "t1": 4.523
+    },
+    {
+      "w": "on",
+      "t0": 4.523,
+      "t1": 4.655
+    },
+    {
+      "w": "massive",
+      "t0": 4.655,
+      "t1": 5.052
+    },
+    {
+      "w": "ocean",
+      "t0": 5.052,
+      "t1": 5.383
+    },
+    {
+      "w": "liners.",
+      "t0": 5.383,
+      "t1": 6.244
+    },
+    {
+      "w": "Her",
+      "t0": 6.766,
+      "t1": 6.876
+    },
+    {
+      "w": "career",
+      "t0": 6.876,
+      "t1": 7.207
+    },
+    {
+      "w": "began",
+      "t0": 7.207,
+      "t1": 7.571
+    },
+    {
+      "w": "on",
+      "t0": 7.571,
+      "t1": 7.66
+    },
+    {
+      "w": "a",
+      "t0": 7.66,
+      "t1": 7.715
+    },
+    {
+      "w": "luxurious",
+      "t0": 7.715,
+      "t1": 8.3
+    },
+    {
+      "w": "floating",
+      "t0": 8.3,
+      "t1": 8.642
+    },
+    {
+      "w": "palace.",
+      "t0": 8.642,
+      "t1": 9.48
+    },
+    {
+      "w": "In",
+      "t0": 9.996,
+      "t1": 10.073
+    },
+    {
+      "w": "1911,",
+      "t0": 10.073,
+      "t1": 10.989
+    },
+    {
+      "w": "it",
+      "t0": 10.989,
+      "t1": 11.099
+    },
+    {
+      "w": "collided",
+      "t0": 11.099,
+      "t1": 11.486
+    },
+    {
+      "w": "with",
+      "t0": 11.486,
+      "t1": 11.574
+    },
+    {
+      "w": "a",
+      "t0": 11.574,
+      "t1": 11.629
+    },
+    {
+      "w": "warship",
+      "t0": 11.629,
+      "t1": 12.048
+    },
+    {
+      "w": "and",
+      "t0": 12.048,
+      "t1": 12.159
+    },
+    {
+      "w": "damaged",
+      "t0": 12.159,
+      "t1": 12.545
+    },
+    {
+      "w": "its",
+      "t0": 12.545,
+      "t1": 12.666
+    },
+    {
+      "w": "hull.",
+      "t0": 12.666,
+      "t1": 13.417
+    },
+    {
+      "w": "Next,",
+      "t0": 13.951,
+      "t1": 14.26
+    },
+    {
+      "w": "she",
+      "t0": 14.26,
+      "t1": 14.393
+    },
+    {
+      "w": "boarded",
+      "t0": 14.393,
+      "t1": 14.646
+    },
+    {
+      "w": "the",
+      "t0": 14.646,
+      "t1": 14.713
+    },
+    {
+      "w": "most",
+      "t0": 14.713,
+      "t1": 14.955
+    },
+    {
+      "w": "famous",
+      "t0": 14.955,
+      "t1": 15.33
+    },
+    {
+      "w": "doomed",
+      "t0": 15.33,
+      "t1": 15.628
+    },
+    {
+      "w": "liner",
+      "t0": 15.628,
+      "t1": 15.926
+    },
+    {
+      "w": "in",
+      "t0": 15.926,
+      "t1": 16.003
+    },
+    {
+      "w": "history.",
+      "t0": 16.003,
+      "t1": 16.886
+    },
+    {
+      "w": "That",
+      "t0": 17.401,
+      "t1": 17.589
+    },
+    {
+      "w": "ship",
+      "t0": 17.589,
+      "t1": 17.798
+    },
+    {
+      "w": "struck",
+      "t0": 17.798,
+      "t1": 18.008
+    },
+    {
+      "w": "an",
+      "t0": 18.008,
+      "t1": 18.085
+    },
+    {
+      "w": "iceberg",
+      "t0": 18.085,
+      "t1": 18.515
+    },
+    {
+      "w": "and",
+      "t0": 18.515,
+      "t1": 18.626
+    },
+    {
+      "w": "sank,",
+      "t0": 18.626,
+      "t1": 19.144
+    },
+    {
+      "w": "killing",
+      "t0": 19.144,
+      "t1": 19.453
+    },
+    {
+      "w": "1500",
+      "t0": 19.453,
+      "t1": 20.049
+    },
+    {
+      "w": "people.",
+      "t0": 20.049,
+      "t1": 20.865
+    },
+    {
+      "w": "Violet",
+      "t0": 21.378,
+      "t1": 21.654
+    },
+    {
+      "w": "escaped",
+      "t0": 21.654,
+      "t1": 22.007
+    },
+    {
+      "w": "safely",
+      "t0": 22.007,
+      "t1": 22.382
+    },
+    {
+      "w": "into",
+      "t0": 22.382,
+      "t1": 22.558
+    },
+    {
+      "w": "a",
+      "t0": 22.558,
+      "t1": 22.614
+    },
+    {
+      "w": "lifeboat.",
+      "t0": 22.614,
+      "t1": 23.54
+    },
+    {
+      "w": "But",
+      "t0": 24.036,
+      "t1": 24.135
+    },
+    {
+      "w": "the",
+      "t0": 24.135,
+      "t1": 24.212
+    },
+    {
+      "w": "worst",
+      "t0": 24.212,
+      "t1": 24.477
+    },
+    {
+      "w": "part",
+      "t0": 24.477,
+      "t1": 24.731
+    },
+    {
+      "w": "was",
+      "t0": 24.731,
+      "t1": 24.874
+    },
+    {
+      "w": "yet",
+      "t0": 24.874,
+      "t1": 25.051
+    },
+    {
+      "w": "to",
+      "t0": 25.051,
+      "t1": 25.161
+    },
+    {
+      "w": "come.",
+      "t0": 25.161,
+      "t1": 25.912
+    },
+    {
+      "w": "She",
+      "t0": 26.454,
+      "t1": 26.542
+    },
+    {
+      "w": "volunteered",
+      "t0": 26.542,
+      "t1": 27.116
+    },
+    {
+      "w": "as",
+      "t0": 27.116,
+      "t1": 27.215
+    },
+    {
+      "w": "a",
+      "t0": 27.215,
+      "t1": 27.293
+    },
+    {
+      "w": "nurse",
+      "t0": 27.293,
+      "t1": 27.624
+    },
+    {
+      "w": "during",
+      "t0": 27.624,
+      "t1": 27.811
+    },
+    {
+      "w": "the",
+      "t0": 27.811,
+      "t1": 27.888
+    },
+    {
+      "w": "next",
+      "t0": 27.888,
+      "t1": 28.153
+    },
+    {
+      "w": "global",
+      "t0": 28.153,
+      "t1": 28.484
+    },
+    {
+      "w": "conflict.",
+      "t0": 28.484,
+      "t1": 29.433
+    },
+    {
+      "w": "Her",
+      "t0": 29.93,
+      "t1": 30.041
+    },
+    {
+      "w": "hospital",
+      "t0": 30.041,
+      "t1": 30.515
+    },
+    {
+      "w": "ship",
+      "t0": 30.515,
+      "t1": 30.747
+    },
+    {
+      "w": "struck",
+      "t0": 30.747,
+      "t1": 31.001
+    },
+    {
+      "w": "a",
+      "t0": 31.001,
+      "t1": 31.056
+    },
+    {
+      "w": "hidden",
+      "t0": 31.056,
+      "t1": 31.298
+    },
+    {
+      "w": "mine.",
+      "t0": 31.298,
+      "t1": 32.093
+    },
+    {
+      "w": "The",
+      "t0": 32.61,
+      "t1": 32.676
+    },
+    {
+      "w": "vessel",
+      "t0": 32.676,
+      "t1": 33.03
+    },
+    {
+      "w": "sank",
+      "t0": 33.03,
+      "t1": 33.338
+    },
+    {
+      "w": "in",
+      "t0": 33.338,
+      "t1": 33.504
+    },
+    {
+      "w": "under",
+      "t0": 33.504,
+      "t1": 33.658
+    },
+    {
+      "w": "an",
+      "t0": 33.658,
+      "t1": 33.736
+    },
+    {
+      "w": "hour.",
+      "t0": 33.736,
+      "t1": 34.486
+    },
+    {
+      "w": "She",
+      "t0": 35.032,
+      "t1": 35.154
+    },
+    {
+      "w": "jumped",
+      "t0": 35.154,
+      "t1": 35.408
+    },
+    {
+      "w": "overboard",
+      "t0": 35.408,
+      "t1": 36.025
+    },
+    {
+      "w": "and",
+      "t0": 36.025,
+      "t1": 36.136
+    },
+    {
+      "w": "survived",
+      "t0": 36.136,
+      "t1": 36.588
+    },
+    {
+      "w": "a",
+      "t0": 36.588,
+      "t1": 36.654
+    },
+    {
+      "w": "severe",
+      "t0": 36.654,
+      "t1": 37.041
+    },
+    {
+      "w": "head",
+      "t0": 37.041,
+      "t1": 37.239
+    },
+    {
+      "w": "injury.",
+      "t0": 37.239,
+      "t1": 38.056
+    },
+    {
+      "w": "She",
+      "t0": 38.6,
+      "t1": 38.689
+    },
+    {
+      "w": "managed",
+      "t0": 38.689,
+      "t1": 39.042
+    },
+    {
+      "w": "to",
+      "t0": 39.042,
+      "t1": 39.152
+    },
+    {
+      "w": "survive",
+      "t0": 39.152,
+      "t1": 39.56
+    },
+    {
+      "w": "against",
+      "t0": 39.56,
+      "t1": 39.858
+    },
+    {
+      "w": "all",
+      "t0": 39.858,
+      "t1": 40.068
+    },
+    {
+      "w": "odds.",
+      "t0": 40.068,
+      "t1": 40.895
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 41.411,
+      "t1": 42.007
+    },
+    {
+      "w": "she",
+      "t0": 42.007,
+      "t1": 42.14
+    },
+    {
+      "w": "kept",
+      "t0": 42.14,
+      "t1": 42.327
+    },
+    {
+      "w": "returning",
+      "t0": 42.327,
+      "t1": 42.713
+    },
+    {
+      "w": "to",
+      "t0": 42.713,
+      "t1": 42.835
+    },
+    {
+      "w": "sea.",
+      "t0": 42.835,
+      "t1": 43.53
+    },
+    {
+      "w": "She",
+      "t0": 44.051,
+      "t1": 44.139
+    },
+    {
+      "w": "survived",
+      "t0": 44.139,
+      "t1": 44.481
+    },
+    {
+      "w": "a",
+      "t0": 44.481,
+      "t1": 44.537
+    },
+    {
+      "w": "combined",
+      "t0": 44.537,
+      "t1": 44.989
+    },
+    {
+      "w": "total",
+      "t0": 44.989,
+      "t1": 45.331
+    },
+    {
+      "w": "of",
+      "t0": 45.331,
+      "t1": 45.452
+    },
+    {
+      "w": "three",
+      "t0": 45.452,
+      "t1": 45.695
+    },
+    {
+      "w": "doomed",
+      "t0": 45.695,
+      "t1": 46.015
+    },
+    {
+      "w": "voyages.",
+      "t0": 46.015,
+      "t1": 46.986
+    },
+    {
+      "w": "Like",
+      "t0": 47.505,
+      "t1": 47.604
+    },
+    {
+      "w": "a",
+      "t0": 47.604,
+      "t1": 47.66
+    },
+    {
+      "w": "cat",
+      "t0": 47.66,
+      "t1": 47.869
+    },
+    {
+      "w": "with",
+      "t0": 47.869,
+      "t1": 48.013
+    },
+    {
+      "w": "nine",
+      "t0": 48.013,
+      "t1": 48.277
+    },
+    {
+      "w": "lives,",
+      "t0": 48.277,
+      "t1": 48.873
+    },
+    {
+      "w": "danger",
+      "t0": 48.873,
+      "t1": 49.248
+    },
+    {
+      "w": "simply",
+      "t0": 49.248,
+      "t1": 49.535
+    },
+    {
+      "w": "kept",
+      "t0": 49.535,
+      "t1": 49.8
+    },
+    {
+      "w": "missing",
+      "t0": 49.8,
+      "t1": 50.054
+    },
+    {
+      "w": "her.",
+      "t0": 50.054,
+      "t1": 50.683
+    },
+    {
+      "w": "She",
+      "t0": 51.224,
+      "t1": 51.312
+    },
+    {
+      "w": "eventually",
+      "t0": 51.312,
+      "t1": 51.731
+    },
+    {
+      "w": "lived",
+      "t0": 51.731,
+      "t1": 51.952
+    },
+    {
+      "w": "to",
+      "t0": 51.952,
+      "t1": 52.029
+    },
+    {
+      "w": "be",
+      "t0": 52.029,
+      "t1": 52.162
+    },
+    {
+      "w": "85",
+      "t0": 52.162,
+      "t1": 52.713
+    },
+    {
+      "w": "years",
+      "t0": 52.713,
+      "t1": 52.945
+    },
+    {
+      "w": "old.",
+      "t0": 52.945,
+      "t1": 53.717
+    },
+    {
+      "w": "Would",
+      "t0": 54.226,
+      "t1": 54.336
+    },
+    {
+      "w": "you",
+      "t0": 54.336,
+      "t1": 54.413
+    },
+    {
+      "w": "have",
+      "t0": 54.413,
+      "t1": 54.557
+    },
+    {
+      "w": "survived",
+      "t0": 54.557,
+      "t1": 54.998
+    },
+    {
+      "w": "this?",
+      "t0": 54.998,
+      "t1": 55.373
+    },
+    {
+      "w": "Comment",
+      "t0": 55.373,
+      "t1": 55.704
+    },
+    {
+      "w": "YES",
+      "t0": 55.704,
+      "t1": 55.991
+    },
+    {
+      "w": "or",
+      "t0": 55.991,
+      "t1": 56.101
+    },
+    {
+      "w": "NO.",
+      "t0": 56.101,
+      "t1": 56.83
+    }
+  ],
+  "duration": 57.7
+}
