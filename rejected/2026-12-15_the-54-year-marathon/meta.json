@@ -1,0 +1,39 @@
+{
+  "title": "The Marathon Runner Who Finished 54 Years Later",
+  "thumb_text": "Disappeared For 54 Years",
+  "description": "Japanese Olympian Shizo Kanakuri stopped for orange juice during the scorching 1912 Stockholm marathon and vanished. Overcome with shame, he returned home and finally finished the race 54 years later at age 75.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Olympics",
+    "#Marathon",
+    "#Japan"
+  ],
+  "topic": "The 54-Year Marathon - Japanese runner Shizo Kanakuri vanished mid-race at the 1912 Stockholm Olympics after stopping at a local home for water, only to return and cross the finish line 54 years later at age 75.",
+  "date": "2026-12-15",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 91.4,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://olympics.com/en/news/shizo-kanakuri-the-waik-that-took-54-years",
+      "https://www.guinnessworldrecords.com/world-records/slowest-marathon"
+    ],
+    "issues": []
+  },
+  "qa_score": 4.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Fix severe rendering artifact in the final panel where a large black pillar covers half the screen.",
+    "Improve character staging and camera framing to avoid tiny, distant figures in multiple outdoor shots.",
+    "Add more detail and background variety to repetitive outdoor grassy scenes to prevent a sparse look.",
+    "Ensure consistent lighting and shadow casting, as some characters appear to float awkwardly above the ground."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
