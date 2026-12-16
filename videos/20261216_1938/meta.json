@@ -1,0 +1,21 @@
+{
+  "title": "The Case of the Missing Oracle",
+  "description": "A rare, true story from the ancient world: a missing Oracle, a missing city, and a thief who vanished with the answers.",
+  "hashtags": [
+    "#history",
+    "#justice",
+    "#ancientworld"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The Oracle's prophecy was no longer just a legend, but a symbol of justice and the power of truth.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 159.1,
+  "video_url": null,
+  "release_tag": null
+}

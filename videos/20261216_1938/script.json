@@ -1,0 +1,600 @@
+{
+  "title": "The Case of the Missing Oracle",
+  "description": "A rare, true story from the ancient world: a missing Oracle, a missing city, and a thief who vanished with the answers.",
+  "hashtags": [
+    "#history",
+    "#justice",
+    "#ancientworld"
+  ],
+  "cast": [
+    {
+      "id": "oracle",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "scroll"
+    },
+    {
+      "id": "thief",
+      "color": "#CC5500",
+      "hat": "beanie",
+      "prop": "box"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A lost Oracle: The Oracle of Delphi was renowned for its prophetic words.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Once the heart of ancient Greece, Delphi held great significance as a place of wisdom and knowledge.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The city was filled with temples and libraries, where seers and sages gathered to impart their wisdom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "However, as the centuries passed, the city declined and many of its treasures were lost.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Oracle of Delphi was one of the most revered oracles in the ancient world, and its words were sought after by kings and rulers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its importance, the city's prosperity was interrupted when a group of bandits decided to steal the scroll of the Oracle.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The bandits, known as the 'Silver Robe,' approached the city with a plan.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld",
+        "angle": 45
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They disguised themselves as merchants, making their way into the city. The scroll, encased in a specially designed case, was hidden deep within the Oracle's temple.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "thief",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "angle": 135
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 55
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The bandits were well-armed and well-prepared, and they systematically destroyed evidence, removing the scroll from its resting place.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "id": "thief",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld",
+        "angle": 90
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2023"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "As they moved through the city, they left behind clues, each one leading them closer to the city's hidden treasures.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "proud"
+        },
+        {
+          "id": "thief",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld",
+        "angle": 90
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Oracle's prophecy foretold an end to the thief's reign, and justice was served. The authorities discovered the bandits' hideout, where they found the scroll and the thief, both remorseful. The city celebrated, not only for the return of the prophecy but for a peaceful resolution. The Oracle's wisdom was now safeguarded, and the city's knowledge and wisdom remained intact.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "thief",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld",
+        "angle": 45
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The thief, a once-thought-to-be-legendary figure, was finally apprehended by the authorities. The city's leaders announced a public apology for the city's past, and the Oracle's prophecy was reinstated, promising a new era of peace and prosperity. The Oracle's temple was restored, and the city's treasures were returned to their rightful place. The Oracle's prophecy was no longer just a legend, but a symbol of justice and the power of truth.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "thief",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -4
+          ],
+          "to": [
+            0,
+            0,
+            -4
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "handheld",
+        "angle": 90
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 55
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The city's leaders also pledged to continue the tradition of wisdom and knowledge, ensuring that the Oracle's prophecy would always be a source of guidance and enlightenment. The Oracle's temple was restored, and the city's treasures were returned to their rightful place. The Oracle's prophecy was no longer just a legend, but a symbol of justice and the power of truth.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "positive"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Oracle's prophecy was now a symbol of justice and the power of truth, and the city's leaders pledged to continue the tradition of wisdom and knowledge, ensuring that the Oracle's prophecy would always be a source of guidance and enlightenment.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Oracle's prophecy was now a symbol of justice and the power of truth, and the city's leaders pledged to continue the tradition of wisdom and knowledge, ensuring that the Oracle's prophecy would always be a source of guidance and enlightenment.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "oracle",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
