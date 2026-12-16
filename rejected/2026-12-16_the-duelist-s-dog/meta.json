@@ -1,0 +1,34 @@
+{
+  "title": "The Craziest 2,000-Foot Hot-Air Balloon Duel in History",
+  "thumb_text": "Balloon Duel Crash!",
+  "description": "In 1808, two of Napoleon's officers settled an opera dancer dispute with a blunderbuss duel in hot-air balloons at 2,000 feet. When one balloon was punctured, the loser plummeted into a Parisian rooftop greenhouse and survived entirely unharmed.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#Napoleon",
+    "#BizarreHistory",
+    "#Duels"
+  ],
+  "topic": "The Duelist's Dog - Napoleon’s elite cavalry officer challenged a rival to a duel on hot-air balloons at 2,000 feet, but the twist was that the bullet pierced his opponent's balloon instead of his body, sending him plunging to a comical, unhurt crash landing in a rooftop greenhouse.",
+  "date": "2026-12-16",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 79.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grandpr%C3%A9%E2%80%93P%C3%A9d%C3%A9p%C3%A9_duel"
+    ],
+    "issues": []
+  },
+  "qa_score": 6.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Frame 2 character has multiple distorted extra legs overlapping incorrectly.",
+    "Captions contain punctuation (commas, periods) violating the single word/no-punctuation rule.",
+    "Frame 5 is extremely zoomed in with cut-off character and poor smoke effect rendering."
+  ],
+  "publish_ok": false
+}
