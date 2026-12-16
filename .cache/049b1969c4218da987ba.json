@@ -1,0 +1,66 @@
+{
+  "title": "The Voyager Golden Record: Earth’s Message to the Void",
+  "description": "Traveling through deep space at over thirty miles per second, a message from Earth is searching for an audience. Discover the mystery of the Voyager Golden Record.",
+  "tags": [
+    "voyager",
+    "golden record",
+    "space",
+    "nasa",
+    "astronomy",
+    "cosmos",
+    "documentary",
+    "mystery"
+  ],
+  "hook": "Traveling through deep space at over thirty miles per second, a message from Earth is searching for an audience.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Silent Launch",
+      "summary": "Introduction to the Voyager 1 and 2 missions, their departure from Earth, and the unprecedented scale of interstellar space.",
+      "duration_s": 80,
+      "mood": "epic"
+    },
+    {
+      "beat": 2,
+      "title": "Curating Humanity",
+      "summary": "The formation of the NASA committee led by Carl Sagan to decide what sounds, images, and greetings would represent Earth.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Sounds of a Living World",
+      "summary": "Exploring the audio selection process, from whale songs and thunderstorms to greetings in fifty-five human languages.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 4,
+      "title": "Music Across the Millennia",
+      "summary": "The inclusion of global musical traditions and Western masterworks, capturing the emotional depth of human civilization.",
+      "duration_s": 85,
+      "mood": "sad"
+    },
+    {
+      "beat": 5,
+      "title": "Encrypted Visions",
+      "summary": "The visual data encoded onto the grooves of the record, detailing human anatomy, landscapes, and architecture.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "Into the Absolute Dark",
+      "summary": "The spacecraft crossing the heliopause and entering interstellar space, carrying their fragile copper discs into the unknown.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 7,
+      "title": "An Eternal Echo",
+      "summary": "Reflecting on the legacy of the Golden Record as a monument to human existence that will outlive our own planet.",
+      "duration_s": 80,
+      "mood": "sad"
+    }
+  ]
+}

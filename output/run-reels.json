@@ -3,32 +3,32 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of Agatha Christie in 1926",
+      "topic": "The Voyager Golden Record",
       "category": "mysteries",
-      "hook": "When Britain's best-selling mystery writer vanished for eleven days, the real-world search became a national obsession.",
-      "why_interesting": "It combines the intrigue of a classic whodunit with a genuine historical puzzle, as the famous author was found checked into a hotel under the name of her husband's mistress."
+      "hook": "Traveling through deep space at over thirty miles per second, a message from Earth is searching for an audience.",
+      "why_interesting": "It combines cutting-edge space exploration with a profound anthropological time capsule, raising the question of how humanity chose to present itself to the cosmos."
     },
     "outline": {
-      "title": "When Agatha Christie Vanished: The Real 1926 Mystery",
+      "title": "The Voyager Golden Record: Earth’s Message to the Void",
       "tags": [
-        "agatha christie",
-        "history mystery",
-        "1926 disappearance",
-        "true crime history",
-        "literary history",
-        "british history",
-        "cold case",
-        "vynix factory"
+        "voyager",
+        "golden record",
+        "space",
+        "nasa",
+        "astronomy",
+        "cosmos",
+        "documentary",
+        "mystery"
       ]
     },
     "script": {
-      "words": 1392,
+      "words": 732,
       "segments": 7
     },
     "scenes": 7,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 269.8
+      "duration_s": 243.2
     }
   },
   "errors": [],
