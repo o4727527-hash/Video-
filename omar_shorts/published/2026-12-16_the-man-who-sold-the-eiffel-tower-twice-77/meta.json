@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Man Who Sold the Eiffel Tower Twice",
+  "description": "Discover how a master con artist managed to sell Paris's most famous landmark not once, but twice in 1925. This shocking historical deception shows the incredible scale of human gullibility.\n\nSources: Biography of Victor Lustig; Historical archives of Paris",
+  "hashtags": [
+    "#history",
+    "#truestory",
+    "#conartist",
+    "#france",
+    "#short"
+  ],
+  "duration_s": 57.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 57.67,
+    "size_mb": 45.57,
+    "audio_mean_db": -17.6,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Victor Lustig sold the Eiffel Tower twice, 1925",
+  "series": "Stupid Wars and Scams",
+  "part": 4,
+  "cta": "character",
+  "folder": "omar_shorts/published/2026-12-16_the-man-who-sold-the-eiffel-tower-twice",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261216-77/video.mp4"
+}
