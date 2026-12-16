@@ -1,0 +1,37 @@
+{
+  "title": "The Thief Who Stole the Crown & Got Paid",
+  "thumb_text": "Stole The Crown",
+  "description": "In 1671, Colonel Thomas Blood brutally stole the British Crown Jewels from the Tower of London. But when brought before King Charles II, his bold wit so entertained the monarch that he was fully pardoned and granted a royal pension.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#CrownJewels",
+    "#HistoryFacts"
+  ],
+  "topic": "The Thief Who Stole the Crown - In 1671, Colonel Thomas Blood assaulted a guard and escaped with the British Crown Jewels, but when brought before King Charles II for punishment, his bold banter so entertained the King that he was pardoned and granted a royal pension.",
+  "date": "2026-12-16",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 70.4,
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.hrp.org.uk/tower-of-london/history-and-stories/colonel-blood-and-the-crown-jewels/",
+      "https://www.historic-uk.com/HistoryUK/HistoryofEngland/Colonel-Blood-The-Crown-Jewels/"
+    ],
+    "issues": [
+      "The thieves did not successfully file the royal sceptre in half and flee with it; they attempted to saw it in half to fit it in a bag, but were interrupted before completing the job and had to abandon the sceptre behind."
+    ]
+  },
+  "qa_score": 4.0,
+  "qa_method": "vision+rules",
+  "qa_problems": [
+    "Backgrounds are too flat, simple, and repetitive, lacking rich depth and detail.",
+    "Several captions use punctuation like commas and periods instead of clean single words.",
+    "Some frames feature awkward character clipping, such as the falling character getting cut off by the frame edge.",
+    "Lack of dynamic 3D lighting, shadows, and polished visual effects across most frames."
+  ],
+  "publish_ok": false
+}
