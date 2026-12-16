@@ -1,0 +1,47 @@
+{
+  "title": "Can Your Nationality Swap 4 Times Without Moving?",
+  "description": "Discover how historic borders shifted overnight, from island trades to massive land sales. Which country's border changes surprised you the most?",
+  "hashtags": [
+    "#history",
+    "#geography",
+    "#maps",
+    "#explained",
+    "#borders",
+    "#facts"
+  ],
+  "all_hashtags": [
+    "#history",
+    "#geography",
+    "#maps",
+    "#explained",
+    "#borders",
+    "#facts",
+    "#Shorts"
+  ],
+  "type": "levels",
+  "style_variant": "comic-history",
+  "duration_s": 56.85,
+  "publish_ok": true,
+  "qa_score": 1.0,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": [],
+    "by": "gemini:gemini-3.5-flash"
+  },
+  "voice": "kokoro:am_adam",
+  "llm": "gemini:gemini-3.5-flash",
+  "sources_note": "Treaty of the Pyrenees (1659), Alaska Treaty of Cession (1867), Louisiana Purchase (1803), Radcliffe Line (1947), Treaties of Frankfurt (1871) and Versailles (1919).",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/motion-20261216-0928/video.mp4",
+  "libs": {
+    "lemo-opuscar": true,
+    "video-shotcraft": true,
+    "pixelfx": true,
+    "librosa": true,
+    "manim": true,
+    "blender": false,
+    "react-three-rapier": false,
+    "sculta": true
+  },
+  "notes": [],
+  "pipeline": "motion-studio"
+}
