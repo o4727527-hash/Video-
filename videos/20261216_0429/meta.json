@@ -1,0 +1,20 @@
+{
+  "title": "The Great Egyptian Raft Expedition",
+  "description": "In the 2nd millennium BC, a group of Egyptians used a massive raft made of reeds and wood to travel from the Nile Delta to the Red Sea, an incredible feat unheard of in their time.",
+  "hashtags": [
+    "#ancientworld",
+    "#seaadventures",
+    "#history"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 106.6,
+  "video_url": null,
+  "release_tag": null
+}

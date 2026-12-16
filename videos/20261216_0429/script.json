@@ -1,0 +1,657 @@
+{
+  "title": "The Great Egyptian Raft Expedition",
+  "description": "In the 2nd millennium BC, a group of Egyptians used a massive raft made of reeds and wood to travel from the Nile Delta to the Red Sea, an incredible feat unheard of in their time.",
+  "hashtags": [
+    "#ancientworld",
+    "#seaadventures",
+    "#history"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "sailor",
+      "color": "#E0AD01",
+      "hat": "helmet",
+      "prop": "compass"
+    },
+    {
+      "id": "engineer",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "map"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The Nile, a winding river in ancient Egypt, was only a narrow path for boats.",
+      "world": "river_ancient_egypt",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Even the mightiest ships couldn't venture this way, but they had to cross.",
+      "world": "river_ancient_egypt",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a dangerous journey, and the brave Egyptians knew they needed a new route.",
+      "world": "river_ancient_egypt",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A daring expedition was planned to find a safer passage.",
+      "world": "river_ancient_egypt",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This was no ordinary mission; it was the beginning of their adventure.",
+      "world": "river_ancient_egypt",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Nile was a narrow river in ancient Egypt, and even the largest ships couldn't navigate it.",
+      "world": "river_ancient_egypt",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "An expedition was organized to find a new trade route to the south.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "sailor",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "engineer",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A team of brave Egyptians, including the hero, the sailor, and the engineer, decided to try and build the Great Egyptian Raft.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "engineer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They crafted a massive raft, which was so large that it could carry over 200 people.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "nervous"
+        },
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "nervous"
+        },
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "nervous"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This was no ordinary mission; it was the beginning of their adventure.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A team of brave Egyptians, including the hero, the sailor, and the engineer, decided to try and build the Great Egyptian Raft.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "engineer",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They crafted a massive raft, which was so large that it could carry over 200 people.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "engineer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This was no ordinary mission; it was the beginning of their adventure.",
+      "world": "default",
+      "camera": {
+        "move": "handheld"
+      },
+      "transition": "fade"
+    },
+    {
+      "text": "The Nile was a narrow river in ancient Egypt, and even the largest ships couldn't navigate it.",
+      "world": "default",
+      "camera": {
+        "move": "handheld"
+      },
+      "transition": "fade"
+    },
+    {
+      "text": "An expedition was organized to find a new trade route to the south.",
+      "world": "default",
+      "camera": {
+        "move": "handheld"
+      },
+      "transition": "fade"
+    },
+    {
+      "text": "They crafted a massive raft, which was so large that it could carry over 200 people.",
+      "world": "default",
+      "camera": {
+        "move": "handheld"
+      },
+      "transition": "fade"
+    },
+    {
+      "text": "The team worked tirelessly for months, constructing the raft from wood and reeds.",
+      "world": "default",
+      "camera": {
+        "move": "handheld"
+      },
+      "transition": "fade"
+    },
+    {
+      "text": "With the raft ready, they set off on a journey that would test their strength and courage.",
+      "world": "default",
+      "camera": {
+        "move": "handheld"
+      },
+      "transition": "fade"
+    },
+    {
+      "text": "They faced numerous challenges along the way, including navigating treacherous waters and dealing with harsh weather.",
+      "world": "jungle",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -5
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            3
+          ],
+          "to": [
+            0,
+            0,
+            5
+          ],
+          "emotion": "confident"
+        },
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 20
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the difficulties, the team persevered, and finally, they reached the southern shore with the raft intact.",
+      "world": "ocean_ship_deck",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            3
+          ],
+          "to": [
+            0,
+            0,
+            5
+          ],
+          "emotion": "optimistic"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "Journey completed"
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}
