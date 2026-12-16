@@ -1,39 +1,38 @@
 {
-  "kind": "reels",
+  "kind": "long",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of Agatha Christie in 1926",
+      "topic": "The Disappearance of the Crew of the Mary Celeste",
       "category": "mysteries",
-      "hook": "When Britain's best-selling mystery writer vanished for eleven days, the real-world search became a national obsession.",
-      "why_interesting": "It combines the intrigue of a classic whodunit with a genuine historical puzzle, as the famous author was found checked into a hotel under the name of her husband's mistress."
+      "hook": "In 1872, an American brigantine was found adrift in the Atlantic, completely intact, but with zero trace of its crew.",
+      "why_interesting": "The cargo was untouched, personal belongings were left behind, and no signs of struggle or forced entry were ever found, making it one of maritime history's most baffling unsolved riddles."
     },
     "outline": {
-      "title": "When Agatha Christie Vanished: The Real 1926 Mystery",
+      "title": "The Ghost Ship Mystery: What Happened to the Mary Celeste?",
       "tags": [
-        "agatha christie",
-        "history mystery",
-        "1926 disappearance",
-        "true crime history",
-        "literary history",
-        "british history",
-        "cold case",
-        "vynix factory"
+        "mary celeste",
+        "ghost ship",
+        "maritime mystery",
+        "unsolved history",
+        "1872",
+        "atlantic ocean",
+        "nautical history",
+        "documentary"
       ]
     },
     "script": {
-      "words": 1392,
-      "segments": 7
+      "words": 1056,
+      "segments": 3
     },
-    "scenes": 7,
+    "scenes": 21,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 269.8
+      "duration_s": 327.18
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
-  "caption_cues": 0
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
 }

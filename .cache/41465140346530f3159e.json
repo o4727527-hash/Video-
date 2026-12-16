@@ -1,0 +1,73 @@
+{
+  "title": "The Ghost Ship Mystery: What Happened to the Mary Celeste?",
+  "description": "In 1872, the Mary Celeste was found drifting in the Atlantic with no crew on board. Explore the facts and enduring theories behind maritime history's greatest puzzle.",
+  "tags": [
+    "mary celeste",
+    "ghost ship",
+    "maritime mystery",
+    "unsolved history",
+    "1872",
+    "atlantic ocean",
+    "nautical history",
+    "documentary"
+  ],
+  "hook": "In 1872, an American brigantine was found adrift in the Atlantic, completely intact, but with zero trace of its crew.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Discovery",
+      "summary": "The Dei Gratia spots the Mary Celeste drifting erratically and boards her to find an abandoned vessel in good sailing condition.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Captain Benjamin Briggs",
+      "summary": "Examining the background of Captain Briggs, his experienced crew, and his family who sailed with him on this fateful voyage.",
+      "duration_s": 75,
+      "mood": "sad"
+    },
+    {
+      "beat": 3,
+      "title": "State of the Ship",
+      "summary": "An inspection of the cargo of raw alcohol, the ship's papers, and the missing navigational instruments and lifeboat.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "The Voyage and Timeline",
+      "summary": "Tracing the departure from New York and the last recorded entry in the ship's logbook weeks prior to the discovery.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "Salvage and Suspicion",
+      "summary": "The Dei Gratia crew brings the ship to Gibraltar, sparking intense legal inquiries and initial suspicions of foul play.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "The Theories",
+      "summary": "Analyzing historical theories ranging from alcohol vapor explosion and cargo shifting to piracy and mutiny.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 7,
+      "title": "The Climax: Fear at Sea",
+      "summary": "Reconstructing the critical moments that likely led the captain to order an emergency abandonment of a seaworthy ship.",
+      "duration_s": 65,
+      "mood": "epic"
+    },
+    {
+      "beat": 8,
+      "title": "Closing Takeaway",
+      "summary": "Reflecting on why the mystery of the Mary Celeste continues to captivate our imagination over a century later.",
+      "duration_s": 55,
+      "mood": "sad"
+    }
+  ]
+}

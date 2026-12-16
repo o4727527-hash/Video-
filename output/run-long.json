@@ -3,32 +3,32 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of the Flannan Isles Lighthouse Keepers",
+      "topic": "The Disappearance of the Crew of the Mary Celeste",
       "category": "mysteries",
-      "hook": "In 1900, three lighthouse keepers vanished from a remote Scottish island without a single trace.",
-      "why_interesting": "The station was found locked from the inside with half-eaten meals on the table and undisturbed rain gear, leaving behind an enduring maritime puzzle that defies conventional explanation."
+      "hook": "In 1872, an American brigantine was found adrift in the Atlantic, completely intact, but with zero trace of its crew.",
+      "why_interesting": "The cargo was untouched, personal belongings were left behind, and no signs of struggle or forced entry were ever found, making it one of maritime history's most baffling unsolved riddles."
     },
     "outline": {
-      "title": "The Mystery of the Flannan Isles Vanishing Keepers",
+      "title": "The Ghost Ship Mystery: What Happened to the Mary Celeste?",
       "tags": [
-        "flannan isles",
-        "lighthouse mystery",
-        "unsolved mysteries",
-        "scottish history",
+        "mary celeste",
+        "ghost ship",
         "maritime mystery",
-        "1900 disappearance",
-        "vynix factory",
+        "unsolved history",
+        "1872",
+        "atlantic ocean",
+        "nautical history",
         "documentary"
       ]
     },
     "script": {
-      "words": 560,
+      "words": 1056,
       "segments": 3
     },
-    "scenes": 19,
+    "scenes": 21,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 221.16
+      "duration_s": 327.18
     }
   },
   "errors": [],
