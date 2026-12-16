@@ -1,0 +1,39 @@
+{
+  "title": "He Impersonated Her Husband for 3 Years!",
+  "thumb_text": "HE STOLE HIS LIFE",
+  "description": "In sixteenth-century France, Arnaud du Tilh successfully impersonated Martin Guerre, convincing Martin's village and wife to live his life for three years. During his trial for deception, Arnaud nearly acquitted himself by sharing intimate details of Martin's past. However, his plan fell apart when a man with a wooden leg walked into the courtroom.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#MartinGuerre",
+    "#HistoricalMystery",
+    "#TrueCrime"
+  ],
+  "topic": "The Impostor King - An ordinary miller named Arnaud du Tilh successfully impersonated a missing French peasant for years, fooling the man's entire village and wife, right up until the day the real husband suddenly walked back home.",
+  "date": "2026-12-16",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 58.2,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Guerre",
+      "https://www.history.com/news/the-true-story-of-the-imposter-martin-guerre"
+    ],
+    "issues": []
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "Primitive 3D models and basic grid textures lack visual polish.",
+    "Awkward camera framing frequently cuts off character heads and bodies.",
+    "Environments are sparse, flat, and lack detail or dynamic lighting.",
+    "Character poses and facial expressions remain rigid and repetitive."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
