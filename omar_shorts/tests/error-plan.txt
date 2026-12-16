@@ -1,40 +1,40 @@
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  super().__init__("LSTM", *args, **kwargs)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 165 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['The balloon was actually made of taffeta coated with a layer of alum, not silk.', 'The animals were not tethered during the flight; the balloon was untethered and flew freely.']
-fact-check: ['The balloon did not suffer a sudden rip in the fabric threatening destruction during this specific flight.', 'The basket did not crash violently into a forest; it made a relatively controlled landing in a field after about an eight-minute flight.']
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-[38;5;2m✔ Download and installation successful[0m
-You can now load the package via spacy.load('en_core_web_sm')
-attempt 1: speed 1.26, retrying
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 122 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 184 words in 16 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 162 words in 17 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Rabbits released in Australia, 1859 - Your last draft was rejected: 144 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ["Millions of native animals did not die specifically because of the 24 rabbits; while the rabbit plague caused severe ecological damage and competition, saying 'millions of native animals died because of 24 rabbits' is an exaggeration not strictly supported by historical mortality data.", 'By the third year, millions did not roam across the entire continent; the spread was rapid, but reaching continental-scale millions took longer than three years.']
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 2: speed 1.27, retrying
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 148 words in 14 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 189 words in 17 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
-fact-check: ['The 1783 hot air balloon flight reached an altitude of about 480 to 600 meters, but oxygen levels do not plummet dangerously at 500 meters (around 1,600 feet), as breathable air remains plentiful at that low elevation.', 'A rooster is a bird, not a furry animal.']
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 3: speed 1.29, retrying
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 164 words in 16 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 169 words in 18 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 131 words in 17 sentences; . Fix all of it and keep the exact structure.
-Rabbits released in Australia, 1859 - Your last draft was rejected: 145 words in 18 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Rabbits released in Australia, 1859 - Your last draft was rejected: 138 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['The 1920 rabbit population estimate of 10 billion is historically inaccurate; peak estimates are usually cited around 200 to 600 million.']
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 4: speed 1.42, retrying
-Narration length is off (speed 1.42 needed) after 4 tries; nothing will be published.
+    result[entry_point.name] = entry_point.load()
+                               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/metadata/__init__.py", line 202, in load
+    module = import_module(match.group('module'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1126, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/pipeline/__init__.py", line 1, in <module>
+    from .transformer import CuratedTransformer
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/pipeline/transformer.py", line 24, in <module>
+    from ..models.listeners import ListenerStateUtils
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/models/__init__.py", line 1, in <module>
+    from .architectures import (
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/spacy_curated_transformers/models/architectures.py", line 6, in <module>
+    from curated_transformers.models.albert import AlbertConfig, AlbertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/__init__.py", line 3, in <module>
+    from .albert.encoder import AlbertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/albert/__init__.py", line 1, in <module>
+    from .config import AlbertConfig, AlbertLayerConfig
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/albert/config.py", line 3, in <module>
+    from ..bert import BertConfig, BertAttentionConfig, BertEmbeddingConfig
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/bert/__init__.py", line 8, in <module>
+    from .encoder import BertEncoder
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/bert/encoder.py", line 11, in <module>
+    from ..output import PyTorchTransformerOutput
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curated_transformers/models/output.py", line 9, in <module>
+    @torch.jit.script
+     ^^^^^^^^^^^^^^^^
+AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?
