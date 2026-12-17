@@ -1,0 +1,763 @@
+{
+  "title": "The Great Pyramid of Shurah",
+  "description": "The Great Pyramid of Shurah was built as a tribute to the gods in the ancient Egyptian era. It stands as an engineering marvel, despite its poor design. The story of its collapse tells us more about human hubris than just about the pyramid itself.",
+  "hashtags": [
+    "#history",
+    "#engineering",
+    "#disaster"
+  ],
+  "cast": [
+    {
+      "id": "engineer1",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": "box"
+    },
+    {
+      "id": "safety1",
+      "color": "#E0AD01",
+      "hat": "helmet",
+      "prop": "baton"
+    },
+    {
+      "id": "designer1",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "observer",
+      "color": "#CC5500",
+      "hat": null,
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The Great Pyramid of Shurah was built as a tribute to the gods.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "safety1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "designer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was constructed with the intention of showcasing the power and might of the pharaohs.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "safety1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "designer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its grandeur, the pyramid was not built with the knowledge of modern engineering.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "safety1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "designer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pyramid's design flaws became evident over time, leading to its collapse.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "safety1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "designer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This collapse serves as a reminder of the importance of careful planning and consideration in engineering projects.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "safety1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "designer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Great Pyramid of Shurah was once considered a testament to ancient engineering prowess.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "safety1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "designer1",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "observer",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its poor design, it remains an engineering marvel.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Its sheer size and scale, coupled with its precision, is a testament to the ingenuity of its builders.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pyramid's existence today is a testament to the enduring power of human engineering.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its poor design, it remains an engineering marvel.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Its sheer size and scale, coupled with its precision, is a testament to the ingenuity of its builders.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pyramid's existence today is a testament to the enduring power of human engineering.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of its collapse tells us more about human hubris than just about the pyramid itself.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its poor design, it remains an engineering marvel.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pyramid's collapse was due to its own design flaws, emphasizing the risks of human mistakes in construction.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This incident serves as a reminder of the need for careful planning and rigorous testing before any monumental project.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of Shurah's pyramid demonstrates how our ability to outperform the gods is often overshadowed by our own shortcomings in the face of challenging challenges.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In essence, the collapse of the pyramid underlines the importance of foresight and the consequences of allowing human fallibility to undermine the best of our ingenuity.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer1",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

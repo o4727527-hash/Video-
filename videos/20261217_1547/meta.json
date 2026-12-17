@@ -1,0 +1,24 @@
+{
+  "title": "The Great Pyramid of Shurah",
+  "description": "The Great Pyramid of Shurah was built as a tribute to the gods in the ancient Egyptian era. It stands as an engineering marvel, despite its poor design. The story of its collapse tells us more about human hubris than just about the pyramid itself.",
+  "hashtags": [
+    "#history",
+    "#engineering",
+    "#disaster"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The text provided does not contain narrative lines to be verified. It is a collection of statements that seem to be part of a larger context or a summary of information, but they do not form a coherent or verifiable narrative. Therefore, they cannot be fixed based on provided narrative lines.",
+      "The provided text is an inventory of claims about the Great Pyramid of Shurah, but none of the claims were explicitly stated or verified in the provided narrative. The claims are based on inferences and summaries, which cannot be verified from the given text.",
+      "The provided text contains some factual statements about the Great Pyramid of Shurah, but these statements are not part of a narrative line and cannot be verified or fixed.",
+      "The text does not provide enough information to verify or fix the narrative lines, which makes it impossible to determine if they are true or false based on the provided narrative lines.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 105.2,
+  "video_url": null,
+  "release_tag": null
+}
