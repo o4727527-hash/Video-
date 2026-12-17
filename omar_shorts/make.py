@@ -111,6 +111,15 @@ def used_metas():
     return [json.load(open(f)) for f in files]
 
 
+def as_dict(x):
+    """The model sometimes wraps its JSON object in a list; take the first object, or None."""
+    if isinstance(x, dict):
+        return x
+    if isinstance(x, list):
+        return next((i for i in x if isinstance(i, dict)), None)
+    return None
+
+
 def prompt(topic, used, feedback, hook):
     return f"""Write an original English narration for a 40-second vertical cartoon Short about this real event: {topic}.
 Use only facts you are sure of. Leave out any number, name or quote you are not certain about. Never invent people or dialogue.
@@ -154,6 +163,10 @@ def fact_check(s):
                        'Return JSON {"verdict": "VERIFIED" if no claim is false, otherwise "FIX", "issues": [..], '
                        f'"fixed_narration": [exactly {len(lines)} strings, the same narration with only the false claims corrected or removed]}}\n'
                        + json.dumps({"title": s["title"], "narration": lines}))
+        check = as_dict(check)
+        if not check:
+            print("fact-check answer was not an object, asking again")
+            continue
         if check.get("verdict") == "VERIFIED":
             return {"verdict": "VERIFIED", "issues": check.get("issues", [])}
         print("fact-check:", check.get("issues"))
@@ -189,6 +202,10 @@ def story(feedback=""):
         note = feedback
         for _ in range(3):
             s, model = ask(prompt(topic, used, note, hook))
+            s = as_dict(s)
+            if not s:
+                note = "Return ONE JSON object (not a list) in the exact format."
+                continue
             sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
             words = sum(len(x.split()) for x in sents)
             problems = structure_problems(sents) if sents else ["no sentences"]
@@ -622,8 +639,8 @@ def direct(s, shots):
     for attempt in range(3):
         try:
             d, _ = ask(director_prompt(s, shots, feedback))
-            return clean_direction(d, shots)
-        except (ValueError, KeyError, TypeError) as e:
+            return clean_direction(as_dict(d) or {}, shots)
+        except (ValueError, KeyError, TypeError, AttributeError) as e:
             print(f"director attempt {attempt + 1} unusable: {e}")
             feedback = f"Your last answer was rejected: {e}. Follow the format exactly: exactly {len(shots)} shots, 3-5 worlds, 3-6 cast members, at least 6 different cameras."
     print("director failed three times: using the generic direction")
