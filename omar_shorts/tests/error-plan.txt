@@ -1,40 +1,40 @@
-Not building database; man-db/auto-update is not 'true'.
-Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+fact-check: ["The total death toll of the Comet disasters involving structural failure was 56 across multiple flights (Yoke Rupee and others), but the specific number associated with the two most prominent crashes often cited (Flight 781 and South African Airways Flight 201) was 35 + 21 = 56, making it close, but the phrasing 'A total of 56 people died in these disasters' requires minor verification. Actually, Flight 781 had 35 people and SA201 had 21 people, totaling 56. However, let's look closer at the water tank test: it was the Comet that was tested. Everything else is factually accurate."]
+rejected topic: de Havilland Comet window cracks, 1954
+The pitch drop experiment, since 1927 - Your last draft was rejected: 130 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+The pitch drop experiment, since 1927 - Your last draft was rejected: 119 words in 12 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+The pitch drop experiment, since 1927 - Your last draft was rejected: 96 words in 12 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Smog of London, 1952 - Your last draft was rejected: 131 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Smog of London, 1952 - Your last draft was rejected: 125 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Great Smog of London, 1952 - Your last draft was rejected: 106 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 138 words in 13 sentences; the hook has 14 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 118 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 145 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Cavendish weighed the Earth, 1798 - Your last draft was rejected: 124 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Calculations did not span 1798 pages; 1798 is the year the experiment took place.', "The experiment measured the density/mass of the Earth, not specifically in terms of multiples of an apple's weight."]
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+Traceback (most recent call last):
+  File "/home/runner/work/Video-/Video-/omar_shorts/make.py", line 778, in <module>
+    plan() if cmd == "plan" else finish() if cmd == "finish" else render(int(sys.argv[2]), int(sys.argv[3]))
+    ^^^^^^
+  File "/home/runner/work/Video-/Video-/omar_shorts/make.py", line 661, in plan
+    takes = speak(s["sentences"][:7] if TEST else s["sentences"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Video-/Video-/omar_shorts/make.py", line 276, in speak
+    pipe = KPipeline(lang_code="a")
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/kokoro/pipeline.py", line 99, in __init__
+    self.model = KModel(repo_id=repo_id).to(device).eval()
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/kokoro/model.py", line 51, in __init__
+    self.bert = CustomAlbert(AlbertConfig(vocab_size=config['n_token'], **config['plbert']))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 2717, in __init__
+    requires_backends(self, missing_backends)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/transformers/utils/import_utils.py", line 2546, in requires_backends
+    raise ImportError("".join(failed))
+ImportError: 
+CustomAlbert requires PyTorch >= 2.6, but PyTorch was not found or an older version is installed.
+Please install or upgrade PyTorch by following the instructions on the installation page:
+https://pytorch.org/get-started/locally/
+Please note that you may need to restart your runtime after installation.
 
-Running kernel seems to be up-to-date.
-
-Restarting services...
-
-Service restarts being deferred:
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-
-[notice] A new release of pip is available: 26.3 -> 26.3.1
-[notice] To update, run: pip install --upgrade pip
-torch 2.5.1+cpu
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 119 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 116 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 125 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Tunguska explosion, 1908 - Your last draft was rejected: 94 words in 11 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Tunguska explosion, 1908 - Your last draft was rejected: 116 words in 12 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
-Tunguska explosion, 1908 - Your last draft was rejected: 99 words in 12 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Torricelli invented the barometer, 1643 - Your last draft was rejected: 117 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Torricelli invented the barometer, 1643 - Your last draft was rejected: 151 words in 12 sentences; the hook has 13 words; it must be under 12. Fix all of it and keep the exact structure.
-Torricelli invented the barometer, 1643 - Your last draft was rejected: 117 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Mars Climate Orbiter unit mix-up, 1999 - Your last draft was rejected: 117 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['One engineering team used inches, while another used millimeters. (Correction: Lockheed Martin used imperial units (pounds-force), while NASA used metric units (newtons)).']
-fact-check: ['The spacecraft dipped 57 kilometers lower than planned, not 100 kilometers.']
-fact-check: ['The spacecraft dipped 170 kilometers lower than planned, not 57 kilometers.', "The spacecraft disintegrated due to atmospheric stress, but saying it 'instantly burned up' is a slight exaggeration of the physical process, though acceptable. However, the 57 km figure is definitively incorrect (it should be 57 miles or ~170 km). Let's fix the 57 km number."]
-rejected topic: Mars Climate Orbiter unit mix-up, 1999
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 120 words in 12 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 143 words in 14 sentences; . Fix all of it and keep the exact structure.
-Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 111 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 130 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 116 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
-Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 116 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
-No story passed the fact-check today; nothing will be published.
