@@ -90,11 +90,14 @@ SERIES_TOPICS = {  # three idea types that work (Visual + Shocking Number + Craz
     "Impossible Survivors": ["Tsutomu Yamaguchi survived both atomic bombs, 1945", "Vesna Vulovic survived a fall from 10 kilometres, 1972", "Gimli Glider fuel mix-up, 1983",
                              "Juliane Koepcke survived a plane breaking apart over the Amazon, 1971", "Violet Jessop survived the Olympic, the Titanic and the Britannic",
                              "Shackleton's Endurance expedition, 1914", "Montgolfier balloon with a sheep, a duck and a rooster, 1783"],
-    "Stupid Wars and Scams": ["Great Emu War, Australia 1932", "Rabbits released in Australia, 1859", "Cane toads brought to Australia, 1935", "Magdeburg hemispheres experiment, 1654",
+    "Weird Experiments": ["Magdeburg hemispheres experiment, 1654", "Cavendish weighed the Earth, 1798", "Eratosthenes measured the Earth with a stick, 240 BC", "Foucault pendulum proved the Earth rotates, 1851",
+                          "The pitch drop experiment, since 1927", "Galvani's twitching frog legs, 1780", "Torricelli invented the barometer, 1643"],
+    "Stupid Wars and Scams": ["Great Emu War, Australia 1932", "Rabbits released in Australia, 1859", "Cane toads brought to Australia, 1935",
                               "Victor Lustig sold the Eiffel Tower twice, 1925", "Pastry War between France and Mexico, 1838", "War of Jenkins' Ear, 1739", "Great Moon Hoax, 1835",
                               "Cardiff Giant hoax, 1869"],
 }
 TOPICS = [t for ts in SERIES_TOPICS.values() for t in ts]
+CAT_CYCLE = ["Deadly Disasters", "Weird Experiments", "Deadly Disasters", "Impossible Survivors", "Weird Experiments", "Stupid Wars and Scams"]  # the viewers stay for strange disasters and experiments: they get two slots out of three
 SERIES_OF = {t: s for s, ts in SERIES_TOPICS.items() for t in ts}
 HOOKS = [  # five hook formulas, used in turn: short, a death / disaster / shocking number, and a question in the viewer's head
     ("death", "21 people died because of syrup."), ("impossible", "This man survived BOTH atomic bombs."), ("city", "An entire city was flooded with beer."),
@@ -109,15 +112,15 @@ def used_metas():
 
 
 def prompt(topic, used, feedback, hook):
-    return f"""Write an original English narration for a 55-second vertical cartoon Short about this real event: {topic}.
+    return f"""Write an original English narration for a 40-second vertical cartoon Short about this real event: {topic}.
 Use only facts you are sure of. Leave out any number, name or quote you are not certain about. Never invent people or dialogue.
-The video is a trap for the swipe: every second has a job. Follow this exact structure, sentence by sentence:
-1. HOOK (sentence 1, spoken in the first 3 seconds, UNDER 12 WORDS): a death, a disaster or a shocking number that makes the viewer ask "how did that happen?". Formula to use now ({hook[0]}): "{hook[1]}" (that is only the pattern; write the hook for THIS event). Never start with "Did you know" or "Imagine".
-2. SETUP (sentences 2-4, up to second 15): answer where, when and who, fast, no long introduction.
-3. CATASTROPHE (up to second 40): the shock. Numbers, deaths, destruction, the thing nobody expects. A NEW fact every ~5 seconds, never stay on the same point. Around the middle of this part write exactly this sentence on its own: "{LOOP}"
-4. ENDING (up to second 52): the snap, a deadpan "Luckily... Unluckily..." pair, one everyday analogy that explains the physics or logic, and a crazy last fact the viewer will want to share. A closing call to action will be added by us: do NOT write any "follow", "subscribe", "like" or "comment" sentence.
+Viewers decide in the first two seconds, so the video starts directly with the strangest fact: no intro, no warm-up. Follow this exact structure, sentence by sentence:
+1. HOOK (sentence 1, spoken in the first 3 seconds, UNDER 12 WORDS): the strangest fact, a death, a disaster or a shocking number, or a compelling question that makes the viewer ask "how did that happen?". Formula to use now ({hook[0]}): "{hook[1]}" (that is only the pattern; write the hook for THIS event). Never start with "Did you know" or "Imagine".
+2. SETUP (sentences 2-3, up to second 10): answer where, when and who, fast.
+3. CATASTROPHE (up to second 27): the shock. Numbers, deaths, destruction, the thing nobody expects. A NEW fact every ~4 seconds, never stay on the same point. Around the middle of this part write exactly this sentence on its own: "{LOOP}"
+4. ENDING (up to second 37): the snap, a deadpan "Luckily... Unluckily..." pair, one everyday analogy, and a crazy last fact the viewer will want to share. A closing question for the comments will be added by us: do NOT write any "follow", "subscribe", "like" or "comment" sentence and do not end with a question.
 Include at least two precise numbers (deaths, gallons, metres, years of effect...). Plain words a narrator can say, no on-screen text, no channel names, no stage directions.
-Total: 14 to 20 short spoken sentences (5 to 14 words each), 150 to 165 words IN TOTAL (spoken fast).
+Total: 11 to 15 short spoken sentences (5 to 12 words each), 105 to 125 words IN TOTAL (spoken fast).
 Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
 {feedback}
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...], "sentences": ["...", "..."]}}"""
@@ -160,18 +163,24 @@ def fact_check(s):
         s["sentences"] = [x.strip() for x in fixed]
 
 
+CTAS = {  # the last second asks a simple question: comments keep people on the video and push it to more viewers
+    "weird": "What's the weirdest fact you've heard today? Tell me in the comments.",
+    "know": "Did you know about this story? Comment YES or NO.",
+    "survive": "Would you have survived this? Comment YES or NO.",
+    "guess": "Would you have guessed this? Comment YES or NO.",
+}
+
+
 def make_cta(series, part, kind):
-    return {"series": f"This is Part {part} of {series}. Part {part + 1} is even crazier.",
-            "question": "Would you have survived this? Comment YES or NO.",
-            "character": "Follow for the next crazy story."}[kind]
+    return CTAS[kind]
 
 
 def story(feedback=""):
     metas = used_metas()
     used = [m["title"] for m in metas]
     done = {m.get("topic") for m in metas}
-    cats = list(SERIES_TOPICS)
-    day = datetime.date.today().toordinal() * 3 + int(os.getenv("GITHUB_RUN_NUMBER", "0"))  # three videos a day: another idea type, hook formula and call to action each run
+    cats = CAT_CYCLE
+    day = datetime.date.today().toordinal() + (int(os.getenv("GITHUB_RUN_NUMBER", "0")) if os.getenv("OMAR_TEST_SECONDS") else 0)  # one video a day: another idea type, hook formula and closing question each day
     for n in range(6):
         series = cats[(day + n) % len(cats)]
         pool = [t for t in SERIES_TOPICS[series] if t not in done] or SERIES_TOPICS[series]
@@ -183,7 +192,7 @@ def story(feedback=""):
             sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
             words = sum(len(x.split()) for x in sents)
             problems = structure_problems(sents) if sents else ["no sentences"]
-            if 10 <= len(sents) <= 24 and 135 <= words <= 180 and not problems:
+            if 9 <= len(sents) <= 18 and 95 <= words <= 140 and not problems:
                 s["sentences"] = sents
                 break
             note = f"Your last draft was rejected: {words} words in {len(sents)} sentences; " + "; ".join(problems) + ". Fix all of it and keep the exact structure."
@@ -193,8 +202,9 @@ def story(feedback=""):
         check = fact_check(s)
         if check:
             part = 1 + sum(1 for m in metas if m.get("series") == series)
-            kind = ["series", "question", "character"][(day // 1 + n) % 3]
+            kind = ("guess" if series == "Weird Experiments" else ["weird", "know", "survive"][(day + n) % 3])
             s["sentences"] = s["sentences"] + [make_cta(series, part, kind)]
+            s["description"] = f'{s.get("description", "").strip()}\n\n{series} - Part {part}\n{CTAS[kind]}'
             s.update(llm=model, factcheck=check, topic=topic, series=series, part=part, cta=kind, hook_formula=hook[0])
             return s
         print("rejected topic:", topic)
@@ -632,7 +642,7 @@ def plan():
     for attempt in range(4):
         s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
         takes = speak(s["sentences"][:7] if TEST else s["sentences"])
-        gap, target = 0.22, 57.5
+        gap, target = 0.22, 40.5
         if TEST:  # quick test: natural pace, no length rules (only the first 12 s are built)
             speed = 1.0
             break
@@ -647,7 +657,7 @@ def plan():
             sys.exit("Plan is taking too long; stopping so the next attempt starts fresh.")
         words = sum(len(x.split()) for x in s["sentences"])
         feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
-                    f"to fill 55-58 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
+                    f"to fill 38-42 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
         print(f"attempt {attempt + 1}: speed {speed:.2f}, retrying")
     else:
         sys.exit(f"Narration length is off (speed {speed:.2f} needed) after 4 tries; nothing will be published.")
@@ -679,6 +689,8 @@ def plan():
         fade = min(len(voice), int(0.15 * SR))
         voice[-fade:] *= np.linspace(1, 0, fade)
     d = direct(s, shots)
+    first = [w for w in words if w["sent"] == 0]
+    s["hook"] = {"text": s["sentences"][0].rstrip(" ."), "t1": round(max(3.0, min((first[-1]["t1"] if first else 3.0) + 0.5, 4.2)), 2)}  # large text on screen while the hook is spoken
     s["test"] = bool(TEST)
     s["director_fallback"] = bool(d.get("fallback"))
     s.update(worlds=d["worlds"], cast=d["cast"], scenes=d["scenes"], caps=captions(words, total), words=[{"w": w["w"], "t0": round(w["t0"], 3), "t1": round(w["t1"], 3)} for w in words], duration=total)
@@ -710,7 +722,7 @@ def render(chunk, chunks):
         pg.set_content("<body style='margin:0'></body>")
         pg.add_script_tag(path=str(BUILD / "engine.js"))
         pg.set_default_timeout(600000)
-        pg.evaluate("(s) => init(s)", {"worlds": s["worlds"], "cast": s["cast"], "scenes": s["scenes"], "caps": s["caps"]})
+        pg.evaluate("(s) => init(s)", {"worlds": s["worlds"], "cast": s["cast"], "scenes": s["scenes"], "caps": s["caps"], "hook": s.get("hook")})
         for f in range(a, b, int(os.getenv("OMAR_STEP", "1"))):
             try:
                 url = pg.evaluate("(f) => draw(f)", f)
@@ -731,7 +743,7 @@ def finish():
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "copy", "-af", "alimiter=limit=0.72:attack=2:release=40:level=disabled,volume=-1dB", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
     import qa
-    issues, info = qa.check(video, s, quick=bool(s.get("test")), size=(1080, 1920), expect=(8.0, 16.5) if s.get("test") else (55.0, 60.0))
+    issues, info = qa.check(video, s, quick=bool(s.get("test")), size=(1080, 1920), expect=(8.0, 16.5) if s.get("test") else (30.0, 45.5))
     ok = not issues
     dur = info["duration"]
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]

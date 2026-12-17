@@ -15,7 +15,7 @@ import { GradeEffect, GRADES } from "tpl/grade";
 type Char = { cast: number; expr: string; expr2?: string; action: string; slot?: string; scale?: number };
 type Shot = { start: number; end: number; world: number; camera: string; foreground?: string; focus?: number; shake?: number; dutch?: number; fx?: string; fx_at?: number; characters: Char[] };
 type WorldSpec = { place: string; time: "day" | "golden"; ground?: string; sky?: { top: string; mid: string; hor: string }; props: PropSpec[] };
-type Spec = { worlds: WorldSpec[]; cast: any[]; scenes: Shot[]; caps: { t0: number; t1: number; text: string }[] };
+type Spec = { worlds: WorldSpec[]; cast: any[]; scenes: Shot[]; caps: { t0: number; t1: number; text: string }[]; hook?: { text: string; t1: number } | null };
 
 const W = innerWidth, H = innerHeight;
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
@@ -234,6 +234,35 @@ function caption(t: number) {
   og.restore();
 }
 
+
+// the hook is spoken AND shown: big clear text in the first seconds, so it works even before the sound is heard
+function hookText(t: number) {
+  const h = SPEC.hook;
+  if (!h || t >= h.t1) return;
+  const words = h.text.toUpperCase().split(/\s+/).filter(Boolean), maxW = W * 0.88;
+  let size = Math.round(H * 0.074), lines: string[][] = [[]];
+  const font = (s: number) => `900 ${s}px 'Arial Black','Liberation Sans','DejaVu Sans',sans-serif`;
+  for (let tries = 0; tries < 8; tries++) {
+    og.font = font(size); lines = [[]];
+    for (const w of words) { const cur = [...lines[lines.length - 1], w].join(" "); if (og.measureText(cur).width > maxW && lines[lines.length - 1].length) lines.push([w]); else lines[lines.length - 1].push(w); }
+    if (lines.length <= 3) break;
+    size = Math.round(size * 0.9);
+  }
+  const lh = size * 1.14, pop = 1 + 0.25 * Math.max(0, 1 - t / 0.14), fade = Math.min(1, Math.max(0, (h.t1 - t) / 0.25));
+  og.save(); og.globalAlpha = fade; og.translate(W / 2, H * 0.2); og.scale(pop, pop);
+  og.font = font(size); og.textAlign = "left"; og.textBaseline = "middle"; og.lineJoin = "round";
+  lines.forEach((ln, li) => {
+    const sp = og.measureText(" ").width, total = ln.reduce((a, w) => a + og.measureText(w).width, 0) + sp * (ln.length - 1);
+    let x = -total / 2; const y = (li - (lines.length - 1) / 2) * lh;
+    for (const w of ln) {
+      og.lineWidth = size * 0.2; og.strokeStyle = "#000000"; og.strokeText(w, x, y);
+      og.fillStyle = /\d|DIED|DEAD|KILLED|DEATH|EXPLOD|FLOOD|BURN|CRASH|SANK|DROWN|SURVIV|MILLION|BILLION|THOUSAND/.test(w) ? "#ffd52e" : "#ffffff"; og.fillText(w, x, y);
+      x += og.measureText(w).width + sp;
+    }
+  });
+  og.restore();
+}
+
 (window as any).init = (s: Spec) => { SPEC = s; };
 (window as any).draw = (frame: number) => {
   const t = frame / 30, scenes = SPEC.scenes;
@@ -387,5 +416,6 @@ function caption(t: number) {
   composer.render(1 / 30);
   og.clearRect(0, 0, W, H); og.drawImage(renderer.domElement, 0, 0, W, H);
   caption(t);
+  hookText(t);
   return out.toDataURL("image/jpeg", 0.94);
 };

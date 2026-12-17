@@ -2,9 +2,9 @@ name: Here we go 2027
 
 on:
   schedule:
-    # three videos a day. Each run starts 45 minutes early (rendering takes ~20 min) and the publish job waits for the exact slot:
-    # 17:00, 21:00 and 01:00 Morocco time (UTC+1 = 16:00, 20:00 and 00:00 UTC)
-    - cron: "15 15,19,23 * * *"
+    # one video a day, at the same time every day (the channel analytics ask for a steady slot): posted at 23:00 Morocco time.
+    # The run starts 1h15 early (21:45 Morocco = 20:45 UTC, rendering takes ~25 min) and the publish job holds the video until the slot.
+    - cron: "45 20 * * *"
   workflow_dispatch:
     inputs:
       publish:
@@ -90,7 +90,7 @@ jobs:
   publish:
     needs: render
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -106,14 +106,10 @@ jobs:
           { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
             pip install -q numpy
             python omar_shorts/make.py finish
-            if [ "$PUBLISH" = "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then   # hold the video until its exact slot
-              TS=$(date -u -d "$(gh api repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID --jq .run_started_at)" +%s)
-              D0=$(( TS / 86400 * 86400 )); BEST=""; BD=0
-              for c in $((D0-14400)) $D0 $((D0+57600)) $((D0+72000)) $((D0+86400)); do
-                d=$(( c - TS - 1800 )); d=${d#-}; if [ -z "$BEST" ] || [ $d -lt $BD ]; then BEST=$c; BD=$d; fi
-              done
-              W=$(( BEST - $(date -u +%s) )); [ $W -gt 3600 ] && W=3600
-              if [ $W -gt 0 ]; then echo "waiting ${W}s for the posting slot"; sleep $W; fi
+            if [ "$PUBLISH" = "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then   # hold the video until the 23:00 Morocco slot
+              SLOT=$(TZ=Africa/Casablanca date -d "today 22:57" +%s)   # the commit lands ~3 minutes before 23:00, the upload follows within minutes
+              W=$(( SLOT - $(date -u +%s) )); [ $W -gt 10800 ] && W=10800
+              if [ $W -gt 0 ]; then echo "waiting ${W}s for the 23:00 Morocco slot"; sleep $W; else echo "slot already passed: publishing now"; fi
             fi
             TAG="omar-$(date -u +%Y%m%d)-${{ github.run_number }}"
             FLAG=""; [ "$PUBLISH" = "true" ] || FLAG="--prerelease"
