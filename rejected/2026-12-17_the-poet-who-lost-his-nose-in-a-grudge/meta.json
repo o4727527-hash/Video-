@@ -1,0 +1,45 @@
+{
+  "title": "The Astronomer Who Lost His Nose Over Math",
+  "thumb_text": "The Golden Nose",
+  "description": "Astronomer Tycho Brahe wore a brass prosthetic nose after losing his real one in a student sword duel over math in 1566. Thirty-five years later, he tragically died from a urinary infection after refusing to excuse himself from a royal banquet to use the restroom.",
+  "hashtags": [
+    "#HistoryShorts",
+    "#TrueHistory",
+    "#AnimatedHistory",
+    "#TychoBrahe",
+    "#Astronomy"
+  ],
+  "topic": "The Poet Who Lost His Nose in a Grudge - Astronomer Tycho Brahe wore a prosthetic gold-and-silver nose after losing his real one in a bitter math duel, only to die later from refusing to excuse himself to use the restroom.",
+  "date": "2026-12-17",
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "duration_sec": 65.9,
+  "engine": "blender-3d",
+  "mode": "real",
+  "factcheck": {
+    "verdict": "FIXED",
+    "method": "model-only",
+    "sources": [
+      "https://www.britannica.com/biography/Tycho-Brahe",
+      "https://www.npr.org/sections/krulwich/2012/03/01/147703700/tycho-brahes-amazing-life-and-weird-death"
+    ],
+    "issues": [
+      "The duel was over a mathematical formula and fought in the dark: historical accounts actually suggest the dispute was over a mathematical formula/astronomical calculations, but the exact conditions (fighting in the dark) and the duel's premise are debated details often romanticized.",
+      "The prosthetic nose composition: modern forensic analysis showed the nose was made of brass, not gold and silver, though the script partially acknowledges this.",
+      "Dungeon for unruly peasants at Uraniborg: while Uraniborg had various facilities and a prison cell, the specific detail of a 'dungeon for unruly peasants' is an exaggeration or unverified embellishment.",
+      "Pet moose dying from beer and stairs: the pet moose story is a well-known anecdote associated with Tycho Brahe, but historical documentation for it is scarce and folkloric.",
+      "Bladder rupture from refusing to leave the table: modern medical analysis suggests Tycho likely died of a urinary tract infection or kidney failure (possibly exacerbated by mercury poisoning), but a literal bladder rupture is considered a myth."
+    ]
+  },
+  "qa_score": 3.0,
+  "qa_vision": true,
+  "qa_problems": [
+    "The environment looks extremely flat, repetitive, and sterile with a basic tiled floor and blank walls, lacking rich details or depth.",
+    "Frame 2 has a severe rendering glitch where the character's arm is detached and floating backward.",
+    "Lighting is very dull, flat, and lacks atmospheric contrast or interesting shadows.",
+    "Compositions feel static and uninspired, reusing the same plain backdrop across multiple scenes.",
+    "The second image contains a large black blank panel taking up a third of the frame."
+  ],
+  "preview_score": 4.0,
+  "publish_ok": false
+}
