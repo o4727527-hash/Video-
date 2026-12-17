@@ -1,0 +1,21 @@
+{
+  "title": "The Alchemists of the Middle Ages",
+  "description": "In the medieval world, many people believed that it was possible to turn base metals into gold through a process called alchemy. While this idea may seem fantastical today, the practice was much more practical for everyday life. Find out how the alchemists of the Middle Ages attempted to transform metals and how their efforts changed the way we think about technology and science.",
+  "hashtags": [
+    "#history",
+    "#medieval",
+    "#alchemy"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The 'Alchemists of the Middle Ages' were not actually known as such until the 16th century. They were referred to as 'Magicians' or 'Chymists', and this is what is commonly referred to as 'Alchemy'. The term 'Alchemists' came into usage only in the 16th century as a specific term to describe the practitioners of a more scientific approach to the subject, but they were not called 'Alchemists' in the Middle Ages.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 128.6,
+  "video_url": null,
+  "release_tag": null
+}

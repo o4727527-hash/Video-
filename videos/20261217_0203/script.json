@@ -1,0 +1,730 @@
+{
+  "title": "The Alchemists of the Middle Ages",
+  "description": "In the medieval world, many people believed that it was possible to turn base metals into gold through a process called alchemy. While this idea may seem fantastical today, the practice was much more practical for everyday life. Find out how the alchemists of the Middle Ages attempted to transform metals and how their efforts changed the way we think about technology and science.",
+  "hashtags": [
+    "#history",
+    "#medieval",
+    "#alchemy"
+  ],
+  "cast": [
+    {
+      "id": "historian",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "artisan",
+      "color": "#1F7A7A",
+      "hat": "helmet",
+      "prop": "box"
+    },
+    {
+      "id": "scholar",
+      "color": "#CC5500",
+      "hat": "tophat",
+      "prop": "wheel"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "During the Middle Ages, people believed that it was possible to turn base metals into gold through alchemy.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They thought that by mixing certain ingredients and using specific techniques, the metals could be transformed into pure gold.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "These beliefs led to the development of new methods of working with metals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, we know that alchemy was not possible, but the alchemists of the Middle Ages were some of the first people to experiment with and develop new ways of working with metals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The alchemists' efforts were not only practical but also changed the way we think about technology and science.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The alchemists of the time tried to transform metals using various methods, including heating and cooling.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They experimented with different temperatures to achieve their goals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their efforts were not only practical but also changed the way we think about technology and science.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, we know that alchemy was not possible, but the alchemists of the Middle Ages were some of the first people to experiment with and develop new ways of working with metals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scholar",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The alchemists' methods were groundbreaking and paved the way for modern chemistry.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their efforts were not only practical but also changed the way we think about technology and science.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, we know that alchemy was not possible, but the alchemists of the Middle Ages were some of the first people to experiment with and develop new ways of working with metals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scholar",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The alchemists' methods were groundbreaking and paved the way for modern chemistry.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "scholar",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their methods were also innovative and led to the development of new technologies, such as the printing press.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "scholar",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The alchemists' work had a profound impact on the scientific and technological advancements of their time.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "scholar",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The alchemists of the Middle Ages used various methods, including heating and cooling, to transform metals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "scholar",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their efforts were not only practical but also changed the way we think about technology and science.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "scholar",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, we know that alchemy was not possible, but the alchemists of the Middle Ages were some of the first people to experiment with and develop new ways of working with metals.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "artisan",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "scholar",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their methods were groundbreaking and paved the way for modern chemistry.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "satisfied"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "text": "Their work had a profound impact on the scientific and technological advancements of their time.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scholar",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "artisan",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 15
+        }
+      ]
+    }
+  ]
+}
