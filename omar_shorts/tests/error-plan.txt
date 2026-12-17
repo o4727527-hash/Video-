@@ -1,16 +1,16 @@
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-
 [notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: pip install --upgrade pip
 torch 2.5.1+cpu
 [transformers] Disabling PyTorch because PyTorch >= 2.6 is required but found 2.5.1+cpu
 [transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 113 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 98 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 101 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Tunguska explosion, 1908 - Your last draft was rejected: 111 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Pastry War between France and Mexico, 1838 - Your last draft was rejected: 132 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Pastry War between France and Mexico, 1838 - Your last draft was rejected: 113 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Pastry War between France and Mexico, 1838 - Your last draft was rejected: 121 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 100 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 110 words in 12 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 121 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Torricelli invented the barometer, 1643 - Your last draft was rejected: 123 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Traceback (most recent call last):
   File "/home/runner/work/Video-/Video-/omar_shorts/make.py", line 761, in <module>
