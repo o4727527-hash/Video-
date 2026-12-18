@@ -1,7 +1,3 @@
-Processing triggers for man-db (2.13.1-1build1) ...
-Not building database; man-db/auto-update is not 'true'.
-Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
-
 Running kernel seems to be up-to-date.
 
 Restarting services...
@@ -15,26 +11,30 @@ No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 torch 2.7.1+cpu
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 133.0 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 88.7 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-Tunguska explosion, 1908 - Your last draft was rejected: 118 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 119 words in 12 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: [{'line': 1, 'text': 'In 1908, a silent blast flattened 80,000,000 trees instantly.', 'explanation': 'The Tunguska blast was not silent; it produced deafening explosion sounds heard over hundreds of kilometers away.'}]
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-attempt 1: speed 1.43, retrying
-Tunguska explosion, 1908 - Your last draft was rejected: 96 words in 11 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ["Sentence 12 states that the explosion occurred in Earth's upper atmosphere, but the airburst actually took place at an altitude of 5 to 10 kilometers, which is within the lower atmosphere (troposphere)."]
+attempt 1: speed 1.54, retrying
+Tunguska explosion, 1908 - Your last draft was rejected: 85 words in 11 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 138 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 120 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Torricelli invented the barometer, 1643 - Your last draft was rejected: 107 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['Evangelista Torricelli did not die from mercury poisoning; he died of typhoid fever at age 39.']
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Plan is taking too long; stopping so the next attempt starts fresh.
