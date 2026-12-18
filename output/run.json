@@ -1,39 +1,38 @@
 {
-  "kind": "reels",
+  "kind": "long",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Voyager Golden Record",
+      "topic": "The Lost Colony of Roanoke",
       "category": "mysteries",
-      "hook": "Traveling through deep space at over thirty miles per second, a message from Earth is searching for an audience.",
-      "why_interesting": "It combines cutting-edge space exploration with a profound anthropological time capsule, raising the question of how humanity chose to present itself to the cosmos."
+      "hook": "In 1587, over one hundred English settlers vanished from an American island without a single trace.",
+      "why_interesting": "The only clue left behind was a single carved word on a post, sparking a centuries-long debate about survival, assimilation, and isolation."
     },
     "outline": {
-      "title": "The Voyager Golden Record: Earth’s Message to the Void",
+      "title": "The Mystery of Roanoke: The Lost Colony Explained",
       "tags": [
-        "voyager",
-        "golden record",
-        "space",
-        "nasa",
-        "astronomy",
-        "cosmos",
+        "roanoke",
+        "lost colony",
+        "history mystery",
+        "american history",
+        "unsolved",
         "documentary",
-        "mystery"
+        "vynix factory",
+        "1587"
       ]
     },
     "script": {
-      "words": 732,
-      "segments": 7
+      "words": 678,
+      "segments": 3
     },
-    "scenes": 7,
+    "scenes": 15,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 243.2
+      "duration_s": 245.48
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
-  "caption_cues": 0
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
 }

@@ -1,0 +1,73 @@
+{
+  "title": "The Mystery of Roanoke: The Lost Colony Explained",
+  "description": "In 1587, over one hundred English settlers vanished from Roanoke Island. Explore the history, the clues, and the enduring mystery of the lost colony.",
+  "tags": [
+    "roanoke",
+    "lost colony",
+    "history mystery",
+    "american history",
+    "unsolved",
+    "documentary",
+    "vynix factory",
+    "1587"
+  ],
+  "hook": "In 1587, over one hundred English settlers vanished from an American island without a single trace.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Ambition of Sir Walter Raleigh",
+      "summary": "Introduction to England's early attempts to colonize North America under Queen Elizabeth I and the context of the 1587 expedition.",
+      "duration_s": 75,
+      "mood": "epic"
+    },
+    {
+      "beat": 2,
+      "title": "Arrival at Roanoke Island",
+      "summary": "Governor John White leads the settlers to Roanoke, facing immediate logistical challenges and strained relations with local Native American tribes.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Birth and Desperation",
+      "summary": "The birth of Virginia Dare, the first English child born in the Americas, amid dwindling supplies and mounting anxiety.",
+      "duration_s": 70,
+      "mood": "sad"
+    },
+    {
+      "beat": 4,
+      "title": "The Fateful Departure",
+      "summary": "Governor John White sails back to England for emergency supplies, expecting to return within months, but gets delayed by war.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "The Return to Silence",
+      "summary": "White returns three years later to find the settlement completely abandoned, stripped of houses, and devoid of people.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 6,
+      "title": "Croatoan: The Only Clue",
+      "summary": "The discovery of the word 'Croatoan' carved into a wooden post, and the failure of rescue missions to reach the island due to storms.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 7,
+      "title": "The Theories and the Climax",
+      "summary": "Examining historical hypotheses: assimilation with local tribes, tragic migration, or hostile encounters, culminating in the enduring historical void.",
+      "duration_s": 80,
+      "mood": "epic"
+    },
+    {
+      "beat": 8,
+      "title": "The Enduring Echo",
+      "summary": "Closing thoughts on how the lost colony remains a foundational and haunting mystery of early American history.",
+      "duration_s": 50,
+      "mood": "sad"
+    }
+  ]
+}

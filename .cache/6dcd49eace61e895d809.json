@@ -1,0 +1,124 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Arrival at Roanoke",
+      "body_text": "1587: 115 colonists arrive on a remote island.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "In fifteen eighty-seven, a group of English men, women, and children stepped ashore on a remote island off the coast of North Carolina. They intended to build a new life in the New World."
+    },
+    {
+      "index": 1,
+      "heading": "Vanished Without a Trace",
+      "body_text": "Three years later, every single person disappeared.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Three years later, every single person vanished without a trace. No bodies were found. No signs of struggle remained."
+    },
+    {
+      "index": 2,
+      "heading": "The Mysterious Clue",
+      "body_text": "Only a single word carved into a wooden post.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Only a single word carved into a wooden post. This is the story of Roanoke, America's oldest and most haunting historical mystery."
+    },
+    {
+      "index": 3,
+      "heading": "Imperial Ambitions",
+      "body_text": "Sir Walter Raleigh backs the English expedition.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "The ambition to colonize North America was driven by Sir Walter Raleigh under the reign of Queen Elizabeth I. England wanted a permanent foothold to rival Spanish dominance and to establish a base for maritime trade and exploration."
+    },
+    {
+      "index": 4,
+      "heading": "A Harsh Wilderness",
+      "body_text": "Strained relations with local tribes.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Upon arrival at Roanoke Island, the colonists faced immediate logistical challenges. The environment was harsh, unfamiliar, and difficult to farm. Relations with local Native American tribes, including the Secotan and the Aquascogoc, were already severely strained due to violence from previous English visits."
+    },
+    {
+      "index": 5,
+      "heading": "A Symbol of Hope",
+      "body_text": "Virginia Dare is born in the New World.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "Amid mounting anxiety and dwindling food supplies, a moment of profound significance occurred. Virginia Dare was born to Eleanor and Ananias Dare. She was the granddaughter of Governor John White and the very first English child born in the Americas."
+    },
+    {
+      "index": 6,
+      "heading": "The Desperate Voyage",
+      "body_text": "Governor White sails back to England for supplies.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "Recognizing the desperate situation, the colonists urged Governor John White to sail back to England to secure emergency supplies and reinforcements. White was reluctant to leave his family, but the survival of the entire group depended on it."
+    },
+    {
+      "index": 7,
+      "heading": "War Breaks Out",
+      "body_text": "The Anglo-Spanish War grounds the relief fleet.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "He departed in late summer of fifteen eighty-seven, expecting to return within a few months. However, historical forces intervened. The outbreak of the Anglo-Spanish War commanded the full attention of the English crown, grounding White's relief fleet and preventing his return."
+    },
+    {
+      "index": 8,
+      "heading": "Total Silence",
+      "body_text": "White returns to find an empty settlement.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "When White finally managed to return to Roanoke Island three years later, in fifteen ninety, he found a scene of total silence. The settlement was completely abandoned. The houses had been taken down, indicating a planned departure rather than a hasty flight."
+    },
+    {
+      "index": 9,
+      "heading": "No Graves Found",
+      "body_text": "Over one hundred people had simply vanished.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "There were no skeletons, no graves, and no signs of a sudden military attack. The entire population of over one hundred souls had simply evaporated into the wilderness."
+    },
+    {
+      "index": 10,
+      "heading": "The Letters C-R-O",
+      "body_text": "A carving points toward Croatoan Island.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "The only clue left behind was found on a wooden post of the fort's palisade. The letters C-R-O had been neatly carved into the wood, corresponding to the nearby Croatoan Island, home to a friendly local tribe."
+    },
+    {
+      "index": 11,
+      "heading": "Prevented by Storms",
+      "body_text": "Severe weather stops the rescue attempt.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "Before leaving, White had instructed the colonists to carve a cross if they were forced to leave under duress. There was no cross. Yet, severe storms and damaged equipment prevented White from sailing to Croatoan to investigate, forcing him to return to England without answers."
+    },
+    {
+      "index": 12,
+      "heading": "Centuries of Debate",
+      "body_text": "Historians search for the fate of the colonists.",
+      "mood": "tense",
+      "duration_s": 30,
+      "narration": "Historians have debated the fate of the lost colony for centuries. The leading theory suggests the colonists integrated into local Native American populations, such as the Croatoan or the Hatteras, seeking refuge and survival after English supplies failed to arrive."
+    },
+    {
+      "index": 13,
+      "heading": "Alternative Theories",
+      "body_text": "Perilous ocean crossings and hostile encounters.",
+      "mood": "sad",
+      "duration_s": 30,
+      "narration": "Other hypotheses point toward a tragic attempt to build a small boat and sail back to England across the treacherous Atlantic, or an encounter with hostile tribes further inland. Despite archaeological digs and modern technological searches, definitive proof remains elusive."
+    },
+    {
+      "index": 14,
+      "heading": "An Enduring Enigma",
+      "body_text": "The silent shores of Roanoke echo through time.",
+      "mood": "epic",
+      "duration_s": 30,
+      "narration": "The lost colony of Roanoke stands as a foundational enigma of early American history. It reminds us of the fragility of human ambition against the vast forces of the unknown. More than four centuries later, the silence of Roanoke remains unbroken, echoing quietly across the shores of the Atlantic."
+    }
+  ]
+}
