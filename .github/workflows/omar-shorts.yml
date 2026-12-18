@@ -50,7 +50,7 @@ jobs:
         run: |
           set -o pipefail
           { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-            for i in 1 2 3; do pip install -q "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu && break; sleep 10; done   # a newer torch broke the voice library (torch.jit.script), so the version is pinned
+            for i in 1 2 3; do pip install -q "torch==2.7.1" --index-url https://download.pytorch.org/whl/cpu && break; sleep 10; done   # a newer torch broke the voice library (torch.jit.script), so the version is pinned
             for i in 1 2 3; do pip install -q "kokoro>=0.9.4" soundfile numpy google-genai && break; sleep 10; done
             python -c "import torch; torch.jit.script; print('torch', torch.__version__)"
             python omar_shorts/make.py plan; } 2>&1 | tee log.txt
