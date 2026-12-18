@@ -5,12 +5,12 @@ torch 2.5.1+cpu
 [transformers] Disabling PyTorch because PyTorch >= 2.6 is required but found 2.5.1+cpu
 [transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 113 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 119 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
-Pastry War between France and Mexico, 1838 - Your last draft was rejected: 123 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Tunguska explosion, 1908 - Your last draft was rejected: 119 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ['The force of the Tunguska explosion is scientifically estimated to equal about 1,000 Hiroshima bombs, not 185.']
-fact-check: ['The Tunguska explosion equaled roughly 1000 Hiroshima bombs is inaccurate; scientific estimates place it closer to 185 Hiroshima bombs.']
+Pastry War between France and Mexico, 1838 - Your last draft was rejected: 108 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Pastry War between France and Mexico, 1838 - Your last draft was rejected: 92 words in 13 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Pastry War between France and Mexico, 1838 - Your last draft was rejected: 120 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Tunguska explosion, 1908 - Your last draft was rejected: 98 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['The Tunguska event caused bright nights across Europe for a few nights, but the duration was not specifically three nights consistently.', "The altitude of the Tunguska airburst was estimated to be around 5 to 10 kilometers, but stating 'about 8 kilometres' is a specific claim; however, the main issue is the number of trees flattened (estimated around 80 million, which is factually supported)."]
+fact-check: ['The energy of the Tunguska event is estimated to be equal to about 185 Hiroshima-sized atomic bombs, not 1,000.']
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 Traceback (most recent call last):
   File "/home/runner/work/Video-/Video-/omar_shorts/make.py", line 778, in <module>
