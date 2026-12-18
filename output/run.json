@@ -1,38 +1,39 @@
 {
-  "kind": "long",
+  "kind": "reels",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Lost Colony of Roanoke",
+      "topic": "The Disappearance of the SS Cotopaxi in the Triangle",
       "category": "mysteries",
-      "hook": "In 1587, over one hundred English settlers vanished from an American island without a single trace.",
-      "why_interesting": "The only clue left behind was a single carved word on a post, sparking a centuries-long debate about survival, assimilation, and isolation."
+      "hook": "In December 1925, a cargo ship vanished off the coast of Florida, leaving behind a 90-year maritime ghost story.",
+      "why_interesting": "It combines classic maritime history with one of the most enduring navigational mysteries of the twentieth century, capturing public imagination for nearly a century."
     },
     "outline": {
-      "title": "The Mystery of Roanoke: The Lost Colony Explained",
+      "title": "The True Story of the SS Cotopaxi Disappearance",
       "tags": [
-        "roanoke",
-        "lost colony",
-        "history mystery",
-        "american history",
-        "unsolved",
+        "ss cotopaxi",
+        "bermuda triangle",
+        "maritime history",
+        "shipwreck",
+        "mysteries",
+        "1925",
         "documentary",
-        "vynix factory",
-        "1587"
+        "ocean mysteries"
       ]
     },
     "script": {
-      "words": 678,
-      "segments": 3
+      "words": 532,
+      "segments": 2
     },
-    "scenes": 15,
+    "scenes": 8,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 245.48
+      "duration_s": 59.28
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
+  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
+  "caption_cues": 0
 }

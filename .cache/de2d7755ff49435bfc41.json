@@ -1,0 +1,66 @@
+{
+  "title": "The True Story of the SS Cotopaxi Disappearance",
+  "description": "In December 1925, the SS Cotopaxi vanished off the coast of Florida. Explore the historical facts, the maritime investigation, and the enduring mystery behind this legendary disappearance.",
+  "tags": [
+    "ss cotopaxi",
+    "bermuda triangle",
+    "maritime history",
+    "shipwreck",
+    "mysteries",
+    "1925",
+    "documentary",
+    "ocean mysteries"
+  ],
+  "hook": "In December 1925, a cargo ship vanished off the coast of Florida, leaving behind a 90-year maritime ghost story.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Last Departure",
+      "summary": "Introduction to the SS Cotopaxi, its cargo of coal, and its departure from Charleston, South Carolina, bound for Havana, Cuba.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Into the Storm",
+      "summary": "Encountering harsh weather conditions off the Florida coast shortly after setting sail, leading to the ship's distress signals.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "The Silence",
+      "summary": "Radio silence falls as attempts to contact the vessel fail, prompting initial concern from the shipping company and families.",
+      "duration_s": 80,
+      "mood": "sad"
+    },
+    {
+      "beat": 4,
+      "title": "The Search Begins",
+      "summary": "Extensive search and rescue operations deployed by sea and air, finding no trace of the hull or the 32 crew members.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "Official Findings",
+      "summary": "The formal marine inquiry and the official listing of the ship as overdue and presumed lost at sea with all hands.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 6,
+      "title": "Birth of a Legend",
+      "summary": "How decades of folklore, pop culture, and the Bermuda Triangle myth transformed a tragic marine accident into a global mystery.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 7,
+      "title": "Closing Takeaway",
+      "summary": "Revisiting the reality of early 20th-century seafaring dangers and honoring the memory of the crew lost in the Atlantic.",
+      "duration_s": 90,
+      "mood": "sad"
+    }
+  ]
+}

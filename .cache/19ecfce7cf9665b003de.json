@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Departure",
+      "body_text": "November 29, 1919\nCharleston, South Carolina",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "On November twenty-ninth, nineteen nineteen, a cargo steamer slipped away from Charleston, South Carolina."
+    },
+    {
+      "index": 1,
+      "heading": "The Cargo",
+      "body_text": "Destination: Havana, Cuba\n32 Men Aboard",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "Its destination was Havana, Cuba. It carried a routine load of coal and a crew of thirty-two men."
+    },
+    {
+      "index": 2,
+      "heading": "The Vanishing",
+      "body_text": "Never Reached Port\nA Modern Mystery",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "It would never reach its port. Decades later, its name would become permanently entangled with one of the greatest maritime myths of the modern era."
+    },
+    {
+      "index": 3,
+      "heading": "True Story",
+      "body_text": "Beyond the Myth\nThe SS Cotopaxi",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "This is the true story of the SS Cotopaxi."
+    },
+    {
+      "index": 4,
+      "heading": "A Seasoned Vessel",
+      "body_text": "Era of Industrial Expansion\nRelentless Commerce",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "The Cotopaxi was a seasoned vessel, built during an era of industrial expansion and relentless maritime commerce."
+    },
+    {
+      "index": 5,
+      "heading": "Setting Sail",
+      "body_text": "Commanded by Capt. W. J. Meyer\nRoutine Atlantic Voyage",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "Under the command of Captain W. J. Meyer, the ship departed with standard expectations of a routine voyage across the Atlantic."
+    },
+    {
+      "index": 6,
+      "heading": "The Storm",
+      "body_text": "Severe Weather\nOff the Florida Coast",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "But the unpredictable waters of the region had other plans. Shortly after setting sail, the steamer encountered severe weather off the coast of Florida."
+    },
+    {
+      "index": 7,
+      "heading": "Final Signals",
+      "body_text": "Gale-Force Winds\nDistress Transmitted",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "Gale-force winds and heavy seas battered the aging hull, pushing the ship to its structural limits. During this struggle against the elements, distress signals were transmitted from the"
+    }
+  ]
+}
