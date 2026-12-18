@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "How a 28 Kilogram Brass Ball Proved Earth Rotates",
+  "description": "In 1851, physicist Léon Foucault demonstrated Earth's spin using a massive pendulum in Paris. The experiment gave visible proof of planetary rotation without looking at the stars.\n\nWeird Experiments - Part 1\nWould you have guessed this? Comment YES or NO.\n\nSources: Musée des Arts et Métiers; Encyclopædia Britannica - Foucault pendulum",
+  "hashtags": [
+    "#physics",
+    "#history",
+    "#science",
+    "#paris",
+    "#stem"
+  ],
+  "duration_s": 12.53,
+  "publish_ok": true,
+  "qa": {
+    "duration": 12.53,
+    "size_mb": 13.82,
+    "audio_mean_db": -17.0,
+    "caption_frames": "5/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Foucault pendulum proved the Earth rotates, 1851",
+  "series": "Weird Experiments",
+  "part": 1,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-18_how-a-28-kilogram-brass-ball-proved-earth-rotates",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261218-100/video.mp4"
+}
