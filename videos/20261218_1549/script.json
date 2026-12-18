@@ -1,0 +1,629 @@
+{
+  "title": "The Hedgehog and the Pheasant",
+  "description": "A tale from medieval Europe, about a hedgehog and a pheasant who became unlikely friends.",
+  "hashtags": [
+    "#history",
+    "#animals",
+    "#medieval"
+  ],
+  "cast": [
+    {
+      "id": "hedgehog",
+      "color": "#CC5500",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "pheasant",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The hedgehog and the pheasant lived in a meadow in medieval France.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "pheasant",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their meadow was lush with flowers and vibrant colors.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "pheasant",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They spent many joyful days together, playing and exploring.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "pheasant",
+          "action": "jump",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The hedgehog was known for his courage and strength.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "pheasant",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pheasant was admired for his beauty and elegance.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        },
+        {
+          "id": "pheasant",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A flock of birds swooped down upon the meadow.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "sneak",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "pheasant",
+          "action": "sneak",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Suddenly, the pheasant perched on a nearby tree, alert and undaunted.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The hedgehog, a cautious creature, hesitated but then made a swift escape.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The birds circled overhead, their wings beating urgently.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pheasant, a confident bird, landed softly on the ground to see the fight.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pheasant swooped down from the sky, her feathers flashing in the sunlight.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "She stood firm, her beak poised to defend, while the hedgehog scurried to safety.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The birds circled overhead, their wings beating urgently.",
+      "world": "medieval_village",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "walk",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pheasant's determination was not deterred by the initial attack.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pheasant",
+          "action": "sit",
+          "from": [
+            1.5,
+            0,
+            1
+          ],
+          "to": [
+            1.5,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "She moved in, her sharp talons ready to strike if needed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They would often share the hedgehog's acorn stash, and the pheasant's seeds.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pheasant",
+          "action": "run",
+          "from": [
+            2.5,
+            0,
+            0
+          ],
+          "to": [
+            2.5,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The hedgehog's keen sense of smell led him to the pheasant's favorite spots.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pheasant's ability to fly swiftly and safely outsmarted any predators.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pheasant",
+          "action": "run",
+          "from": [
+            2.5,
+            0,
+            0
+          ],
+          "to": [
+            2.5,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Together, they became the talk of the entire village, their bravery and friendship earning them respect.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hedgehog",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As years passed, they felt a deep bond with each other, their friendship growing stronger with each passing day.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pheasant",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
