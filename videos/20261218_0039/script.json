@@ -1,0 +1,699 @@
+{
+  "title": "The 'Marseillan' Plan",
+  "description": "A French plan to overthrow Napoleon Bonaparte’s regime using American mercenaries. The story of the 'Marseillan' plan, one of the lesser-known historical secrets of the Napoleonic Wars.",
+  "hashtags": [
+    "#history",
+    "#war",
+    "#espionage"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#E0AD01",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "villain",
+      "color": "#1F7A7A",
+      "hat": "helmet",
+      "prop": "flag"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Napoleon's reign was riddled with threats.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            1,
+            0
+          ],
+          "to": [
+            2,
+            1,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Growing American mercenaries posed a significant challenge.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A secret plan was hatched to address the threat.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            1,
+            0
+          ],
+          "to": [
+            2,
+            1,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plan entailed sending 1,000 American volunteers to France.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "France's growing threat was not just Napoleon's fault.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "walk",
+          "from": [
+            -2,
+            1,
+            0
+          ],
+          "to": [
+            2,
+            1,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Using American flags to disguise their volunteers was the ultimate cover-up.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Amidst the chaos, the 'Marseillan' plan was a daring attempt to turn the tide.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "handheld",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            1,
+            0,
+            -3
+          ],
+          "emotion": "furious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Sending these American soldiers was seen as a bold move against Napoleon's rule.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "villain",
+          "action": "handheld",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            1,
+            0,
+            -3
+          ],
+          "emotion": "furious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the plan's success, its execution came with a heavy price.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "fall",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "fearful"
+        },
+        {
+          "id": "villain",
+          "action": "handheld",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            1,
+            0,
+            -3
+          ],
+          "emotion": "furious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Foreign mercenaries' involvement led to significant criticism and consequences for the regime.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "handheld",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            1,
+            0,
+            -3
+          ],
+          "emotion": "furious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Foreign mercenaries' involvement in the 'Marseillan' plan sparked a wave of criticism within Napoleon's regime.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "jump",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "villain",
+          "action": "handheld",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            1,
+            0,
+            -3
+          ],
+          "emotion": "furious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The regime struggled to reconcile the success of their daring operation with the moral implications of its foreign backers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "kneel",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "fearful"
+        },
+        {
+          "id": "villain",
+          "action": "handheld",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            1,
+            0,
+            -3
+          ],
+          "emotion": "furious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This incident highlighted the political complexities and consequences of foreign alliances, leading to a reevaluation of power dynamics in Europe.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The 'Marseillan' plan was remembered as a brave but ultimately tragic attempt to reshape the political landscape of the time.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It served as a cautionary tale, illustrating the dangers of foreign influence on national sovereignty and the consequences of such interventions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This incident highlighted the political complexities and consequences of foreign alliances, leading to a reevaluation of power dynamics in Europe.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The 'Marseillan' plan was remembered as a brave but ultimately tragic attempt to reshape the political landscape of the time.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It served as a cautionary tale, illustrating the dangers of foreign influence on national sovereignty and the consequences of such interventions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villain",
+          "action": "stand",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The story of the 'Marseillan' plan remains a fascinating tale of espionage and political intrigue, often overshadowed by the more famous stories of Napoleon and Waterloo.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

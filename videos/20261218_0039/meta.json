@@ -1,0 +1,20 @@
+{
+  "title": "The 'Marseillan' Plan",
+  "description": "A French plan to overthrow Napoleon Bonaparte’s regime using American mercenaries. The story of the 'Marseillan' plan, one of the lesser-known historical secrets of the Napoleonic Wars.",
+  "hashtags": [
+    "#history",
+    "#war",
+    "#espionage"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 114.6,
+  "video_url": null,
+  "release_tag": null
+}
