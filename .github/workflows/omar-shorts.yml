@@ -15,6 +15,10 @@ on:
         description: "Low-resolution speed test (never publishes)"
         type: boolean
         default: false
+      char3d:
+        description: "Real 3D bodies under the 2D heads (experiment)"
+        type: boolean
+        default: false
       attempt:
         description: "Automatic retry counter (leave as 1)"
         type: string
@@ -46,6 +50,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.OMAR_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
           OMAR_TEST_SECONDS: ${{ inputs.quick && '12' || '' }}
+          OMAR_CHAR3D: ${{ inputs.char3d && '1' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail

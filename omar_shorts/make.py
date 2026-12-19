@@ -709,6 +709,7 @@ def plan():
     first = [w for w in words if w["sent"] == 0]
     s["hook"] = {"text": s["sentences"][0].rstrip(" ."), "t1": round(max(3.0, min((first[-1]["t1"] if first else 3.0) + 0.5, 4.2)), 2)}  # large text on screen while the hook is spoken
     s["test"] = bool(TEST)
+    s["char3d"] = os.getenv("OMAR_CHAR3D") == "1"
     s["director_fallback"] = bool(d.get("fallback"))
     s.update(worlds=d["worlds"], cast=d["cast"], scenes=d["scenes"], caps=captions(words, total), words=[{"w": w["w"], "t0": round(w["t0"], 3), "t1": round(w["t1"], 3)} for w in words], duration=total)
     sf.write(BUILD / "raw_mix.wav", soundtrack(voice, s["scenes"], total), SR)
@@ -739,7 +740,7 @@ def render(chunk, chunks):
         pg.set_content("<body style='margin:0'></body>")
         pg.add_script_tag(path=str(BUILD / "engine.js"))
         pg.set_default_timeout(600000)
-        pg.evaluate("(s) => init(s)", {"worlds": s["worlds"], "cast": s["cast"], "scenes": s["scenes"], "caps": s["caps"], "hook": s.get("hook")})
+        pg.evaluate("(s) => init(s)", {"worlds": s["worlds"], "cast": s["cast"], "scenes": s["scenes"], "caps": s["caps"], "hook": s.get("hook"), "char3d": s.get("char3d")})
         for f in range(a, b, int(os.getenv("OMAR_STEP", "1"))):
             try:
                 url = pg.evaluate("(f) => draw(f)", f)

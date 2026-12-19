@@ -5,6 +5,7 @@ import { EffectComposer, RenderPass, EffectPass, ToneMappingEffect, ToneMappingM
 import { Pen, bodyFront, SKINS, fxBurst, fxSplash, fxPuff, fxStars, fxRing, type Outfit } from "tpl/toon";
 import { addProps, addClutter, extraBase, makeForeground, type PropSpec, type Occ } from "./props";
 import { Batch, house } from "tpl/build";
+import { makeBody, poseBody, type Body } from "./body3d";
 import { grassHD, cobbleHD, planksHD, cloudHD, rep, rng, CLOUD_DAY, CLOUD_GOLD } from "tpl/paint";
 import { TONE, twoTone, untone } from "tpl/shade";
 import { LIGHTS, LOOK } from "tpl/lights";
@@ -15,7 +16,7 @@ import { GradeEffect, GRADES } from "tpl/grade";
 type Char = { cast: number; expr: string; expr2?: string; action: string; slot?: string; scale?: number };
 type Shot = { start: number; end: number; world: number; camera: string; foreground?: string; focus?: number; shake?: number; dutch?: number; fx?: string; fx_at?: number; characters: Char[] };
 type WorldSpec = { place: string; time: "day" | "golden"; ground?: string; sky?: { top: string; mid: string; hor: string }; props: PropSpec[] };
-type Spec = { worlds: WorldSpec[]; cast: any[]; scenes: Shot[]; caps: { t0: number; t1: number; text: string }[]; hook?: { text: string; t1: number } | null };
+type Spec = { worlds: WorldSpec[]; cast: any[]; scenes: Shot[]; caps: { t0: number; t1: number; text: string }[]; hook?: { text: string; t1: number } | null; char3d?: boolean };
 
 const W = innerWidth, H = innerHeight;
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
@@ -128,7 +129,7 @@ function card() {
   m.layers.set(NOINK);
   const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.42, 24), new THREE.MeshBasicMaterial({ color: "#000000", transparent: true, opacity: 0.32, depthWrite: false }));
   shadow.rotation.x = -Math.PI / 2; shadow.scale.y = 0.55; shadow.layers.set(NOINK);
-  return { g: c.getContext("2d")!, tex, m, shadow };
+  return { g: c.getContext("2d")!, tex, m, shadow, body: null as Body | null };
 }
 
 const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7], splash: [800, 800, 3.2], puff: [300, 300, 1.3], stars: [420, 210, 1.6], ring: [600, 600, 2.4], boom: [700, 700, 4.2], smoke: [500, 500, 2.6] };
@@ -202,7 +203,11 @@ function setup(s: Shot, idx: number) {
   sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = L.bias; sun.shadow.normalBias = 0.04;
   Object.assign(sun.shadow.camera, { left: -45, right: 45, top: 45, bottom: -45, far: 300 }); sun.shadow.camera.updateProjectionMatrix();
   scene.add(sun);
-  const cards = s.characters.slice(0, 5).map(() => { const c = card(); c.m.material.color.setRGB(...L.charTint); scene.add(c.m, c.shadow); return c; });
+  const cards = s.characters.slice(0, 5).map((ch) => {
+    const c = card(); c.m.material.color.setRGB(...L.charTint); scene.add(c.m, c.shadow);
+    if (SPEC.char3d) { c.body = makeBody(outfitFrom(SPEC.cast[ch.cast] ?? SPEC.cast[0] ?? {}), ((Number(ch.cast) || 0) + 1) * 3 + 1); scene.add(c.body.root); }
+    return c;
+  });
   const fg = s.foreground ? makeForeground(s.foreground) : null;
   if (fg) scene.add(fg);
   const composer = new EffectComposer(renderer, { frameBufferType: THREE.HalfFloatType, multisampling: 4 });
@@ -377,13 +382,15 @@ function hookText(t: number) {
     else if (A === "run" || A === "flee") { l = [22 + 38 * sgn, 75]; r = [22 - 38 * sgn, 75]; tilt = 9 * Math.sign(want || 1); }
     else if (A === "walk") { l = [8 + 22 * sgn, 22]; r = [8 - 22 * sgn, 22]; tilt = 2 * Math.sign(want || 1); }
     const rifleLike = A === "march";
+    const char3d = !!c.body;  // 3D body below a 2D head: the card keeps only head, face and hat
     bodyFront(new Pen(g), outfitFrom(cast), {
-      expr, mode, phase: walking ? ph : 0, blink: (local + k * 0.7) % 2.3 < 0.13,
+      expr, mode: char3d ? "stand" : mode, phase: !char3d && walking ? ph : 0, blink: (local + k * 0.7) % 2.3 < 0.13,
       seed: ((Number(ch.cast) || 0) + 1) * 3 + 1, headTilt: Math.sin(local * 2.2 + k) * 0.04 + 0.05 * facing, facing, look: facing, tilt,
-      wave: A === "wave" ? 0.5 + 0.5 * Math.sin(local * 9) : undefined,
-      prop: A === "hammer" ? (["hammer", 0.5 + 0.5 * Math.sin(local * 7)] as any) : null,
-      pose: rifleLike || A === "wave" || A === "hammer" ? (A === "wave" || A === "hammer" ? { l } : undefined) : { l, r },
+      wave: !char3d && A === "wave" ? 0.5 + 0.5 * Math.sin(local * 9) : undefined,
+      prop: !char3d && A === "hammer" ? (["hammer", 0.5 + 0.5 * Math.sin(local * 7)] as any) : null,
+      pose: char3d ? undefined : rifleLike || A === "wave" || A === "hammer" ? (A === "wave" || A === "hammer" ? { l } : undefined) : { l, r },
     });
+    if (char3d) { const M = c.body!.M; g.clearRect(0, M.chin + 0.04 * M.HH, 600, 1000); }
     c.tex.needsUpdate = true;
     // squash and stretch + a pop when something shocking happens
     const breathe = 1 + Math.sin(local * 3 + k) * 0.007;
@@ -393,6 +400,12 @@ function hookText(t: number) {
     if (expr === "laugh") sy *= 1 + 0.025 * Math.sin(local * 20);
     c.m.scale.set(sc * sx, sc * sy, 1); c.m.position.set(x, 1.026 * sc * sy + lift, z);
     c.m.rotation.y = yaw;
+    if (c.body) {
+      const bd = c.body, rr: [number, number] = A === "wave" ? [150 + 20 * Math.sin(local * 9), 25 * Math.sin(local * 9 + 1)] : A === "hammer" ? [105 - 75 * (0.5 + 0.5 * Math.sin(local * 7)), 12] : r;
+      bd.root.position.set(x, lift, z); bd.root.rotation.y = yaw + want * 0.75;  // the body turns toward the partner in real 3D
+      bd.root.scale.set(sc * sx, sc * sy, sc * sx);
+      poseBody(bd, { l, r: rr, phase: ph, moving: walking, fast: A === "run" || A === "flee", tilt, hammer: A === "hammer" });
+    }
     c.shadow.scale.set(sc, 0.55 * sc, 1); c.shadow.position.set(x, 0.05, z);
   });
 

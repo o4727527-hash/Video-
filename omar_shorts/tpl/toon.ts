@@ -486,6 +486,13 @@ const footStroke = (p: Pen, a: P2, b: P2, w: number, col: string) => {
   p.stroke([a, b], w, col);
 };
 
+/** pixel metrics of the front figure (same numbers bodyFront uses), so a 3D body can be built to fit the 2D head */
+export const frontMetrics = (o: Outfit, seed = 1, facing = 0) => {
+  const Bd = BUILD[o.build ?? "adult"], H = headBlob(seed, Bd.a, facing), W = 2 * H.a, HH = 2 * H.b, u = W / 100, sole = 975;
+  const torsoBot = sole - Bd.legs * HH, chin = torsoBot - Bd.torso * HH;
+  return { W, HH, u, sole, torsoBot, chin, hc: chin - H.b, hipY: torsoBot - 0.12 * HH, torsoHalfW: ((Bd.tw / 2) * W) / 1.06, torsoHalfH: 0.5 * (torsoBot - (chin - 0.25 * HH)) };
+};
+
 export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   const { phase = 0, expr = "neutral", mode = "march", look = 0, blink = false, lift = 60, prop = null, tilt = 0, headTilt = 0, wave, pose,
     light = DEF_LIGHT, facing = 0, seed = 1 } = opts;
