@@ -1,0 +1,18 @@
+{
+  "title": "The Unicorn Hunt",
+  "description": "In the Middle Ages, there was a tale of a brave knight who hunted a mythical creature.",
+  "hashtags": [
+    "#history",
+    "#mythology",
+    "#ancienttimes"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "duration_seconds": 209.2,
+  "video_url": null,
+  "release_tag": null
+}

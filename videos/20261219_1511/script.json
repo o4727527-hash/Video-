@@ -1,0 +1,616 @@
+{
+  "title": "The Unicorn Hunt",
+  "description": "In the Middle Ages, there was a tale of a brave knight who hunted a mythical creature.",
+  "hashtags": [
+    "#history",
+    "#mythology",
+    "#ancienttimes"
+  ],
+  "cast": [
+    {
+      "id": "knight",
+      "color": "#E0AD01",
+      "hat": "tophat",
+      "prop": "scepter"
+    },
+    {
+      "id": "unicorn",
+      "color": "#CC5500",
+      "hat": null,
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A brave knight, wearing his finest armor, set out on a perilous journey to catch the elusive unicorn, a symbol of purity and grace. His heart was filled with hope, knowing he could defeat the mythical creature.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "salute",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's quest was not just about catching the unicorn; it was a quest to prove his bravery and determination. His bravery and determination were praised, and the story of the knight became a legend in the Middle Ages. Today, while unicorns remain a symbol of beauty, the knight's tale continues to be a reminder of the bravery and adventure of the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "unicorn",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -5
+          ],
+          "to": [
+            0,
+            0,
+            -5
+          ],
+          "emotion": "symbol_of_purity_and_grace"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's bravery and determination were the key to unlocking the legend of the unicorn, which had become a symbol of purity and grace. His bravery and determination were praised, and the story of the knight became a legend in the Middle Ages. Today, while unicorns remain a symbol of beauty, the knight's tale continues to be a reminder of the bravery and adventure of the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's bravery and determination were the key to unlocking the legend of the unicorn, which had become a symbol of purity and grace. His bravery and determination were praised, and the story of the knight became a legend in the Middle Ages. Today, while unicorns remain a symbol of beauty, the knight's tale continues to be a reminder of the bravery and adventure of the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's bravery and determination were the key to unlocking the legend of the unicorn, which had become a symbol of purity and grace. His bravery and determination were praised, and the story of the knight became a legend in the Middle Ages. Today, while unicorns remain a symbol of beauty, the knight's tale continues to be a reminder of the bravery and adventure of the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's bravery and determination were the key to unlocking the legend of the unicorn, which had become a symbol of purity and grace.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His bravery and determination were praised, and the story of the knight became a legend in the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": []
+    },
+    {
+      "text": "Today, while unicorns remain a symbol of beauty, the knight's tale continues to be a reminder of the bravery and adventure of the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "talk",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 6
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The hunt became so famous that it even inspired a medieval fairytale.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's bravery and determination were the key to unlocking the legend of the unicorn, which had become a symbol of purity and grace.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "talk",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His bravery and determination were praised, and the story of the knight became a legend in the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, while unicorns remain a symbol of beauty, the knight's tale continues to be a reminder of the bravery and adventure of the Middle Ages.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's bravery and determination brought glory to the kingdom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The townspeople cheered as he charged through the forest in search of the unicorn.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "bravery"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His courage inspired others to become brave themselves, turning the knight into a hero.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The tale of the knight's quest became a popular story, passed down through generations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "bravery"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, the knight's legend is a reminder of the strength and perseverance that the Middle Ages demanded.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, the knight's bravery is celebrated as a true legend, transcending its medieval origins to inspire modern adventurers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "bravery"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Many still yearn for the strength and courage shown by the knight, embodying values of courage and noble spirit in the modern era.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "unicorn",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            -3
+          ],
+          "to": [
+            2,
+            0,
+            -3
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's quest symbolizes the enduring spirit of Middle Ages, where the pursuit of dreams and bravery became a guiding force for many.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, the knight's legacy stands as a testament to the adventurous spirit that defines the Middle Ages, inspiring tales of bravery and grace.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knight's quest has become a timeless tale, reminding us of the importance of perseverance and the courage to pursue our dreams in any era.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knight",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
