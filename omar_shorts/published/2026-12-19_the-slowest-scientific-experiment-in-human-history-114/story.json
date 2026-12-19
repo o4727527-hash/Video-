@@ -1,0 +1,2327 @@
+{
+  "title": "The Slowest Scientific Experiment in Human History",
+  "description": "Discover the incredible pitch drop experiment running continuously since 1927. Learn how this ultra-thick substance drips at a glacial pace.\n\nWeird Experiments - Part 2\nWould you have guessed this? Comment YES or NO.",
+  "hashtags": [
+    "#science",
+    "#history",
+    "#experiment",
+    "#physics",
+    "#curiosities"
+  ],
+  "sources": [
+    "Guinness World Records",
+    "University of Queensland physics department"
+  ],
+  "sentences": [
+    "How can a solid piece of pitch drop like liquid?",
+    "A physics professor started a bizarre test in 1927.",
+    "He wanted to prove that certain solid materials flow.",
+    "He poured warm pitch into a glass funnel.",
+    "Then he waited patiently for the substance to settle down.",
+    "Gravity pulled on the heavy black mass very slowly.",
+    "Years passed by while everyone watched the strange setup.",
+    "People waited decades just to witness a single drop.",
+    "More than 90 years went by without anyone seeing it fall in person.",
+    "Webcams were later set up to finally catch the exact moment.",
+    "But the tricky part was yet to come.",
+    "Every single drop took roughly a decade to finally detach.",
+    "Unluckily, technical glitches made cameras miss the main event multiple times.",
+    "It is immensely more viscous than everyday liquids.",
+    "Only a tiny handful of drops have fallen so far.",
+    "Would you have guessed this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "The pitch drop experiment, since 1927",
+  "series": "Weird Experiments",
+  "part": 2,
+  "cta": "guess",
+  "hook_formula": "question",
+  "hook": {
+    "text": "How can a solid piece of pitch drop like liquid?",
+    "t1": 3.42
+  },
+  "test": false,
+  "char3d": true,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#87CEEB",
+        "mid": "#B0E0E6",
+        "hor": "#E0FFFF"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#A0522D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": "PHYS 101"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 0.8,
+          "color": "#FFD700",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#D2B48C",
+          "color2": null,
+          "label": "SCIENCE"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#CD853F",
+          "color2": null,
+          "label": "PITCH"
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 0.7,
+          "color": "#FF4500",
+          "color2": null,
+          "label": "1927"
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#4682B4",
+        "mid": "#87CEEB",
+        "hor": "#AFEEEE"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.6,
+          "color": "#654321",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "back",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ladder",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#DAA520",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#DEB887",
+          "color2": null,
+          "label": "DROP"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#FFF8DC",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 0.8,
+          "color": "#B22222",
+          "color2": null,
+          "label": "CAM 01"
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Professor Sticky",
+      "skin": 0,
+      "build": "adult",
+      "hat": "tophat",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#1E90FF",
+      "pants": "#2F4F4F",
+      "boots": "#000000",
+      "hat_color": "#000000",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#000000",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Assistant Bob",
+      "skin": 1,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FF4500",
+      "pants": "#A0522D",
+      "boots": "#333333",
+      "hat_color": "#FFD700",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Curious Kid",
+      "skin": 2,
+      "build": "kid",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#32CD32",
+      "pants": "#4682B4",
+      "boots": "#556B2F",
+      "hat_color": "#FF69B4",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.178,
+      "world": 0,
+      "camera": "close",
+      "foreground": "barrel",
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.3
+        }
+      ],
+      "text": "How can a solid piece of pitch drop like liquid?"
+    },
+    {
+      "start": 3.178,
+      "end": 5.356,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "A physics professor started a bizarre test in"
+    },
+    {
+      "start": 5.356,
+      "end": 8.089,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.1
+        }
+      ],
+      "text": "1927. He wanted to prove that"
+    },
+    {
+      "start": 8.089,
+      "end": 10.835,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "certain solid materials flow. He poured"
+    },
+    {
+      "start": 10.835,
+      "end": 13.43,
+      "world": 0,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bubble",
+          "at": 0.5
+        }
+      ],
+      "text": "warm pitch into a glass funnel. Then he"
+    },
+    {
+      "start": 13.43,
+      "end": 15.458,
+      "world": 0,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.3
+        }
+      ],
+      "text": "waited patiently for the substance to settle"
+    },
+    {
+      "start": 15.458,
+      "end": 18.075,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "table",
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.6,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.6
+        }
+      ],
+      "text": "down. Gravity pulled on the heavy black"
+    },
+    {
+      "start": 18.075,
+      "end": 20.747,
+      "world": 1,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 2,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "mass very slowly. Years passed by"
+    },
+    {
+      "start": 20.747,
+      "end": 23.098,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.8
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "while everyone watched the strange setup."
+    },
+    {
+      "start": 23.098,
+      "end": 25.516,
+      "world": 1,
+      "camera": "three_quarter",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "People waited decades just to witness a single"
+    },
+    {
+      "start": 25.516,
+      "end": 28.215,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "drop. More than 90 years went by"
+    },
+    {
+      "start": 28.215,
+      "end": 30.743,
+      "world": 1,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "text": "without anyone seeing it fall in person."
+    },
+    {
+      "start": 30.743,
+      "end": 33.58,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "table",
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "Webcams were later set up to finally catch the exact"
+    },
+    {
+      "start": 33.58,
+      "end": 36.059,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.3,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "moment. But the tricky part was yet to"
+    },
+    {
+      "start": 36.059,
+      "end": 38.765,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [],
+      "text": "come. Every single drop took roughly a"
+    },
+    {
+      "start": 38.765,
+      "end": 40.897,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "decade to finally detach."
+    },
+    {
+      "start": 40.897,
+      "end": 43.801,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.2
+        },
+        {
+          "kind": "explosion",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Unluckily, technical glitches made cameras miss the main"
+    },
+    {
+      "start": 43.801,
+      "end": 46.549,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        }
+      ],
+      "text": "event multiple times. It is immensely"
+    },
+    {
+      "start": 46.549,
+      "end": 48.942,
+      "world": 1,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "splash",
+      "fx_at": 0.4,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.4
+        }
+      ],
+      "text": "more viscous than everyday liquids."
+    },
+    {
+      "start": 48.942,
+      "end": 52.162,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "Only a tiny handful of drops have fallen so far."
+    },
+    {
+      "start": 52.162,
+      "end": 55.667,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.2
+        }
+      ],
+      "text": "Would you have guessed this? Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.418,
+      "t1": 0.672,
+      "text": "How can"
+    },
+    {
+      "t0": 0.672,
+      "t1": 1.08,
+      "text": "a solid"
+    },
+    {
+      "t0": 1.08,
+      "t1": 1.41,
+      "text": "piece of"
+    },
+    {
+      "t0": 1.41,
+      "t1": 1.906,
+      "text": "pitch drop"
+    },
+    {
+      "t0": 1.906,
+      "t1": 3.167,
+      "text": "like liquid?"
+    },
+    {
+      "t0": 3.409,
+      "t1": 3.806,
+      "text": "A physics"
+    },
+    {
+      "t0": 3.806,
+      "t1": 4.246,
+      "text": "professor"
+    },
+    {
+      "t0": 4.246,
+      "t1": 4.577,
+      "text": "started a"
+    },
+    {
+      "t0": 4.577,
+      "t1": 5.238,
+      "text": "bizarre test"
+    },
+    {
+      "t0": 5.238,
+      "t1": 7.017,
+      "text": "in 1927."
+    },
+    {
+      "t0": 7.232,
+      "t1": 7.485,
+      "text": "He wanted"
+    },
+    {
+      "t0": 7.485,
+      "t1": 7.871,
+      "text": "to prove"
+    },
+    {
+      "t0": 7.871,
+      "t1": 8.323,
+      "text": "that certain"
+    },
+    {
+      "t0": 8.323,
+      "t1": 9.139,
+      "text": "solid materials"
+    },
+    {
+      "t0": 9.139,
+      "t1": 10.201,
+      "text": "flow."
+    },
+    {
+      "t0": 10.43,
+      "t1": 10.805,
+      "text": "He poured"
+    },
+    {
+      "t0": 10.805,
+      "t1": 11.345,
+      "text": "warm pitch"
+    },
+    {
+      "t0": 11.345,
+      "t1": 11.577,
+      "text": "into a"
+    },
+    {
+      "t0": 11.577,
+      "t1": 12.959,
+      "text": "glass funnel."
+    },
+    {
+      "t0": 13.202,
+      "t1": 13.4,
+      "text": "Then he"
+    },
+    {
+      "t0": 13.4,
+      "t1": 13.742,
+      "text": "waited"
+    },
+    {
+      "t0": 13.742,
+      "t1": 14.447,
+      "text": "patiently for"
+    },
+    {
+      "t0": 14.447,
+      "t1": 15.009,
+      "text": "the substance"
+    },
+    {
+      "t0": 15.009,
+      "t1": 15.428,
+      "text": "to settle"
+    },
+    {
+      "t0": 15.428,
+      "t1": 16.502,
+      "text": "down."
+    },
+    {
+      "t0": 16.744,
+      "t1": 17.35,
+      "text": "Gravity pulled"
+    },
+    {
+      "t0": 17.35,
+      "t1": 17.516,
+      "text": "on the"
+    },
+    {
+      "t0": 17.516,
+      "t1": 18.045,
+      "text": "heavy black"
+    },
+    {
+      "t0": 18.045,
+      "t1": 18.651,
+      "text": "mass very"
+    },
+    {
+      "t0": 18.651,
+      "t1": 19.801,
+      "text": "slowly."
+    },
+    {
+      "t0": 20.034,
+      "t1": 20.563,
+      "text": "Years passed"
+    },
+    {
+      "t0": 20.563,
+      "t1": 20.916,
+      "text": "by while"
+    },
+    {
+      "t0": 20.916,
+      "t1": 21.268,
+      "text": "everyone"
+    },
+    {
+      "t0": 21.268,
+      "t1": 21.621,
+      "text": "watched the"
+    },
+    {
+      "t0": 21.621,
+      "t1": 23.091,
+      "text": "strange setup."
+    },
+    {
+      "t0": 23.325,
+      "t1": 23.899,
+      "text": "People waited"
+    },
+    {
+      "t0": 23.899,
+      "t1": 24.67,
+      "text": "decades just"
+    },
+    {
+      "t0": 24.67,
+      "t1": 25.067,
+      "text": "to witness"
+    },
+    {
+      "t0": 25.067,
+      "t1": 25.486,
+      "text": "a single"
+    },
+    {
+      "t0": 25.486,
+      "t1": 26.537,
+      "text": "drop."
+    },
+    {
+      "t0": 26.774,
+      "t1": 27.017,
+      "text": "More than"
+    },
+    {
+      "t0": 27.017,
+      "t1": 27.634,
+      "text": "90 years"
+    },
+    {
+      "t0": 27.634,
+      "t1": 28.185,
+      "text": "went by"
+    },
+    {
+      "t0": 28.185,
+      "t1": 28.857,
+      "text": "without anyone"
+    },
+    {
+      "t0": 28.857,
+      "t1": 29.177,
+      "text": "seeing it"
+    },
+    {
+      "t0": 29.177,
+      "t1": 29.551,
+      "text": "fall in"
+    },
+    {
+      "t0": 29.551,
+      "t1": 30.735,
+      "text": "person."
+    },
+    {
+      "t0": 30.971,
+      "t1": 31.588,
+      "text": "Webcams were"
+    },
+    {
+      "t0": 31.588,
+      "t1": 32.106,
+      "text": "later set"
+    },
+    {
+      "t0": 32.106,
+      "t1": 32.47,
+      "text": "up to"
+    },
+    {
+      "t0": 32.47,
+      "t1": 33.021,
+      "text": "finally catch"
+    },
+    {
+      "t0": 33.021,
+      "t1": 33.55,
+      "text": "the exact"
+    },
+    {
+      "t0": 33.55,
+      "t1": 34.602,
+      "text": "moment."
+    },
+    {
+      "t0": 34.817,
+      "t1": 34.993,
+      "text": "But the"
+    },
+    {
+      "t0": 34.993,
+      "t1": 35.544,
+      "text": "tricky part"
+    },
+    {
+      "t0": 35.544,
+      "t1": 35.919,
+      "text": "was yet"
+    },
+    {
+      "t0": 35.919,
+      "t1": 37.059,
+      "text": "to come."
+    },
+    {
+      "t0": 37.302,
+      "t1": 37.853,
+      "text": "Every single"
+    },
+    {
+      "t0": 37.853,
+      "t1": 38.382,
+      "text": "drop took"
+    },
+    {
+      "t0": 38.382,
+      "t1": 38.735,
+      "text": "roughly a"
+    },
+    {
+      "t0": 38.735,
+      "t1": 39.297,
+      "text": "decade to"
+    },
+    {
+      "t0": 39.297,
+      "t1": 40.889,
+      "text": "finally detach."
+    },
+    {
+      "t0": 41.126,
+      "t1": 41.765,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 41.765,
+      "t1": 42.206,
+      "text": "technical"
+    },
+    {
+      "t0": 42.206,
+      "t1": 42.79,
+      "text": "glitches made"
+    },
+    {
+      "t0": 42.79,
+      "t1": 43.397,
+      "text": "cameras miss"
+    },
+    {
+      "t0": 43.397,
+      "t1": 43.771,
+      "text": "the main"
+    },
+    {
+      "t0": 43.771,
+      "t1": 44.432,
+      "text": "event multiple"
+    },
+    {
+      "t0": 44.432,
+      "t1": 45.616,
+      "text": "times."
+    },
+    {
+      "t0": 45.858,
+      "t1": 46.078,
+      "text": "It is"
+    },
+    {
+      "t0": 46.078,
+      "t1": 46.728,
+      "text": "immensely more"
+    },
+    {
+      "t0": 46.728,
+      "t1": 47.345,
+      "text": "viscous than"
+    },
+    {
+      "t0": 47.345,
+      "t1": 47.775,
+      "text": "everyday"
+    },
+    {
+      "t0": 47.775,
+      "t1": 48.937,
+      "text": "liquids."
+    },
+    {
+      "t0": 49.167,
+      "t1": 49.453,
+      "text": "Only a"
+    },
+    {
+      "t0": 49.453,
+      "t1": 50.104,
+      "text": "tiny handful"
+    },
+    {
+      "t0": 50.104,
+      "t1": 50.5,
+      "text": "of drops"
+    },
+    {
+      "t0": 50.5,
+      "t1": 50.908,
+      "text": "have fallen"
+    },
+    {
+      "t0": 50.908,
+      "t1": 52.158,
+      "text": "so far."
+    },
+    {
+      "t0": 52.385,
+      "t1": 52.573,
+      "text": "Would you"
+    },
+    {
+      "t0": 52.573,
+      "t1": 52.914,
+      "text": "have guessed"
+    },
+    {
+      "t0": 52.914,
+      "t1": 53.311,
+      "text": "this?"
+    },
+    {
+      "t0": 53.311,
+      "t1": 53.928,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 53.928,
+      "t1": 55.046,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "How",
+      "t0": 0.448,
+      "t1": 0.581
+    },
+    {
+      "w": "can",
+      "t0": 0.581,
+      "t1": 0.702
+    },
+    {
+      "w": "a",
+      "t0": 0.702,
+      "t1": 0.768
+    },
+    {
+      "w": "solid",
+      "t0": 0.768,
+      "t1": 1.11
+    },
+    {
+      "w": "piece",
+      "t0": 1.11,
+      "t1": 1.341
+    },
+    {
+      "w": "of",
+      "t0": 1.341,
+      "t1": 1.44
+    },
+    {
+      "w": "pitch",
+      "t0": 1.44,
+      "t1": 1.661
+    },
+    {
+      "w": "drop",
+      "t0": 1.661,
+      "t1": 1.936
+    },
+    {
+      "w": "like",
+      "t0": 1.936,
+      "t1": 2.124
+    },
+    {
+      "w": "liquid?",
+      "t0": 2.124,
+      "t1": 2.917
+    },
+    {
+      "w": "A",
+      "t0": 3.439,
+      "t1": 3.505
+    },
+    {
+      "w": "physics",
+      "t0": 3.505,
+      "t1": 3.836
+    },
+    {
+      "w": "professor",
+      "t0": 3.836,
+      "t1": 4.276
+    },
+    {
+      "w": "started",
+      "t0": 4.276,
+      "t1": 4.552
+    },
+    {
+      "w": "a",
+      "t0": 4.552,
+      "t1": 4.607
+    },
+    {
+      "w": "bizarre",
+      "t0": 4.607,
+      "t1": 4.971
+    },
+    {
+      "w": "test",
+      "t0": 4.971,
+      "t1": 5.268
+    },
+    {
+      "w": "in",
+      "t0": 5.268,
+      "t1": 5.356
+    },
+    {
+      "w": "1927.",
+      "t0": 5.356,
+      "t1": 6.767
+    },
+    {
+      "w": "He",
+      "t0": 7.262,
+      "t1": 7.339
+    },
+    {
+      "w": "wanted",
+      "t0": 7.339,
+      "t1": 7.515
+    },
+    {
+      "w": "to",
+      "t0": 7.515,
+      "t1": 7.593
+    },
+    {
+      "w": "prove",
+      "t0": 7.593,
+      "t1": 7.901
+    },
+    {
+      "w": "that",
+      "t0": 7.901,
+      "t1": 8.089
+    },
+    {
+      "w": "certain",
+      "t0": 8.089,
+      "t1": 8.353
+    },
+    {
+      "w": "solid",
+      "t0": 8.353,
+      "t1": 8.662
+    },
+    {
+      "w": "materials",
+      "t0": 8.662,
+      "t1": 9.169
+    },
+    {
+      "w": "flow.",
+      "t0": 9.169,
+      "t1": 9.951
+    },
+    {
+      "w": "He",
+      "t0": 10.46,
+      "t1": 10.571
+    },
+    {
+      "w": "poured",
+      "t0": 10.571,
+      "t1": 10.835
+    },
+    {
+      "w": "warm",
+      "t0": 10.835,
+      "t1": 11.111
+    },
+    {
+      "w": "pitch",
+      "t0": 11.111,
+      "t1": 11.375
+    },
+    {
+      "w": "into",
+      "t0": 11.375,
+      "t1": 11.552
+    },
+    {
+      "w": "a",
+      "t0": 11.552,
+      "t1": 11.607
+    },
+    {
+      "w": "glass",
+      "t0": 11.607,
+      "t1": 11.915
+    },
+    {
+      "w": "funnel.",
+      "t0": 11.915,
+      "t1": 12.709
+    },
+    {
+      "w": "Then",
+      "t0": 13.232,
+      "t1": 13.331
+    },
+    {
+      "w": "he",
+      "t0": 13.331,
+      "t1": 13.43
+    },
+    {
+      "w": "waited",
+      "t0": 13.43,
+      "t1": 13.772
+    },
+    {
+      "w": "patiently",
+      "t0": 13.772,
+      "t1": 14.378
+    },
+    {
+      "w": "for",
+      "t0": 14.378,
+      "t1": 14.477
+    },
+    {
+      "w": "the",
+      "t0": 14.477,
+      "t1": 14.588
+    },
+    {
+      "w": "substance",
+      "t0": 14.588,
+      "t1": 15.039
+    },
+    {
+      "w": "to",
+      "t0": 15.039,
+      "t1": 15.15
+    },
+    {
+      "w": "settle",
+      "t0": 15.15,
+      "t1": 15.458
+    },
+    {
+      "w": "down.",
+      "t0": 15.458,
+      "t1": 16.252
+    },
+    {
+      "w": "Gravity",
+      "t0": 16.774,
+      "t1": 17.149
+    },
+    {
+      "w": "pulled",
+      "t0": 17.149,
+      "t1": 17.38
+    },
+    {
+      "w": "on",
+      "t0": 17.38,
+      "t1": 17.468
+    },
+    {
+      "w": "the",
+      "t0": 17.468,
+      "t1": 17.546
+    },
+    {
+      "w": "heavy",
+      "t0": 17.546,
+      "t1": 17.788
+    },
+    {
+      "w": "black",
+      "t0": 17.788,
+      "t1": 18.075
+    },
+    {
+      "w": "mass",
+      "t0": 18.075,
+      "t1": 18.427
+    },
+    {
+      "w": "very",
+      "t0": 18.427,
+      "t1": 18.681
+    },
+    {
+      "w": "slowly.",
+      "t0": 18.681,
+      "t1": 19.551
+    },
+    {
+      "w": "Years",
+      "t0": 20.064,
+      "t1": 20.307
+    },
+    {
+      "w": "passed",
+      "t0": 20.307,
+      "t1": 20.593
+    },
+    {
+      "w": "by",
+      "t0": 20.593,
+      "t1": 20.747
+    },
+    {
+      "w": "while",
+      "t0": 20.747,
+      "t1": 20.946
+    },
+    {
+      "w": "everyone",
+      "t0": 20.946,
+      "t1": 21.298
+    },
+    {
+      "w": "watched",
+      "t0": 21.298,
+      "t1": 21.574
+    },
+    {
+      "w": "the",
+      "t0": 21.574,
+      "t1": 21.651
+    },
+    {
+      "w": "strange",
+      "t0": 21.651,
+      "t1": 22.037
+    },
+    {
+      "w": "setup.",
+      "t0": 22.037,
+      "t1": 22.841
+    },
+    {
+      "w": "People",
+      "t0": 23.355,
+      "t1": 23.642
+    },
+    {
+      "w": "waited",
+      "t0": 23.642,
+      "t1": 23.929
+    },
+    {
+      "w": "decades",
+      "t0": 23.929,
+      "t1": 24.447
+    },
+    {
+      "w": "just",
+      "t0": 24.447,
+      "t1": 24.7
+    },
+    {
+      "w": "to",
+      "t0": 24.7,
+      "t1": 24.81
+    },
+    {
+      "w": "witness",
+      "t0": 24.81,
+      "t1": 25.097
+    },
+    {
+      "w": "a",
+      "t0": 25.097,
+      "t1": 25.196
+    },
+    {
+      "w": "single",
+      "t0": 25.196,
+      "t1": 25.516
+    },
+    {
+      "w": "drop.",
+      "t0": 25.516,
+      "t1": 26.287
+    },
+    {
+      "w": "More",
+      "t0": 26.804,
+      "t1": 26.948
+    },
+    {
+      "w": "than",
+      "t0": 26.948,
+      "t1": 27.047
+    },
+    {
+      "w": "90",
+      "t0": 27.047,
+      "t1": 27.377
+    },
+    {
+      "w": "years",
+      "t0": 27.377,
+      "t1": 27.664
+    },
+    {
+      "w": "went",
+      "t0": 27.664,
+      "t1": 27.818
+    },
+    {
+      "w": "by",
+      "t0": 27.818,
+      "t1": 28.215
+    },
+    {
+      "w": "without",
+      "t0": 28.215,
+      "t1": 28.501
+    },
+    {
+      "w": "anyone",
+      "t0": 28.501,
+      "t1": 28.887
+    },
+    {
+      "w": "seeing",
+      "t0": 28.887,
+      "t1": 29.13
+    },
+    {
+      "w": "it",
+      "t0": 29.13,
+      "t1": 29.207
+    },
+    {
+      "w": "fall",
+      "t0": 29.207,
+      "t1": 29.46
+    },
+    {
+      "w": "in",
+      "t0": 29.46,
+      "t1": 29.581
+    },
+    {
+      "w": "person.",
+      "t0": 29.581,
+      "t1": 30.485
+    },
+    {
+      "w": "Webcams",
+      "t0": 31.001,
+      "t1": 31.508
+    },
+    {
+      "w": "were",
+      "t0": 31.508,
+      "t1": 31.618
+    },
+    {
+      "w": "later",
+      "t0": 31.618,
+      "t1": 31.96
+    },
+    {
+      "w": "set",
+      "t0": 31.96,
+      "t1": 32.136
+    },
+    {
+      "w": "up",
+      "t0": 32.136,
+      "t1": 32.39
+    },
+    {
+      "w": "to",
+      "t0": 32.39,
+      "t1": 32.5
+    },
+    {
+      "w": "finally",
+      "t0": 32.5,
+      "t1": 32.831
+    },
+    {
+      "w": "catch",
+      "t0": 32.831,
+      "t1": 33.051
+    },
+    {
+      "w": "the",
+      "t0": 33.051,
+      "t1": 33.183
+    },
+    {
+      "w": "exact",
+      "t0": 33.183,
+      "t1": 33.58
+    },
+    {
+      "w": "moment.",
+      "t0": 33.58,
+      "t1": 34.352
+    },
+    {
+      "w": "But",
+      "t0": 34.847,
+      "t1": 34.946
+    },
+    {
+      "w": "the",
+      "t0": 34.946,
+      "t1": 35.023
+    },
+    {
+      "w": "tricky",
+      "t0": 35.023,
+      "t1": 35.31
+    },
+    {
+      "w": "part",
+      "t0": 35.31,
+      "t1": 35.574
+    },
+    {
+      "w": "was",
+      "t0": 35.574,
+      "t1": 35.751
+    },
+    {
+      "w": "yet",
+      "t0": 35.751,
+      "t1": 35.949
+    },
+    {
+      "w": "to",
+      "t0": 35.949,
+      "t1": 36.059
+    },
+    {
+      "w": "come.",
+      "t0": 36.059,
+      "t1": 36.809
+    },
+    {
+      "w": "Every",
+      "t0": 37.332,
+      "t1": 37.586
+    },
+    {
+      "w": "single",
+      "t0": 37.586,
+      "t1": 37.883
+    },
+    {
+      "w": "drop",
+      "t0": 37.883,
+      "t1": 38.236
+    },
+    {
+      "w": "took",
+      "t0": 38.236,
+      "t1": 38.412
+    },
+    {
+      "w": "roughly",
+      "t0": 38.412,
+      "t1": 38.71
+    },
+    {
+      "w": "a",
+      "t0": 38.71,
+      "t1": 38.765
+    },
+    {
+      "w": "decade",
+      "t0": 38.765,
+      "t1": 39.206
+    },
+    {
+      "w": "to",
+      "t0": 39.206,
+      "t1": 39.327
+    },
+    {
+      "w": "finally",
+      "t0": 39.327,
+      "t1": 39.713
+    },
+    {
+      "w": "detach.",
+      "t0": 39.713,
+      "t1": 40.639
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 41.156,
+      "t1": 41.795
+    },
+    {
+      "w": "technical",
+      "t0": 41.795,
+      "t1": 42.236
+    },
+    {
+      "w": "glitches",
+      "t0": 42.236,
+      "t1": 42.611
+    },
+    {
+      "w": "made",
+      "t0": 42.611,
+      "t1": 42.82
+    },
+    {
+      "w": "cameras",
+      "t0": 42.82,
+      "t1": 43.25
+    },
+    {
+      "w": "miss",
+      "t0": 43.25,
+      "t1": 43.427
+    },
+    {
+      "w": "the",
+      "t0": 43.427,
+      "t1": 43.515
+    },
+    {
+      "w": "main",
+      "t0": 43.515,
+      "t1": 43.801
+    },
+    {
+      "w": "event",
+      "t0": 43.801,
+      "t1": 44.066
+    },
+    {
+      "w": "multiple",
+      "t0": 44.066,
+      "t1": 44.462
+    },
+    {
+      "w": "times.",
+      "t0": 44.462,
+      "t1": 45.366
+    },
+    {
+      "w": "It",
+      "t0": 45.888,
+      "t1": 45.998
+    },
+    {
+      "w": "is",
+      "t0": 45.998,
+      "t1": 46.108
+    },
+    {
+      "w": "immensely",
+      "t0": 46.108,
+      "t1": 46.549
+    },
+    {
+      "w": "more",
+      "t0": 46.549,
+      "t1": 46.758
+    },
+    {
+      "w": "viscous",
+      "t0": 46.758,
+      "t1": 47.232
+    },
+    {
+      "w": "than",
+      "t0": 47.232,
+      "t1": 47.375
+    },
+    {
+      "w": "everyday",
+      "t0": 47.375,
+      "t1": 47.805
+    },
+    {
+      "w": "liquids.",
+      "t0": 47.805,
+      "t1": 48.687
+    },
+    {
+      "w": "Only",
+      "t0": 49.197,
+      "t1": 49.428
+    },
+    {
+      "w": "a",
+      "t0": 49.428,
+      "t1": 49.483
+    },
+    {
+      "w": "tiny",
+      "t0": 49.483,
+      "t1": 49.77
+    },
+    {
+      "w": "handful",
+      "t0": 49.77,
+      "t1": 50.134
+    },
+    {
+      "w": "of",
+      "t0": 50.134,
+      "t1": 50.211
+    },
+    {
+      "w": "drops",
+      "t0": 50.211,
+      "t1": 50.53
+    },
+    {
+      "w": "have",
+      "t0": 50.53,
+      "t1": 50.63
+    },
+    {
+      "w": "fallen",
+      "t0": 50.63,
+      "t1": 50.938
+    },
+    {
+      "w": "so",
+      "t0": 50.938,
+      "t1": 51.126
+    },
+    {
+      "w": "far.",
+      "t0": 51.126,
+      "t1": 51.908
+    },
+    {
+      "w": "Would",
+      "t0": 52.415,
+      "t1": 52.526
+    },
+    {
+      "w": "you",
+      "t0": 52.526,
+      "t1": 52.603
+    },
+    {
+      "w": "have",
+      "t0": 52.603,
+      "t1": 52.702
+    },
+    {
+      "w": "guessed",
+      "t0": 52.702,
+      "t1": 52.944
+    },
+    {
+      "w": "this?",
+      "t0": 52.944,
+      "t1": 53.341
+    },
+    {
+      "w": "Comment",
+      "t0": 53.341,
+      "t1": 53.672
+    },
+    {
+      "w": "YES",
+      "t0": 53.672,
+      "t1": 53.958
+    },
+    {
+      "w": "or",
+      "t0": 53.958,
+      "t1": 54.069
+    },
+    {
+      "w": "NO.",
+      "t0": 54.069,
+      "t1": 54.796
+    }
+  ],
+  "duration": 55.666666666666664
+}

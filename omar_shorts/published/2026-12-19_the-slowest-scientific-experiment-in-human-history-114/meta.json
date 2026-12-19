@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Slowest Scientific Experiment in Human History",
+  "description": "Discover the incredible pitch drop experiment running continuously since 1927. Learn how this ultra-thick substance drips at a glacial pace.\n\nWeird Experiments - Part 2\nWould you have guessed this? Comment YES or NO.\n\nSources: Guinness World Records; University of Queensland physics department",
+  "hashtags": [
+    "#science",
+    "#history",
+    "#experiment",
+    "#physics",
+    "#curiosities"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 34.37,
+    "audio_mean_db": -17.7,
+    "caption_frames": "21/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "The pitch drop experiment, since 1927",
+  "series": "Weird Experiments",
+  "part": 2,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-19_the-slowest-scientific-experiment-in-human-history",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261219-114/video.mp4"
+}
