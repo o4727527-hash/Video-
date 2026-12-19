@@ -15,6 +15,10 @@ on:
         description: "Low-resolution speed test (never publishes)"
         type: boolean
         default: false
+      newplaces:
+        description: "New set types: coast, bay, factory, launchpad, castle, battlefield (experiment)"
+        type: boolean
+        default: false
       char3d:
         description: "Real 3D bodies under the 2D heads (experiment)"
         type: boolean
@@ -51,6 +55,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.OMAR_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
           OMAR_TEST_SECONDS: ${{ inputs.quick && '12' || '' }}
           OMAR_CHAR3D: ${{ inputs.char3d && '1' || '' }}
+          OMAR_NEWPLACES: ${{ inputs.newplaces && '1' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -o pipefail

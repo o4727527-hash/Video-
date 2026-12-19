@@ -132,7 +132,7 @@ function card() {
   return { g: c.getContext("2d")!, tex, m, shadow, body: null as Body | null };
 }
 
-const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7], splash: [800, 800, 3.2], puff: [300, 300, 1.3], stars: [420, 210, 1.6], ring: [600, 600, 2.4], boom: [700, 700, 4.2], smoke: [500, 500, 2.6] };
+const FXSIZE: Record<string, [number, number, number]> = { burst: [500, 500, 1.7], splash: [800, 800, 3.2], puff: [300, 300, 1.3], stars: [420, 210, 1.6], ring: [600, 600, 2.4], boom: [700, 700, 3.0], smoke: [500, 500, 2.0] };
 const INKC = "#241726";
 function fxBoom(g: CanvasRenderingContext2D, u: number, kind: string) {
   g.clearRect(0, 0, 700, 700);
@@ -174,7 +174,7 @@ const out = document.createElement("canvas"); out.width = W; out.height = H;
 const og = out.getContext("2d")!;
 let built: { fx: ReturnType<typeof fxCard> | null; scene: THREE.Scene; sun: THREE.DirectionalLight; cards: ReturnType<typeof card>[]; composer: EffectComposer; lens: LensBlur; cam: THREE.PerspectiveCamera; fg: THREE.Group | null; occ: Occ[] } | null = null;
 let current = -1;
-const PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island"];
+const PLACES = ["town", "harbor", "field", "park", "mountain", "room", "bridge", "ship", "desert", "snow", "island", "coast", "bay", "factory", "launchpad", "castle", "battlefield"];
 
 function setup(s: Shot, idx: number) {
   const ws = SPEC.worlds[s.world] ?? SPEC.worlds[0];
@@ -245,7 +245,7 @@ function hookText(t: number) {
   const h = SPEC.hook;
   if (!h || t >= h.t1) return;
   const words = h.text.toUpperCase().split(/\s+/).filter(Boolean), maxW = W * 0.88;
-  let size = Math.round(H * 0.074), lines: string[][] = [[]];
+  let size = Math.round(H * 0.086), lines: string[][] = [[]];
   const font = (s: number) => `900 ${s}px 'Arial Black','Liberation Sans','DejaVu Sans',sans-serif`;
   for (let tries = 0; tries < 8; tries++) {
     og.font = font(size); lines = [[]];

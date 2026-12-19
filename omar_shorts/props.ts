@@ -221,7 +221,62 @@ export function makeForeground(kind: string, color?: string) {
 }
 
 /** extra bases the old place list does not have */
+/** places made for story settings the first eleven bases could not show (a bay with cliffs, a launch pad, a factory...). A broken build falls back to a plain field. */
+const box = (g: THREE.Group, w: number, h: number, d: number, color: string, x: number, y: number, z: number, basic = false) => {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), basic ? flat(color) : lit(color)); m.position.set(x, y + h / 2, z); m.castShadow = m.receiveShadow = true; g.add(m); return m;
+};
+const sea = (g: THREE.Group, y = -0.4, color = "#1f93c4") => { const w = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), flat(color)); w.rotation.x = -Math.PI / 2; w.position.y = y; g.add(w); };
+const pines = (g: THREE.Group, r: () => number, x0: number, x1: number, y: number, z0: number, z1: number, n: number) => {
+  for (let i = 0; i < n; i++) { const k = 1 + r() * 1.4, m = new THREE.Mesh(new THREE.ConeGeometry(1.1 * k, 3.4 * k, 7), lit(["#3f7f5e", "#4c9f47", "#357a4a"][Math.floor(r() * 3)])); m.position.set(x0 + r() * (x1 - x0), y + 1.7 * k, z0 + r() * (z1 - z0)); g.add(m); }
+};
+function newBase(place: string, g: THREE.Group, r: () => number) {
+  if (place === "coast") {
+    sea(g); box(g, 120, 0.8, 30, "#e7cf98", 0, -0.8, -1);
+    box(g, 120, 0.25, 1.6, "#f4f8fb", 0, -0.45, -16.4, true);
+    for (const s of [-1, 1]) { box(g, 20, 12, 34, "#b88a5c", s * 46, -0.8, -14); box(g, 20, 1.6, 34, "#5aa84a", s * 46, 11.2, -14); }
+    for (let i = 0; i < 9; i++) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(1 + r(), 0), lit("#8f97a8")); m.scale.y = 0.7; m.position.set(-30 + r() * 60, 0.3, -12 - r() * 3); g.add(m); }
+    return true;
+  }
+  if (place === "bay") {
+    sea(g, -0.5, "#1c7fae"); box(g, 28, 0.8, 16, "#e1c890", 0, -0.8, 4);
+    for (const s of [-1, 1]) { box(g, 18, 28, 80, "#7a6a52", s * 23, -0.8, -20); box(g, 18, 2.4, 80, "#3f7f4a", s * 23, 26.8, -20); pines(g, r, s * 23 - 8, s * 23 + 8, 29, -55, 10, 16); }
+    box(g, 80, 32, 14, "#6e6350", 0, -0.8, -52); box(g, 80, 2.6, 14, "#3f7f4a", 0, 30.8, -52); pines(g, r, -34, 34, 33, -56, -48, 16);
+    return true;
+  }
+  if (place === "factory") {
+    box(g, 90, 0.5, 60, "#9aa3ad", 0, -0.5, -10); box(g, 90, 18, 1.2, "#b8a99a", 0, 0, -17);
+    for (const s of [-1, 1]) box(g, 1.2, 18, 44, "#a89b8d", s * 18, 0, -4);
+    for (let i = -3; i <= 3; i++) box(g, 3, 2.4, 0.3, "#9cbfea", i * 8, 9, -16.3, true);
+    for (const y of [3.2, 5.4]) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 80, 12), lit("#c9693a")); m.rotation.z = Math.PI / 2; m.position.set(0, y, -16); g.add(m); }
+    return true;
+  }
+  if (place === "launchpad") {
+    const gr = new THREE.Mesh(new THREE.PlaneGeometry(300, 300), lit("#6aa84f")); gr.rotation.x = -Math.PI / 2; gr.position.y = -0.02; gr.receiveShadow = true; g.add(gr);
+    box(g, 34, 0.4, 34, "#b9bcc4", 0, -0.4, -4); box(g, 12, 0.3, 10, "#3a3d46", 0, 0, -9);
+    for (const sx of [-1, 1]) for (const sz of [-1, 1]) box(g, 0.5, 22, 0.5, "#d4413a", -11 + sx * 1.6, 0, -11 + sz * 1.6);
+    for (let i = 1; i <= 6; i++) box(g, 3.7, 0.35, 0.35, "#d4413a", -11, i * 3.4, -12.8);
+    return true;
+  }
+  if (place === "castle") {
+    box(g, 44, 0.5, 36, "#c2baa8", 0, -0.5, -3); box(g, 44, 10, 2, "#b0a48e", 0, 0, -20); box(g, 5, 6, 2.2, "#3a2a20", 0, 0, -19.9, true);
+    for (const s of [-1, 1]) box(g, 2, 10, 36, "#b0a48e", s * 21, 0, -3);
+    for (let i = -10; i <= 10; i++) box(g, 1.3, 1.2, 2.2, "#b0a48e", i * 2, 10, -20);
+    for (const sx of [-1, 1]) { const t = new THREE.Mesh(new THREE.CylinderGeometry(3.2, 3.5, 14, 14), lit("#a99d88")); t.position.set(sx * 21, 7, -20); t.castShadow = true; g.add(t); }
+    return true;
+  }
+  if (place === "battlefield") {
+    const gr = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), lit("#7a6544")); gr.rotation.x = -Math.PI / 2; gr.position.y = -0.02; gr.receiveShadow = true; g.add(gr);
+    for (let i = 0; i < 14; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(1.2 + r(), 10, 6), lit("#5e4d33")); m.scale.y = 0.25; m.position.set(-26 + r() * 52, 0, -5 - r() * 22); g.add(m); }
+    for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 1.6, 6), lit("#6b4a2c")); m.position.set(-24 + r() * 48, 0.8, -4 - r() * 18); m.rotation.z = (r() - 0.5) * 0.3; g.add(m); }
+    return true;
+  }
+  return false;
+}
+
 export function extraBase(place: string, g: THREE.Group, r: () => number) {
+  if (["coast", "bay", "factory", "launchpad", "castle", "battlefield"].includes(place)) {
+    try { return newBase(place, g, r); } catch (e) { console.error("new base failed, using a field", place, e); g.clear(); return false; }
+  }
   if (place !== "island") return false;
   const water = new THREE.Mesh(new THREE.PlaneGeometry(700, 700), flat("#1f93c4")); water.rotation.x = -Math.PI / 2; water.position.y = -0.4; g.add(water);
   const sand = new THREE.Mesh(new THREE.CylinderGeometry(22, 25, 0.8, 40), lit("#e7cf98")); sand.position.y = -0.4; sand.receiveShadow = true; g.add(sand);
