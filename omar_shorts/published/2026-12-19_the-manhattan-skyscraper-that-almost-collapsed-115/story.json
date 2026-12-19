@@ -1,0 +1,2266 @@
+{
+  "title": "The Manhattan Skyscraper That Almost Collapsed",
+  "description": "Discover the hidden structural flaw that nearly toppled a famous New York skyscraper in 1978. Learn how an engineering student averted a major urban disaster.\n\nDeadly Disasters - Part 2\nWould you have survived this? Comment YES or NO.",
+  "hashtags": [
+    "#history",
+    "#engineering",
+    "#nyc",
+    "#architecture",
+    "#safety"
+  ],
+  "sources": [
+    "New Yorker archives",
+    "Structural engineering case studies"
+  ],
+  "sentences": [
+    "59 floors could easily crash down.",
+    "New York city faced this terrifying crisis in 1978.",
+    "A brilliant structural engineer found the deadly flaw.",
+    "Bolts were used instead of welded joints in the modified design.",
+    "Hurricane winds threatened to snap the massive tower.",
+    "Calculations proved the building might completely collapse.",
+    "Tens of thousands could perish in Manhattan.",
+    "Engineers worked secretly every single night.",
+    "But the worst part was yet to come.",
+    "A massive hurricane headed straight for the city.",
+    "Crews welded steel plates over 200 crucial joints.",
+    "Power failure could halt the vital stabilizing system.",
+    "Luckily, the storm shifted away at the end.",
+    "Unluckily, the dangerous secret stayed hidden for decades.",
+    "It acted like a giant metal house of cards.",
+    "Workers reinforced the structure in total secrecy.",
+    "Would you have survived this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Citicorp Center hidden flaw, New York 1978",
+  "series": "Deadly Disasters",
+  "part": 2,
+  "cta": "survive",
+  "hook_formula": "death",
+  "hook": {
+    "text": "59 floors could easily crash down",
+    "t1": 3.38
+  },
+  "test": false,
+  "char3d": false,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#87CEEB",
+        "mid": "#B0E0E6",
+        "hor": "#E0FFFF"
+      },
+      "props": [
+        {
+          "kind": "skyscraper",
+          "zone": "far",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#A0A0A0",
+          "color2": null,
+          "label": "CITICORP"
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#8B4513",
+          "color2": null,
+          "label": "PLANS"
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": "STRESS"
+        },
+        {
+          "kind": "table",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#D2B48C",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#FFD700",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#CD853F",
+          "color2": null,
+          "label": "DATA"
+        },
+        {
+          "kind": "barrel",
+          "zone": "scatter",
+          "count": 2,
+          "scale": 0.7,
+          "color": "#B22222",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#FF4500",
+        "mid": "#FF8C00",
+        "hor": "#FFA500"
+      },
+      "props": [
+        {
+          "kind": "skyscraper",
+          "zone": "far",
+          "count": 4,
+          "scale": 2.0,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#FFD700",
+          "color2": null,
+          "label": "NEW YORK"
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#A0522D",
+          "color2": null,
+          "label": "BOLTS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#696969",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#778899",
+          "color2": null,
+          "label": "WATER"
+        },
+        {
+          "kind": "smokestack",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "William",
+      "skin": 1,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#000080",
+      "pants": "#2F4F4F",
+      "boots": "#000000",
+      "hat_color": "#FFD700",
+      "stripe": "#FFFFFF",
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Engineer",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#8B0000",
+      "pants": "#000000",
+      "boots": "#333333",
+      "hat_color": "#8B0000",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#000000",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Worker",
+      "skin": 2,
+      "build": "stout",
+      "hat": "beanie",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#006400",
+      "pants": "#556B2F",
+      "boots": "#222222",
+      "hat_color": "#006400",
+      "stripe": null,
+      "beard": "#556B2F",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.138,
+      "world": 0,
+      "camera": "close",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.4
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "59 floors could easily crash down."
+    },
+    {
+      "start": 3.138,
+      "end": 5.562,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "barrel",
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.6,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "run",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.6
+        }
+      ],
+      "text": "New York city faced this terrifying crisis in"
+    },
+    {
+      "start": 5.562,
+      "end": 8.315,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "1978. A brilliant structural"
+    },
+    {
+      "start": 8.315,
+      "end": 10.651,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "engineer found the deadly flaw."
+    },
+    {
+      "start": 10.651,
+      "end": 13.34,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 1,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Bolts were used instead of welded joints in the modified"
+    },
+    {
+      "start": 13.34,
+      "end": 16.028,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.3
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "design. Hurricane winds threatened to"
+    },
+    {
+      "start": 16.028,
+      "end": 18.79,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.6,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "snap the massive tower. Calculations"
+    },
+    {
+      "start": 18.79,
+      "end": 21.314,
+      "world": 1,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 1,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.5
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "proved the building might completely collapse."
+    },
+    {
+      "start": 21.314,
+      "end": 24.13,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "Tens of thousands could perish in Manhattan."
+    },
+    {
+      "start": 24.13,
+      "end": 27.179,
+      "world": 0,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "Engineers worked secretly every single night."
+    },
+    {
+      "start": 27.179,
+      "end": 29.896,
+      "world": 1,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "But the worst part was yet to come. A"
+    },
+    {
+      "start": 29.896,
+      "end": 32.457,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "barrel",
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.6,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "run",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "massive hurricane headed straight for the city."
+    },
+    {
+      "start": 32.457,
+      "end": 34.886,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 1,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "Crews welded steel plates over 200 crucial"
+    },
+    {
+      "start": 34.886,
+      "end": 37.674,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "joints. Power failure could halt the vital"
+    },
+    {
+      "start": 37.674,
+      "end": 40.036,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 1,
+      "fx": "ring",
+      "fx_at": 0.6,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "stabilizing system. Luckily,"
+    },
+    {
+      "start": 40.036,
+      "end": 42.12,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "the storm shifted away at the end."
+    },
+    {
+      "start": 42.12,
+      "end": 44.481,
+      "world": 0,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.4
+        }
+      ],
+      "text": "Unluckily, the dangerous secret stayed hidden for"
+    },
+    {
+      "start": 44.481,
+      "end": 47.206,
+      "world": 0,
+      "camera": "three_quarter",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.4
+        },
+        {
+          "kind": "explosion",
+          "at": 0.5
+        }
+      ],
+      "text": "decades. It acted like a giant metal"
+    },
+    {
+      "start": 47.206,
+      "end": 49.848,
+      "world": 0,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 2,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "house of cards. Workers reinforced the"
+    },
+    {
+      "start": 49.848,
+      "end": 52.534,
+      "world": 1,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "ding",
+          "at": 0.6
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "structure in total secrecy. Would you have"
+    },
+    {
+      "start": 52.534,
+      "end": 55.7,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.4
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "survived this? Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.419,
+      "t1": 1.303,
+      "text": "59 floors"
+    },
+    {
+      "t0": 1.303,
+      "t1": 1.745,
+      "text": "could easily"
+    },
+    {
+      "t0": 1.745,
+      "t1": 3.131,
+      "text": "crash down."
+    },
+    {
+      "t0": 3.366,
+      "t1": 3.742,
+      "text": "New York"
+    },
+    {
+      "t0": 3.742,
+      "t1": 4.272,
+      "text": "city faced"
+    },
+    {
+      "t0": 4.272,
+      "t1": 4.98,
+      "text": "this terrifying"
+    },
+    {
+      "t0": 4.98,
+      "t1": 5.532,
+      "text": "crisis in"
+    },
+    {
+      "t0": 5.532,
+      "t1": 7.205,
+      "text": "1978."
+    },
+    {
+      "t0": 7.445,
+      "t1": 7.865,
+      "text": "A brilliant"
+    },
+    {
+      "t0": 7.865,
+      "t1": 8.285,
+      "text": "structural"
+    },
+    {
+      "t0": 8.285,
+      "t1": 9.136,
+      "text": "engineer found"
+    },
+    {
+      "t0": 9.136,
+      "t1": 9.556,
+      "text": "the deadly"
+    },
+    {
+      "t0": 9.556,
+      "t1": 10.643,
+      "text": "flaw."
+    },
+    {
+      "t0": 10.878,
+      "t1": 11.254,
+      "text": "Bolts were"
+    },
+    {
+      "t0": 11.254,
+      "t1": 11.774,
+      "text": "used instead"
+    },
+    {
+      "t0": 11.774,
+      "t1": 12.26,
+      "text": "of welded"
+    },
+    {
+      "t0": 12.26,
+      "t1": 12.724,
+      "text": "joints in"
+    },
+    {
+      "t0": 12.724,
+      "t1": 13.31,
+      "text": "the modified"
+    },
+    {
+      "t0": 13.31,
+      "t1": 14.541,
+      "text": "design."
+    },
+    {
+      "t0": 14.782,
+      "t1": 15.567,
+      "text": "Hurricane winds"
+    },
+    {
+      "t0": 15.567,
+      "t1": 15.998,
+      "text": "threatened to"
+    },
+    {
+      "t0": 15.998,
+      "t1": 16.374,
+      "text": "snap the"
+    },
+    {
+      "t0": 16.374,
+      "t1": 17.826,
+      "text": "massive tower."
+    },
+    {
+      "t0": 18.064,
+      "t1": 18.76,
+      "text": "Calculations"
+    },
+    {
+      "t0": 18.76,
+      "t1": 19.147,
+      "text": "proved the"
+    },
+    {
+      "t0": 19.147,
+      "t1": 19.634,
+      "text": "building might"
+    },
+    {
+      "t0": 19.634,
+      "t1": 20.098,
+      "text": "completely"
+    },
+    {
+      "t0": 20.098,
+      "t1": 21.306,
+      "text": "collapse."
+    },
+    {
+      "t0": 21.541,
+      "t1": 21.851,
+      "text": "Tens of"
+    },
+    {
+      "t0": 21.851,
+      "t1": 22.448,
+      "text": "thousands could"
+    },
+    {
+      "t0": 22.448,
+      "t1": 22.857,
+      "text": "perish in"
+    },
+    {
+      "t0": 22.857,
+      "t1": 24.121,
+      "text": "Manhattan."
+    },
+    {
+      "t0": 24.358,
+      "t1": 24.845,
+      "text": "Engineers"
+    },
+    {
+      "t0": 24.845,
+      "t1": 25.541,
+      "text": "worked secretly"
+    },
+    {
+      "t0": 25.541,
+      "t1": 26.171,
+      "text": "every single"
+    },
+    {
+      "t0": 26.171,
+      "t1": 27.181,
+      "text": "night."
+    },
+    {
+      "t0": 27.397,
+      "t1": 27.574,
+      "text": "But the"
+    },
+    {
+      "t0": 27.574,
+      "t1": 28.094,
+      "text": "worst part"
+    },
+    {
+      "t0": 28.094,
+      "t1": 28.414,
+      "text": "was yet"
+    },
+    {
+      "t0": 28.414,
+      "t1": 29.557,
+      "text": "to come."
+    },
+    {
+      "t0": 29.8,
+      "t1": 30.22,
+      "text": "A massive"
+    },
+    {
+      "t0": 30.22,
+      "t1": 30.684,
+      "text": "hurricane"
+    },
+    {
+      "t0": 30.684,
+      "t1": 31.215,
+      "text": "headed straight"
+    },
+    {
+      "t0": 31.215,
+      "t1": 31.403,
+      "text": "for the"
+    },
+    {
+      "t0": 31.403,
+      "t1": 32.446,
+      "text": "city."
+    },
+    {
+      "t0": 32.689,
+      "t1": 33.308,
+      "text": "Crews welded"
+    },
+    {
+      "t0": 33.308,
+      "t1": 33.872,
+      "text": "steel plates"
+    },
+    {
+      "t0": 33.872,
+      "t1": 34.502,
+      "text": "over 200"
+    },
+    {
+      "t0": 34.502,
+      "t1": 35.954,
+      "text": "crucial joints."
+    },
+    {
+      "t0": 36.185,
+      "t1": 36.871,
+      "text": "Power failure"
+    },
+    {
+      "t0": 36.871,
+      "t1": 37.224,
+      "text": "could halt"
+    },
+    {
+      "t0": 37.224,
+      "t1": 37.644,
+      "text": "the vital"
+    },
+    {
+      "t0": 37.644,
+      "t1": 38.241,
+      "text": "stabilizing"
+    },
+    {
+      "t0": 38.241,
+      "t1": 39.339,
+      "text": "system."
+    },
+    {
+      "t0": 39.597,
+      "t1": 40.006,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 40.006,
+      "t1": 40.426,
+      "text": "the storm"
+    },
+    {
+      "t0": 40.426,
+      "t1": 40.912,
+      "text": "shifted away"
+    },
+    {
+      "t0": 40.912,
+      "t1": 41.1,
+      "text": "at the"
+    },
+    {
+      "t0": 41.1,
+      "t1": 42.11,
+      "text": "end."
+    },
+    {
+      "t0": 42.35,
+      "t1": 42.947,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 42.947,
+      "t1": 43.478,
+      "text": "the dangerous"
+    },
+    {
+      "t0": 43.478,
+      "t1": 44.141,
+      "text": "secret stayed"
+    },
+    {
+      "t0": 44.141,
+      "t1": 44.451,
+      "text": "hidden for"
+    },
+    {
+      "t0": 44.451,
+      "t1": 45.726,
+      "text": "decades."
+    },
+    {
+      "t0": 45.96,
+      "t1": 46.369,
+      "text": "It acted"
+    },
+    {
+      "t0": 46.369,
+      "t1": 46.59,
+      "text": "like a"
+    },
+    {
+      "t0": 46.59,
+      "t1": 47.176,
+      "text": "giant metal"
+    },
+    {
+      "t0": 47.176,
+      "t1": 47.486,
+      "text": "house of"
+    },
+    {
+      "t0": 47.486,
+      "t1": 48.628,
+      "text": "cards."
+    },
+    {
+      "t0": 48.867,
+      "t1": 49.199,
+      "text": "Workers"
+    },
+    {
+      "t0": 49.199,
+      "t1": 49.818,
+      "text": "reinforced the"
+    },
+    {
+      "t0": 49.818,
+      "t1": 50.393,
+      "text": "structure in"
+    },
+    {
+      "t0": 50.393,
+      "t1": 51.933,
+      "text": "total secrecy."
+    },
+    {
+      "t0": 52.173,
+      "t1": 52.361,
+      "text": "Would you"
+    },
+    {
+      "t0": 52.361,
+      "t1": 52.947,
+      "text": "have survived"
+    },
+    {
+      "t0": 52.947,
+      "t1": 53.322,
+      "text": "this?"
+    },
+    {
+      "t0": 53.322,
+      "t1": 53.941,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 53.941,
+      "t1": 55.062,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "59",
+      "t0": 0.449,
+      "t1": 0.969
+    },
+    {
+      "w": "floors",
+      "t0": 0.969,
+      "t1": 1.333
+    },
+    {
+      "w": "could",
+      "t0": 1.333,
+      "t1": 1.466
+    },
+    {
+      "w": "easily",
+      "t0": 1.466,
+      "t1": 1.775
+    },
+    {
+      "w": "crash",
+      "t0": 1.775,
+      "t1": 2.107
+    },
+    {
+      "w": "down.",
+      "t0": 2.107,
+      "t1": 2.881
+    },
+    {
+      "w": "New",
+      "t0": 3.396,
+      "t1": 3.528
+    },
+    {
+      "w": "York",
+      "t0": 3.528,
+      "t1": 3.772
+    },
+    {
+      "w": "city",
+      "t0": 3.772,
+      "t1": 4.026
+    },
+    {
+      "w": "faced",
+      "t0": 4.026,
+      "t1": 4.302
+    },
+    {
+      "w": "this",
+      "t0": 4.302,
+      "t1": 4.479
+    },
+    {
+      "w": "terrifying",
+      "t0": 4.479,
+      "t1": 5.01
+    },
+    {
+      "w": "crisis",
+      "t0": 5.01,
+      "t1": 5.474
+    },
+    {
+      "w": "in",
+      "t0": 5.474,
+      "t1": 5.562
+    },
+    {
+      "w": "1978.",
+      "t0": 5.562,
+      "t1": 6.955
+    },
+    {
+      "w": "A",
+      "t0": 7.475,
+      "t1": 7.541
+    },
+    {
+      "w": "brilliant",
+      "t0": 7.541,
+      "t1": 7.895
+    },
+    {
+      "w": "structural",
+      "t0": 7.895,
+      "t1": 8.315
+    },
+    {
+      "w": "engineer",
+      "t0": 8.315,
+      "t1": 8.89
+    },
+    {
+      "w": "found",
+      "t0": 8.89,
+      "t1": 9.166
+    },
+    {
+      "w": "the",
+      "t0": 9.166,
+      "t1": 9.244
+    },
+    {
+      "w": "deadly",
+      "t0": 9.244,
+      "t1": 9.586
+    },
+    {
+      "w": "flaw.",
+      "t0": 9.586,
+      "t1": 10.393
+    },
+    {
+      "w": "Bolts",
+      "t0": 10.908,
+      "t1": 11.185
+    },
+    {
+      "w": "were",
+      "t0": 11.185,
+      "t1": 11.284
+    },
+    {
+      "w": "used",
+      "t0": 11.284,
+      "t1": 11.56
+    },
+    {
+      "w": "instead",
+      "t0": 11.56,
+      "t1": 11.804
+    },
+    {
+      "w": "of",
+      "t0": 11.804,
+      "t1": 11.914
+    },
+    {
+      "w": "welded",
+      "t0": 11.914,
+      "t1": 12.29
+    },
+    {
+      "w": "joints",
+      "t0": 12.29,
+      "t1": 12.677
+    },
+    {
+      "w": "in",
+      "t0": 12.677,
+      "t1": 12.754
+    },
+    {
+      "w": "the",
+      "t0": 12.754,
+      "t1": 12.832
+    },
+    {
+      "w": "modified",
+      "t0": 12.832,
+      "t1": 13.34
+    },
+    {
+      "w": "design.",
+      "t0": 13.34,
+      "t1": 14.291
+    },
+    {
+      "w": "Hurricane",
+      "t0": 14.812,
+      "t1": 15.232
+    },
+    {
+      "w": "winds",
+      "t0": 15.232,
+      "t1": 15.597
+    },
+    {
+      "w": "threatened",
+      "t0": 15.597,
+      "t1": 15.918
+    },
+    {
+      "w": "to",
+      "t0": 15.918,
+      "t1": 16.028
+    },
+    {
+      "w": "snap",
+      "t0": 16.028,
+      "t1": 16.327
+    },
+    {
+      "w": "the",
+      "t0": 16.327,
+      "t1": 16.404
+    },
+    {
+      "w": "massive",
+      "t0": 16.404,
+      "t1": 16.758
+    },
+    {
+      "w": "tower.",
+      "t0": 16.758,
+      "t1": 17.576
+    },
+    {
+      "w": "Calculations",
+      "t0": 18.094,
+      "t1": 18.79
+    },
+    {
+      "w": "proved",
+      "t0": 18.79,
+      "t1": 19.1
+    },
+    {
+      "w": "the",
+      "t0": 19.1,
+      "t1": 19.177
+    },
+    {
+      "w": "building",
+      "t0": 19.177,
+      "t1": 19.487
+    },
+    {
+      "w": "might",
+      "t0": 19.487,
+      "t1": 19.664
+    },
+    {
+      "w": "completely",
+      "t0": 19.664,
+      "t1": 20.128
+    },
+    {
+      "w": "collapse.",
+      "t0": 20.128,
+      "t1": 21.056
+    },
+    {
+      "w": "Tens",
+      "t0": 21.571,
+      "t1": 21.804
+    },
+    {
+      "w": "of",
+      "t0": 21.804,
+      "t1": 21.881
+    },
+    {
+      "w": "thousands",
+      "t0": 21.881,
+      "t1": 22.323
+    },
+    {
+      "w": "could",
+      "t0": 22.323,
+      "t1": 22.478
+    },
+    {
+      "w": "perish",
+      "t0": 22.478,
+      "t1": 22.81
+    },
+    {
+      "w": "in",
+      "t0": 22.81,
+      "t1": 22.887
+    },
+    {
+      "w": "Manhattan.",
+      "t0": 22.887,
+      "t1": 23.871
+    },
+    {
+      "w": "Engineers",
+      "t0": 24.388,
+      "t1": 24.875
+    },
+    {
+      "w": "worked",
+      "t0": 24.875,
+      "t1": 25.129
+    },
+    {
+      "w": "secretly",
+      "t0": 25.129,
+      "t1": 25.571
+    },
+    {
+      "w": "every",
+      "t0": 25.571,
+      "t1": 25.859
+    },
+    {
+      "w": "single",
+      "t0": 25.859,
+      "t1": 26.201
+    },
+    {
+      "w": "night.",
+      "t0": 26.201,
+      "t1": 26.931
+    },
+    {
+      "w": "But",
+      "t0": 27.427,
+      "t1": 27.527
+    },
+    {
+      "w": "the",
+      "t0": 27.527,
+      "t1": 27.604
+    },
+    {
+      "w": "worst",
+      "t0": 27.604,
+      "t1": 27.87
+    },
+    {
+      "w": "part",
+      "t0": 27.87,
+      "t1": 28.124
+    },
+    {
+      "w": "was",
+      "t0": 28.124,
+      "t1": 28.268
+    },
+    {
+      "w": "yet",
+      "t0": 28.268,
+      "t1": 28.444
+    },
+    {
+      "w": "to",
+      "t0": 28.444,
+      "t1": 28.555
+    },
+    {
+      "w": "come.",
+      "t0": 28.555,
+      "t1": 29.307
+    },
+    {
+      "w": "A",
+      "t0": 29.83,
+      "t1": 29.896
+    },
+    {
+      "w": "massive",
+      "t0": 29.896,
+      "t1": 30.25
+    },
+    {
+      "w": "hurricane",
+      "t0": 30.25,
+      "t1": 30.714
+    },
+    {
+      "w": "headed",
+      "t0": 30.714,
+      "t1": 30.958
+    },
+    {
+      "w": "straight",
+      "t0": 30.958,
+      "t1": 31.245
+    },
+    {
+      "w": "for",
+      "t0": 31.245,
+      "t1": 31.345
+    },
+    {
+      "w": "the",
+      "t0": 31.345,
+      "t1": 31.433
+    },
+    {
+      "w": "city.",
+      "t0": 31.433,
+      "t1": 32.196
+    },
+    {
+      "w": "Crews",
+      "t0": 32.719,
+      "t1": 32.984
+    },
+    {
+      "w": "welded",
+      "t0": 32.984,
+      "t1": 33.338
+    },
+    {
+      "w": "steel",
+      "t0": 33.338,
+      "t1": 33.603
+    },
+    {
+      "w": "plates",
+      "t0": 33.603,
+      "t1": 33.902
+    },
+    {
+      "w": "over",
+      "t0": 33.902,
+      "t1": 34.123
+    },
+    {
+      "w": "200",
+      "t0": 34.123,
+      "t1": 34.532
+    },
+    {
+      "w": "crucial",
+      "t0": 34.532,
+      "t1": 34.886
+    },
+    {
+      "w": "joints.",
+      "t0": 34.886,
+      "t1": 35.704
+    },
+    {
+      "w": "Power",
+      "t0": 36.215,
+      "t1": 36.492
+    },
+    {
+      "w": "failure",
+      "t0": 36.492,
+      "t1": 36.901
+    },
+    {
+      "w": "could",
+      "t0": 36.901,
+      "t1": 37.011
+    },
+    {
+      "w": "halt",
+      "t0": 37.011,
+      "t1": 37.254
+    },
+    {
+      "w": "the",
+      "t0": 37.254,
+      "t1": 37.343
+    },
+    {
+      "w": "vital",
+      "t0": 37.343,
+      "t1": 37.674
+    },
+    {
+      "w": "stabilizing",
+      "t0": 37.674,
+      "t1": 38.271
+    },
+    {
+      "w": "system.",
+      "t0": 38.271,
+      "t1": 39.089
+    },
+    {
+      "w": "Luckily,",
+      "t0": 39.627,
+      "t1": 40.036
+    },
+    {
+      "w": "the",
+      "t0": 40.036,
+      "t1": 40.113
+    },
+    {
+      "w": "storm",
+      "t0": 40.113,
+      "t1": 40.456
+    },
+    {
+      "w": "shifted",
+      "t0": 40.456,
+      "t1": 40.721
+    },
+    {
+      "w": "away",
+      "t0": 40.721,
+      "t1": 40.942
+    },
+    {
+      "w": "at",
+      "t0": 40.942,
+      "t1": 41.009
+    },
+    {
+      "w": "the",
+      "t0": 41.009,
+      "t1": 41.13
+    },
+    {
+      "w": "end.",
+      "t0": 41.13,
+      "t1": 41.86
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 42.38,
+      "t1": 42.977
+    },
+    {
+      "w": "the",
+      "t0": 42.977,
+      "t1": 43.066
+    },
+    {
+      "w": "dangerous",
+      "t0": 43.066,
+      "t1": 43.508
+    },
+    {
+      "w": "secret",
+      "t0": 43.508,
+      "t1": 43.818
+    },
+    {
+      "w": "stayed",
+      "t0": 43.818,
+      "t1": 44.171
+    },
+    {
+      "w": "hidden",
+      "t0": 44.171,
+      "t1": 44.37
+    },
+    {
+      "w": "for",
+      "t0": 44.37,
+      "t1": 44.481
+    },
+    {
+      "w": "decades.",
+      "t0": 44.481,
+      "t1": 45.476
+    },
+    {
+      "w": "It",
+      "t0": 45.99,
+      "t1": 46.101
+    },
+    {
+      "w": "acted",
+      "t0": 46.101,
+      "t1": 46.399
+    },
+    {
+      "w": "like",
+      "t0": 46.399,
+      "t1": 46.532
+    },
+    {
+      "w": "a",
+      "t0": 46.532,
+      "t1": 46.62
+    },
+    {
+      "w": "giant",
+      "t0": 46.62,
+      "t1": 46.985
+    },
+    {
+      "w": "metal",
+      "t0": 46.985,
+      "t1": 47.206
+    },
+    {
+      "w": "house",
+      "t0": 47.206,
+      "t1": 47.438
+    },
+    {
+      "w": "of",
+      "t0": 47.438,
+      "t1": 47.516
+    },
+    {
+      "w": "cards.",
+      "t0": 47.516,
+      "t1": 48.378
+    },
+    {
+      "w": "Workers",
+      "t0": 48.897,
+      "t1": 49.229
+    },
+    {
+      "w": "reinforced",
+      "t0": 49.229,
+      "t1": 49.77
+    },
+    {
+      "w": "the",
+      "t0": 49.77,
+      "t1": 49.848
+    },
+    {
+      "w": "structure",
+      "t0": 49.848,
+      "t1": 50.29
+    },
+    {
+      "w": "in",
+      "t0": 50.29,
+      "t1": 50.423
+    },
+    {
+      "w": "total",
+      "t0": 50.423,
+      "t1": 50.754
+    },
+    {
+      "w": "secrecy.",
+      "t0": 50.754,
+      "t1": 51.683
+    },
+    {
+      "w": "Would",
+      "t0": 52.203,
+      "t1": 52.313
+    },
+    {
+      "w": "you",
+      "t0": 52.313,
+      "t1": 52.391
+    },
+    {
+      "w": "have",
+      "t0": 52.391,
+      "t1": 52.534
+    },
+    {
+      "w": "survived",
+      "t0": 52.534,
+      "t1": 52.977
+    },
+    {
+      "w": "this?",
+      "t0": 52.977,
+      "t1": 53.352
+    },
+    {
+      "w": "Comment",
+      "t0": 53.352,
+      "t1": 53.684
+    },
+    {
+      "w": "YES",
+      "t0": 53.684,
+      "t1": 53.971
+    },
+    {
+      "w": "or",
+      "t0": 53.971,
+      "t1": 54.082
+    },
+    {
+      "w": "NO.",
+      "t0": 54.082,
+      "t1": 54.812
+    }
+  ],
+  "duration": 55.7
+}
