@@ -121,15 +121,15 @@ def as_dict(x):
 
 
 def prompt(topic, used, feedback, hook):
-    return f"""Write an original English narration for a 40-second vertical cartoon Short about this real event: {topic}.
+    return f"""Write an original English narration for a 55-second vertical cartoon Short about this real event: {topic}.
 Use only facts you are sure of. Leave out any number, name or quote you are not certain about. Never invent people or dialogue.
 Viewers decide in the first two seconds, so the video starts directly with the strangest fact: no intro, no warm-up. Follow this exact structure, sentence by sentence:
 1. HOOK (sentence 1, spoken in the first 3 seconds, UNDER 12 WORDS): the strangest fact, a death, a disaster or a shocking number, or a compelling question that makes the viewer ask "how did that happen?". Formula to use now ({hook[0]}): "{hook[1]}" (that is only the pattern; write the hook for THIS event). Never start with "Did you know" or "Imagine".
-2. SETUP (sentences 2-3, up to second 10): answer where, when and who, fast.
-3. CATASTROPHE (up to second 27): the shock. Numbers, deaths, destruction, the thing nobody expects. A NEW fact every ~4 seconds, never stay on the same point. Around the middle of this part write exactly this sentence on its own: "{LOOP}"
-4. ENDING (up to second 37): the snap, a deadpan "Luckily... Unluckily..." pair, one everyday analogy, and a crazy last fact the viewer will want to share. A closing question for the comments will be added by us: do NOT write any "follow", "subscribe", "like" or "comment" sentence and do not end with a question.
+2. SETUP (sentences 2-4, up to second 12): answer where, when and who, fast.
+3. CATASTROPHE (up to second 38): the shock. Numbers, deaths, destruction, the thing nobody expects. A NEW fact every ~4 seconds, never stay on the same point. Around the middle of this part write exactly this sentence on its own: "{LOOP}"
+4. ENDING (up to second 50): the snap, a deadpan "Luckily... Unluckily..." pair, one everyday analogy, and a crazy last fact the viewer will want to share. A closing question for the comments will be added by us: do NOT write any "follow", "subscribe", "like" or "comment" sentence and do not end with a question.
 Include at least two precise numbers (deaths, gallons, metres, years of effect...). Plain words a narrator can say, no on-screen text, no channel names, no stage directions.
-Total: 11 to 14 short spoken sentences (5 to 11 words each), 95 to 115 words IN TOTAL (spoken fast; the closing question is added by us, so do not count it).
+Total: 14 to 18 short spoken sentences (5 to 12 words each), 135 to 155 words IN TOTAL (spoken fast; the closing question is added by us, so do not count it).
 Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
 {feedback}
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...], "sentences": ["...", "..."]}}"""
@@ -209,7 +209,7 @@ def story(feedback=""):
             sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
             words = sum(len(x.split()) for x in sents)
             problems = structure_problems(sents) if sents else ["no sentences"]
-            if 9 <= len(sents) <= 16 and 85 <= words <= 128 and not problems:
+            if 11 <= len(sents) <= 20 and 120 <= words <= 172 and not problems:
                 s["sentences"] = sents
                 break
             note = f"Your last draft was rejected: {words} words in {len(sents)} sentences; " + "; ".join(problems) + ". Fix all of it and keep the exact structure."
@@ -659,7 +659,7 @@ def plan():
     for attempt in range(4):
         s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
         takes = speak(s["sentences"][:7] if TEST else s["sentences"])
-        gap, target = 0.22, 43.5
+        gap, target = 0.22, 55.5
         if TEST:  # quick test: natural pace, no length rules (only the first 12 s are built)
             speed = 1.0
             break
@@ -674,7 +674,7 @@ def plan():
             sys.exit("Plan is taking too long; stopping so the next attempt starts fresh.")
         words = sum(len(x.split()) for x in s["sentences"])
         feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
-                    f"to fill 41-45 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
+                    f"to fill 52-58 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
         print(f"attempt {attempt + 1}: speed {speed:.2f}, retrying")
     else:
         sys.exit(f"Narration length is off (speed {speed:.2f} needed) after 4 tries; nothing will be published.")
@@ -760,7 +760,7 @@ def finish():
     run("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", BUILD / "list.txt", "-i", BUILD / "mix.wav", "-map", "0:v:0", "-map", "1:a:0",
         "-c:v", "copy", "-af", "alimiter=limit=0.72:attack=2:release=40:level=disabled,volume=-1dB", "-c:a", "aac", "-b:a", "192k", "-ar", SR, "-movflags", "+faststart", video)
     import qa
-    issues, info = qa.check(video, s, quick=bool(s.get("test")), size=(1080, 1920), expect=(8.0, 16.5) if s.get("test") else (30.0, 45.5))
+    issues, info = qa.check(video, s, quick=bool(s.get("test")), size=(1080, 1920), expect=(8.0, 16.5) if s.get("test") else (50.0, 60.0))
     ok = not issues
     dur = info["duration"]
     slug = re.sub(r"[^a-z0-9]+", "-", s["title"].lower()).strip("-")[:50]
