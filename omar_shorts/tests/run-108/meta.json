@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Dead Frog That Sparked Modern Science",
+  "description": "In 1780, Luigi Galvani accidentally discovered bioelectricity when dead frog legs twitched from electrical sparks. His shocking experiments changed medical history forever.\n\nWeird Experiments - Part 1\nWould you have guessed this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica - Luigi Galvani; National Library of Medicine - Galvanism",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#biology",
+    "#weirdhistory",
+    "#electricity"
+  ],
+  "duration_s": 55.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.63,
+    "size_mb": 38.17,
+    "audio_mean_db": -17.7,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Galvani's twitching frog legs, 1780",
+  "series": "Weird Experiments",
+  "part": 1,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-19_the-dead-frog-that-sparked-modern-science",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261219-108/video.mp4"
+}
