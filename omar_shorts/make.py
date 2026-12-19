@@ -129,7 +129,7 @@ Viewers decide in the first two seconds, so the video starts directly with the s
 3. CATASTROPHE (up to second 27): the shock. Numbers, deaths, destruction, the thing nobody expects. A NEW fact every ~4 seconds, never stay on the same point. Around the middle of this part write exactly this sentence on its own: "{LOOP}"
 4. ENDING (up to second 37): the snap, a deadpan "Luckily... Unluckily..." pair, one everyday analogy, and a crazy last fact the viewer will want to share. A closing question for the comments will be added by us: do NOT write any "follow", "subscribe", "like" or "comment" sentence and do not end with a question.
 Include at least two precise numbers (deaths, gallons, metres, years of effect...). Plain words a narrator can say, no on-screen text, no channel names, no stage directions.
-Total: 11 to 15 short spoken sentences (5 to 12 words each), 105 to 125 words IN TOTAL (spoken fast).
+Total: 11 to 14 short spoken sentences (5 to 11 words each), 95 to 115 words IN TOTAL (spoken fast; the closing question is added by us, so do not count it).
 Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, marching soldiers or resonance (that is the style demo).
 {feedback}
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...], "sentences": ["...", "..."]}}"""
@@ -209,7 +209,7 @@ def story(feedback=""):
             sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
             words = sum(len(x.split()) for x in sents)
             problems = structure_problems(sents) if sents else ["no sentences"]
-            if 9 <= len(sents) <= 18 and 95 <= words <= 140 and not problems:
+            if 9 <= len(sents) <= 16 and 85 <= words <= 128 and not problems:
                 s["sentences"] = sents
                 break
             note = f"Your last draft was rejected: {words} words in {len(sents)} sentences; " + "; ".join(problems) + ". Fix all of it and keep the exact structure."
@@ -659,7 +659,7 @@ def plan():
     for attempt in range(4):
         s = json.load(open(os.environ["OMAR_STORY"])) if os.getenv("OMAR_STORY") else story(feedback)
         takes = speak(s["sentences"][:7] if TEST else s["sentences"])
-        gap, target = 0.22, 40.5
+        gap, target = 0.22, 43.5
         if TEST:  # quick test: natural pace, no length rules (only the first 12 s are built)
             speed = 1.0
             break
@@ -674,7 +674,7 @@ def plan():
             sys.exit("Plan is taking too long; stopping so the next attempt starts fresh.")
         words = sum(len(x.split()) for x in s["sentences"])
         feedback = (f"Your last narration was too {'long' if speed > 1 else 'short'}: spoken at a natural pace it needs about {round(words / speed)} words in total "
-                    f"to fill 38-42 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
+                    f"to fill 41-45 seconds, and you wrote {words}. Write a NEW story (or rewrite it) with about {round(words / speed)} words.")
         print(f"attempt {attempt + 1}: speed {speed:.2f}, retrying")
     else:
         sys.exit(f"Narration length is off (speed {speed:.2f} needed) after 4 tries; nothing will be published.")
