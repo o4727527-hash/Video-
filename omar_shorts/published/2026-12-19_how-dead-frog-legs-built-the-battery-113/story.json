@@ -1,0 +1,2468 @@
+{
+  "title": "How Dead Frog Legs Built the Battery",
+  "description": "In 1780, Luigi Galvani noticed dead frog legs twitching near electrical sparks in his Bologna laboratory. This accidental discovery launched a scientific debate that ultimately gave birth to the modern battery.\n\nWeird Experiments - Part 1\nWould you have guessed this? Comment YES or NO.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#physics",
+    "#invention",
+    "#electricity"
+  ],
+  "sources": [
+    "Encyclopaedia Britannica - Luigi Galvani",
+    "Science Museum Group - Galvani and Volta's Spark of Electricity"
+  ],
+  "sentences": [
+    "How did a dead frog leg jump back to life?",
+    "In 1780, an Italian scientist dissected frogs in Bologna.",
+    "He placed several dead legs on a table.",
+    "A spark machine sat two feet away.",
+    "An assistant touched a nerve with a metal scalpel.",
+    "A spark jumped across the room right then.",
+    "The dead leg twitched violently as if alive.",
+    "Galvani tested over 20 dead frogs with sparks.",
+    "He thought animals generated their own internal electricity.",
+    "But the worst part was yet to come.",
+    "He hung dead legs from iron railings with brass hooks.",
+    "Unluckily, his theory about animal electricity was wrong.",
+    "Luckily, the mistake inspired the world's first chemical battery.",
+    "Two metals touching moisture acts just like a battery.",
+    "Doctors soon hooked batteries to human corpses in public.",
+    "Would you have guessed this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Galvani's twitching frog legs, 1780",
+  "series": "Weird Experiments",
+  "part": 1,
+  "cta": "guess",
+  "hook_formula": "question",
+  "hook": {
+    "text": "How did a dead frog leg jump back to life?",
+    "t1": 3.46
+  },
+  "test": false,
+  "char3d": false,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "room",
+      "time": "day",
+      "sky": null,
+      "props": [
+        {
+          "kind": "table",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#5c3a21",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.4,
+          "color": "#4a2e1b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#e0e0e0",
+          "color2": null,
+          "label": "GALVANI LAB"
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#d4af37",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#8b5a2b",
+          "color2": null,
+          "label": "FROGS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#6e4723",
+          "color2": null,
+          "label": "SALT WATER"
+        },
+        {
+          "kind": "bench",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#5c3a21",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "back",
+          "count": 1,
+          "scale": 0.8,
+          "color": "#333333",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.8,
+          "color": "#8a9ba8",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "far",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#6c7a89",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_right",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#2e7d32",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        },
+        {
+          "kind": "skyscraper",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#2b580c",
+        "mid": "#e6a100",
+        "hor": "#f7d070"
+      },
+      "props": [
+        {
+          "kind": "fence",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#4a3c31",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#5c3a21",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.3,
+          "color": "#222222",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cart",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#8b5a2b",
+          "color2": null,
+          "label": "METALS"
+        },
+        {
+          "kind": "table",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#6e4723",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "back",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#b86b35",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "scatter",
+          "count": 4,
+          "scale": 1.3,
+          "color": "#388e3c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#d4af37",
+          "color2": null,
+          "label": "BOLOGNA"
+        },
+        {
+          "kind": "tower",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.9,
+          "color": "#795548",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.6,
+          "color": "#a1887f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#757575",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        },
+        {
+          "kind": "skyscraper",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "park",
+      "time": "day",
+      "sky": {
+        "top": "#005bea",
+        "mid": "#00c6fb",
+        "hor": "#e0c3fc"
+      },
+      "props": [
+        {
+          "kind": "table",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#795548",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "back",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#3e2723",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#d84315",
+          "color2": null,
+          "label": "VOLTA DEMO"
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#8d6e63",
+          "color2": null,
+          "label": "BATTERIES"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#5d4037",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#212121",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "mid_right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#4e342e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_left",
+          "count": 4,
+          "scale": 1.6,
+          "color": "#2e7d32",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "house",
+          "zone": "far_right",
+          "count": 2,
+          "scale": 1.7,
+          "color": "#90a4ae",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tower",
+          "zone": "far",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#546e7a",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        },
+        {
+          "kind": "skyscraper",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Luigi Galvani",
+      "skin": 1,
+      "build": "adult",
+      "hat": "tricorn",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#2b3a67",
+      "pants": "#f5f5f5",
+      "boots": "#1a1a1a",
+      "hat_color": "#111111",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": "#ffffff",
+      "apron": null
+    },
+    {
+      "name": "Assistant Marco",
+      "skin": 0,
+      "build": "kid",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#c0392b",
+      "pants": "#34495e",
+      "boots": "#2c3e50",
+      "hat_color": "#7f8c8d",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": "#ecf0f1"
+    },
+    {
+      "name": "Alessandro Volta",
+      "skin": 2,
+      "build": "stout",
+      "hat": "tophat",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#27ae60",
+      "pants": "#2c3e50",
+      "boots": "#111111",
+      "hat_color": "#1c2833",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#4a3c31",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Doctor Crow",
+      "skin": 1,
+      "build": "adult",
+      "hat": "bowler",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#8e44ad",
+      "pants": "#2c3e50",
+      "boots": "#111111",
+      "hat_color": "#2c3e50",
+      "stripe": null,
+      "beard": "#2c3e50",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.233,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.2,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.3
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.2
+        },
+        {
+          "kind": "boom",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "How did a dead frog leg jump back to life?"
+    },
+    {
+      "start": 3.233,
+      "end": 6.252,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        }
+      ],
+      "text": "In 1780, an Italian scientist dissected"
+    },
+    {
+      "start": 6.252,
+      "end": 9.019,
+      "world": 0,
+      "camera": "high",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "walk",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.3
+        }
+      ],
+      "text": "frogs in Bologna. He placed several"
+    },
+    {
+      "start": 9.019,
+      "end": 11.549,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "smile",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "dead legs on a table. A spark"
+    },
+    {
+      "start": 11.549,
+      "end": 14.341,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "table",
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "machine sat two feet away. An assistant"
+    },
+    {
+      "start": 14.341,
+      "end": 16.897,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "table",
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        }
+      ],
+      "text": "touched a nerve with a metal scalpel."
+    },
+    {
+      "start": 16.897,
+      "end": 19.816,
+      "world": 0,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "left",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.3
+        },
+        {
+          "kind": "boom",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "A spark jumped across the room right then."
+    },
+    {
+      "start": 19.816,
+      "end": 22.855,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.2,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.2
+        }
+      ],
+      "text": "The dead leg twitched violently as if alive."
+    },
+    {
+      "start": 22.855,
+      "end": 25.154,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "run",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "far_right",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "Galvani tested over 20 dead frogs with"
+    },
+    {
+      "start": 25.154,
+      "end": 27.472,
+      "world": 0,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "sit",
+          "slot": "left",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "sparks. He thought animals"
+    },
+    {
+      "start": 27.472,
+      "end": 30.378,
+      "world": 0,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.3,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "left",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.3
+        },
+        {
+          "kind": "ding",
+          "at": 0.3
+        }
+      ],
+      "text": "generated their own internal electricity."
+    },
+    {
+      "start": 30.378,
+      "end": 32.903,
+      "world": 1,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 0.9
+        },
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "But the worst part was yet to come."
+    },
+    {
+      "start": 32.903,
+      "end": 35.434,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.4
+        }
+      ],
+      "text": "He hung dead legs from iron railings with brass"
+    },
+    {
+      "start": 35.434,
+      "end": 38.223,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "hooks. Unluckily, his theory about"
+    },
+    {
+      "start": 38.223,
+      "end": 40.566,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.3,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.3
+        }
+      ],
+      "text": "animal electricity was wrong."
+    },
+    {
+      "start": 40.566,
+      "end": 43.487,
+      "world": 2,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 2,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "smile",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.4
+        },
+        {
+          "kind": "ding",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Luckily, the mistake inspired the world's first chemical"
+    },
+    {
+      "start": 43.487,
+      "end": 46.217,
+      "world": 2,
+      "camera": "low",
+      "foreground": null,
+      "focus": null,
+      "fx": "ring",
+      "fx_at": 0.3,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.3
+        },
+        {
+          "kind": "zap",
+          "at": 0.3
+        }
+      ],
+      "text": "battery. Two metals touching moisture"
+    },
+    {
+      "start": 46.217,
+      "end": 48.791,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 3,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        }
+      ],
+      "text": "acts just like a battery. Doctors"
+    },
+    {
+      "start": 48.791,
+      "end": 50.855,
+      "world": 2,
+      "camera": "pov",
+      "foreground": "table",
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.3
+        },
+        {
+          "kind": "boom",
+          "at": 0.4
+        }
+      ],
+      "text": "soon hooked batteries to human corpses in"
+    },
+    {
+      "start": 50.855,
+      "end": 53.23,
+      "world": 2,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.1,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "wave",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "public. Would you have guessed this?"
+    },
+    {
+      "start": 53.23,
+      "end": 55.667,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.2,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.2
+        }
+      ],
+      "text": "Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.432,
+      "t1": 0.656,
+      "text": "How did"
+    },
+    {
+      "t0": 0.656,
+      "t1": 0.963,
+      "text": "a dead"
+    },
+    {
+      "t0": 0.963,
+      "t1": 1.494,
+      "text": "frog leg"
+    },
+    {
+      "t0": 1.494,
+      "t1": 1.989,
+      "text": "jump back"
+    },
+    {
+      "t0": 1.989,
+      "t1": 3.212,
+      "text": "to life?"
+    },
+    {
+      "t0": 3.474,
+      "t1": 4.606,
+      "text": "In 1780,"
+    },
+    {
+      "t0": 4.606,
+      "t1": 5.208,
+      "text": "an Italian"
+    },
+    {
+      "t0": 5.208,
+      "t1": 5.738,
+      "text": "scientist"
+    },
+    {
+      "t0": 5.738,
+      "t1": 6.646,
+      "text": "dissected frogs"
+    },
+    {
+      "t0": 6.646,
+      "t1": 7.976,
+      "text": "in Bologna."
+    },
+    {
+      "t0": 8.21,
+      "t1": 8.623,
+      "text": "He placed"
+    },
+    {
+      "t0": 8.623,
+      "t1": 9.225,
+      "text": "several dead"
+    },
+    {
+      "t0": 9.225,
+      "t1": 9.637,
+      "text": "legs on"
+    },
+    {
+      "t0": 9.637,
+      "t1": 10.873,
+      "text": "a table."
+    },
+    {
+      "t0": 11.13,
+      "t1": 11.519,
+      "text": "A spark"
+    },
+    {
+      "t0": 11.519,
+      "t1": 12.097,
+      "text": "machine sat"
+    },
+    {
+      "t0": 12.097,
+      "t1": 12.463,
+      "text": "two feet"
+    },
+    {
+      "t0": 12.463,
+      "t1": 13.533,
+      "text": "away."
+    },
+    {
+      "t0": 13.792,
+      "t1": 14.311,
+      "text": "An assistant"
+    },
+    {
+      "t0": 14.311,
+      "t1": 14.665,
+      "text": "touched a"
+    },
+    {
+      "t0": 14.665,
+      "t1": 15.219,
+      "text": "nerve with"
+    },
+    {
+      "t0": 15.219,
+      "t1": 15.585,
+      "text": "a metal"
+    },
+    {
+      "t0": 15.585,
+      "t1": 16.879,
+      "text": "scalpel."
+    },
+    {
+      "t0": 17.136,
+      "t1": 17.596,
+      "text": "A spark"
+    },
+    {
+      "t0": 17.596,
+      "t1": 18.126,
+      "text": "jumped across"
+    },
+    {
+      "t0": 18.126,
+      "t1": 18.48,
+      "text": "the room"
+    },
+    {
+      "t0": 18.48,
+      "t1": 19.798,
+      "text": "right then."
+    },
+    {
+      "t0": 20.053,
+      "t1": 20.313,
+      "text": "The dead"
+    },
+    {
+      "t0": 20.313,
+      "t1": 20.867,
+      "text": "leg twitched"
+    },
+    {
+      "t0": 20.867,
+      "t1": 21.516,
+      "text": "violently as"
+    },
+    {
+      "t0": 21.516,
+      "t1": 22.834,
+      "text": "if alive."
+    },
+    {
+      "t0": 23.096,
+      "t1": 23.91,
+      "text": "Galvani tested"
+    },
+    {
+      "t0": 23.91,
+      "t1": 24.393,
+      "text": "over 20"
+    },
+    {
+      "t0": 24.393,
+      "t1": 24.994,
+      "text": "dead frogs"
+    },
+    {
+      "t0": 24.994,
+      "t1": 26.395,
+      "text": "with sparks."
+    },
+    {
+      "t0": 26.652,
+      "t1": 26.994,
+      "text": "He thought"
+    },
+    {
+      "t0": 26.994,
+      "t1": 27.442,
+      "text": "animals"
+    },
+    {
+      "t0": 27.442,
+      "t1": 28.173,
+      "text": "generated their"
+    },
+    {
+      "t0": 28.173,
+      "t1": 28.94,
+      "text": "own internal"
+    },
+    {
+      "t0": 28.94,
+      "t1": 30.375,
+      "text": "electricity."
+    },
+    {
+      "t0": 30.601,
+      "t1": 30.789,
+      "text": "But the"
+    },
+    {
+      "t0": 30.789,
+      "t1": 31.344,
+      "text": "worst part"
+    },
+    {
+      "t0": 31.344,
+      "t1": 31.686,
+      "text": "was yet"
+    },
+    {
+      "t0": 31.686,
+      "t1": 32.886,
+      "text": "to come."
+    },
+    {
+      "t0": 33.14,
+      "t1": 33.458,
+      "text": "He hung"
+    },
+    {
+      "t0": 33.458,
+      "t1": 34.012,
+      "text": "dead legs"
+    },
+    {
+      "t0": 34.012,
+      "t1": 34.484,
+      "text": "from iron"
+    },
+    {
+      "t0": 34.484,
+      "t1": 35.074,
+      "text": "railings with"
+    },
+    {
+      "t0": 35.074,
+      "t1": 36.509,
+      "text": "brass hooks."
+    },
+    {
+      "t0": 36.766,
+      "t1": 37.426,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 37.426,
+      "t1": 37.91,
+      "text": "his theory"
+    },
+    {
+      "t0": 37.91,
+      "t1": 38.558,
+      "text": "about animal"
+    },
+    {
+      "t0": 38.558,
+      "t1": 39.395,
+      "text": "electricity was"
+    },
+    {
+      "t0": 39.395,
+      "t1": 40.536,
+      "text": "wrong."
+    },
+    {
+      "t0": 40.815,
+      "t1": 41.275,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 41.275,
+      "t1": 41.735,
+      "text": "the mistake"
+    },
+    {
+      "t0": 41.735,
+      "t1": 42.325,
+      "text": "inspired the"
+    },
+    {
+      "t0": 42.325,
+      "t1": 43.032,
+      "text": "world's first"
+    },
+    {
+      "t0": 43.032,
+      "t1": 43.457,
+      "text": "chemical"
+    },
+    {
+      "t0": 43.457,
+      "t1": 44.657,
+      "text": "battery."
+    },
+    {
+      "t0": 44.914,
+      "t1": 45.433,
+      "text": "Two metals"
+    },
+    {
+      "t0": 45.433,
+      "t1": 45.81,
+      "text": "touching"
+    },
+    {
+      "t0": 45.81,
+      "t1": 46.517,
+      "text": "moisture acts"
+    },
+    {
+      "t0": 46.517,
+      "t1": 46.836,
+      "text": "just like"
+    },
+    {
+      "t0": 46.836,
+      "t1": 48.095,
+      "text": "a battery."
+    },
+    {
+      "t0": 48.348,
+      "t1": 49.032,
+      "text": "Doctors soon"
+    },
+    {
+      "t0": 49.032,
+      "t1": 49.268,
+      "text": "hooked"
+    },
+    {
+      "t0": 49.268,
+      "t1": 49.858,
+      "text": "batteries to"
+    },
+    {
+      "t0": 49.858,
+      "t1": 50.683,
+      "text": "human corpses"
+    },
+    {
+      "t0": 50.683,
+      "t1": 51.954,
+      "text": "in public."
+    },
+    {
+      "t0": 52.21,
+      "t1": 52.41,
+      "text": "Would you"
+    },
+    {
+      "t0": 52.41,
+      "t1": 52.776,
+      "text": "have guessed"
+    },
+    {
+      "t0": 52.776,
+      "t1": 53.2,
+      "text": "this?"
+    },
+    {
+      "t0": 53.2,
+      "t1": 53.86,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 53.86,
+      "t1": 55.037,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "How",
+      "t0": 0.462,
+      "t1": 0.568
+    },
+    {
+      "w": "did",
+      "t0": 0.568,
+      "t1": 0.686
+    },
+    {
+      "w": "a",
+      "t0": 0.686,
+      "t1": 0.745
+    },
+    {
+      "w": "dead",
+      "t0": 0.745,
+      "t1": 0.993
+    },
+    {
+      "w": "frog",
+      "t0": 0.993,
+      "t1": 1.311
+    },
+    {
+      "w": "leg",
+      "t0": 1.311,
+      "t1": 1.524
+    },
+    {
+      "w": "jump",
+      "t0": 1.524,
+      "t1": 1.759
+    },
+    {
+      "w": "back",
+      "t0": 1.759,
+      "t1": 2.019
+    },
+    {
+      "w": "to",
+      "t0": 2.019,
+      "t1": 2.137
+    },
+    {
+      "w": "life?",
+      "t0": 2.137,
+      "t1": 2.962
+    },
+    {
+      "w": "In",
+      "t0": 3.504,
+      "t1": 3.622
+    },
+    {
+      "w": "1780,",
+      "t0": 3.622,
+      "t1": 4.636
+    },
+    {
+      "w": "an",
+      "t0": 4.636,
+      "t1": 4.73
+    },
+    {
+      "w": "Italian",
+      "t0": 4.73,
+      "t1": 5.238
+    },
+    {
+      "w": "scientist",
+      "t0": 5.238,
+      "t1": 5.768
+    },
+    {
+      "w": "dissected",
+      "t0": 5.768,
+      "t1": 6.252
+    },
+    {
+      "w": "frogs",
+      "t0": 6.252,
+      "t1": 6.676
+    },
+    {
+      "w": "in",
+      "t0": 6.676,
+      "t1": 6.747
+    },
+    {
+      "w": "Bologna.",
+      "t0": 6.747,
+      "t1": 7.726
+    },
+    {
+      "w": "He",
+      "t0": 8.24,
+      "t1": 8.335
+    },
+    {
+      "w": "placed",
+      "t0": 8.335,
+      "t1": 8.653
+    },
+    {
+      "w": "several",
+      "t0": 8.653,
+      "t1": 9.019
+    },
+    {
+      "w": "dead",
+      "t0": 9.019,
+      "t1": 9.255
+    },
+    {
+      "w": "legs",
+      "t0": 9.255,
+      "t1": 9.573
+    },
+    {
+      "w": "on",
+      "t0": 9.573,
+      "t1": 9.667
+    },
+    {
+      "w": "a",
+      "t0": 9.667,
+      "t1": 9.726
+    },
+    {
+      "w": "table.",
+      "t0": 9.726,
+      "t1": 10.623
+    },
+    {
+      "w": "A",
+      "t0": 11.16,
+      "t1": 11.231
+    },
+    {
+      "w": "spark",
+      "t0": 11.231,
+      "t1": 11.549
+    },
+    {
+      "w": "machine",
+      "t0": 11.549,
+      "t1": 11.891
+    },
+    {
+      "w": "sat",
+      "t0": 11.891,
+      "t1": 12.127
+    },
+    {
+      "w": "two",
+      "t0": 12.127,
+      "t1": 12.316
+    },
+    {
+      "w": "feet",
+      "t0": 12.316,
+      "t1": 12.493
+    },
+    {
+      "w": "away.",
+      "t0": 12.493,
+      "t1": 13.283
+    },
+    {
+      "w": "An",
+      "t0": 13.822,
+      "t1": 13.905
+    },
+    {
+      "w": "assistant",
+      "t0": 13.905,
+      "t1": 14.341
+    },
+    {
+      "w": "touched",
+      "t0": 14.341,
+      "t1": 14.612
+    },
+    {
+      "w": "a",
+      "t0": 14.612,
+      "t1": 14.695
+    },
+    {
+      "w": "nerve",
+      "t0": 14.695,
+      "t1": 15.12
+    },
+    {
+      "w": "with",
+      "t0": 15.12,
+      "t1": 15.249
+    },
+    {
+      "w": "a",
+      "t0": 15.249,
+      "t1": 15.308
+    },
+    {
+      "w": "metal",
+      "t0": 15.308,
+      "t1": 15.615
+    },
+    {
+      "w": "scalpel.",
+      "t0": 15.615,
+      "t1": 16.629
+    },
+    {
+      "w": "A",
+      "t0": 17.166,
+      "t1": 17.236
+    },
+    {
+      "w": "spark",
+      "t0": 17.236,
+      "t1": 17.626
+    },
+    {
+      "w": "jumped",
+      "t0": 17.626,
+      "t1": 17.838
+    },
+    {
+      "w": "across",
+      "t0": 17.838,
+      "t1": 18.156
+    },
+    {
+      "w": "the",
+      "t0": 18.156,
+      "t1": 18.251
+    },
+    {
+      "w": "room",
+      "t0": 18.251,
+      "t1": 18.51
+    },
+    {
+      "w": "right",
+      "t0": 18.51,
+      "t1": 18.769
+    },
+    {
+      "w": "then.",
+      "t0": 18.769,
+      "t1": 19.548
+    },
+    {
+      "w": "The",
+      "t0": 20.083,
+      "t1": 20.154
+    },
+    {
+      "w": "dead",
+      "t0": 20.154,
+      "t1": 20.343
+    },
+    {
+      "w": "leg",
+      "t0": 20.343,
+      "t1": 20.579
+    },
+    {
+      "w": "twitched",
+      "t0": 20.579,
+      "t1": 20.897
+    },
+    {
+      "w": "violently",
+      "t0": 20.897,
+      "t1": 21.428
+    },
+    {
+      "w": "as",
+      "t0": 21.428,
+      "t1": 21.546
+    },
+    {
+      "w": "if",
+      "t0": 21.546,
+      "t1": 21.687
+    },
+    {
+      "w": "alive.",
+      "t0": 21.687,
+      "t1": 22.584
+    },
+    {
+      "w": "Galvani",
+      "t0": 23.126,
+      "t1": 23.598
+    },
+    {
+      "w": "tested",
+      "t0": 23.598,
+      "t1": 23.94
+    },
+    {
+      "w": "over",
+      "t0": 23.94,
+      "t1": 24.14
+    },
+    {
+      "w": "20",
+      "t0": 24.14,
+      "t1": 24.423
+    },
+    {
+      "w": "dead",
+      "t0": 24.423,
+      "t1": 24.635
+    },
+    {
+      "w": "frogs",
+      "t0": 24.635,
+      "t1": 25.024
+    },
+    {
+      "w": "with",
+      "t0": 25.024,
+      "t1": 25.154
+    },
+    {
+      "w": "sparks.",
+      "t0": 25.154,
+      "t1": 26.145
+    },
+    {
+      "w": "He",
+      "t0": 26.682,
+      "t1": 26.8
+    },
+    {
+      "w": "thought",
+      "t0": 26.8,
+      "t1": 27.024
+    },
+    {
+      "w": "animals",
+      "t0": 27.024,
+      "t1": 27.472
+    },
+    {
+      "w": "generated",
+      "t0": 27.472,
+      "t1": 28.003
+    },
+    {
+      "w": "their",
+      "t0": 28.003,
+      "t1": 28.203
+    },
+    {
+      "w": "own",
+      "t0": 28.203,
+      "t1": 28.521
+    },
+    {
+      "w": "internal",
+      "t0": 28.521,
+      "t1": 28.97
+    },
+    {
+      "w": "electricity.",
+      "t0": 28.97,
+      "t1": 30.125
+    },
+    {
+      "w": "But",
+      "t0": 30.631,
+      "t1": 30.737
+    },
+    {
+      "w": "the",
+      "t0": 30.737,
+      "t1": 30.819
+    },
+    {
+      "w": "worst",
+      "t0": 30.819,
+      "t1": 31.102
+    },
+    {
+      "w": "part",
+      "t0": 31.102,
+      "t1": 31.374
+    },
+    {
+      "w": "was",
+      "t0": 31.374,
+      "t1": 31.527
+    },
+    {
+      "w": "yet",
+      "t0": 31.527,
+      "t1": 31.716
+    },
+    {
+      "w": "to",
+      "t0": 31.716,
+      "t1": 31.834
+    },
+    {
+      "w": "come.",
+      "t0": 31.834,
+      "t1": 32.636
+    },
+    {
+      "w": "He",
+      "t0": 33.17,
+      "t1": 33.264
+    },
+    {
+      "w": "hung",
+      "t0": 33.264,
+      "t1": 33.488
+    },
+    {
+      "w": "dead",
+      "t0": 33.488,
+      "t1": 33.736
+    },
+    {
+      "w": "legs",
+      "t0": 33.736,
+      "t1": 34.042
+    },
+    {
+      "w": "from",
+      "t0": 34.042,
+      "t1": 34.207
+    },
+    {
+      "w": "iron",
+      "t0": 34.207,
+      "t1": 34.514
+    },
+    {
+      "w": "railings",
+      "t0": 34.514,
+      "t1": 34.95
+    },
+    {
+      "w": "with",
+      "t0": 34.95,
+      "t1": 35.104
+    },
+    {
+      "w": "brass",
+      "t0": 35.104,
+      "t1": 35.434
+    },
+    {
+      "w": "hooks.",
+      "t0": 35.434,
+      "t1": 36.259
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 36.796,
+      "t1": 37.456
+    },
+    {
+      "w": "his",
+      "t0": 37.456,
+      "t1": 37.668
+    },
+    {
+      "w": "theory",
+      "t0": 37.668,
+      "t1": 37.94
+    },
+    {
+      "w": "about",
+      "t0": 37.94,
+      "t1": 38.223
+    },
+    {
+      "w": "animal",
+      "t0": 38.223,
+      "t1": 38.588
+    },
+    {
+      "w": "electricity",
+      "t0": 38.588,
+      "t1": 39.225
+    },
+    {
+      "w": "was",
+      "t0": 39.225,
+      "t1": 39.425
+    },
+    {
+      "w": "wrong.",
+      "t0": 39.425,
+      "t1": 40.286
+    },
+    {
+      "w": "Luckily,",
+      "t0": 40.845,
+      "t1": 41.305
+    },
+    {
+      "w": "the",
+      "t0": 41.305,
+      "t1": 41.376
+    },
+    {
+      "w": "mistake",
+      "t0": 41.376,
+      "t1": 41.765
+    },
+    {
+      "w": "inspired",
+      "t0": 41.765,
+      "t1": 42.272
+    },
+    {
+      "w": "the",
+      "t0": 42.272,
+      "t1": 42.355
+    },
+    {
+      "w": "world's",
+      "t0": 42.355,
+      "t1": 42.744
+    },
+    {
+      "w": "first",
+      "t0": 42.744,
+      "t1": 43.062
+    },
+    {
+      "w": "chemical",
+      "t0": 43.062,
+      "t1": 43.487
+    },
+    {
+      "w": "battery.",
+      "t0": 43.487,
+      "t1": 44.407
+    },
+    {
+      "w": "Two",
+      "t0": 44.944,
+      "t1": 45.109
+    },
+    {
+      "w": "metals",
+      "t0": 45.109,
+      "t1": 45.463
+    },
+    {
+      "w": "touching",
+      "t0": 45.463,
+      "t1": 45.84
+    },
+    {
+      "w": "moisture",
+      "t0": 45.84,
+      "t1": 46.217
+    },
+    {
+      "w": "acts",
+      "t0": 46.217,
+      "t1": 46.547
+    },
+    {
+      "w": "just",
+      "t0": 46.547,
+      "t1": 46.724
+    },
+    {
+      "w": "like",
+      "t0": 46.724,
+      "t1": 46.866
+    },
+    {
+      "w": "a",
+      "t0": 46.866,
+      "t1": 46.925
+    },
+    {
+      "w": "battery.",
+      "t0": 46.925,
+      "t1": 47.845
+    },
+    {
+      "w": "Doctors",
+      "t0": 48.378,
+      "t1": 48.791
+    },
+    {
+      "w": "soon",
+      "t0": 48.791,
+      "t1": 49.062
+    },
+    {
+      "w": "hooked",
+      "t0": 49.062,
+      "t1": 49.298
+    },
+    {
+      "w": "batteries",
+      "t0": 49.298,
+      "t1": 49.794
+    },
+    {
+      "w": "to",
+      "t0": 49.794,
+      "t1": 49.888
+    },
+    {
+      "w": "human",
+      "t0": 49.888,
+      "t1": 50.218
+    },
+    {
+      "w": "corpses",
+      "t0": 50.218,
+      "t1": 50.713
+    },
+    {
+      "w": "in",
+      "t0": 50.713,
+      "t1": 50.855
+    },
+    {
+      "w": "public.",
+      "t0": 50.855,
+      "t1": 51.704
+    },
+    {
+      "w": "Would",
+      "t0": 52.24,
+      "t1": 52.357
+    },
+    {
+      "w": "you",
+      "t0": 52.357,
+      "t1": 52.44
+    },
+    {
+      "w": "have",
+      "t0": 52.44,
+      "t1": 52.546
+    },
+    {
+      "w": "guessed",
+      "t0": 52.546,
+      "t1": 52.806
+    },
+    {
+      "w": "this?",
+      "t0": 52.806,
+      "t1": 53.23
+    },
+    {
+      "w": "Comment",
+      "t0": 53.23,
+      "t1": 53.584
+    },
+    {
+      "w": "YES",
+      "t0": 53.584,
+      "t1": 53.89
+    },
+    {
+      "w": "or",
+      "t0": 53.89,
+      "t1": 54.008
+    },
+    {
+      "w": "NO.",
+      "t0": 54.008,
+      "t1": 54.787
+    }
+  ],
+  "duration": 55.666666666666664
+}

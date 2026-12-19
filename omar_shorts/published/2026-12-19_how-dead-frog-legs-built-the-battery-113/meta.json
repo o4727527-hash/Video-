@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "How Dead Frog Legs Built the Battery",
+  "description": "In 1780, Luigi Galvani noticed dead frog legs twitching near electrical sparks in his Bologna laboratory. This accidental discovery launched a scientific debate that ultimately gave birth to the modern battery.\n\nWeird Experiments - Part 1\nWould you have guessed this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica - Luigi Galvani; Science Museum Group - Galvani and Volta's Spark of Electricity",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#physics",
+    "#invention",
+    "#electricity"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 34.25,
+    "audio_mean_db": -18.0,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Galvani's twitching frog legs, 1780",
+  "series": "Weird Experiments",
+  "part": 1,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-19_how-dead-frog-legs-built-the-battery",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261219-113/video.mp4"
+}
