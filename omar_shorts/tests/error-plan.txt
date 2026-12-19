@@ -1,13 +1,10 @@
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-torch 2.7.1+cpu
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
 Collecting en-core-web-sm==3.8.0
   Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 97.0 MB/s  0:00:00
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 104.9 MB/s  0:00:00
 Installing collected packages: en-core-web-sm
 Successfully installed en-core-web-sm-3.8.0
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
@@ -22,19 +19,22 @@ Successfully installed en-core-web-sm-3.8.0
   warnings.warn(
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
   WeightNorm.apply(module, name, dim)
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 105 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Galvani's twitching frog legs, 1780 - Your last draft was rejected: 154 words in 12 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Galvani's twitching frog legs, 1780 - Your last draft was rejected: 112 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: [{'sentence_index': 8, 'explanation': "Luigi Galvani's famous experiments involved individual prepared frog specimens, not 20 distinct specimens twitching simultaneously."}]
+fact-check: ['Luigi Galvani, not general researchers, conducted the frog leg experiments in 1780.', 'The twitching was caused by electrical contact (and lightning storms/metal instruments), not static charges alone or primitive generators sparking on tissue.', 'The analogy of a modern battery making a dead gadget blink is misleading since batteries power devices rather than making dead gadgets blink.']
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
 [38;5;2m✔ Download and installation successful[0m
 You can now load the package via spacy.load('en_core_web_sm')
-attempt 1: speed 1.44, retrying
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 97 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+attempt 1: speed 1.65, retrying
+Galvani's twitching frog legs, 1780 - Your last draft was rejected: 78 words in 10 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 2: speed 1.72, retrying
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 93 words in 11 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+attempt 2: speed 1.47, retrying
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 3: speed 1.47, retrying
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 89 words in 11 sentences; . Fix all of it and keep the exact structure.
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 107 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+attempt 3: speed 1.29, retrying
+Galvani's twitching frog legs, 1780 - Your last draft was rejected: 108 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Galvani's twitching frog legs, 1780 - Your last draft was rejected: 131 words in 13 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ['It was Luigi Galvani in 1780, not general researchers.', 'It changed modern biology/neurology/physiology, not physics forever.']
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 4: speed 1.51, retrying
-Narration length is off (speed 1.51 needed) after 4 tries; nothing will be published.
+attempt 4: speed 1.31, retrying
+Narration length is off (speed 1.31 needed) after 4 tries; nothing will be published.
