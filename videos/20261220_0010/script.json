@@ -1,0 +1,642 @@
+{
+  "title": "The Case of the Missing Banknotes",
+  "description": "In 1975, a bank vault in London was robbed. A notorious criminal, \nJimmy Johnstone, who had been on the run for years, confessed to the theft. \nHe was given a life sentence for attempted murder, but his past was a \ncomplete mystery to justice.",
+  "hashtags": [
+    "#crime",
+    "#justice",
+    "#criminals"
+  ],
+  "cast": [
+    {
+      "id": "johnstone",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": "wallet"
+    },
+    {
+      "id": "justice",
+      "color": "#1F7A7A",
+      "hat": null,
+      "prop": null
+    },
+    {
+      "id": "detective",
+      "color": "#E0AD01",
+      "hat": null,
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Jimmy Johnstone confessed to the bank robbery, escaping with a $100,000 wallet and life in prison.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "justice",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "detective",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The detective, a veteran of Jimmy's previous cases, was determined to solve the mystery.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "justice",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "detective",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A series of letters, hidden in Jimmy's belongings, led to the unveiling of a long-lost crime scene and Jimmy's criminal history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        },
+        {
+          "id": "justice",
+          "action": "fall",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        },
+        {
+          "id": "detective",
+          "action": "fall",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The investigation exposed Jimmy's past, including a series of brutal murders, and his connection to a prominent crime family.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "justice",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "detective",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The detective, a veteran of Jimmy's previous cases, was determined to solve the mystery. A series of letters, hidden in Jimmy's belongings, led to the unveiling of a long-lost crime scene and Jimmy's criminal history. The investigation exposed Jimmy's past, including a series of brutal murders, and his connection to a prominent crime family.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "justice",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "detective",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The detective, a veteran of Jimmy's previous cases, was determined to solve the mystery. A series of letters, hidden in Jimmy's belongings, led to the unveiling of a long-lost crime scene and Jimmy's criminal history. The investigation exposed Jimmy's past, including a series of brutal murders, and his connection to a prominent crime family.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "justice",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "detective",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The detective, a veteran of Jimmy's previous cases, was determined to solve the mystery. A series of letters, hidden in Jimmy's belongings, led to the unveiling of a long-lost crime scene and Jimmy's criminal history. The investigation exposed Jimmy's past, including a series of brutal murders, and his connection to a prominent crime family.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A series of letters, hidden in Jimmy's belongings, led to the unveiling of a long-lost crime scene and Jimmy's criminal history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "justice",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The detective's meticulous investigation revealed Jimmy's past was as dark as the night.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "detective",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "From petty thefts to brutal murders, Jimmy's life was a complex tapestry of crime and punishment.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "detective",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The detective pieced together the clues, tracing Jimmy's connections to a notorious crime family.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "detective",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "satisfied"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The case was a reminder of the harsh realities of the criminal justice system, highlighting the importance of thorough investigations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "detective",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Jimmy's past was as dark as a moonless night, with a trail of violence that led to him joining a notorious crime family.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "johnstone",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Through meticulous investigation, the police uncovered Jimmy's history of brutal murders, a testament to the harsh realities of the criminal justice system.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "justice",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The discovery of Jimmy's connection to a prominent crime family revealed his involvement in a series of heinous crimes, showcasing the complex web of connections in the underworld.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "detective",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The investigation, fueled by clues hidden in Jimmy's belongings, led detectives to a crime scene that shed light on his violent past, a stark reminder of the consequences of criminal behavior.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "detective",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
