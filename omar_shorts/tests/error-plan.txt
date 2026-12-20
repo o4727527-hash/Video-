@@ -1,40 +1,40 @@
-torch 2.7.1+cpu
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Collecting en-core-web-sm==3.8.0
-  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
-     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 94.8 MB/s  0:00:00
-Installing collected packages: en-core-web-sm
-Successfully installed en-core-web-sm-3.8.0
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
-  warnings.warn(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
-  WeightNorm.apply(module, name, dim)
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 142 words in 15 sentences; remove any follow / subscribe / like / comment sentence (the call to action is added separately). Fix all of it and keep the exact structure.
+attempt 1: speed 1.30, retrying
+Mars Climate Orbiter unit mix-up, 1999 - Your last draft was rejected: 102 words in 15 sentences; the open-loop sentence "But the worst part was yet to come." is missing; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Mars Climate Orbiter unit mix-up, 1999 - Your last draft was rejected: 117 words in 17 sentences; . Fix all of it and keep the exact structure.
+Mars Climate Orbiter unit mix-up, 1999 - Your last draft was rejected: 154 words in 18 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 132 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 160 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 171 words in 16 sentences; the hook has 12 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 137 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; the open-loop sentence "But the worst part was yet to come." is missing; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 173 words in 16 sentences; the hook has 13 words; it must be under 12; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 171 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Cane toads brought to Australia, 1935 - Your last draft was rejected: 122 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Cane toads brought to Australia, 1935 - Your last draft was rejected: 143 words in 14 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
+Cane toads brought to Australia, 1935 - Your last draft was rejected: 105 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Challenger O-rings and cold weather, 1986 - Your last draft was rejected: 141 words in 17 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-[38;5;2m✔ Download and installation successful[0m
-You can now load the package via spacy.load('en_core_web_sm')
-attempt 1: speed 1.29, retrying
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 125 words in 14 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-fact-check: ["Dead animal tissue does not store '12 distinct electrical pathways'; rather, Luigi Galvani discovered animal electricity, but the specific number '12 distinct electrical pathways' is factually incorrect and not part of historical findings."]
+attempt 2: speed 1.29, retrying
+Mars Climate Orbiter unit mix-up, 1999 - Your last draft was rejected: 122 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
 WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 2: speed 1.23, retrying
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 119 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 3: speed 1.37, retrying
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 115 words in 12 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-Galvani's twitching frog legs, 1780 - Your last draft was rejected: 162 words in 14 sentences; the hook has 12 words; it must be under 12; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
-WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
-attempt 4: speed 1.27, retrying
-Narration length is off (speed 1.27 needed) after 4 tries; nothing will be published.
+attempt 3: speed 1.23, retrying
+Mars Climate Orbiter unit mix-up, 1999 - Your last draft was rejected: 122 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+fact-check: ["The spacecraft was not a robotic probe sent toward Mars by two teams using mixed units (metric and imperial); rather, NASA's Mars Climate Orbiter was lost because Lockheed Martin provided navigation data in imperial units (pound-seconds) while the NASA team expected metric units (newton-seconds)."]
+fact-check: ['The spacecraft was worth $125 million, not $327 million.', 'The spacecraft was destroyed by atmospheric entry stress, not navigation software sending flawed thrust commands after destruction.']
+fact-check: ['The spacecraft cost $327 million, not $125 million as stated in the first line.', "The title mentions $327 Million, which contradicts the narration's opening line of $125 million."]
+rejected topic: Mars Climate Orbiter unit mix-up, 1999
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 136 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 115 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Montgolfier balloon with a sheep, a duck and a rooster, 1783 - Your last draft was rejected: 129 words in 16 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 130 words in 14 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 189 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Foucault pendulum proved the Earth rotates, 1851 - Your last draft was rejected: 169 words in 16 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Cane toads brought to Australia, 1935 - Your last draft was rejected: 104 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Cane toads brought to Australia, 1935 - Your last draft was rejected: 118 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question. Fix all of it and keep the exact structure.
+Cane toads brought to Australia, 1935 - Your last draft was rejected: 139 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Challenger O-rings and cold weather, 1986 - Your last draft was rejected: 126 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Challenger O-rings and cold weather, 1986 - Your last draft was rejected: 140 words in 18 sentences; the open-loop sentence "But the worst part was yet to come." is missing. Fix all of it and keep the exact structure.
+Challenger O-rings and cold weather, 1986 - Your last draft was rejected: 126 words in 15 sentences; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Eratosthenes measured the Earth with a stick, 240 BC - Your last draft was rejected: 151 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+Eratosthenes measured the Earth with a stick, 240 BC - Your last draft was rejected: 158 words in 16 sentences; the hook has 12 words; it must be under 12. Fix all of it and keep the exact structure.
+Eratosthenes measured the Earth with a stick, 240 BC - Your last draft was rejected: 132 words in 15 sentences; the hook needs a death, a disaster, a shocking number or a shocking question; use at least two precise numbers written as digits. Fix all of it and keep the exact structure.
+No story passed the fact-check today; nothing will be published.
