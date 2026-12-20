@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Year Summer Vanished: 1816",
+  "description": "In 1816, a massive volcanic eruption plunged the world into a freezing summer. Discover how global climate catastrophe reshaped history and inspired classic literature.\n\nDeadly Disasters - Part 3\nWhat's the weirdest fact you've heard today? Tell me in the comments.\n\nSources: Encyclopedia Britannica - Year Without a Summer; National Oceanic and Atmospheric Administration (NOAA) Historical Archives; The Year Without Summer: 1816 by William K. Klingaman",
+  "hashtags": [
+    "#history",
+    "#volcano",
+    "#weather",
+    "#1816",
+    "#disaster"
+  ],
+  "duration_s": 13.37,
+  "publish_ok": true,
+  "qa": {
+    "duration": 13.37,
+    "size_mb": 11.36,
+    "audio_mean_db": -17.0,
+    "caption_frames": "5/5",
+    "shots": 5
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Year Without a Summer, 1816",
+  "series": "Deadly Disasters",
+  "part": 3,
+  "cta": "weird",
+  "folder": "omar_shorts/published/2026-12-20_the-year-summer-vanished-1816",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261220-117/video.mp4"
+}
