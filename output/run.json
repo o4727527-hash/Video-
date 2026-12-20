@@ -1,39 +1,37 @@
 {
-  "kind": "reels",
+  "kind": "long",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of the SS Cotopaxi in the Triangle",
+      "topic": "The Disappearance of Flight 19 in the Bermuda Triangle",
       "category": "mysteries",
-      "hook": "In December 1925, a cargo ship vanished off the coast of Florida, leaving behind a 90-year maritime ghost story.",
-      "why_interesting": "It combines classic maritime history with one of the most enduring navigational mysteries of the twentieth century, capturing public imagination for nearly a century."
+      "hook": "Five US Navy torpedo bombers vanished without a trace in 1945, triggering one of history's greatest aviation mysteries.",
+      "why_interesting": "The simultaneous loss of an entire flight under routine training conditions birthed the modern legend of the Bermuda Triangle and continues to baffle investigators."
     },
     "outline": {
-      "title": "The True Story of the SS Cotopaxi Disappearance",
+      "title": "The Mystery of Flight 19: Disappeared in the Bermuda Triangle",
       "tags": [
-        "ss cotopaxi",
+        "flight 19",
         "bermuda triangle",
-        "maritime history",
-        "shipwreck",
-        "mysteries",
-        "1925",
-        "documentary",
-        "ocean mysteries"
+        "aviation mystery",
+        "unsolved mysteries",
+        "1945",
+        "us navy",
+        "documentary"
       ]
     },
     "script": {
-      "words": 532,
-      "segments": 2
+      "words": 560,
+      "segments": 3
     },
-    "scenes": 8,
+    "scenes": 16,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 59.28
+      "duration_s": 212.04
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
-  "caption_cues": 0
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
 }

@@ -1,0 +1,72 @@
+{
+  "title": "The Mystery of Flight 19: Disappeared in the Bermuda Triangle",
+  "description": "In December 1945, five US Navy torpedo bombers vanished over the Atlantic. Explore the facts, the radio transmissions, and the enduring mystery of Flight 19.",
+  "tags": [
+    "flight 19",
+    "bermuda triangle",
+    "aviation mystery",
+    "unsolved mysteries",
+    "1945",
+    "us navy",
+    "documentary"
+  ],
+  "hook": "Five US Navy torpedo bombers vanished without a trace in 1945, triggering one of history's greatest aviation mysteries.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Routine Mission",
+      "summary": "Introduction to Flight 19, the flight crew led by Lieutenant Charles Taylor, and the routine training mission departing from Fort Lauderdale on December 5, 1945.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "The Navigation Failure",
+      "summary": "Flight leaders report failing instruments and confusion over their location, believing they are over the Florida Keys when they are actually much further north.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Chilling Transmissions",
+      "summary": "Radio communications capture the growing panic among the pilots as fuel runs low and visibility deteriorates over open ocean waters.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "The Search and Rescue Disaster",
+      "summary": "A massive search operation is launched immediately. Tragically, a PBM Mariner rescue seaplane also vanishes with 13 crew members on board.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 5,
+      "title": "The Navy Investigation",
+      "summary": "The official board of inquiry findings, concluding that the lead pilot became disoriented, leading the squadron off course until they ran out of fuel.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "Birth of a Legend",
+      "summary": "How the disappearance of Flight 19 popularized the myth of the Bermuda Triangle in books, magazines, and modern pop culture.",
+      "duration_s": 85,
+      "mood": "epic"
+    },
+    {
+      "beat": 7,
+      "title": "The Climax: Final Hours",
+      "summary": "Reconstruction of the squadron's final moments in the dark, stormy Atlantic as fuel gauges hit empty and ditching became inevitable.",
+      "duration_s": 50,
+      "mood": "sad"
+    },
+    {
+      "beat": 8,
+      "title": "Closing Takeaway",
+      "summary": "Separating maritime reality from supernatural folklore, honoring the lost servicemen, and examining why the mystery still fascinates us today.",
+      "duration_s": 40,
+      "mood": "epic"
+    }
+  ]
+}

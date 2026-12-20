@@ -3,32 +3,31 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Lost Colony of Roanoke",
+      "topic": "The Disappearance of Flight 19 in the Bermuda Triangle",
       "category": "mysteries",
-      "hook": "In 1587, over one hundred English settlers vanished from an American island without a single trace.",
-      "why_interesting": "The only clue left behind was a single carved word on a post, sparking a centuries-long debate about survival, assimilation, and isolation."
+      "hook": "Five US Navy torpedo bombers vanished without a trace in 1945, triggering one of history's greatest aviation mysteries.",
+      "why_interesting": "The simultaneous loss of an entire flight under routine training conditions birthed the modern legend of the Bermuda Triangle and continues to baffle investigators."
     },
     "outline": {
-      "title": "The Mystery of Roanoke: The Lost Colony Explained",
+      "title": "The Mystery of Flight 19: Disappeared in the Bermuda Triangle",
       "tags": [
-        "roanoke",
-        "lost colony",
-        "history mystery",
-        "american history",
-        "unsolved",
-        "documentary",
-        "vynix factory",
-        "1587"
+        "flight 19",
+        "bermuda triangle",
+        "aviation mystery",
+        "unsolved mysteries",
+        "1945",
+        "us navy",
+        "documentary"
       ]
     },
     "script": {
-      "words": 678,
+      "words": 560,
       "segments": 3
     },
-    "scenes": 15,
+    "scenes": 16,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 245.48
+      "duration_s": 212.04
     }
   },
   "errors": [],
