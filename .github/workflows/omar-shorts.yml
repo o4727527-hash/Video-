@@ -3,8 +3,9 @@ name: Here we go 2027
 on:
   schedule:
     # one video a day, at the same time every day (the channel analytics ask for a steady slot): posted at 23:00 Morocco time.
-    # The run starts 1h15 early (21:45 Morocco = 20:45 UTC, rendering takes ~25 min) and the publish job holds the video until the slot.
-    - cron: "45 20 * * *"
+    # GitHub often starts scheduled runs late (up to ~3 h was seen), so the run starts early: 19:45 Morocco = 18:45 UTC. The publish job holds
+    # the finished video until 22:57 Morocco time; a late run publishes at once on the same evening.
+    - cron: "45 18 * * *"
   workflow_dispatch:
     inputs:
       publish:
@@ -101,7 +102,7 @@ jobs:
   publish:
     needs: render
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 280
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -119,7 +120,8 @@ jobs:
             python omar_shorts/make.py finish
             if [ "$PUBLISH" = "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then   # hold the video until the 23:00 Morocco slot
               SLOT=$(TZ=Africa/Casablanca date -d "today 22:57" +%s)   # the commit lands ~3 minutes before 23:00, the upload follows within minutes
-              W=$(( SLOT - $(date -u +%s) )); [ $W -gt 10800 ] && W=10800
+              W=$(( SLOT - $(date -u +%s) ))
+              if [ $W -gt 13500 ]; then echo "slot is more than 3h45 away (the run is late or early): publishing now instead of waiting for the wrong day"; W=0; fi
               if [ $W -gt 0 ]; then echo "waiting ${W}s for the 23:00 Morocco slot"; sleep $W; else echo "slot already passed: publishing now"; fi
             fi
             TAG="omar-$(date -u +%Y%m%d)-${{ github.run_number }}"
