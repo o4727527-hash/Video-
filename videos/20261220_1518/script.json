@@ -1,0 +1,915 @@
+{
+  "title": "The Great Fleet",
+  "description": "In 1589, the Spanish Armada faced the English fleet. The tale of the Great Fleet, a true historical battle.",
+  "hashtags": [
+    "#history",
+    "#navaladventure",
+    "#seaadventures"
+  ],
+  "cast": [
+    {
+      "id": "captain",
+      "color": "#E0AD01",
+      "hat": "tophat",
+      "prop": "flag"
+    },
+    {
+      "id": "sailor",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": "wheel"
+    },
+    {
+      "id": "crew",
+      "color": "#1F7A7A",
+      "hat": "cap",
+      "prop": "box"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A fleet of ships, laden with soldiers, food, and supplies, sails across the ocean.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Spanish monarchs, Philip II and Mary I, decide to send a fleet to conquer England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Spanish Armada is assembled in the port of Lisbon, Portugal, in 1588.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "crew",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English fleet, led by Sir Francis Drake and Sir John Hawkins, stands ready in the English Channel.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Spanish ships, commanded by Don John of Austria, set sail from Lisbon on June 7, 1588.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "salute",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "resolute"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English fleet is ready, commanded by Sir Francis Drake and Sir John Hawkins.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "crew",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They were equipped with the latest warships and armaments, making them formidable foes.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confident"
+        },
+        {
+          "id": "crew",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "relaxed"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English fleet was a marvel of the age, showcasing the power and sophistication of the English navy.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "crew",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "energetic"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This fleet was the perfect match for the Spanish Armada, set to sail across the Atlantic Ocean.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "sailor",
+          "action": "kneel",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "praying"
+        },
+        {
+          "id": "crew",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "relaxed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English fleet charged forward, their cannons roaring like a storm.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "salute",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "resolute"
+        },
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "crew",
+          "action": "wave",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "friendly"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Spanish ships, heavily fortified, tried to repel their enemies with their own fire.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "crew",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "energetic"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English sailors fought with courage, their swords flashing in the sunlight.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "crew",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "energetic"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The battle raged on, ships crashing into each other, their crews desperately trying to survive.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "salute",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sailor",
+          "action": "wave",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "sailor",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the odds, the English fleet emerged victorious, their ships intact and their hearts filled with pride.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English sailors hailed triumphantly, their jubilation mixing with the sound of cannonades and cheers from shore.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With their ships battered and their men injured, the Spanish fleet retreated, forever erased from history's record of naval battles.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English fleet, now a testament to their hard-fought victory, returned to England, hailed as heroes and celebrated with much fanfare.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This battle not only secured England's independence but also symbolized the might of English naval power, proving the Spanish Armada's ambition futile.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "sailor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "sailor",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The English, having weathered the storm, stood as a beacon of freedom in the days to come, their bravery and determination serving as an inspiration to generations to follow.",
+      "world": "harbor_night",
+      "characters": [
+        {
+          "id": "captain",
+          "action": "salute",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "sailor",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "inspired"
+        },
+        {
+          "id": "crew",
+          "action": "run",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

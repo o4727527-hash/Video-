@@ -1,0 +1,20 @@
+{
+  "title": "The Great Fleet",
+  "description": "In 1589, the Spanish Armada faced the English fleet. The tale of the Great Fleet, a true historical battle.",
+  "hashtags": [
+    "#history",
+    "#navaladventure",
+    "#seaadventures"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 117.9,
+  "video_url": null,
+  "release_tag": null
+}
