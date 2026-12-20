@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Falling Through the Amazon Sky",
+  "description": "The incredible true story of a teenager who survived a devastating plane breakup over the Amazon rainforest. Discover how she endured the deadly fall and the harsh jungle alone.\n\nImpossible Survivors - Part 4\nWhat's the weirdest fact you've heard today? Tell me in the comments.\n\nSources: When I Fell from the Sky by Juliane Koepcke; Historical records of LANSA Flight 508",
+  "hashtags": [
+    "#history",
+    "#survival",
+    "#amazon",
+    "#true",
+    "#documentary"
+  ],
+  "duration_s": 55.7,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.7,
+    "size_mb": 37.24,
+    "audio_mean_db": -17.5,
+    "caption_frames": "18/20",
+    "shots": 20
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Juliane Koepcke survived a plane breaking apart over the Amazon, 1971",
+  "series": "Impossible Survivors",
+  "part": 4,
+  "cta": "weird",
+  "folder": "omar_shorts/published/2026-12-20_falling-through-the-amazon-sky",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261220-116/video.mp4"
+}
