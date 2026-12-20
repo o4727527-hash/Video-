@@ -400,6 +400,7 @@ function hookText(t: number) {
     if (expr === "laugh") sy *= 1 + 0.025 * Math.sin(local * 20);
     c.m.scale.set(sc * sx, sc * sy, 1); c.m.position.set(x, 1.026 * sc * sy + lift, z);
     c.m.rotation.y = yaw;
+    if (c.body) { c.m.position.x += Math.sin(yaw) * 0.16 * sc; c.m.position.z += Math.cos(yaw) * 0.16 * sc; }  // the head card stands in front of the 3D torso
     if (c.body) {
       const bd = c.body, rr: [number, number] = A === "wave" ? [150 + 20 * Math.sin(local * 9), 25 * Math.sin(local * 9 + 1)] : A === "hammer" ? [105 - 75 * (0.5 + 0.5 * Math.sin(local * 7)), 12] : r;
       bd.root.position.set(x, lift, z); bd.root.rotation.y = yaw + want * 0.75;  // the body turns toward the partner in real 3D

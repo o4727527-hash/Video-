@@ -29,10 +29,10 @@ export function makeBody(o: Outfit, seed: number): Body {
   const root = new THREE.Group(), hip = new THREE.Group(), yHip = Y(M.hipY);
   hip.position.set(0, yHip, 0); root.add(hip);
   // torso: an egg of the jacket colour (striped if the story's character wears stripes)
-  const rx = M.torsoHalfW * K, ry = M.torsoHalfH * K;
+  const topPx = M.chin + 0.02 * M.HH, rx = M.torsoHalfW * K, ry = ((M.torsoBot - topPx) / 2) * K;  // the egg stops just under the chin, so it never covers the 2D face
   const tm = o.stripe ? lit("#ffffff", stripeTex(o.jacket, o.stripe)) : lit(o.jacket);
   const torso = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), tm);
-  torso.scale.set(rx, ry, rx * 0.78); torso.position.set(0, Y(M.torsoBot - M.torsoHalfH) - yHip, 0); torso.castShadow = true; hip.add(torso);
+  torso.scale.set(rx, ry, rx * 0.78); torso.position.set(0, Y((M.torsoBot + topPx) / 2) - yHip, 0); torso.castShadow = true; hip.add(torso);
   for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.012, 8, 6), lit("#1b1520")); b.position.set(0, torso.position.y + ry * (0.45 - i * 0.4), rx * 0.78 * 0.96 * Math.sqrt(Math.max(0.05, 1 - Math.pow(0.45 - i * 0.4, 2)))); hip.add(b); }
   // arms: shoulder + elbow joints
   const armR = 0.016, ua = 0.5 * M.HH * K, fa = 0.55 * M.HH * K, armCol = dark(o.jacket, 0.5);
@@ -52,7 +52,7 @@ export function makeBody(o: Outfit, seed: number): Body {
     th.add(limb(legLen / 2, legR, legCol));
     const kn = new THREE.Group(); kn.position.set(0, -legLen / 2, 0); th.add(kn);
     kn.add(limb(legLen / 2, legR, legCol));
-    const boot = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), lit(o.boots)); boot.scale.set(0.05, 0.032, 0.09); boot.position.set(0, -legLen / 2 - 0.012, 0.035); kn.add(boot);
+    const boot = new THREE.Mesh(new THREE.SphereGeometry(1, 12, 8), lit(o.boots)); boot.scale.set(0.05, 0.032, 0.09); boot.position.set(0, -legLen / 2 + 0.02, 0.035); kn.add(boot);
     leg[key] = { th, kn };
   }
   // a hammer for the hammer action (hidden otherwise)
