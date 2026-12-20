@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Tallest Wave Ever Recorded: Lituya Bay 1958",
+  "description": "In 1958, an Alaskan earthquake triggered the tallest mega-tsunami in recorded history. Learn how a colossal rockfall generated a wave higher than any skyscraper.\n\nDeadly Disasters - Part 3\nWould you have survived this? Comment YES or NO.\n\nSources: United States Geological Survey (USGS); World Meteorological Organization (WMO); Smithsonian Magazine",
+  "hashtags": [
+    "#history",
+    "#alaska",
+    "#tsunami",
+    "#geology",
+    "#nature"
+  ],
+  "duration_s": 55.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.63,
+    "size_mb": 36.63,
+    "audio_mean_db": -17.2,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Lituya Bay giant wave, Alaska 1958",
+  "series": "Deadly Disasters",
+  "part": 3,
+  "cta": "survive",
+  "folder": "omar_shorts/published/2026-12-20_the-tallest-wave-ever-recorded-lituya-bay-1958",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261220-118/video.mp4"
+}
