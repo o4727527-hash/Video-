@@ -1,0 +1,65 @@
+{
+  "title": "The Unsolved Mystery of the Tamam Shud Case",
+  "description": "An unidentified man found dead on an Australian beach in 1948 carried a torn book page and an uncrackable code. Decades later, the mystery endures.",
+  "tags": [
+    "tamam shud",
+    "somerton man",
+    "unsolved mysteries",
+    "true crime",
+    "australian history",
+    "cold case",
+    "cryptography"
+  ],
+  "hook": "An unidentified man found dead on an Australian beach in 1948 carried a secret code that remains unsolved today.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Discovery at Somerton Beach",
+      "summary": "On December 1, 1948, the body of an impeccably dressed man is discovered on Somerton Beach in Adelaide, South Australia, sparking immediate questions.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "A Bizarre Autopsy and Missing Labels",
+      "summary": "Investigators find no identification, no wallet, and every clothing label cleanly cut away, suggesting a deliberate attempt to erase the man's identity.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "The Hidden Pocket and the Rubaiyat",
+      "summary": "Months later, a hidden fob pocket in the dead man's trousers yields a tiny rolled-up slip of paper torn from a rare book of poetry, reading 'Tamam Shud'.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "The Cipher Code",
+      "summary": "Cryptographers examine the back of the book where a cryptic sequence of capital letters is written, a cipher that defies every attempt at translation.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 5,
+      "title": "The Nurse and the Local Connections",
+      "summary": "Police trace the book to a local nurse who lived nearby, but her reaction to the plaster cast of the dead man adds deeper ambiguity rather than clarity.",
+      "duration_s": 85,
+      "mood": "sad"
+    },
+    {
+      "beat": 6,
+      "title": "Cold Case Theories and Exhumations",
+      "summary": "Decades of investigation explore espionage, unrequited love, and clandestine operations, leading to modern DNA testing attempts to reveal who he was.",
+      "duration_s": 95,
+      "mood": "tense"
+    },
+    {
+      "beat": 7,
+      "title": "An Enduring Enigma",
+      "summary": "Despite advanced forensics and ongoing amateur sleuthing, the Somerton Man retains his secrets, remaining one of history's most persistent puzzles.",
+      "duration_s": 90,
+      "mood": "epic"
+    }
+  ]
+}

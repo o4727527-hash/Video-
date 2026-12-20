@@ -3,32 +3,31 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of the SS Cotopaxi in the Triangle",
+      "topic": "The Mystery of the Tamam Shud Case",
       "category": "mysteries",
-      "hook": "In December 1925, a cargo ship vanished off the coast of Florida, leaving behind a 90-year maritime ghost story.",
-      "why_interesting": "It combines classic maritime history with one of the most enduring navigational mysteries of the twentieth century, capturing public imagination for nearly a century."
+      "hook": "An unidentified man found dead on an Australian beach in 1948 carried a secret code that remains unsolved today.",
+      "why_interesting": "The case combines an unrecognized poisoning method, a mysterious book scrap hidden in a secret pocket, and decades of failed international identification attempts, captivating investigators for generations."
     },
     "outline": {
-      "title": "The True Story of the SS Cotopaxi Disappearance",
+      "title": "The Unsolved Mystery of the Tamam Shud Case",
       "tags": [
-        "ss cotopaxi",
-        "bermuda triangle",
-        "maritime history",
-        "shipwreck",
-        "mysteries",
-        "1925",
-        "documentary",
-        "ocean mysteries"
+        "tamam shud",
+        "somerton man",
+        "unsolved mysteries",
+        "true crime",
+        "australian history",
+        "cold case",
+        "cryptography"
       ]
     },
     "script": {
-      "words": 532,
-      "segments": 2
+      "words": 834,
+      "segments": 7
     },
-    "scenes": 8,
+    "scenes": 7,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 59.28
+      "duration_s": 247.38
     }
   },
   "errors": [],
