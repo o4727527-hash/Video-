@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Australia's Toxic Toad Nightmare",
+  "description": "Discover how a well-intentioned agricultural plan involving cane toads turned into an ecological disaster across Australia. Learn how toxic amphibians multiplied into millions.\n\nStupid Wars and Scams - Part 5\nWould you have survived this? Comment YES or NO.\n\nSources: Australian Government Department of Climate Change, Energy, the Environment and Water; Encyclopaedia Britannica",
+  "hashtags": [
+    "#history",
+    "#australia",
+    "#nature",
+    "#documentary",
+    "#wildlife"
+  ],
+  "duration_s": 55.7,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.7,
+    "size_mb": 39.03,
+    "audio_mean_db": -17.6,
+    "caption_frames": "18/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Cane toads brought to Australia, 1935",
+  "series": "Stupid Wars and Scams",
+  "part": 5,
+  "cta": "survive",
+  "folder": "omar_shorts/published/2026-12-20_australia-s-toxic-toad-nightmare",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261220-121/video.mp4"
+}
