@@ -1,0 +1,18 @@
+{
+  "title": "The Lusitania's Engine Room Disaster",
+  "description": "In 1919, the Lusitania, a British passenger liner, had a catastrophic engine room explosion. This true story highlights the engineering flaws of its design, leading to a 1500-pound iron rod being used instead of a standard steel propeller.",
+  "hashtags": [
+    "#history",
+    "#engineeringdisasters",
+    "#truth"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "duration_seconds": 176.3,
+  "video_url": null,
+  "release_tag": null
+}

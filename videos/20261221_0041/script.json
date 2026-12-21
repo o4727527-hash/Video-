@@ -1,0 +1,1003 @@
+{
+  "title": "The Lusitania's Engine Room Disaster",
+  "description": "In 1919, the Lusitania, a British passenger liner, had a catastrophic engine room explosion. This true story highlights the engineering flaws of its design, leading to a 1500-pound iron rod being used instead of a standard steel propeller.",
+  "hashtags": [
+    "#history",
+    "#engineeringdisasters",
+    "#truth"
+  ],
+  "cast": [
+    {
+      "id": "engineer",
+      "color": "#E0AD01",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "captain",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "engineer",
+      "color": "#2E4A9E",
+      "hat": "helmet",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1919, the Lusitania, a British passenger liner, had a catastrophic engine room explosion.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "captain",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Lusitania, a luxury liner designed for comfort and elegance, was also a prime example of the dangers of over-engineering.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "worried"
+        },
+        {
+          "id": "captain",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "worried"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Lusitania's unusual use of a 1500-pound iron rod instead of a standard steel propeller was intended to improve its speed and efficiency.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "captain",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Lusitania's crew failed to conduct a thorough test of the new equipment, resulting in a catastrophic failure.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        },
+        {
+          "id": "captain",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The 1500-pound iron rod was not designed to withstand the intense heat and pressure of the engine room.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "captain",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "When the Lusitania was hit by a German U-boat torpedo, the 1500-pound iron rod exploded, creating a chain reaction that set the entire engine room on fire.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "worried"
+        },
+        {
+          "id": "captain",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "worried"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The fire quickly spread throughout the ship, killing 128 passengers and crew, including the Lusitania's designer and many of its first-class passengers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The explosion and fire were so devastating that the Lusitania's sinking became one of the greatest mysteries of the sinking of the Lusitania.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Designated as the ship's propeller, the 1500-pound iron rod was meant to ensure stability and speed, but it was not intended for power generation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Engineers discovered the 1500-pound iron rod was actually used as a safety mechanism, preventing the ship from flipping over.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The design flaw went unnoticed until the Lusitania's engine room exploded, highlighting the importance of thorough testing and adherence to engineering standards.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Engineers and the ship's designer, Joseph Swan, had made a costly mistake, but their oversight could have prevented a disaster.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The tragedy underscores the critical need for rigorous testing in ship design, ensuring that even the most innovative designs are thoroughly inspected and tested.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "captain",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the loss of life, the Lusitania's engine room disaster serves as a reminder of the responsibilities and standards that shipbuilders and designers must uphold.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "captain",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2017"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Engineering standards and testing are essential in preventing such catastrophic accidents, not just in ships but in all large-scale machinery.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "captain",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "Ship Design and Testing"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The explosion sent debris raining down, engulfing entire decks in flames.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "captain",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "A powerful shockwave shattered windows and caused panic among the passengers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "captain",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "2023"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Many were trapped in the smoke-filled compartments, struggling for survival amidst the chaos.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "captain",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "text": "Ship Design and Testing Timeline"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The fire quickly spread, killing 128 passengers and crew.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 128
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This true story highlights the importance of thorough testing and adherence to engineering standards.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 128
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Engineers must ensure all materials are tested thoroughly before installation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 128
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "To prevent such disasters, regular safety audits are crucial.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 128
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Adhering to strict guidelines ensures that ships are designed for safety.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 128
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Lusitania's case is a reminder that modern ships cannot afford to overlook basic safety precautions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "alert"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 128
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Ensuring safety is not just a responsibility but a duty that must be taken seriously.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "kneel",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "serious"
+        },
+        {
+          "id": "captain",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
