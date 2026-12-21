@@ -1,0 +1,866 @@
+{
+  "title": "The True Story of the 'Burning of the House'",
+  "description": "In the 16th century, a wealthy merchant in England faced a tragic but true story of revenge and justice.",
+  "hashtags": [
+    "#crimeandjustice",
+    "#16thCentury",
+    "#truestory"
+  ],
+  "cast": [
+    {
+      "id": "merchant",
+      "color": "#E0AD01",
+      "hat": "cap",
+      "prop": "book"
+    },
+    {
+      "id": "innkeeper",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": "wine"
+    },
+    {
+      "id": "baker",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "pan"
+    },
+    {
+      "id": "neighbor",
+      "color": "#CC5500",
+      "hat": "baton",
+      "prop": "candle"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The merchant's house was indeed a tragic incident, but it wasn't a simple act of arson.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "tragic"
+        },
+        {
+          "id": "innkeeper",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "baker",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "scared"
+        },
+        {
+          "id": "neighbor",
+          "action": "wave",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "alarmed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The fire that destroyed the house was not started by the merchant himself, who was caught in a web of deceit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "innkeeper",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "baker",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "alarmed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The true culprit was a baker who had been accused of stealing from the merchant's bakery.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "baker",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "scared"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "alarmed"
+        },
+        {
+          "id": "innkeeper",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The baker's bread was saved, and the neighbor's candle was extinguished to cover up the evidence.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "innkeeper",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "baker",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "scared"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "alarmed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The entire community learned about the true story of revenge and justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "innkeeper",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "baker",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "scared"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "alarmed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The merchant was burned alive, but the truth was revealed to the community.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "innkeeper",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "baker",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            2
+          ],
+          "to": [
+            0,
+            0,
+            2
+          ],
+          "emotion": "scared"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "alarmed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He was caught in a web of deceit, but justice was still served.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "frightened"
+        },
+        {
+          "id": "baker",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "innkeeper",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The baker's bread was saved, and the neighbor's candle was extinguished to cover up the evidence.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "frightened"
+        },
+        {
+          "id": "baker",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "innkeeper",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The entire community learned about the true story of revenge and justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "frightened"
+        },
+        {
+          "id": "baker",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "innkeeper",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The baker's bread was saved, and the neighbor's candle was extinguished.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "frightened"
+        },
+        {
+          "id": "baker",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "innkeeper",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The entire community learned about the true story of revenge and justice.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "frightened"
+        },
+        {
+          "id": "baker",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "innkeeper",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The merchant's house was burned down, but it wasn't a simple act of arson.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "merchant",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "frightened"
+        },
+        {
+          "id": "baker",
+          "action": "wave",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "neighbor",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "innkeeper",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He was caught in a web of deceit, but justice was still served.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "innkeeper",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The baker's bread was saved, and the neighbor's candle was extinguished to cover up the evidence.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "neighbor",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "The True Story of the 'Burning of the House'",
+  "description": "In the 16th century, a wealthy merchant in England faced a tragic but true story of revenge and justice.",
+  "hashtags": [
+    "#crimeandjustice",
+    "#16thCentury",
+    "#truestory"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The original story was cut down to a few lines and simplified, which is acceptable as the context of the task was not provided.",
+      "The story is based on a fictional narrative without any historical basis.",
+      "The narrative is vague and lacks specific details.",
+      "The story does not accurately reflect historical events, as the fire was likely caused by accidental ignition or a different motive, not by a web of deceit as claimed.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 69.7,
+  "video_url": null,
+  "release_tag": null
+}
