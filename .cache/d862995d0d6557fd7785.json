@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Ghost Ship",
+      "body_text": "A massive schooner abandoned on the shoals.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "On January thirty-first, nineteen twenty-one, keepers at the Cape Hatteras lighthouse spotted a large commercial schooner wedged hard against the treacherous Diamond Shoals off the coast of North Carolina."
+    },
+    {
+      "index": 1,
+      "heading": "A Surreal Scene",
+      "body_text": "Hot breakfast waiting, but not a soul on board.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "When rescue vessels finally managed to board the stricken hull, they stepped into a surreal scene. The navigational instruments were gone, the ship's logs had vanished, and the lifeboats were missing."
+    },
+    {
+      "index": 2,
+      "heading": "Warm Coffee",
+      "body_text": "The galley stove was still warm.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "But the galley stove was still warm, with breakfast waiting to be eaten. Not a single soul remained on board. This is the enduring mystery of the Carroll A. Deering."
+    },
+    {
+      "index": 3,
+      "heading": "Built for the Sea",
+      "body_text": "A marvel of modern maritime engineering.",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "Built in Maine during the massive shipping boom that followed the First World War, the Carroll A. Deering was a marvel of modern maritime engineering. She was a five-masted schooner, massive in scale."
+    },
+    {
+      "index": 4,
+      "heading": "Federal Investigation",
+      "body_text": "The US Navy and Coast Guard stepped in.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "The discovery triggered an unprecedented federal investigation involving multiple government agencies, including the United States Navy, the Coast Guard, and the Department of Justice."
+    },
+    {
+      "index": 5,
+      "heading": "Mutiny or Pirates?",
+      "body_text": "Countless theories emerged from the darkness.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "Investigators scrambled to piece together what could possibly cause an entire crew to abandon a perfectly seaworthy vessel in the freezing Atlantic. Numerous theories emerged to explain the disappearance."
+    },
+    {
+      "index": 6,
+      "heading": "No Trace Found",
+      "body_text": "The crew vanished without a single clue.",
+      "mood": "sad",
+      "duration_s": 10,
+      "narration": "Yet, despite exhaustive inquiries, interrogations, and searches of nearby waters, no definitive evidence ever surfaced to prove any single theory. The missing crew members were never found."
+    },
+    {
+      "index": 7,
+      "heading": "Enduring Mystery",
+      "body_text": "The ocean keeps its secrets.",
+      "mood": "sad",
+      "duration_s": 10,
+      "narration": "To this day, the Carroll A. Deering stands as one of the most famous and baffling ghost ship mysteries in maritime history, reminding us of how easily the ocean can claim both ships and secrets."
+    }
+  ]
+}

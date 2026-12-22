@@ -1,0 +1,73 @@
+{
+  "title": "The Ghost Ship of Diamond Shoals: The Carrol A. Deering Mystery",
+  "description": "In 1921, a massive five-masted schooner was found abandoned on a notorious North Carolina shoal. Her crew was completely gone, and no trace was ever found.",
+  "tags": [
+    "carrol a deering",
+    "ghost ship",
+    "unsolved mysteries",
+    "maritime history",
+    "diamond shoals",
+    "1921 disappearance",
+    "nautical mystery",
+    "vynix factory"
+  ],
+  "hook": "A fully intact American cargo ship was found stranded on a notorious North Carolina shoal with every single crew member vanished.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Discovery at Diamond Shoals",
+      "summary": "Introduction to the haunting sight of the Carrol A. Deering resting helplessly on the treacherous outer banks of North Carolina in January 1921.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Anatomy of a Five-Masted Schooner",
+      "summary": "Exploring the history, design, and commercial purpose of the Deering, a state-of-the-art cargo vessel built during the post-WWI shipping boom.",
+      "duration_s": 75,
+      "mood": "epic"
+    },
+    {
+      "beat": 3,
+      "title": "The Final Voyage Begins",
+      "summary": "Tracing the ship's journey from Norfolk, Virginia, delivering coal to Rio de Janeiro, and the strange occurrences reported during the outbound trip.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "The Mysterious Stop at Barbados",
+      "summary": "Detailing the ship's return voyage up through the Caribbean, where the captain's erratic behavior and friction among the crew raised early red flags.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "Silence on the Atlantic",
+      "summary": "The final days of radio contact and visual sightings before the schooner slipped completely out of communication and into maritime legend.",
+      "duration_s": 80,
+      "mood": "sad"
+    },
+    {
+      "beat": 6,
+      "title": "The Rescue Party Boards",
+      "summary": "Coast Guard and maritime investigators board the stranded hull to find food still cooking on the stove, steering gear locked, but zero personnel.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 7,
+      "title": "The Federal Investigation",
+      "summary": "Government agencies launch a massive inquiry, investigating theories from rum-running piracy and Soviet plots to mutiny.",
+      "duration_s": 80,
+      "mood": "epic"
+    },
+    {
+      "beat": 8,
+      "title": "Closing Takeaway",
+      "summary": "Reflecting on why the disappearance of the Carrol A. Deering remains one of history's most enduring maritime enigmas.",
+      "duration_s": 40,
+      "mood": "sad"
+    }
+  ]
+}

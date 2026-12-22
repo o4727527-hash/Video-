@@ -3,31 +3,32 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Mystery of the Tamam Shud Case",
+      "topic": "The Disappearance of the Carrol A. Deering in 1921",
       "category": "mysteries",
-      "hook": "An unidentified man found dead on an Australian beach in 1948 carried a secret code that remains unsolved today.",
-      "why_interesting": "The case combines an unrecognized poisoning method, a mysterious book scrap hidden in a secret pocket, and decades of failed international identification attempts, captivating investigators for generations."
+      "hook": "A fully intact American cargo ship was found stranded on a notorious North Carolina shoal with every single crew member vanished.",
+      "why_interesting": "The ship's strange navigation path, the missing logbooks, and the eerie timing of other vessels disappearing in the same region create a compelling maritime enigma without simple answers."
     },
     "outline": {
-      "title": "The Unsolved Mystery of the Tamam Shud Case",
+      "title": "The Ghost Ship of Diamond Shoals: The Carrol A. Deering Mystery",
       "tags": [
-        "tamam shud",
-        "somerton man",
+        "carrol a deering",
+        "ghost ship",
         "unsolved mysteries",
-        "true crime",
-        "australian history",
-        "cold case",
-        "cryptography"
+        "maritime history",
+        "diamond shoals",
+        "1921 disappearance",
+        "nautical mystery",
+        "vynix factory"
       ]
     },
     "script": {
-      "words": 834,
-      "segments": 7
+      "words": 748,
+      "segments": 3
     },
-    "scenes": 7,
+    "scenes": 8,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 247.38
+      "duration_s": 150.1
     }
   },
   "errors": [],
