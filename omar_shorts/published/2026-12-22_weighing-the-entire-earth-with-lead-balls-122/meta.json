@@ -1,0 +1,32 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Weighing the Entire Earth with Lead Balls",
+  "description": "Discover how a quiet scientist managed to weigh our entire planet in 1798 using a clever torsion balance. Learn the fascinating details of this monumental physics experiment.\n\nWeird Experiments - Part 3\nWould you have guessed this? Comment YES or NO.\n\nSources: Philosophical Transactions of the Royal Society; Historical accounts of Henry Cavendish",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#physics",
+    "#experiment"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 35.31,
+    "audio_mean_db": -17.5,
+    "caption_frames": "17/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Cavendish weighed the Earth, 1798",
+  "series": "Weird Experiments",
+  "part": 3,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-22_weighing-the-entire-earth-with-lead-balls",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261222-122/video.mp4"
+}
