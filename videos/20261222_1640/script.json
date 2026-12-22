@@ -1,0 +1,426 @@
+{
+  "title": "The Beanie Babe",
+  "description": "During the 13th century, a group of knights faced severe food shortages on a crusade. A clever young woman, wearing a beanie and wheel, solved their dire situation, leading to a legend that still resonates today.",
+  "hashtags": [
+    "#history",
+    "#facts",
+    "#knights"
+  ],
+  "cast": [
+    {
+      "id": "beanie_woman",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": "wheel",
+      "description": "She was as clever as she was brave"
+    },
+    {
+      "id": "knights",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null,
+      "description": "The knights faced a perilous journey"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A group of knights embarked on a perilous journey to capture Jerusalem.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "nervous"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "They had left home and were miles from their castle.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "knights",
+          "action": "jump",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite their weapons, they were short of supplies.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The sight of empty plates and rumbling bellies had them in a panic.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The beanie-wearing woman was approached by the hungry knights.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With a flourish, she pushed open the doors, revealing a barrel of beans.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knights were amazed, and the room filled with cheers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The woman's quick thinking and bravery were praised by all.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The legend of the Beanie Babe spread, turning a crisis into a legend.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The group of knights were forever grateful for her kindness.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The knights' gratitude for her bravery.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The barrel of beans saved the day.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The legend of the Beanie Babe became a tale of kindness and resourcefulness.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The woman was revered as a hero in the kingdom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "beanie_woman",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Beanie Babe's actions became a symbol of charity and generosity.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "knights",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
