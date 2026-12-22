@@ -1,0 +1,667 @@
+{
+  "title": "The Spanish Inquisition Spy",
+  "description": "In 1565, a young Spanish spy infiltrated the Inquisition to expose corrupt officials.",
+  "hashtags": [
+    "#history",
+    "#spies",
+    "#inquisition"
+  ],
+  "cast": [
+    {
+      "id": "spy",
+      "color": "#E91E63",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "inquisition",
+      "color": "#F5DEB3",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A young Spanish spy was tasked with infiltrating the Spanish Inquisition to expose corruption.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "alert"
+        },
+        {
+          "id": "inquisition",
+          "action": "idle",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His daring mission led him to witness the corruption firsthand.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "inquisition",
+          "action": "neutral",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He uncovered a plot to kidnap the king's daughter for a ransom of 50, 000 crowns.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "confident"
+        },
+        {
+          "id": "inquisition",
+          "action": "neutral",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The spy's bravery and intelligence led to the downfall of the corrupt officials.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "alert"
+        },
+        {
+          "id": "inquisition",
+          "action": "neutral",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He disguised himself as a commoner to avoid detection.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "alert"
+        },
+        {
+          "id": "inquisition",
+          "action": "neutral",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Using his knowledge of the language, he eavesdropped on conversations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "alert"
+        },
+        {
+          "id": "inquisition",
+          "action": "neutral",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He meticulously documented every detail, hoping to provide evidence.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "inquisition",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Incredibly, he managed to infiltrate the highest ranks of the Inquisition.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "inquisition",
+          "action": "watch",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The young spy meticulously recorded every conversation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "inquisition",
+          "action": "move",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            2
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 100
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "With unerring precision, he coded the information, ensuring no one could uncover the plot.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "inquisition",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            2
+          ],
+          "to": [
+            2,
+            0,
+            2
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "One evening, under the cover of darkness, he was assigned a mission to retrieve important documents.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "inquisition",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            2
+          ],
+          "to": [
+            2,
+            0,
+            4
+          ],
+          "emotion": "alarmed"
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1600s"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "He slipped into the courtyard of the Inquisition, a place where he knew the officials could be most lax in their scrutiny.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The spy's bravery and intelligence became his undoing.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inquisition",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "text": "The young man, now known as the Spanish Inquisition Spy, used his wit to evade capture.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inquisition",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "Despite his quick thinking, he was eventually caught by an overly zealous official.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "fall",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "inquisition",
+          "action": "fall",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1587"
+        }
+      ]
+    },
+    {
+      "text": "The official's harsh interrogation was the turning point, and the spy's honesty exposed the entire plot.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "id": "inquisition",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1587"
+        }
+      ]
+    },
+    {
+      "text": "With the corruption revealed, the officials faced severe consequences, and the Spanish Inquisition saw a drastic improvement in its operations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "spy",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "inquisition",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1587"
+        }
+      ]
+    }
+  ]
+}
