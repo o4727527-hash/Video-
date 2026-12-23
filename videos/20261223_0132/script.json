@@ -1,0 +1,948 @@
+{
+  "title": "The Curing of the Sick",
+  "description": "A 16th-century physician's discovery of a cure for ailing villagers.",
+  "hashtags": [
+    "#science",
+    "#medicine",
+    "#history"
+  ],
+  "cast": [
+    {
+      "id": "doctor",
+      "color": "#E0AD01",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "villager",
+      "color": "#1F7A7A",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In a small village, there lived a doctor known for his extraordinary skills.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "nervous"
+        },
+        {
+          "id": "villager",
+          "action": "clutch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "One day, the villagers gathered in fear, clutching sickly faces.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "doctor",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villager",
+          "action": "clutch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A deadly sickness had swept through, claiming many lives.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "doctor",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villager",
+          "action": "clutch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers were desperate for a cure.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "nervous"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villager",
+          "action": "clutch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The doctor, a skilled healer, faced a challenging situation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -4,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "doctor",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villager",
+          "action": "clutch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He discovered a simple yet powerful remedy that saved the lives of many villagers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "nervous"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "villager",
+          "action": "clutch",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "fearful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers were desperate for a cure.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        },
+        {
+          "id": "villager",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "hopeful"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "pivot": "doctor"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The doctor, a skilled healer, faced a challenging situation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "villager",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "pivot": "doctor"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He discovered a simple yet powerful remedy that saved the lives of many villagers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "villager",
+          "action": "fall",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "pivot": "doctor"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "When the villagers heard the cure was effective, they started to believe in its power.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "villager",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "pivot": "doctor"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The community rallied around the doctor, sharing the secret with each other.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "villager",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "pivot": "doctor"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers' lives were transformed, and they were grateful for the doctor's help.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "villager",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "pivot": "doctor"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He stood by the river, his hands trembling with excitement. The villagers stood behind him, eagerly waiting for the revelation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "villager",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Without a word, he handed them a small, dusty book. Inside was the recipe for the simple remedy - a blend of herbs that had been passed down through generations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Slowly, the villagers read the instructions, their faces lighting up with hope. The secret of healing was finally within reach.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As they began to follow the instructions, the villagers' lives started to change. One by one, they felt better and healthier than ever before.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point came when he shared the secret with the villagers, changing their fate forever.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1890s"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The story shows the power of medicine and the importance of community support.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It demonstrates that medicine alone can't cure everything.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "serious"
+        },
+        {
+          "id": "villager",
+          "action": "talk",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point came when he shared the secret with the villagers, changing their fate forever.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "villager",
+          "action": "celebrate",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers' lives started to change as they followed the instructions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "villager",
+          "action": "run",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "One by one, they felt better and healthier than ever before.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        },
+        {
+          "id": "villager",
+          "action": "sit",
+          "from": [
+            -1.5,
+            0,
+            0
+          ],
+          "to": [
+            -1.5,
+            0,
+            0
+          ],
+          "emotion": "relaxed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
