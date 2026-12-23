@@ -1,37 +1,39 @@
 {
-  "kind": "long",
+  "kind": "reels",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Mystery of the Dyatlov Pass Incident",
-      "category": "mysteries",
-      "hook": "In 1959, nine experienced hikers died under bizarre and unexplained circumstances in the Ural Mountains.",
-      "why_interesting": "The combination of slashed tents from the inside, missing winter clothing, and inexplicable high levels of radiation on their belongings has baffled investigators and scientists for decades."
+      "topic": "The Mystery of the Beecher Island Battle",
+      "category": "history",
+      "hook": "In 1868, fifty frontier scouts faced nearly seven hundred Cheyenne warriors on a tiny sandbar.",
+      "why_interesting": "This harrowing nine-day siege tests human endurance and provides a stark look at the violent conflicts of the American frontier."
     },
     "outline": {
-      "title": "The Dyatlov Pass Mystery: What Really Happened in 1959?",
+      "title": "The Mystery of the Beecher Island Battle: 50 Scouts vs 700 Warriors",
       "tags": [
-        "dyatlov pass",
-        "mystery",
-        "ural mountains",
-        "1959",
-        "unsolved history",
-        "documentary",
-        "true mystery"
+        "beecher island battle",
+        "american history",
+        "indian wars",
+        "frontier scouts",
+        "wild west",
+        "history documentary",
+        "1868 history",
+        "cheyenne"
       ]
     },
     "script": {
-      "words": 924,
-      "segments": 7
+      "words": 1395,
+      "segments": 8
     },
-    "scenes": 17,
+    "scenes": 8,
     "voice": {
-      "voice": "en-US-AriaNeural",
-      "duration_s": 295.64
+      "voice": "en-US-ChristopherNeural",
+      "duration_s": 283.86
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
+  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
+  "caption_cues": 0
 }

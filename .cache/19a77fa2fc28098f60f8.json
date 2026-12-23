@@ -1,0 +1,73 @@
+{
+  "title": "The Mystery of the Beecher Island Battle: 50 Scouts vs 700 Warriors",
+  "description": "In 1868, fifty frontier scouts made a desperate stand against hundreds of Cheyenne warriors on a tiny sandbar. Discover the gripping true story of survival.",
+  "tags": [
+    "beecher island battle",
+    "american history",
+    "indian wars",
+    "frontier scouts",
+    "wild west",
+    "history documentary",
+    "1868 history",
+    "cheyenne"
+  ],
+  "hook": "In 1868, fifty frontier scouts faced nearly seven hundred Cheyenne warriors on a tiny sandbar, trapped in a desperate struggle for survival.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Frontier Tensions",
+      "summary": "Setting the historical context of the American frontier in 1868, detailing rising conflicts between westward expansion and Native American tribes.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Formation of the Scouts",
+      "summary": "Major George Forsyth recruits a specialized team of hardened frontier scouts and plainsmen to track raiding parties in Kansas.",
+      "duration_s": 75,
+      "mood": "epic"
+    },
+    {
+      "beat": 3,
+      "title": "The Ambush at the Arikaree",
+      "summary": "The scouts are suddenly surrounded at dawn by a massive war party led by prominent Cheyenne and allied leaders near the Arikaree River.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "Retreat to the Sandbar",
+      "summary": "Outnumbered over ten to one, Forsyth's men scramble to a tiny, exposed sandbar in the riverbed, digging defensive rifle pits under heavy fire.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "Desperate Charges",
+      "summary": "Repeated mounted charges by the warriors test the makeshift defenses, resulting in heavy casualties on both sides and the loss of the scouts' horses.",
+      "duration_s": 95,
+      "mood": "epic"
+    },
+    {
+      "beat": 6,
+      "title": "Days of Siege and Starvation",
+      "summary": "Trapped without rations, the surviving scouts resort to eating horse meat and drinking river water while tending to their severe wounds.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 7,
+      "title": "The Climax and Relief",
+      "summary": "Volunteers slip through enemy lines at night to seek help, leading to the dramatic arrival of the Seventh Cavalry troops after nine grueling days.",
+      "duration_s": 55,
+      "mood": "epic"
+    },
+    {
+      "beat": 8,
+      "title": "Legacy of the Stand",
+      "summary": "Reflecting on the human cost of the conflict and how the battle became a legendary chapter in the history of the American frontier.",
+      "duration_s": 30,
+      "mood": "sad"
+    }
+  ]
+}
