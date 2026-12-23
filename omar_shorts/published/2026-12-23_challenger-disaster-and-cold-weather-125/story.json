@@ -1,0 +1,2698 @@
+{
+  "title": "Challenger Disaster and Cold Weather",
+  "description": "An original narration of the 1986 Challenger space shuttle disaster focusing on cold weather effects and rubber O-rings. It follows strict historical facts within a 55-second vertical video format.\n\nDeadly Disasters - Part 5\nWhat's the weirdest fact you've heard today? Tell me in the comments.",
+  "hashtags": [
+    "#history",
+    "#space",
+    "#science",
+    "#nasa"
+  ],
+  "sources": [
+    "Presidential Commission on the Space Shuttle Challenger Accident Report",
+    "NASA historical archives"
+  ],
+  "sentences": [
+    "How could frozen rubber seal failure destroy a flying rocket?",
+    "It happened in Florida during a freezing January morning.",
+    "Engineers watched icy icicles hang heavily from the launchpad.",
+    "NASA managers pushed ahead with the fatal morning launch anyway.",
+    "Millions of television viewers watched the spacecraft lift off.",
+    "Just 73 seconds later the vehicle broke apart violently.",
+    "Bright white plumes filled the bright blue morning sky.",
+    "Hot gases escaped from a damaged booster rocket joint.",
+    "The main fuel tank ruptured in a massive fiery explosion.",
+    "But the worst part was yet to come.",
+    "Seven crew members tragically lost their lives in the disaster.",
+    "Rescue teams recovered heavy wreckage from the dark water.",
+    "Unluckily the rubber seals stiffened completely in the cold.",
+    "Luckily engineers now test rocket joints thoroughly before flights.",
+    "The disaster grounded the space shuttle fleet for 32 months.",
+    "What's the weirdest fact you've heard today? Tell me in the comments."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Challenger O-rings and cold weather, 1986",
+  "series": "Deadly Disasters",
+  "part": 5,
+  "cta": "weird",
+  "hook_formula": "question",
+  "hook": {
+    "text": "How could frozen rubber seal failure destroy a flying rocket?",
+    "t1": 4.03
+  },
+  "test": false,
+  "char3d": false,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#87CEEB",
+        "mid": "#B0E0E6",
+        "hor": "#E0FFFF"
+      },
+      "props": [
+        {
+          "kind": "rocket",
+          "zone": "back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": "US"
+        },
+        {
+          "kind": "tower",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#C0C0C0",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#FFA500",
+          "color2": null,
+          "label": "O-RING"
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#8B4513",
+          "color2": null,
+          "label": "NASA"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#708090",
+          "color2": null,
+          "label": "FUEL"
+        },
+        {
+          "kind": "fence",
+          "zone": "far_left",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#A0522D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.7,
+          "color": "#696969",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#FFD700",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hay",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#B0C4DE",
+        "mid": "#DCDCDC",
+        "hor": "#F5F5F5"
+      },
+      "props": [
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": "COLD TEST"
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#D2B48C",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#A0522D",
+          "color2": null,
+          "label": "DATA"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#FFD700",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 5,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        },
+        {
+          "kind": "bomb",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    },
+    {
+      "place": "harbor",
+      "time": "day",
+      "sky": {
+        "top": "#4682B4",
+        "mid": "#87CEEB",
+        "hor": "#B0E0E6"
+      },
+      "props": [
+        {
+          "kind": "dock",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "back",
+          "count": 1,
+          "scale": 2.0,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": "RESCUE"
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 4,
+          "scale": 0.9,
+          "color": "#A0522D",
+          "color2": null,
+          "label": "GEAR"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#696969",
+          "color2": null,
+          "label": "BUOY"
+        },
+        {
+          "kind": "sea_stack",
+          "zone": "far",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "dock",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rocket",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "airplane",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tank",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.5,
+          "color": null,
+          "color2": null,
+          "label": "STORAGE"
+        },
+        {
+          "kind": "bomb",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Engineer Bob",
+      "skin": 1,
+      "build": "adult",
+      "hat": "hardhat",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#0055A5",
+      "pants": "#FFFFFF",
+      "boots": "#000000",
+      "hat_color": "#FFD700",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Manager Dave",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#8B0000",
+      "pants": "#000080",
+      "boots": "#000000",
+      "hat_color": "#A9A9A9",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#000000",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Astronaut Tom",
+      "skin": 2,
+      "build": "adult",
+      "hat": "helmet",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FFFFFF",
+      "pants": "#FFFFFF",
+      "boots": "#808080",
+      "hat_color": "#FFFFFF",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": "#FF0000",
+      "apron": null
+    },
+    {
+      "name": "Reporter Sue",
+      "skin": 1,
+      "build": "adult",
+      "hat": "hair",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FF69B4",
+      "pants": "#4B0082",
+      "boots": "#000000",
+      "hat_color": "#8B4513",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.734,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.2
+        }
+      ],
+      "text": "How could frozen rubber seal failure destroy a flying"
+    },
+    {
+      "start": 2.734,
+      "end": 5.333,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.4
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "rocket? It happened in Florida during a"
+    },
+    {
+      "start": 5.333,
+      "end": 7.924,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "freezing January morning. Engineers"
+    },
+    {
+      "start": 7.924,
+      "end": 10.951,
+      "world": 0,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.6
+        }
+      ],
+      "text": "watched icy icicles hang heavily from the launchpad."
+    },
+    {
+      "start": 10.951,
+      "end": 13.467,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.3
+        }
+      ],
+      "text": "NASA managers pushed ahead with the fatal morning launch"
+    },
+    {
+      "start": 13.467,
+      "end": 16.23,
+      "world": 0,
+      "camera": "three_quarter",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "anyway. Millions of television viewers watched"
+    },
+    {
+      "start": 16.23,
+      "end": 18.935,
+      "world": 0,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "puff",
+      "fx_at": 0.3,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "the spacecraft lift off. Just 73"
+    },
+    {
+      "start": 18.935,
+      "end": 21.785,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 1,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.2
+        },
+        {
+          "kind": "explosion",
+          "at": 0.2
+        }
+      ],
+      "text": "seconds later the vehicle broke apart violently."
+    },
+    {
+      "start": 21.785,
+      "end": 24.647,
+      "world": 0,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 0,
+      "fx": "smoke",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        }
+      ],
+      "text": "Bright white plumes filled the bright blue morning sky."
+    },
+    {
+      "start": 24.647,
+      "end": 27.049,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "jump",
+          "slot": null,
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "Hot gases escaped from a damaged booster rocket"
+    },
+    {
+      "start": 27.049,
+      "end": 29.703,
+      "world": 0,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.3,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "flee",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "joint. The main fuel tank ruptured in a"
+    },
+    {
+      "start": 29.703,
+      "end": 32.332,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.4
+        }
+      ],
+      "text": "massive fiery explosion. But the worst"
+    },
+    {
+      "start": 32.332,
+      "end": 35.099,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": null,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "part was yet to come. Seven crew members"
+    },
+    {
+      "start": 35.099,
+      "end": 37.699,
+      "world": 1,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.2
+        }
+      ],
+      "text": "tragically lost their lives in the disaster."
+    },
+    {
+      "start": 37.699,
+      "end": 40.08,
+      "world": 2,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "splash",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "Rescue teams recovered heavy wreckage from the dark"
+    },
+    {
+      "start": 40.08,
+      "end": 42.859,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "table",
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.5
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        }
+      ],
+      "text": "water. Unluckily the rubber seals stiffened"
+    },
+    {
+      "start": 42.859,
+      "end": 45.512,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "completely in the cold. Luckily engineers"
+    },
+    {
+      "start": 45.512,
+      "end": 48.229,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "now test rocket joints thoroughly before flights."
+    },
+    {
+      "start": 48.229,
+      "end": 50.736,
+      "world": 1,
+      "camera": "high",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "sit",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.3
+        }
+      ],
+      "text": "The disaster grounded the space shuttle fleet for 32"
+    },
+    {
+      "start": 50.736,
+      "end": 53.069,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "months. What's the weirdest fact you've heard"
+    },
+    {
+      "start": 53.069,
+      "end": 55.667,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "pop",
+          "at": 0.5
+        }
+      ],
+      "text": "today? Tell me in the comments."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.408,
+      "t1": 0.658,
+      "text": "How could"
+    },
+    {
+      "t0": 0.658,
+      "t1": 1.316,
+      "text": "frozen rubber"
+    },
+    {
+      "t0": 1.316,
+      "t1": 1.952,
+      "text": "seal failure"
+    },
+    {
+      "t0": 1.952,
+      "t1": 2.359,
+      "text": "destroy a"
+    },
+    {
+      "t0": 2.359,
+      "t1": 3.777,
+      "text": "flying rocket?"
+    },
+    {
+      "t0": 3.998,
+      "t1": 4.415,
+      "text": "It happened"
+    },
+    {
+      "t0": 4.415,
+      "t1": 5.021,
+      "text": "in Florida"
+    },
+    {
+      "t0": 5.021,
+      "t1": 5.303,
+      "text": "during a"
+    },
+    {
+      "t0": 5.303,
+      "t1": 5.699,
+      "text": "freezing"
+    },
+    {
+      "t0": 5.699,
+      "t1": 6.169,
+      "text": "January"
+    },
+    {
+      "t0": 6.169,
+      "t1": 7.221,
+      "text": "morning."
+    },
+    {
+      "t0": 7.445,
+      "t1": 7.894,
+      "text": "Engineers"
+    },
+    {
+      "t0": 7.894,
+      "t1": 8.51,
+      "text": "watched icy"
+    },
+    {
+      "t0": 8.51,
+      "t1": 9.177,
+      "text": "icicles hang"
+    },
+    {
+      "t0": 9.177,
+      "t1": 9.626,
+      "text": "heavily from"
+    },
+    {
+      "t0": 9.626,
+      "t1": 10.939,
+      "text": "the launchpad."
+    },
+    {
+      "t0": 11.183,
+      "t1": 11.913,
+      "text": "NASA managers"
+    },
+    {
+      "t0": 11.913,
+      "t1": 12.445,
+      "text": "pushed ahead"
+    },
+    {
+      "t0": 12.445,
+      "t1": 12.612,
+      "text": "with the"
+    },
+    {
+      "t0": 12.612,
+      "t1": 13.165,
+      "text": "fatal morning"
+    },
+    {
+      "t0": 13.165,
+      "t1": 14.552,
+      "text": "launch anyway."
+    },
+    {
+      "t0": 14.791,
+      "t1": 15.167,
+      "text": "Millions of"
+    },
+    {
+      "t0": 15.167,
+      "t1": 15.605,
+      "text": "television"
+    },
+    {
+      "t0": 15.605,
+      "t1": 16.2,
+      "text": "viewers watched"
+    },
+    {
+      "t0": 16.2,
+      "t1": 16.858,
+      "text": "the spacecraft"
+    },
+    {
+      "t0": 16.858,
+      "t1": 18.014,
+      "text": "lift off."
+    },
+    {
+      "t0": 18.226,
+      "t1": 18.905,
+      "text": "Just 73"
+    },
+    {
+      "t0": 18.905,
+      "t1": 19.666,
+      "text": "seconds later"
+    },
+    {
+      "t0": 19.666,
+      "t1": 20.063,
+      "text": "the vehicle"
+    },
+    {
+      "t0": 20.063,
+      "t1": 20.564,
+      "text": "broke apart"
+    },
+    {
+      "t0": 20.564,
+      "t1": 21.783,
+      "text": "violently."
+    },
+    {
+      "t0": 22.006,
+      "t1": 22.382,
+      "text": "Bright white"
+    },
+    {
+      "t0": 22.382,
+      "t1": 22.873,
+      "text": "plumes filled"
+    },
+    {
+      "t0": 22.873,
+      "t1": 23.175,
+      "text": "the bright"
+    },
+    {
+      "t0": 23.175,
+      "t1": 23.634,
+      "text": "blue morning"
+    },
+    {
+      "t0": 23.634,
+      "t1": 24.645,
+      "text": "sky."
+    },
+    {
+      "t0": 24.87,
+      "t1": 25.475,
+      "text": "Hot gases"
+    },
+    {
+      "t0": 25.475,
+      "t1": 25.945,
+      "text": "escaped from"
+    },
+    {
+      "t0": 25.945,
+      "t1": 26.404,
+      "text": "a damaged"
+    },
+    {
+      "t0": 26.404,
+      "t1": 27.019,
+      "text": "booster rocket"
+    },
+    {
+      "t0": 27.019,
+      "t1": 28.03,
+      "text": "joint."
+    },
+    {
+      "t0": 28.253,
+      "t1": 28.577,
+      "text": "The main"
+    },
+    {
+      "t0": 28.577,
+      "t1": 29.14,
+      "text": "fuel tank"
+    },
+    {
+      "t0": 29.14,
+      "t1": 29.62,
+      "text": "ruptured in"
+    },
+    {
+      "t0": 29.62,
+      "t1": 30.059,
+      "text": "a massive"
+    },
+    {
+      "t0": 30.059,
+      "t1": 30.403,
+      "text": "fiery"
+    },
+    {
+      "t0": 30.403,
+      "t1": 31.685,
+      "text": "explosion."
+    },
+    {
+      "t0": 31.885,
+      "t1": 32.052,
+      "text": "But the"
+    },
+    {
+      "t0": 32.052,
+      "t1": 32.542,
+      "text": "worst part"
+    },
+    {
+      "t0": 32.542,
+      "t1": 32.845,
+      "text": "was yet"
+    },
+    {
+      "t0": 32.845,
+      "t1": 33.939,
+      "text": "to come."
+    },
+    {
+      "t0": 34.181,
+      "t1": 34.641,
+      "text": "Seven crew"
+    },
+    {
+      "t0": 34.641,
+      "t1": 35.069,
+      "text": "members"
+    },
+    {
+      "t0": 35.069,
+      "t1": 35.757,
+      "text": "tragically lost"
+    },
+    {
+      "t0": 35.757,
+      "t1": 36.279,
+      "text": "their lives"
+    },
+    {
+      "t0": 36.279,
+      "t1": 36.415,
+      "text": "in the"
+    },
+    {
+      "t0": 36.415,
+      "t1": 37.697,
+      "text": "disaster."
+    },
+    {
+      "t0": 37.921,
+      "t1": 38.63,
+      "text": "Rescue teams"
+    },
+    {
+      "t0": 38.63,
+      "t1": 39.256,
+      "text": "recovered heavy"
+    },
+    {
+      "t0": 39.256,
+      "t1": 39.726,
+      "text": "wreckage from"
+    },
+    {
+      "t0": 39.726,
+      "t1": 40.05,
+      "text": "the dark"
+    },
+    {
+      "t0": 40.05,
+      "t1": 41.081,
+      "text": "water."
+    },
+    {
+      "t0": 41.306,
+      "t1": 41.848,
+      "text": "Unluckily the"
+    },
+    {
+      "t0": 41.848,
+      "t1": 42.506,
+      "text": "rubber seals"
+    },
+    {
+      "t0": 42.506,
+      "t1": 42.829,
+      "text": "stiffened"
+    },
+    {
+      "t0": 42.829,
+      "t1": 43.341,
+      "text": "completely in"
+    },
+    {
+      "t0": 43.341,
+      "t1": 44.508,
+      "text": "the cold."
+    },
+    {
+      "t0": 44.752,
+      "t1": 45.055,
+      "text": "Luckily"
+    },
+    {
+      "t0": 45.055,
+      "t1": 45.649,
+      "text": "engineers now"
+    },
+    {
+      "t0": 45.649,
+      "t1": 46.244,
+      "text": "test rocket"
+    },
+    {
+      "t0": 46.244,
+      "t1": 46.537,
+      "text": "joints"
+    },
+    {
+      "t0": 46.537,
+      "t1": 46.881,
+      "text": "thoroughly"
+    },
+    {
+      "t0": 46.881,
+      "t1": 48.225,
+      "text": "before flights."
+    },
+    {
+      "t0": 48.452,
+      "t1": 48.953,
+      "text": "The disaster"
+    },
+    {
+      "t0": 48.953,
+      "t1": 49.297,
+      "text": "grounded the"
+    },
+    {
+      "t0": 49.297,
+      "t1": 49.903,
+      "text": "space shuttle"
+    },
+    {
+      "t0": 49.903,
+      "t1": 50.289,
+      "text": "fleet for"
+    },
+    {
+      "t0": 50.289,
+      "t1": 51.717,
+      "text": "32 months."
+    },
+    {
+      "t0": 51.933,
+      "t1": 52.204,
+      "text": "What's the"
+    },
+    {
+      "t0": 52.204,
+      "t1": 52.778,
+      "text": "weirdest fact"
+    },
+    {
+      "t0": 52.778,
+      "t1": 53.039,
+      "text": "you've heard"
+    },
+    {
+      "t0": 53.039,
+      "t1": 53.54,
+      "text": "today?"
+    },
+    {
+      "t0": 53.54,
+      "t1": 53.78,
+      "text": "Tell me"
+    },
+    {
+      "t0": 53.78,
+      "t1": 53.916,
+      "text": "in the"
+    },
+    {
+      "t0": 53.916,
+      "t1": 55.052,
+      "text": "comments."
+    }
+  ],
+  "words": [
+    {
+      "w": "How",
+      "t0": 0.438,
+      "t1": 0.563
+    },
+    {
+      "w": "could",
+      "t0": 0.563,
+      "t1": 0.688
+    },
+    {
+      "w": "frozen",
+      "t0": 0.688,
+      "t1": 1.064
+    },
+    {
+      "w": "rubber",
+      "t0": 1.064,
+      "t1": 1.346
+    },
+    {
+      "w": "seal",
+      "t0": 1.346,
+      "t1": 1.617
+    },
+    {
+      "w": "failure",
+      "t0": 1.617,
+      "t1": 1.982
+    },
+    {
+      "w": "destroy",
+      "t0": 1.982,
+      "t1": 2.327
+    },
+    {
+      "w": "a",
+      "t0": 2.327,
+      "t1": 2.389
+    },
+    {
+      "w": "flying",
+      "t0": 2.389,
+      "t1": 2.734
+    },
+    {
+      "w": "rocket?",
+      "t0": 2.734,
+      "t1": 3.527
+    },
+    {
+      "w": "It",
+      "t0": 4.028,
+      "t1": 4.132
+    },
+    {
+      "w": "happened",
+      "t0": 4.132,
+      "t1": 4.445
+    },
+    {
+      "w": "in",
+      "t0": 4.445,
+      "t1": 4.581
+    },
+    {
+      "w": "Florida",
+      "t0": 4.581,
+      "t1": 5.051
+    },
+    {
+      "w": "during",
+      "t0": 5.051,
+      "t1": 5.249
+    },
+    {
+      "w": "a",
+      "t0": 5.249,
+      "t1": 5.333
+    },
+    {
+      "w": "freezing",
+      "t0": 5.333,
+      "t1": 5.729
+    },
+    {
+      "w": "January",
+      "t0": 5.729,
+      "t1": 6.199
+    },
+    {
+      "w": "morning.",
+      "t0": 6.199,
+      "t1": 6.971
+    },
+    {
+      "w": "Engineers",
+      "t0": 7.475,
+      "t1": 7.924
+    },
+    {
+      "w": "watched",
+      "t0": 7.924,
+      "t1": 8.258
+    },
+    {
+      "w": "icy",
+      "t0": 8.258,
+      "t1": 8.54
+    },
+    {
+      "w": "icicles",
+      "t0": 8.54,
+      "t1": 8.978
+    },
+    {
+      "w": "hang",
+      "t0": 8.978,
+      "t1": 9.207
+    },
+    {
+      "w": "heavily",
+      "t0": 9.207,
+      "t1": 9.541
+    },
+    {
+      "w": "from",
+      "t0": 9.541,
+      "t1": 9.656
+    },
+    {
+      "w": "the",
+      "t0": 9.656,
+      "t1": 9.729
+    },
+    {
+      "w": "launchpad.",
+      "t0": 9.729,
+      "t1": 10.689
+    },
+    {
+      "w": "NASA",
+      "t0": 11.213,
+      "t1": 11.505
+    },
+    {
+      "w": "managers",
+      "t0": 11.505,
+      "t1": 11.943
+    },
+    {
+      "w": "pushed",
+      "t0": 11.943,
+      "t1": 12.173
+    },
+    {
+      "w": "ahead",
+      "t0": 12.173,
+      "t1": 12.475
+    },
+    {
+      "w": "with",
+      "t0": 12.475,
+      "t1": 12.559
+    },
+    {
+      "w": "the",
+      "t0": 12.559,
+      "t1": 12.642
+    },
+    {
+      "w": "fatal",
+      "t0": 12.642,
+      "t1": 12.924
+    },
+    {
+      "w": "morning",
+      "t0": 12.924,
+      "t1": 13.195
+    },
+    {
+      "w": "launch",
+      "t0": 13.195,
+      "t1": 13.467
+    },
+    {
+      "w": "anyway.",
+      "t0": 13.467,
+      "t1": 14.302
+    },
+    {
+      "w": "Millions",
+      "t0": 14.821,
+      "t1": 15.124
+    },
+    {
+      "w": "of",
+      "t0": 15.124,
+      "t1": 15.197
+    },
+    {
+      "w": "television",
+      "t0": 15.197,
+      "t1": 15.635
+    },
+    {
+      "w": "viewers",
+      "t0": 15.635,
+      "t1": 15.959
+    },
+    {
+      "w": "watched",
+      "t0": 15.959,
+      "t1": 16.23
+    },
+    {
+      "w": "the",
+      "t0": 16.23,
+      "t1": 16.303
+    },
+    {
+      "w": "spacecraft",
+      "t0": 16.303,
+      "t1": 16.888
+    },
+    {
+      "w": "lift",
+      "t0": 16.888,
+      "t1": 17.097
+    },
+    {
+      "w": "off.",
+      "t0": 17.097,
+      "t1": 17.764
+    },
+    {
+      "w": "Just",
+      "t0": 18.256,
+      "t1": 18.444
+    },
+    {
+      "w": "73",
+      "t0": 18.444,
+      "t1": 18.935
+    },
+    {
+      "w": "seconds",
+      "t0": 18.935,
+      "t1": 19.373
+    },
+    {
+      "w": "later",
+      "t0": 19.373,
+      "t1": 19.696
+    },
+    {
+      "w": "the",
+      "t0": 19.696,
+      "t1": 19.78
+    },
+    {
+      "w": "vehicle",
+      "t0": 19.78,
+      "t1": 20.093
+    },
+    {
+      "w": "broke",
+      "t0": 20.093,
+      "t1": 20.291
+    },
+    {
+      "w": "apart",
+      "t0": 20.291,
+      "t1": 20.594
+    },
+    {
+      "w": "violently.",
+      "t0": 20.594,
+      "t1": 21.533
+    },
+    {
+      "w": "Bright",
+      "t0": 22.036,
+      "t1": 22.224
+    },
+    {
+      "w": "white",
+      "t0": 22.224,
+      "t1": 22.412
+    },
+    {
+      "w": "plumes",
+      "t0": 22.412,
+      "t1": 22.725
+    },
+    {
+      "w": "filled",
+      "t0": 22.725,
+      "t1": 22.903
+    },
+    {
+      "w": "the",
+      "t0": 22.903,
+      "t1": 22.976
+    },
+    {
+      "w": "bright",
+      "t0": 22.976,
+      "t1": 23.205
+    },
+    {
+      "w": "blue",
+      "t0": 23.205,
+      "t1": 23.393
+    },
+    {
+      "w": "morning",
+      "t0": 23.393,
+      "t1": 23.664
+    },
+    {
+      "w": "sky.",
+      "t0": 23.664,
+      "t1": 24.395
+    },
+    {
+      "w": "Hot",
+      "t0": 24.9,
+      "t1": 25.108
+    },
+    {
+      "w": "gases",
+      "t0": 25.108,
+      "t1": 25.505
+    },
+    {
+      "w": "escaped",
+      "t0": 25.505,
+      "t1": 25.87
+    },
+    {
+      "w": "from",
+      "t0": 25.87,
+      "t1": 25.975
+    },
+    {
+      "w": "a",
+      "t0": 25.975,
+      "t1": 26.027
+    },
+    {
+      "w": "damaged",
+      "t0": 26.027,
+      "t1": 26.434
+    },
+    {
+      "w": "booster",
+      "t0": 26.434,
+      "t1": 26.757
+    },
+    {
+      "w": "rocket",
+      "t0": 26.757,
+      "t1": 27.049
+    },
+    {
+      "w": "joint.",
+      "t0": 27.049,
+      "t1": 27.78
+    },
+    {
+      "w": "The",
+      "t0": 28.283,
+      "t1": 28.346
+    },
+    {
+      "w": "main",
+      "t0": 28.346,
+      "t1": 28.607
+    },
+    {
+      "w": "fuel",
+      "t0": 28.607,
+      "t1": 28.889
+    },
+    {
+      "w": "tank",
+      "t0": 28.889,
+      "t1": 29.17
+    },
+    {
+      "w": "ruptured",
+      "t0": 29.17,
+      "t1": 29.577
+    },
+    {
+      "w": "in",
+      "t0": 29.577,
+      "t1": 29.65
+    },
+    {
+      "w": "a",
+      "t0": 29.65,
+      "t1": 29.703
+    },
+    {
+      "w": "massive",
+      "t0": 29.703,
+      "t1": 30.089
+    },
+    {
+      "w": "fiery",
+      "t0": 30.089,
+      "t1": 30.433
+    },
+    {
+      "w": "explosion.",
+      "t0": 30.433,
+      "t1": 31.435
+    },
+    {
+      "w": "But",
+      "t0": 31.915,
+      "t1": 32.008
+    },
+    {
+      "w": "the",
+      "t0": 32.008,
+      "t1": 32.082
+    },
+    {
+      "w": "worst",
+      "t0": 32.082,
+      "t1": 32.332
+    },
+    {
+      "w": "part",
+      "t0": 32.332,
+      "t1": 32.572
+    },
+    {
+      "w": "was",
+      "t0": 32.572,
+      "t1": 32.708
+    },
+    {
+      "w": "yet",
+      "t0": 32.708,
+      "t1": 32.875
+    },
+    {
+      "w": "to",
+      "t0": 32.875,
+      "t1": 32.979
+    },
+    {
+      "w": "come.",
+      "t0": 32.979,
+      "t1": 33.689
+    },
+    {
+      "w": "Seven",
+      "t0": 34.211,
+      "t1": 34.483
+    },
+    {
+      "w": "crew",
+      "t0": 34.483,
+      "t1": 34.671
+    },
+    {
+      "w": "members",
+      "t0": 34.671,
+      "t1": 35.099
+    },
+    {
+      "w": "tragically",
+      "t0": 35.099,
+      "t1": 35.526
+    },
+    {
+      "w": "lost",
+      "t0": 35.526,
+      "t1": 35.787
+    },
+    {
+      "w": "their",
+      "t0": 35.787,
+      "t1": 35.944
+    },
+    {
+      "w": "lives",
+      "t0": 35.944,
+      "t1": 36.309
+    },
+    {
+      "w": "in",
+      "t0": 36.309,
+      "t1": 36.372
+    },
+    {
+      "w": "the",
+      "t0": 36.372,
+      "t1": 36.445
+    },
+    {
+      "w": "disaster.",
+      "t0": 36.445,
+      "t1": 37.447
+    },
+    {
+      "w": "Rescue",
+      "t0": 37.951,
+      "t1": 38.295
+    },
+    {
+      "w": "teams",
+      "t0": 38.295,
+      "t1": 38.66
+    },
+    {
+      "w": "recovered",
+      "t0": 38.66,
+      "t1": 39.057
+    },
+    {
+      "w": "heavy",
+      "t0": 39.057,
+      "t1": 39.286
+    },
+    {
+      "w": "wreckage",
+      "t0": 39.286,
+      "t1": 39.641
+    },
+    {
+      "w": "from",
+      "t0": 39.641,
+      "t1": 39.756
+    },
+    {
+      "w": "the",
+      "t0": 39.756,
+      "t1": 39.829
+    },
+    {
+      "w": "dark",
+      "t0": 39.829,
+      "t1": 40.08
+    },
+    {
+      "w": "water.",
+      "t0": 40.08,
+      "t1": 40.831
+    },
+    {
+      "w": "Unluckily",
+      "t0": 41.336,
+      "t1": 41.795
+    },
+    {
+      "w": "the",
+      "t0": 41.795,
+      "t1": 41.878
+    },
+    {
+      "w": "rubber",
+      "t0": 41.878,
+      "t1": 42.16
+    },
+    {
+      "w": "seals",
+      "t0": 42.16,
+      "t1": 42.536
+    },
+    {
+      "w": "stiffened",
+      "t0": 42.536,
+      "t1": 42.859
+    },
+    {
+      "w": "completely",
+      "t0": 42.859,
+      "t1": 43.308
+    },
+    {
+      "w": "in",
+      "t0": 43.308,
+      "t1": 43.371
+    },
+    {
+      "w": "the",
+      "t0": 43.371,
+      "t1": 43.444
+    },
+    {
+      "w": "cold.",
+      "t0": 43.444,
+      "t1": 44.258
+    },
+    {
+      "w": "Luckily",
+      "t0": 44.782,
+      "t1": 45.085
+    },
+    {
+      "w": "engineers",
+      "t0": 45.085,
+      "t1": 45.512
+    },
+    {
+      "w": "now",
+      "t0": 45.512,
+      "t1": 45.679
+    },
+    {
+      "w": "test",
+      "t0": 45.679,
+      "t1": 45.909
+    },
+    {
+      "w": "rocket",
+      "t0": 45.909,
+      "t1": 46.274
+    },
+    {
+      "w": "joints",
+      "t0": 46.274,
+      "t1": 46.567
+    },
+    {
+      "w": "thoroughly",
+      "t0": 46.567,
+      "t1": 46.911
+    },
+    {
+      "w": "before",
+      "t0": 46.911,
+      "t1": 47.214
+    },
+    {
+      "w": "flights.",
+      "t0": 47.214,
+      "t1": 47.975
+    },
+    {
+      "w": "The",
+      "t0": 48.482,
+      "t1": 48.534
+    },
+    {
+      "w": "disaster",
+      "t0": 48.534,
+      "t1": 48.983
+    },
+    {
+      "w": "grounded",
+      "t0": 48.983,
+      "t1": 49.244
+    },
+    {
+      "w": "the",
+      "t0": 49.244,
+      "t1": 49.327
+    },
+    {
+      "w": "space",
+      "t0": 49.327,
+      "t1": 49.661
+    },
+    {
+      "w": "shuttle",
+      "t0": 49.661,
+      "t1": 49.933
+    },
+    {
+      "w": "fleet",
+      "t0": 49.933,
+      "t1": 50.193
+    },
+    {
+      "w": "for",
+      "t0": 50.193,
+      "t1": 50.319
+    },
+    {
+      "w": "32",
+      "t0": 50.319,
+      "t1": 50.736
+    },
+    {
+      "w": "months.",
+      "t0": 50.736,
+      "t1": 51.467
+    },
+    {
+      "w": "What's",
+      "t0": 51.963,
+      "t1": 52.13
+    },
+    {
+      "w": "the",
+      "t0": 52.13,
+      "t1": 52.234
+    },
+    {
+      "w": "weirdest",
+      "t0": 52.234,
+      "t1": 52.568
+    },
+    {
+      "w": "fact",
+      "t0": 52.568,
+      "t1": 52.808
+    },
+    {
+      "w": "you've",
+      "t0": 52.808,
+      "t1": 52.892
+    },
+    {
+      "w": "heard",
+      "t0": 52.892,
+      "t1": 53.069
+    },
+    {
+      "w": "today?",
+      "t0": 53.069,
+      "t1": 53.57
+    },
+    {
+      "w": "Tell",
+      "t0": 53.57,
+      "t1": 53.727
+    },
+    {
+      "w": "me",
+      "t0": 53.727,
+      "t1": 53.81
+    },
+    {
+      "w": "in",
+      "t0": 53.81,
+      "t1": 53.873
+    },
+    {
+      "w": "the",
+      "t0": 53.873,
+      "t1": 53.946
+    },
+    {
+      "w": "comments.",
+      "t0": 53.946,
+      "t1": 54.802
+    }
+  ],
+  "duration": 55.666666666666664
+}

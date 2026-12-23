@@ -1,0 +1,32 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Challenger Disaster and Cold Weather",
+  "description": "An original narration of the 1986 Challenger space shuttle disaster focusing on cold weather effects and rubber O-rings. It follows strict historical facts within a 55-second vertical video format.\n\nDeadly Disasters - Part 5\nWhat's the weirdest fact you've heard today? Tell me in the comments.\n\nSources: Presidential Commission on the Space Shuttle Challenger Accident Report; NASA historical archives",
+  "hashtags": [
+    "#history",
+    "#space",
+    "#science",
+    "#nasa"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 36.04,
+    "audio_mean_db": -17.1,
+    "caption_frames": "21/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Challenger O-rings and cold weather, 1986",
+  "series": "Deadly Disasters",
+  "part": 5,
+  "cta": "weird",
+  "folder": "omar_shorts/published/2026-12-23_challenger-disaster-and-cold-weather",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261223-125/video.mp4"
+}
