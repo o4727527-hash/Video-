@@ -1,0 +1,65 @@
+{
+  "title": "The Dyatlov Pass Mystery: What Really Happened in 1959?",
+  "description": "In 1959, nine experienced hikers died under bizarre and unexplained circumstances in the Ural Mountains. Examine the facts of the historic Dyatlov Pass incident.",
+  "tags": [
+    "dyatlov pass",
+    "mystery",
+    "ural mountains",
+    "1959",
+    "unsolved history",
+    "documentary",
+    "true mystery"
+  ],
+  "hook": "In 1959, nine experienced hikers died under bizarre and unexplained circumstances in the Ural Mountains, leaving behind a ruined tent and questions that endure to this day.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Expedition Begins",
+      "summary": "Introduction to Igor Dyatlov and his team of experienced hikers setting out into the remote Ural Mountains in deep winter.",
+      "duration_s": 70,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Silence on the Trail",
+      "summary": "The timeline of the trek, missed check-in dates, and the growing concern that prompts a massive search operation.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "The Grisly Discovery",
+      "summary": "Search parties locate the abandoned tent on Kholat Syakhl, ripped open from the inside and pointing toward a hasty evacuation.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 4,
+      "title": "Bodies in the Snow",
+      "summary": "The sequential discovery of the nine bodies scattered across the slope and in a ravine, showing strange signs of trauma and exposure.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 5,
+      "title": "Initial Investigations and Odd Details",
+      "summary": "Soviet investigators record missing equipment, unexplained radiation traces on clothing, and conflicting autopsy results.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "The Climax: Natural Forces or Unknowns",
+      "summary": "Evaluating leading scientific theories, from slab avalanches and katabatic winds to extreme environmental disorientation.",
+      "duration_s": 100,
+      "mood": "epic"
+    },
+    {
+      "beat": 7,
+      "title": "Closing Takeaway",
+      "summary": "Reflecting on why the Dyatlov Pass incident remains one of history's most compelling and enduring wilderness mysteries.",
+      "duration_s": 80,
+      "mood": "epic"
+    }
+  ]
+}

@@ -1,39 +1,37 @@
 {
-  "kind": "reels",
+  "kind": "long",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of the Carrol A. Deering in 1921",
+      "topic": "The Mystery of the Dyatlov Pass Incident",
       "category": "mysteries",
-      "hook": "A fully intact American cargo ship was found stranded on a notorious North Carolina shoal with every single crew member vanished.",
-      "why_interesting": "The ship's strange navigation path, the missing logbooks, and the eerie timing of other vessels disappearing in the same region create a compelling maritime enigma without simple answers."
+      "hook": "In 1959, nine experienced hikers died under bizarre and unexplained circumstances in the Ural Mountains.",
+      "why_interesting": "The combination of slashed tents from the inside, missing winter clothing, and inexplicable high levels of radiation on their belongings has baffled investigators and scientists for decades."
     },
     "outline": {
-      "title": "The Ghost Ship of Diamond Shoals: The Carrol A. Deering Mystery",
+      "title": "The Dyatlov Pass Mystery: What Really Happened in 1959?",
       "tags": [
-        "carrol a deering",
-        "ghost ship",
-        "unsolved mysteries",
-        "maritime history",
-        "diamond shoals",
-        "1921 disappearance",
-        "nautical mystery",
-        "vynix factory"
+        "dyatlov pass",
+        "mystery",
+        "ural mountains",
+        "1959",
+        "unsolved history",
+        "documentary",
+        "true mystery"
       ]
     },
     "script": {
-      "words": 748,
-      "segments": 3
+      "words": 924,
+      "segments": 7
     },
-    "scenes": 8,
+    "scenes": 17,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 150.1
+      "duration_s": 295.64
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
-  "caption_cues": 0
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
 }
