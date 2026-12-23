@@ -1,0 +1,732 @@
+{
+  "title": "The Case of the Vanishing Judge",
+  "description": "A true story about a judge who vanished, leaving his courtroom empty and the town in chaos.",
+  "hashtags": [
+    "#crime",
+    "#justice",
+    "#history"
+  ],
+  "cast": [
+    {
+      "id": "judge",
+      "color": "#2E4A9E",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "suspect",
+      "color": "#E0AD01",
+      "hat": "beanie",
+      "prop": "box"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1600s England, a judge vanished without a trace.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "suspect",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His courtroom was left empty, and the townspeople were in a panic.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The townspeople were in a state of confusion and fear.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "suspect",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The judge's wife discovered a box, and the identity of the suspect was revealed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "suspect",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The suspect, who had switched places with the judge, was sentenced to death and executed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "annoyed"
+        },
+        {
+          "id": "suspect",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The suspect, who had switched places with the judge, was hiding inside the wooden box he used to pose as a commoner, avoiding suspicion. The judge had left behind a series of clues, making it difficult for anyone to deduce his true identity. The townspeople, including the judge's wife, were skeptical and nervous, fearing the worst.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "suspicious"
+        },
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "suspicious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The judge's wife discovered the box, and the identity of the suspect was revealed. The suspect, who had switched places with the judge, was sentenced to death and executed. The townspeople pardoned the suspect after Sarah's testimony.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "disappointed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The suspect was sentenced to death and executed, but the town pardoned him after Sarah's testimony. The townspeople were in a state of confusion and fear. The judge's wife discovered a box, and the identity of the suspect was revealed. The suspect, who had switched places with the judge, was sentenced to death and executed. The townspeople pardoned the suspect after Sarah's testimony.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "disappointed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The suspect was sentenced to death and executed, but the town pardoned him after Sarah's testimony. The townspeople were in a state of confusion and fear. The judge's wife discovered a box, and the identity of the suspect was revealed. The suspect, who had switched places with the judge, was sentenced to death and executed. The townspeople pardoned the suspect after Sarah's testimony.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "disappointed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Sarah approached the suspect, her eyes filled with determination, and confessed to being the true witness all along.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "disappointed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The suspect, realizing the gravity of what he had done, confessed to the crime, apologizing profusely to the townspeople.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "disappointed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A grand jury was called to determine the suspect's guilt, and after deliberation, he was found innocent.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "disappointed"
+        },
+        {
+          "id": "suspect",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The townspeople were filled with relief as the town's reputation was saved from further damage.",
+      "world": "city_day",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The suspect, realizing the gravity of what he had done, confessed to the crime, apologizing profusely to the townspeople.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "relieved"
+        },
+        {
+          "id": "judge",
+          "action": "celebrate",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "text": "The townspeople were filled with relief as the town's reputation was saved from further damage."
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The judge was sentenced to death and executed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "judge",
+          "action": "turn_to",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        },
+        {
+          "id": "suspect",
+          "action": "fall",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "However, the townspeople, filled with remorse, pardoned him due to Sarah's testimony.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "judge",
+          "action": "turn_to",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "suspect",
+          "action": "sit",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The young girl, Sarah, had been a witness to the disappearance and the subsequent events, providing crucial evidence that led to the suspect's conviction and eventual pardon.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "suspect",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "text": "The judge was sentenced to death and executed."
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}
