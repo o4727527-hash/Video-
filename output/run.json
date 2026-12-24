@@ -1,38 +1,39 @@
 {
-  "kind": "long",
+  "kind": "reels",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of the RMS Pacific in 1856",
+      "topic": "The Disappearance of Malaysia Airlines Flight 370",
       "category": "mysteries",
-      "hook": "In 1856, the world's most luxurious passenger ship vanished into the Atlantic, leaving behind only a message in a bottle.",
-      "why_interesting": "The luxury steamship was the pride of the Collins Line and held the speed record across the Atlantic before it disappeared completely without a trace, creating one of maritime history's most enduring puzzles."
+      "hook": "In 2014, a massive commercial airliner carrying 239 people vanished from civilian radar without a single distress call.",
+      "why_interesting": "It remains one of the greatest aviation mysteries in modern history, sparking unprecedented international search efforts and enduring theories about its final moments."
     },
     "outline": {
-      "title": "The Ghost Ship of 1856: The Disappearance of the RMS Pacific",
+      "title": "The Mystery of Flight 370: Ten Years Later",
       "tags": [
-        "rms pacific",
-        "shipwreck",
-        "maritime mystery",
-        "1856",
-        "atlantic ocean",
-        "history documentary",
+        "mh370",
+        "aviation mysteries",
+        "malaysia airlines",
+        "documentary",
         "unsolved mysteries",
-        "lost at sea"
+        "flight 370",
+        "history",
+        "search and rescue"
       ]
     },
     "script": {
-      "words": 876,
+      "words": 654,
       "segments": 3
     },
-    "scenes": 12,
+    "scenes": 8,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 302.1
+      "duration_s": 117.8
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
+  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
+  "caption_cues": 0
 }

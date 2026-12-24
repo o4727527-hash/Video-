@@ -1,20 +1,20 @@
 {
-  "title": "The Mystery of the Beecher Island Battle: 50 Scouts vs 700 Warriors — Short",
-  "description": "In 1868, fifty frontier scouts made a desperate stand against hundreds of Cheyenne warriors on a tiny sandbar. Discover the gripping true story of survival.",
+  "title": "The Mystery of Flight 370: Ten Years Later — Short",
+  "description": "In 2014, Malaysia Airlines Flight 370 vanished without a trace. We examine the timeline, the radar data, and the enduring search for answers.",
   "tags": [
-    "beecher island battle",
-    "american history",
-    "indian wars",
-    "frontier scouts",
-    "wild west",
-    "history documentary",
-    "1868 history",
-    "cheyenne"
+    "mh370",
+    "aviation mysteries",
+    "malaysia airlines",
+    "documentary",
+    "unsolved mysteries",
+    "flight 370",
+    "history",
+    "search and rescue"
   ],
   "topic": {
-    "topic": "The Mystery of the Beecher Island Battle",
-    "category": "history",
-    "hook": "In 1868, fifty frontier scouts faced nearly seven hundred Cheyenne warriors on a tiny sandbar.",
-    "why_interesting": "This harrowing nine-day siege tests human endurance and provides a stark look at the violent conflicts of the American frontier."
+    "topic": "The Disappearance of Malaysia Airlines Flight 370",
+    "category": "mysteries",
+    "hook": "In 2014, a massive commercial airliner carrying 239 people vanished from civilian radar without a single distress call.",
+    "why_interesting": "It remains one of the greatest aviation mysteries in modern history, sparking unprecedented international search efforts and enduring theories about its final moments."
   }
 }

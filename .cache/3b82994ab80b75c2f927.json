@@ -1,0 +1,73 @@
+{
+  "title": "The Mystery of Flight 370: Ten Years Later",
+  "description": "In 2014, Malaysia Airlines Flight 370 vanished without a trace. We examine the timeline, the radar data, and the enduring search for answers.",
+  "tags": [
+    "mh370",
+    "aviation mysteries",
+    "malaysia airlines",
+    "documentary",
+    "unsolved mysteries",
+    "flight 370",
+    "history",
+    "search and rescue"
+  ],
+  "hook": "In 2014, a massive commercial airliner carrying 239 people vanished from civilian radar without a single distress call.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Departure",
+      "summary": "Setting the scene on March 8, 2014, as Flight 370 takes off from Kuala Lumpur bound for Beijing under routine conditions.",
+      "duration_s": 70,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Sudden Silence",
+      "summary": "The aircraft loses contact with air traffic control over the South China Sea and its transponder goes dark.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Military Radar Tracking",
+      "summary": "Malaysian military radar picks up an unidentified return showing the plane making an unexpected sharp turn westward across the Malay Peninsula.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "Inmarsat and the Ping Rings",
+      "summary": "Automated satellite communications reveal faint hourly pings, suggesting the aircraft flew for hours into the remote southern Indian Ocean.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "The Global Search Effort",
+      "summary": "An unprecedented multinational underwater and surface search effort is launched across thousands of square kilometers of unforgiving ocean.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 6,
+      "title": "Debris on Distant Shores",
+      "summary": "Years later, confirmed and suspected pieces of flaperons and fuselage wash up on beaches across the Indian Ocean coastline.",
+      "duration_s": 80,
+      "mood": "sad"
+    },
+    {
+      "beat": 7,
+      "title": "The Final Hours",
+      "summary": "Analyzing the most credible fuel depletion scenarios and the physics of the final descent into the ocean depths.",
+      "duration_s": 60,
+      "mood": "epic"
+    },
+    {
+      "beat": 8,
+      "title": "Closing Takeaway",
+      "summary": "Reflecting on the families left behind, aviation safety reforms, and the haunting reality that major mysteries can still persist in the modern world.",
+      "duration_s": 40,
+      "mood": "sad"
+    }
+  ]
+}

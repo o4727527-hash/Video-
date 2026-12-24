@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Disappearance",
+      "body_text": "March 8, 2014\nA plane vanishes into the night.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "March eighth, twenty fourteen. A modern commercial airliner takes off into the night sky, bound for Beijing. Hours later, it vanishes. No distress call. No warning. Simply gone."
+    },
+    {
+      "index": 1,
+      "heading": "An Unsolved Mystery",
+      "body_text": "One of aviation's\ngreatest mysteries.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "Ten years have passed, yet one of the greatest aviation mysteries of our time remains unsolved. How does a massive Boeing triple seven simply disappear from the modern world?"
+    },
+    {
+      "index": 2,
+      "heading": "Departure",
+      "body_text": "Kuala Lumpur\n227 passengers, 12 crew.",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "Malaysia Airlines Flight 370 pushed back from the gate at Kuala Lumpur International Airport shortly after midnight. On board were two hundred and twenty-seven passengers and twelve crew members."
+    },
+    {
+      "index": 3,
+      "heading": "Normal Operations",
+      "body_text": "Clear conditions\nRoutine flight path.",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "Captain Zaharie Ahmad Shah was an experienced veteran with decades of service. First officer Fariq Abdul Hamid was completing his final training flights. Conditions were clear, and the flight plan was routine."
+    },
+    {
+      "index": 4,
+      "heading": "Last Contact",
+      "body_text": "Approaching Vietnam\nCommunication cuts off.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "At twelve-forty-one local time, the aircraft lifted off smoothly. For the first thirty-eight minutes, communication was normal. As the plane approached Vietnamese airspace over the South China Sea, air control lost contact."
+    },
+    {
+      "index": 5,
+      "heading": "The Final Hours",
+      "body_text": "Satellite data reveals\na grim trajectory.",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "Piecing together the final hours reveals a grim trajectory. Based on the satellite communication data and fuel calculations, the aircraft likely flew until its fuel tanks were completely exhausted."
+    },
+    {
+      "index": 6,
+      "heading": "Descent",
+      "body_text": "Engines flame out\nRapid descent into the ocean.",
+      "mood": "sad",
+      "duration_s": 10,
+      "narration": "Without power, the engines flamed out, initiating a rapid descent into the ocean depths. The exact physics of that final descent remain a subject of technical debate among aviation experts."
+    },
+    {
+      "index": 7,
+      "heading": "Enduring Absence",
+      "body_text": "Ten years later\nFamilies search for closure.",
+      "mood": "sad",
+      "duration_s": 10,
+      "narration": "Ten years later, the human cost remains profound. Families of the passengers and crew live with an enduring absence, searching for closure that standard investigations have yet to provide."
+    }
+  ]
+}
