@@ -3,31 +3,32 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Mystery of the Dyatlov Pass Incident",
+      "topic": "The Disappearance of the RMS Pacific in 1856",
       "category": "mysteries",
-      "hook": "In 1959, nine experienced hikers died under bizarre and unexplained circumstances in the Ural Mountains.",
-      "why_interesting": "The combination of slashed tents from the inside, missing winter clothing, and inexplicable high levels of radiation on their belongings has baffled investigators and scientists for decades."
+      "hook": "In 1856, the world's most luxurious passenger ship vanished into the Atlantic, leaving behind only a message in a bottle.",
+      "why_interesting": "The luxury steamship was the pride of the Collins Line and held the speed record across the Atlantic before it disappeared completely without a trace, creating one of maritime history's most enduring puzzles."
     },
     "outline": {
-      "title": "The Dyatlov Pass Mystery: What Really Happened in 1959?",
+      "title": "The Ghost Ship of 1856: The Disappearance of the RMS Pacific",
       "tags": [
-        "dyatlov pass",
-        "mystery",
-        "ural mountains",
-        "1959",
-        "unsolved history",
-        "documentary",
-        "true mystery"
+        "rms pacific",
+        "shipwreck",
+        "maritime mystery",
+        "1856",
+        "atlantic ocean",
+        "history documentary",
+        "unsolved mysteries",
+        "lost at sea"
       ]
     },
     "script": {
-      "words": 924,
-      "segments": 7
+      "words": 876,
+      "segments": 3
     },
-    "scenes": 17,
+    "scenes": 12,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 295.64
+      "duration_s": 302.1
     }
   },
   "errors": [],

@@ -1,0 +1,100 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Pride of the Atlantic",
+      "body_text": "A magnificent vessel vanishes into thin air.",
+      "mood": "epic",
+      "duration_s": 35,
+      "narration": "Imagine a luxury vessel so magnificent, so technologically advanced, that it is hailed as the undisputed monarch of the North Atlantic. Passengers booked passage months in advance. Wealthy industrialists, diplomats, and families trusted their lives to its iron hull. Yet, in the bitter winter of eighteen fifty-six, this crowning achievement of the Collins Line simply vanished into thin air. No distress signals. No floating wreckage. No survivors to tell the tale. Today, we journey back to uncover the haunting disappearance of the RMS Pacific, one of the greatest and most enduring maritime mysteries in human history."
+    },
+    {
+      "index": 1,
+      "heading": "Corporate Rivalry",
+      "body_text": "The fierce battle for the Blue Riband.",
+      "mood": "tense",
+      "duration_s": 40,
+      "narration": "In the mid-nineteenth century, transatlantic travel was a high-stakes arena dominated by fierce corporate rivalry. The Collins Line, backed by American mail subsidies, locked horns with the British Cunard Line in a relentless battle for maritime supremacy. The ultimate prize was the Blue Riband, an informal accolade awarded to the passenger liner that crossed the Atlantic Ocean in the shortest possible time."
+    },
+    {
+      "index": 2,
+      "heading": "Floating Palace",
+      "body_text": "Built to conquer the ocean.",
+      "mood": "epic",
+      "duration_s": 35,
+      "narration": "Launched in eighteen forty-nine, the RMS Pacific was built to crush the competition. Measuring nearly three hundred feet in length with powerful side-lever steam engines, she was a floating palace of mahogany, velvet, and gold leaf. She was designed not just to cross the ocean, but to conquer it."
+    },
+    {
+      "index": 3,
+      "heading": "The Final Departure",
+      "body_text": "January 23, 1856: Liverpool to New York.",
+      "mood": "tense",
+      "duration_s": 45,
+      "narration": "On January twenty-third, eighteen fifty-six, the Pacific cast off from Liverpool on what was supposed to be a routine winter crossing to New York. Aboard were around one hundred and forty-one passengers and a dedicated crew. Among them were wealthy elites, prominent business figures, and crucial mail packets bound for America. In command was Captain William Nye, a veteran mariner with a reputation for pushing his ships hard to meet tight schedules."
+    },
+    {
+      "index": 4,
+      "heading": "Into the Abyss",
+      "body_text": "Gale-force winds and Arctic ice fields.",
+      "mood": "tense",
+      "duration_s": 45,
+      "narration": "As the massive paddle steamer cleared the Mersey and slipped out into the open sea, few realized the grave peril awaiting them in the freezing abyss of the North Atlantic. The winter of eighteen fifty-six was exceptionally brutal. Gale-force winds lashed the eastern seaboard and mid-Atlantic routes, while massive Arctic ice fields drifted unusually far south. Ships battling these waters faced treacherous sheets of black ice and hidden mountain ranges of frozen salt water."
+    },
+    {
+      "index": 5,
+      "heading": "Relentless Pressure",
+      "body_text": "Captain Nye pushes forward against the elements.",
+      "mood": "tense",
+      "duration_s": 40,
+      "narration": "For a steamship relying on wooden paddle boxes and iron reinforcement, this environment was a relentless pressure test. Captain Nye pushed the Pacific forward, eager to maintain his timetable despite the worsening elements. Days blurred into a relentless cycle of howling winds, freezing spray, and towering waves."
+    },
+    {
+      "index": 6,
+      "heading": "A Deafening Silence",
+      "body_text": "Weeks bleed into months with no word.",
+      "mood": "sad",
+      "duration_s": 45,
+      "narration": "Weeks bled into months, yet the Pacific never appeared in New York Harbor. At first, shipping agents and families assumed the ship was merely delayed by heavy gales or mechanical engine trouble. Steamships of that era frequently broke shafts or ran low on coal during fierce winter storms. But as February gave way to March, anxiety curdled into stark terror."
+    },
+    {
+      "index": 7,
+      "heading": "Frantic Inquiries",
+      "body_text": "Telegraph wires buzz with worry.",
+      "mood": "sad",
+      "duration_s": 40,
+      "narration": "Telegraph wires buzzed with frantic inquiries from worried relatives. Newspapers across America and Europe published anxious front-page updates, asking the unthinkable question: Where is the Pacific? The silence from the mid-Atlantic was deafening, and the realization began to set in that something catastrophic had occurred far beyond the reach of help."
+    },
+    {
+      "index": 8,
+      "heading": "The Search Begins",
+      "body_text": "Primitive technology hinders rescue efforts.",
+      "mood": "tense",
+      "duration_s": 40,
+      "narration": "Maritime authorities and shipping companies launched early rescue and search efforts, though they were severely hampered by the primitive communication and tracking technologies of the era. Ships scouring the likely routes found nothing. Weeks of fruitless searching yielded no answers."
+    },
+    {
+      "index": 9,
+      "heading": "Grim Hypotheses",
+      "body_text": "Rogue waves, explosions, or ice?",
+      "mood": "tense",
+      "duration_s": 45,
+      "narration": "As time dragged on, maritime experts began formulating grim hypotheses. Did the massive paddle boxes take a fatal blow from a rogue wave? Did a catastrophic boiler explosion rip the ship apart in the dead of night? Or did the Pacific collide with an unseen mountain of ice, plunging to the ocean floor in a matter of minutes?"
+    },
+    {
+      "index": 10,
+      "heading": "A Bottle in the Dark",
+      "body_text": "A chilling message washes ashore.",
+      "mood": "sad",
+      "duration_s": 40,
+      "narration": "Years after the disaster, a chilling piece of evidence surfaced that reignited the mystery. A bottle washed ashore on the coast of the Orkney Islands, containing a desperate handwritten note signed by a passenger named William Graham. The message claimed the Pacific had struck an iceberg and was rapidly filling with icy water, doomed in the freezing dark."
+    },
+    {
+      "index": 11,
+      "heading": "The Enduring Secret",
+      "body_text": "An untouchable monument swallowed by the sea.",
+      "mood": "epic",
+      "duration_s": 40,
+      "narration": "While historians have debated the authenticity of the note for generations, it captures the terrifying reality of what likely occurred in those final moments. Whether through ice, structural failure, or violent seas, the Pacific met a swift and merciless end. Today, the RMS Pacific rests somewhere in the dark, silent depths of the Atlantic, an untouchable monument to human ambition swallowed by the sea. It remains a stark reminder of the ocean's unforgiving power, and a ghost ship that refuses to give up its secrets."
+    }
+  ]
+}

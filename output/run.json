@@ -1,39 +1,38 @@
 {
-  "kind": "reels",
+  "kind": "long",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Mystery of the Beecher Island Battle",
-      "category": "history",
-      "hook": "In 1868, fifty frontier scouts faced nearly seven hundred Cheyenne warriors on a tiny sandbar.",
-      "why_interesting": "This harrowing nine-day siege tests human endurance and provides a stark look at the violent conflicts of the American frontier."
+      "topic": "The Disappearance of the RMS Pacific in 1856",
+      "category": "mysteries",
+      "hook": "In 1856, the world's most luxurious passenger ship vanished into the Atlantic, leaving behind only a message in a bottle.",
+      "why_interesting": "The luxury steamship was the pride of the Collins Line and held the speed record across the Atlantic before it disappeared completely without a trace, creating one of maritime history's most enduring puzzles."
     },
     "outline": {
-      "title": "The Mystery of the Beecher Island Battle: 50 Scouts vs 700 Warriors",
+      "title": "The Ghost Ship of 1856: The Disappearance of the RMS Pacific",
       "tags": [
-        "beecher island battle",
-        "american history",
-        "indian wars",
-        "frontier scouts",
-        "wild west",
+        "rms pacific",
+        "shipwreck",
+        "maritime mystery",
+        "1856",
+        "atlantic ocean",
         "history documentary",
-        "1868 history",
-        "cheyenne"
+        "unsolved mysteries",
+        "lost at sea"
       ]
     },
     "script": {
-      "words": 1395,
-      "segments": 8
+      "words": 876,
+      "segments": 3
     },
-    "scenes": 8,
+    "scenes": 12,
     "voice": {
-      "voice": "en-US-ChristopherNeural",
-      "duration_s": 283.86
+      "voice": "en-US-AriaNeural",
+      "duration_s": 302.1
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
-  "caption_cues": 0
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
 }

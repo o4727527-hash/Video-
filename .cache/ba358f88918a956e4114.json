@@ -1,0 +1,73 @@
+{
+  "title": "The Ghost Ship of 1856: The Disappearance of the RMS Pacific",
+  "description": "In 1856, the RMS Pacific vanished into the Atlantic Ocean. With no survivors and a lone message in a bottle as the only clue, what really happened to the luxury liner?",
+  "tags": [
+    "rms pacific",
+    "shipwreck",
+    "maritime mystery",
+    "1856",
+    "atlantic ocean",
+    "history documentary",
+    "unsolved mysteries",
+    "lost at sea"
+  ],
+  "hook": "In 1856, the world's most luxurious passenger ship vanished into the Atlantic, leaving behind only a message in a bottle.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Pride of the Atlantic",
+      "summary": "Introduction to the RMS Pacific, its status as a premier steamship of the Collins Line, and its fierce competition for the Blue Riband.",
+      "duration_s": 75,
+      "mood": "epic"
+    },
+    {
+      "beat": 2,
+      "title": "Departure from Liverpool",
+      "summary": "Details of the ill-fated voyage starting in January 1856, carrying elite passengers, vital mail, and captained by William滤.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Into the Ice Fields",
+      "summary": "The winter crossing of the North Atlantic, the severe weather conditions of 1856, and the known presence of dangerous icebergs.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "Silence on the Waves",
+      "summary": "Weeks turn into months with no arrival in New York. Growing panic and anxiety among families and shipping companies.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 5,
+      "title": "The Search and Early Theories",
+      "summary": "Failed search efforts, early maritime hypotheses, and the realization that the ship was overdue and likely lost.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 6,
+      "title": "The Message in a Bottle",
+      "summary": "The discovery of a dramatic note washed ashore claiming the ship struck an iceberg, and the ongoing debate over its authenticity.",
+      "duration_s": 90,
+      "mood": "tense"
+    },
+    {
+      "beat": 7,
+      "title": "The Climax of Uncertainty",
+      "summary": "Examining the ultimate fate of the vessel, potential structural flaws, and the final moments in the freezing dark.",
+      "duration_s": 50,
+      "mood": "epic"
+    },
+    {
+      "beat": 8,
+      "title": "An Enduring Maritime Enigma",
+      "summary": "Closing takeaway on why the disappearance of the RMS Pacific remains one of history's greatest unsolved maritime mysteries.",
+      "duration_s": 40,
+      "mood": "sad"
+    }
+  ]
+}
