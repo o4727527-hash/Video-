@@ -1,0 +1,754 @@
+{
+  "title": "The True Story of the 17th-Century Egyptian Inventor",
+  "description": "A forgotten Egyptian inventor from the 1600s, credited with developing a water-powered machine that saved countless lives.",
+  "hashtags": [
+    "#history",
+    "#inventors",
+    "#ancientinventions"
+  ],
+  "cast": [
+    {
+      "id": "engineer",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "box"
+    },
+    {
+      "id": "prince",
+      "color": "#CC5500",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In a time long past, a young engineer in Egypt dreamed of a machine that could harness water's power.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His ambition stemmed from witnessing a waterwheel in a nearby village.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He envisioned a machine that could convert the gentle flow of water into useful work.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "prince",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Legend has it, this ingenious inventor was a prince who had seen a waterwheel in a nearby village.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point came when he combined the wheel with a series of gears to amplify its power.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "prince",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Legend says he was a prince who once witnessed a waterwheel spinning in a neighboring town.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Curious, he set out to create a machine that would harness the water's force for his own use.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The waterwheel's wheel was not enough, so he added gears to multiply its power.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His invention transformed the village, and soon the king himself sought to replicate it.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The prince's machine became a symbol of Egypt's technological prowess, inspiring future inventors.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "prince",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "admiring"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The prince gathered materials and began constructing his invention.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "amazed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The design combined the traditional waterwheel with gears to amplify its effects.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He worked tirelessly, each day inching closer to his goal.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "work_tirelessly",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The gears required precise alignment, a challenge he overcame with meticulous planning.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "goal"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The machine was completed, its gears interlocking with precision.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "perfect_plan",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "satisfied"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The first test was a moment of pure excitement, the waterwheel turning with newfound energy.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "test_gear",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The gears turned smoothly, harnessing the water's power and transforming it into a useful source of water.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "perfect_test",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "satisfied"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The prince felt proud, his invention a testament to his ingenuity.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "prince",
+          "action": "look_at_gear",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "proud"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1800"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "He knew it would inspire others, sparking a chain reaction of invention across the land.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "prince",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The success of the waterwheel machine inspired inventors, leading to a flourishing of technological innovation in Egypt.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "carry",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "prince",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With a newfound sense of purpose, he began designing the first gears to make the waterwheel rotate smoothly.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "prince",
+          "action": "salute",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "respectful"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "These interlocking gears multiplied the waterwheel’s output, creating more powerful turning mechanisms.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "prince",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The resulting machine became the engine of the time, used to grind grain and pump water for irrigation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "prince",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "thoughtful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It marked a turning point in Egyptian technology, proving that the power of nature could be harnessed for practical use.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            2,
+            0,
+            1
+          ],
+          "emotion": "confident"
+        },
+        {
+          "id": "prince",
+          "action": "wave",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "admiring"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

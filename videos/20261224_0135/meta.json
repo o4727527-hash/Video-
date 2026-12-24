@@ -1,0 +1,21 @@
+{
+  "title": "The True Story of the 17th-Century Egyptian Inventor",
+  "description": "A forgotten Egyptian inventor from the 1600s, credited with developing a water-powered machine that saved countless lives.",
+  "hashtags": [
+    "#history",
+    "#inventors",
+    "#ancientinventions"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "In the first sentence, 'In a time long past, a young engineer in Egypt dreamed of a machine that could harness water's power.'",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 131.7,
+  "video_url": null,
+  "release_tag": null
+}
