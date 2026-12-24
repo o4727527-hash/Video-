@@ -1,0 +1,21 @@
+{
+  "title": "The Great Race Across the Alps",
+  "description": "In 1830, Swiss farmer Joseph Amsel embarked on a 5698221-kilometer race across the Alps. No one had ever completed such a long distance.",
+  "hashtags": [
+    "#sports",
+    "#endurance",
+    "#history"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The 'Great Race Across the Alps' is based on Joseph Amsel's actual story, not a fictional invention.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 102.5,
+  "video_url": null,
+  "release_tag": null
+}

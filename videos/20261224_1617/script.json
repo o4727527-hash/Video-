@@ -1,0 +1,554 @@
+{
+  "title": "The Great Race Across the Alps",
+  "description": "In 1830, Swiss farmer Joseph Amsel embarked on a 5698221-kilometer race across the Alps. No one had ever completed such a long distance.",
+  "hashtags": [
+    "#sports",
+    "#endurance",
+    "#history"
+  ],
+  "cast": [
+    {
+      "id": "aamsel",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "mountains",
+      "color": "#CC5500",
+      "hat": null,
+      "prop": "mountain range"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Joseph Amsel, a farmer, set out to race across the Alps.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            -1
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He had big dreams of conquering the challenging terrain.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The thought of running through the Swiss countryside filled his heart with excitement.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            1
+          ],
+          "to": [
+            -2.5,
+            0,
+            2
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He started from Zurich and ran through the Swiss countryside.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            2
+          ],
+          "to": [
+            -2.5,
+            0,
+            3
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The race took 79 days and 24 hours, covering 5698221 kilometers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            3
+          ],
+          "to": [
+            -2.5,
+            0,
+            4
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Amsel's determination and perseverance inspired many, and the race became known as the Great Race Across the Alps.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            -2.5,
+            0,
+            4
+          ],
+          "to": [
+            -2.5,
+            0,
+            5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Joseph Amsel started from Zurich and ran through the Swiss countryside.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He had a goal to race across the Alps.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "mountains",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The race took 79 days and 24 hours.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "talk",
+          "from": [
+            4,
+            0,
+            0
+          ],
+          "to": [
+            4,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It covered a distance of 5698221 kilometers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "mountains",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His determination and perseverance inspired many.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "idle",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Joseph Amsel, a farmer, braved the snow and mountain passes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "mountains",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            1
+          ],
+          "to": [
+            -3,
+            0,
+            2
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He started from Zurich, covering 135 kilometers to reach the first checkpoint.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "walk",
+          "from": [
+            1.5,
+            0,
+            1
+          ],
+          "to": [
+            1.5,
+            0,
+            1.5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 135
+        },
+        {
+          "type": "counter",
+          "value": 5698221
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The race took 79 days and 24 hours, covering 5698221 kilometers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "celebrate",
+          "from": [
+            1.5,
+            0,
+            1.5
+          ],
+          "to": [
+            1.5,
+            0,
+            1.5
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His determination and perseverance inspired many, and the race became known as the Great Race Across the Alps.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            1.5,
+            0,
+            1.5
+          ],
+          "to": [
+            1.5,
+            0,
+            1.5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Many runners and spectators joined the race, and the event quickly became a legend.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            1.5,
+            0,
+            1.5
+          ],
+          "to": [
+            1.5,
+            0,
+            1.5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Joseph Amsel's story was the inspiration for many, and his perseverance inspired others.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            1.5,
+            0,
+            1.5
+          ],
+          "to": [
+            1.5,
+            0,
+            1.5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His determination and courage showed that anything was possible, even for the smallest of farmers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "run",
+          "from": [
+            1.5,
+            0,
+            1.5
+          ],
+          "to": [
+            1.5,
+            0,
+            1.5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Joseph Amsel became known as the 'Great Race Across the Alps', a name that has been remembered for generations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His race and the race itself became a symbol of the strength of the human spirit and the power of determination.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "aamsel",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
