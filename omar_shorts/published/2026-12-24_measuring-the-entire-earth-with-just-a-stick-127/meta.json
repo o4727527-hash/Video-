@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "Measuring the Entire Earth with Just a Stick",
+  "description": "Discover how an ancient Greek scholar calculated the circumference of the planet using simple geometry and shadows. Learn how a single stick in 240 BC unlocked the size of the world.\n\nWeird Experiments - Part 4\nWould you have guessed this? Comment YES or NO.\n\nSources: Encyclopædia Britannica; Ancient Greek scientific history accounts",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#ancienthistory",
+    "#geometry",
+    "#shorts"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 40.94,
+    "audio_mean_db": -17.3,
+    "caption_frames": "17/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Eratosthenes measured the Earth with a stick, 240 BC",
+  "series": "Weird Experiments",
+  "part": 4,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-24_measuring-the-entire-earth-with-just-a-stick",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261224-127/video.mp4"
+}

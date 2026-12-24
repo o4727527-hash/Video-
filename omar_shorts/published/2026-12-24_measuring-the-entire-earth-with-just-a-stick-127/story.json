@@ -1,0 +1,2587 @@
+{
+  "title": "Measuring the Entire Earth with Just a Stick",
+  "description": "Discover how an ancient Greek scholar calculated the circumference of the planet using simple geometry and shadows. Learn how a single stick in 240 BC unlocked the size of the world.\n\nWeird Experiments - Part 4\nWould you have guessed this? Comment YES or NO.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#ancienthistory",
+    "#geometry",
+    "#shorts"
+  ],
+  "sources": [
+    "Encyclop\u00e6dia Britannica",
+    "Ancient Greek scientific history accounts"
+  ],
+  "sentences": [
+    "500 miles away, 1 shadow proved the world was round.",
+    "In 240 BC, a Greek scholar lived in Egypt.",
+    "He worked at the great library.",
+    "He heard about a strange well in a southern town.",
+    "At noon on a specific day, sunlight shone straight down to the bottom.",
+    "No shadows were cast inside that deep well.",
+    "Meanwhile, 500 miles north, vertical objects still cast shadows.",
+    "He planted a simple stick in the ground to test this.",
+    "He measured the angle of the shadow precisely.",
+    "But the worst part was yet to come.",
+    "No, actually nothing bad happened at all.",
+    "Luckily, pure math solved the ancient puzzle.",
+    "Unluckily, nobody believed his shocking scale for centuries.",
+    "It is like measuring the circumference of a giant basketball with a ruler.",
+    "He calculated the entire Earth was 250,000 stadia around.",
+    "Would you have guessed this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Eratosthenes measured the Earth with a stick, 240 BC",
+  "series": "Weird Experiments",
+  "part": 4,
+  "cta": "guess",
+  "hook_formula": "death",
+  "hook": {
+    "text": "500 miles away, 1 shadow proved the world was round",
+    "t1": 4.2
+  },
+  "test": false,
+  "char3d": false,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#3498db",
+        "mid": "#85c1e9",
+        "hor": "#f9e79f"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#d98880",
+          "color2": null,
+          "label": "SHOP"
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#78281f",
+          "color2": null,
+          "label": "FIGS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#b9770e",
+          "color2": null,
+          "label": "OIL"
+        },
+        {
+          "kind": "tree",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.5,
+          "color": "#27ae60",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#f39c12",
+          "color2": null,
+          "label": "AGORA"
+        },
+        {
+          "kind": "fence",
+          "zone": "far",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#d4ac0d",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far_left",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#95a5a6",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#a04000",
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": {
+        "top": "#5d6d7e",
+        "mid": "#85929e",
+        "hor": "#d5d8dc"
+      },
+      "props": [
+        {
+          "kind": "shelf",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.4,
+          "color": "#6e2c00",
+          "color2": null,
+          "label": "SCROLLS"
+        },
+        {
+          "kind": "table",
+          "zone": "scatter",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#b9770e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#fdfefe",
+          "color2": null,
+          "label": "MATH"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#f1c40f",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 0.8,
+          "color": "#78281f",
+          "color2": null,
+          "label": "MAPS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#b9770e",
+          "color2": null,
+          "label": "INK"
+        },
+        {
+          "kind": "ladder",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.3,
+          "color": "#a04000",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "far_right",
+          "count": 1,
+          "scale": 0.7,
+          "color": "#34495e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "desert",
+      "time": "day",
+      "sky": {
+        "top": "#2980b9",
+        "mid": "#f39c12",
+        "hor": "#f1c40f"
+      },
+      "props": [
+        {
+          "kind": "hut",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.5,
+          "color": "#d4ac0d",
+          "color2": null,
+          "label": "WELL"
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#b9770e",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "palm",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.6,
+          "color": "#27ae60",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#78281f",
+          "color2": null,
+          "label": "WATER"
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_right",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#a04000",
+          "color2": null,
+          "label": "SALT"
+        },
+        {
+          "kind": "fence",
+          "zone": "far",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#d68910",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tent",
+          "zone": "far_left",
+          "count": 1,
+          "scale": 1.4,
+          "color": "#e74c3c",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tent",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cart",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        }
+      ]
+    },
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#2471a3",
+        "mid": "#5499c7",
+        "hor": "#a9cce3"
+      },
+      "props": [
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#27ae60",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": "#7f8c8d",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "back",
+          "count": 5,
+          "scale": 1.0,
+          "color": "#d4ac0d",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hay",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#f39c12",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 0.8,
+          "color": "#78281f",
+          "color2": null,
+          "label": "TOOLS"
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#b9770e",
+          "color2": null,
+          "label": "SEED"
+        },
+        {
+          "kind": "sign",
+          "zone": "far",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#e67e22",
+          "color2": null,
+          "label": "TEST"
+        },
+        {
+          "kind": "bench",
+          "zone": "far_right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#a04000",
+          "color2": null,
+          "label": null
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Eratosthenes",
+      "skin": 1,
+      "build": "adult",
+      "hat": "bandana",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#2980b9",
+      "pants": "#2c3e50",
+      "boots": "#78281f",
+      "hat_color": "#e74c3c",
+      "stripe": "#f1c40f",
+      "beard": "#111111",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Scholar",
+      "skin": 0,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#8e44ad",
+      "pants": "#4a235a",
+      "boots": "#512e5f",
+      "hat_color": "#d4ac0d",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Citizen",
+      "skin": 2,
+      "build": "stout",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#27ae60",
+      "pants": "#145a32",
+      "boots": "#117864",
+      "hat_color": "#f39c12",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#000000",
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 3.07,
+      "world": 0,
+      "camera": "close",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.3
+        }
+      ],
+      "text": "500 miles away, 1 shadow proved the world was"
+    },
+    {
+      "start": 3.07,
+      "end": 5.261,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "round. In 240"
+    },
+    {
+      "start": 5.261,
+      "end": 8.093,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "barrel",
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "BC, a Greek scholar lived in Egypt."
+    },
+    {
+      "start": 8.093,
+      "end": 11.108,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.4
+        }
+      ],
+      "text": "He worked at the great library. He heard about a"
+    },
+    {
+      "start": 11.108,
+      "end": 13.9,
+      "world": 2,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 1,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "strange well in a southern town. At noon"
+    },
+    {
+      "start": 13.9,
+      "end": 16.37,
+      "world": 2,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "on a specific day, sunlight shone straight down to the"
+    },
+    {
+      "start": 16.37,
+      "end": 19.052,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "splash",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "relief",
+          "expr2": null,
+          "action": "sit",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "splash",
+          "at": 0.5
+        }
+      ],
+      "text": "bottom. No shadows were cast inside"
+    },
+    {
+      "start": 19.052,
+      "end": 21.592,
+      "world": 2,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "that deep well. Meanwhile, 500"
+    },
+    {
+      "start": 21.592,
+      "end": 23.701,
+      "world": 3,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "smoke",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "rumble",
+          "at": 0.4
+        }
+      ],
+      "text": "miles north, vertical objects still cast"
+    },
+    {
+      "start": 23.701,
+      "end": 26.416,
+      "world": 3,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "clang",
+          "at": 0.2
+        }
+      ],
+      "text": "shadows. He planted a simple stick in the"
+    },
+    {
+      "start": 26.416,
+      "end": 29.206,
+      "world": 1,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "ground to test this. He measured the angle"
+    },
+    {
+      "start": 29.206,
+      "end": 31.962,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "of the shadow precisely. But the worst part"
+    },
+    {
+      "start": 31.962,
+      "end": 34.642,
+      "world": 1,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "was yet to come. No, actually nothing"
+    },
+    {
+      "start": 34.642,
+      "end": 37.172,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.5
+        }
+      ],
+      "text": "bad happened at all. Luckily, pure"
+    },
+    {
+      "start": 37.172,
+      "end": 39.261,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "math solved the ancient puzzle."
+    },
+    {
+      "start": 39.261,
+      "end": 41.734,
+      "world": 0,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 2,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "stern",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.3
+        }
+      ],
+      "text": "Unluckily, nobody believed his shocking scale for"
+    },
+    {
+      "start": 41.734,
+      "end": 44.176,
+      "world": 0,
+      "camera": "three_quarter",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "centuries. It is like measuring the"
+    },
+    {
+      "start": 44.176,
+      "end": 46.195,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": "barrel",
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "circumference of a giant basketball with a"
+    },
+    {
+      "start": 46.195,
+      "end": 48.785,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "jump",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.5
+        }
+      ],
+      "text": "ruler. He calculated the entire"
+    },
+    {
+      "start": 48.785,
+      "end": 50.906,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.4
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "Earth was 250,000 stadia"
+    },
+    {
+      "start": 50.906,
+      "end": 53.304,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "around. Would you have guessed this?"
+    },
+    {
+      "start": 53.304,
+      "end": 55.667,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.5
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.423,
+      "t1": 1.122,
+      "text": "500 miles"
+    },
+    {
+      "t0": 1.122,
+      "t1": 1.664,
+      "text": "away,"
+    },
+    {
+      "t0": 1.664,
+      "t1": 2.216,
+      "text": "1 shadow"
+    },
+    {
+      "t0": 2.216,
+      "t1": 2.611,
+      "text": "proved the"
+    },
+    {
+      "t0": 2.611,
+      "t1": 3.04,
+      "text": "world was"
+    },
+    {
+      "t0": 3.04,
+      "t1": 4.154,
+      "text": "round."
+    },
+    {
+      "t0": 4.396,
+      "t1": 5.231,
+      "text": "In 240"
+    },
+    {
+      "t0": 5.231,
+      "t1": 5.908,
+      "text": "BC,"
+    },
+    {
+      "t0": 5.908,
+      "t1": 6.235,
+      "text": "a Greek"
+    },
+    {
+      "t0": 6.235,
+      "t1": 6.866,
+      "text": "scholar lived"
+    },
+    {
+      "t0": 6.866,
+      "t1": 8.082,
+      "text": "in Egypt."
+    },
+    {
+      "t0": 8.324,
+      "t1": 8.696,
+      "text": "He worked"
+    },
+    {
+      "t0": 8.696,
+      "t1": 8.843,
+      "text": "at the"
+    },
+    {
+      "t0": 8.843,
+      "t1": 10.386,
+      "text": "great library."
+    },
+    {
+      "t0": 10.627,
+      "t1": 10.864,
+      "text": "He heard"
+    },
+    {
+      "t0": 10.864,
+      "t1": 11.078,
+      "text": "about a"
+    },
+    {
+      "t0": 11.078,
+      "t1": 11.755,
+      "text": "strange well"
+    },
+    {
+      "t0": 11.755,
+      "t1": 11.901,
+      "text": "in a"
+    },
+    {
+      "t0": 11.901,
+      "t1": 13.343,
+      "text": "southern town."
+    },
+    {
+      "t0": 13.565,
+      "t1": 13.87,
+      "text": "At noon"
+    },
+    {
+      "t0": 13.87,
+      "t1": 14.016,
+      "text": "on a"
+    },
+    {
+      "t0": 14.016,
+      "t1": 14.997,
+      "text": "specific day,"
+    },
+    {
+      "t0": 14.997,
+      "t1": 15.685,
+      "text": "sunlight shone"
+    },
+    {
+      "t0": 15.685,
+      "t1": 16.182,
+      "text": "straight down"
+    },
+    {
+      "t0": 16.182,
+      "t1": 16.34,
+      "text": "to the"
+    },
+    {
+      "t0": 16.34,
+      "t1": 17.454,
+      "text": "bottom."
+    },
+    {
+      "t0": 17.703,
+      "t1": 18.233,
+      "text": "No shadows"
+    },
+    {
+      "t0": 18.233,
+      "t1": 18.627,
+      "text": "were cast"
+    },
+    {
+      "t0": 18.627,
+      "t1": 19.191,
+      "text": "inside that"
+    },
+    {
+      "t0": 19.191,
+      "t1": 20.419,
+      "text": "deep well."
+    },
+    {
+      "t0": 20.66,
+      "t1": 21.133,
+      "text": "Meanwhile,"
+    },
+    {
+      "t0": 21.133,
+      "t1": 21.9,
+      "text": "500 miles"
+    },
+    {
+      "t0": 21.9,
+      "t1": 22.419,
+      "text": "north,"
+    },
+    {
+      "t0": 22.419,
+      "t1": 22.78,
+      "text": "vertical"
+    },
+    {
+      "t0": 22.78,
+      "t1": 23.366,
+      "text": "objects still"
+    },
+    {
+      "t0": 23.366,
+      "t1": 24.909,
+      "text": "cast shadows."
+    },
+    {
+      "t0": 25.123,
+      "t1": 25.54,
+      "text": "He planted"
+    },
+    {
+      "t0": 25.54,
+      "t1": 25.968,
+      "text": "a simple"
+    },
+    {
+      "t0": 25.968,
+      "t1": 26.307,
+      "text": "stick in"
+    },
+    {
+      "t0": 26.307,
+      "t1": 26.701,
+      "text": "the ground"
+    },
+    {
+      "t0": 26.701,
+      "t1": 27.062,
+      "text": "to test"
+    },
+    {
+      "t0": 27.062,
+      "t1": 28.064,
+      "text": "this."
+    },
+    {
+      "t0": 28.308,
+      "t1": 28.725,
+      "text": "He measured"
+    },
+    {
+      "t0": 28.725,
+      "t1": 29.176,
+      "text": "the angle"
+    },
+    {
+      "t0": 29.176,
+      "t1": 29.357,
+      "text": "of the"
+    },
+    {
+      "t0": 29.357,
+      "t1": 29.707,
+      "text": "shadow"
+    },
+    {
+      "t0": 29.707,
+      "t1": 31.002,
+      "text": "precisely."
+    },
+    {
+      "t0": 31.221,
+      "t1": 31.402,
+      "text": "But the"
+    },
+    {
+      "t0": 31.402,
+      "t1": 31.932,
+      "text": "worst part"
+    },
+    {
+      "t0": 31.932,
+      "t1": 32.259,
+      "text": "was yet"
+    },
+    {
+      "t0": 32.259,
+      "t1": 33.419,
+      "text": "to come."
+    },
+    {
+      "t0": 33.687,
+      "t1": 33.935,
+      "text": "No,"
+    },
+    {
+      "t0": 33.935,
+      "t1": 34.296,
+      "text": "actually"
+    },
+    {
+      "t0": 34.296,
+      "t1": 34.86,
+      "text": "nothing bad"
+    },
+    {
+      "t0": 34.86,
+      "t1": 35.221,
+      "text": "happened at"
+    },
+    {
+      "t0": 35.221,
+      "t1": 36.223,
+      "text": "all."
+    },
+    {
+      "t0": 36.488,
+      "t1": 36.894,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 36.894,
+      "t1": 37.447,
+      "text": "pure math"
+    },
+    {
+      "t0": 37.447,
+      "t1": 37.864,
+      "text": "solved the"
+    },
+    {
+      "t0": 37.864,
+      "t1": 39.249,
+      "text": "ancient puzzle."
+    },
+    {
+      "t0": 39.493,
+      "t1": 40.125,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 40.125,
+      "t1": 40.768,
+      "text": "nobody believed"
+    },
+    {
+      "t0": 40.768,
+      "t1": 41.275,
+      "text": "his shocking"
+    },
+    {
+      "t0": 41.275,
+      "t1": 41.704,
+      "text": "scale for"
+    },
+    {
+      "t0": 41.704,
+      "t1": 42.999,
+      "text": "centuries."
+    },
+    {
+      "t0": 43.244,
+      "t1": 43.47,
+      "text": "It is"
+    },
+    {
+      "t0": 43.47,
+      "t1": 44.067,
+      "text": "like measuring"
+    },
+    {
+      "t0": 44.067,
+      "t1": 44.146,
+      "text": "the"
+    },
+    {
+      "t0": 44.146,
+      "t1": 44.721,
+      "text": "circumference"
+    },
+    {
+      "t0": 44.721,
+      "t1": 44.879,
+      "text": "of a"
+    },
+    {
+      "t0": 44.879,
+      "t1": 45.206,
+      "text": "giant"
+    },
+    {
+      "t0": 45.206,
+      "t1": 46.075,
+      "text": "basketball with"
+    },
+    {
+      "t0": 46.075,
+      "t1": 47.291,
+      "text": "a ruler."
+    },
+    {
+      "t0": 47.515,
+      "t1": 48.18,
+      "text": "He calculated"
+    },
+    {
+      "t0": 48.18,
+      "t1": 48.755,
+      "text": "the entire"
+    },
+    {
+      "t0": 48.755,
+      "t1": 49.33,
+      "text": "Earth was"
+    },
+    {
+      "t0": 49.33,
+      "t1": 50.876,
+      "text": "250,000 stadia"
+    },
+    {
+      "t0": 50.876,
+      "t1": 52.08,
+      "text": "around."
+    },
+    {
+      "t0": 52.327,
+      "t1": 52.518,
+      "text": "Would you"
+    },
+    {
+      "t0": 52.518,
+      "t1": 52.868,
+      "text": "have guessed"
+    },
+    {
+      "t0": 52.868,
+      "t1": 53.274,
+      "text": "this?"
+    },
+    {
+      "t0": 53.274,
+      "t1": 53.906,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 53.906,
+      "t1": 55.043,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "500",
+      "t0": 0.453,
+      "t1": 0.859
+    },
+    {
+      "w": "miles",
+      "t0": 0.859,
+      "t1": 1.152
+    },
+    {
+      "w": "away,",
+      "t0": 1.152,
+      "t1": 1.694
+    },
+    {
+      "w": "1",
+      "t0": 1.694,
+      "t1": 1.908
+    },
+    {
+      "w": "shadow",
+      "t0": 1.908,
+      "t1": 2.246
+    },
+    {
+      "w": "proved",
+      "t0": 2.246,
+      "t1": 2.562
+    },
+    {
+      "w": "the",
+      "t0": 2.562,
+      "t1": 2.641
+    },
+    {
+      "w": "world",
+      "t0": 2.641,
+      "t1": 2.923
+    },
+    {
+      "w": "was",
+      "t0": 2.923,
+      "t1": 3.07
+    },
+    {
+      "w": "round.",
+      "t0": 3.07,
+      "t1": 3.904
+    },
+    {
+      "w": "In",
+      "t0": 4.426,
+      "t1": 4.539
+    },
+    {
+      "w": "240",
+      "t0": 4.539,
+      "t1": 5.261
+    },
+    {
+      "w": "BC,",
+      "t0": 5.261,
+      "t1": 5.938
+    },
+    {
+      "w": "a",
+      "t0": 5.938,
+      "t1": 6.005
+    },
+    {
+      "w": "Greek",
+      "t0": 6.005,
+      "t1": 6.265
+    },
+    {
+      "w": "scholar",
+      "t0": 6.265,
+      "t1": 6.682
+    },
+    {
+      "w": "lived",
+      "t0": 6.682,
+      "t1": 6.896
+    },
+    {
+      "w": "in",
+      "t0": 6.896,
+      "t1": 6.998
+    },
+    {
+      "w": "Egypt.",
+      "t0": 6.998,
+      "t1": 7.832
+    },
+    {
+      "w": "He",
+      "t0": 8.354,
+      "t1": 8.466
+    },
+    {
+      "w": "worked",
+      "t0": 8.466,
+      "t1": 8.726
+    },
+    {
+      "w": "at",
+      "t0": 8.726,
+      "t1": 8.794
+    },
+    {
+      "w": "the",
+      "t0": 8.794,
+      "t1": 8.873
+    },
+    {
+      "w": "great",
+      "t0": 8.873,
+      "t1": 9.143
+    },
+    {
+      "w": "library.",
+      "t0": 9.143,
+      "t1": 10.136
+    },
+    {
+      "w": "He",
+      "t0": 10.657,
+      "t1": 10.736
+    },
+    {
+      "w": "heard",
+      "t0": 10.736,
+      "t1": 10.894
+    },
+    {
+      "w": "about",
+      "t0": 10.894,
+      "t1": 11.052
+    },
+    {
+      "w": "a",
+      "t0": 11.052,
+      "t1": 11.108
+    },
+    {
+      "w": "strange",
+      "t0": 11.108,
+      "t1": 11.559
+    },
+    {
+      "w": "well",
+      "t0": 11.559,
+      "t1": 11.785
+    },
+    {
+      "w": "in",
+      "t0": 11.785,
+      "t1": 11.864
+    },
+    {
+      "w": "a",
+      "t0": 11.864,
+      "t1": 11.931
+    },
+    {
+      "w": "southern",
+      "t0": 11.931,
+      "t1": 12.258
+    },
+    {
+      "w": "town.",
+      "t0": 12.258,
+      "t1": 13.093
+    },
+    {
+      "w": "At",
+      "t0": 13.595,
+      "t1": 13.708
+    },
+    {
+      "w": "noon",
+      "t0": 13.708,
+      "t1": 13.9
+    },
+    {
+      "w": "on",
+      "t0": 13.9,
+      "t1": 13.99
+    },
+    {
+      "w": "a",
+      "t0": 13.99,
+      "t1": 14.046
+    },
+    {
+      "w": "specific",
+      "t0": 14.046,
+      "t1": 14.497
+    },
+    {
+      "w": "day,",
+      "t0": 14.497,
+      "t1": 15.027
+    },
+    {
+      "w": "sunlight",
+      "t0": 15.027,
+      "t1": 15.467
+    },
+    {
+      "w": "shone",
+      "t0": 15.467,
+      "t1": 15.715
+    },
+    {
+      "w": "straight",
+      "t0": 15.715,
+      "t1": 15.986
+    },
+    {
+      "w": "down",
+      "t0": 15.986,
+      "t1": 16.212
+    },
+    {
+      "w": "to",
+      "t0": 16.212,
+      "t1": 16.291
+    },
+    {
+      "w": "the",
+      "t0": 16.291,
+      "t1": 16.37
+    },
+    {
+      "w": "bottom.",
+      "t0": 16.37,
+      "t1": 17.204
+    },
+    {
+      "w": "No",
+      "t0": 17.733,
+      "t1": 17.902
+    },
+    {
+      "w": "shadows",
+      "t0": 17.902,
+      "t1": 18.263
+    },
+    {
+      "w": "were",
+      "t0": 18.263,
+      "t1": 18.364
+    },
+    {
+      "w": "cast",
+      "t0": 18.364,
+      "t1": 18.657
+    },
+    {
+      "w": "inside",
+      "t0": 18.657,
+      "t1": 19.052
+    },
+    {
+      "w": "that",
+      "t0": 19.052,
+      "t1": 19.221
+    },
+    {
+      "w": "deep",
+      "t0": 19.221,
+      "t1": 19.424
+    },
+    {
+      "w": "well.",
+      "t0": 19.424,
+      "t1": 20.169
+    },
+    {
+      "w": "Meanwhile,",
+      "t0": 20.69,
+      "t1": 21.163
+    },
+    {
+      "w": "500",
+      "t0": 21.163,
+      "t1": 21.592
+    },
+    {
+      "w": "miles",
+      "t0": 21.592,
+      "t1": 21.93
+    },
+    {
+      "w": "north,",
+      "t0": 21.93,
+      "t1": 22.449
+    },
+    {
+      "w": "vertical",
+      "t0": 22.449,
+      "t1": 22.81
+    },
+    {
+      "w": "objects",
+      "t0": 22.81,
+      "t1": 23.159
+    },
+    {
+      "w": "still",
+      "t0": 23.159,
+      "t1": 23.396
+    },
+    {
+      "w": "cast",
+      "t0": 23.396,
+      "t1": 23.701
+    },
+    {
+      "w": "shadows.",
+      "t0": 23.701,
+      "t1": 24.659
+    },
+    {
+      "w": "He",
+      "t0": 25.153,
+      "t1": 25.243
+    },
+    {
+      "w": "planted",
+      "t0": 25.243,
+      "t1": 25.57
+    },
+    {
+      "w": "a",
+      "t0": 25.57,
+      "t1": 25.66
+    },
+    {
+      "w": "simple",
+      "t0": 25.66,
+      "t1": 25.998
+    },
+    {
+      "w": "stick",
+      "t0": 25.998,
+      "t1": 26.269
+    },
+    {
+      "w": "in",
+      "t0": 26.269,
+      "t1": 26.337
+    },
+    {
+      "w": "the",
+      "t0": 26.337,
+      "t1": 26.416
+    },
+    {
+      "w": "ground",
+      "t0": 26.416,
+      "t1": 26.731
+    },
+    {
+      "w": "to",
+      "t0": 26.731,
+      "t1": 26.844
+    },
+    {
+      "w": "test",
+      "t0": 26.844,
+      "t1": 27.092
+    },
+    {
+      "w": "this.",
+      "t0": 27.092,
+      "t1": 27.814
+    },
+    {
+      "w": "He",
+      "t0": 28.338,
+      "t1": 28.451
+    },
+    {
+      "w": "measured",
+      "t0": 28.451,
+      "t1": 28.755
+    },
+    {
+      "w": "the",
+      "t0": 28.755,
+      "t1": 28.891
+    },
+    {
+      "w": "angle",
+      "t0": 28.891,
+      "t1": 29.206
+    },
+    {
+      "w": "of",
+      "t0": 29.206,
+      "t1": 29.274
+    },
+    {
+      "w": "the",
+      "t0": 29.274,
+      "t1": 29.387
+    },
+    {
+      "w": "shadow",
+      "t0": 29.387,
+      "t1": 29.737
+    },
+    {
+      "w": "precisely.",
+      "t0": 29.737,
+      "t1": 30.752
+    },
+    {
+      "w": "But",
+      "t0": 31.251,
+      "t1": 31.353
+    },
+    {
+      "w": "the",
+      "t0": 31.353,
+      "t1": 31.432
+    },
+    {
+      "w": "worst",
+      "t0": 31.432,
+      "t1": 31.703
+    },
+    {
+      "w": "part",
+      "t0": 31.703,
+      "t1": 31.962
+    },
+    {
+      "w": "was",
+      "t0": 31.962,
+      "t1": 32.109
+    },
+    {
+      "w": "yet",
+      "t0": 32.109,
+      "t1": 32.289
+    },
+    {
+      "w": "to",
+      "t0": 32.289,
+      "t1": 32.402
+    },
+    {
+      "w": "come.",
+      "t0": 32.402,
+      "t1": 33.169
+    },
+    {
+      "w": "No,",
+      "t0": 33.717,
+      "t1": 33.965
+    },
+    {
+      "w": "actually",
+      "t0": 33.965,
+      "t1": 34.326
+    },
+    {
+      "w": "nothing",
+      "t0": 34.326,
+      "t1": 34.642
+    },
+    {
+      "w": "bad",
+      "t0": 34.642,
+      "t1": 34.89
+    },
+    {
+      "w": "happened",
+      "t0": 34.89,
+      "t1": 35.172
+    },
+    {
+      "w": "at",
+      "t0": 35.172,
+      "t1": 35.251
+    },
+    {
+      "w": "all.",
+      "t0": 35.251,
+      "t1": 35.973
+    },
+    {
+      "w": "Luckily,",
+      "t0": 36.518,
+      "t1": 36.924
+    },
+    {
+      "w": "pure",
+      "t0": 36.924,
+      "t1": 37.172
+    },
+    {
+      "w": "math",
+      "t0": 37.172,
+      "t1": 37.477
+    },
+    {
+      "w": "solved",
+      "t0": 37.477,
+      "t1": 37.77
+    },
+    {
+      "w": "the",
+      "t0": 37.77,
+      "t1": 37.894
+    },
+    {
+      "w": "ancient",
+      "t0": 37.894,
+      "t1": 38.187
+    },
+    {
+      "w": "puzzle.",
+      "t0": 38.187,
+      "t1": 38.999
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 39.523,
+      "t1": 40.155
+    },
+    {
+      "w": "nobody",
+      "t0": 40.155,
+      "t1": 40.471
+    },
+    {
+      "w": "believed",
+      "t0": 40.471,
+      "t1": 40.798
+    },
+    {
+      "w": "his",
+      "t0": 40.798,
+      "t1": 40.933
+    },
+    {
+      "w": "shocking",
+      "t0": 40.933,
+      "t1": 41.305
+    },
+    {
+      "w": "scale",
+      "t0": 41.305,
+      "t1": 41.621
+    },
+    {
+      "w": "for",
+      "t0": 41.621,
+      "t1": 41.734
+    },
+    {
+      "w": "centuries.",
+      "t0": 41.734,
+      "t1": 42.749
+    },
+    {
+      "w": "It",
+      "t0": 43.274,
+      "t1": 43.387
+    },
+    {
+      "w": "is",
+      "t0": 43.387,
+      "t1": 43.5
+    },
+    {
+      "w": "like",
+      "t0": 43.5,
+      "t1": 43.714
+    },
+    {
+      "w": "measuring",
+      "t0": 43.714,
+      "t1": 44.097
+    },
+    {
+      "w": "the",
+      "t0": 44.097,
+      "t1": 44.176
+    },
+    {
+      "w": "circumference",
+      "t0": 44.176,
+      "t1": 44.751
+    },
+    {
+      "w": "of",
+      "t0": 44.751,
+      "t1": 44.819
+    },
+    {
+      "w": "a",
+      "t0": 44.819,
+      "t1": 44.909
+    },
+    {
+      "w": "giant",
+      "t0": 44.909,
+      "t1": 45.236
+    },
+    {
+      "w": "basketball",
+      "t0": 45.236,
+      "t1": 45.969
+    },
+    {
+      "w": "with",
+      "t0": 45.969,
+      "t1": 46.105
+    },
+    {
+      "w": "a",
+      "t0": 46.105,
+      "t1": 46.195
+    },
+    {
+      "w": "ruler.",
+      "t0": 46.195,
+      "t1": 47.041
+    },
+    {
+      "w": "He",
+      "t0": 47.545,
+      "t1": 47.657
+    },
+    {
+      "w": "calculated",
+      "t0": 47.657,
+      "t1": 48.21
+    },
+    {
+      "w": "the",
+      "t0": 48.21,
+      "t1": 48.334
+    },
+    {
+      "w": "entire",
+      "t0": 48.334,
+      "t1": 48.785
+    },
+    {
+      "w": "Earth",
+      "t0": 48.785,
+      "t1": 49.191
+    },
+    {
+      "w": "was",
+      "t0": 49.191,
+      "t1": 49.36
+    },
+    {
+      "w": "250,000",
+      "t0": 49.36,
+      "t1": 50.477
+    },
+    {
+      "w": "stadia",
+      "t0": 50.477,
+      "t1": 50.906
+    },
+    {
+      "w": "around.",
+      "t0": 50.906,
+      "t1": 51.83
+    },
+    {
+      "w": "Would",
+      "t0": 52.357,
+      "t1": 52.469
+    },
+    {
+      "w": "you",
+      "t0": 52.469,
+      "t1": 52.548
+    },
+    {
+      "w": "have",
+      "t0": 52.548,
+      "t1": 52.65
+    },
+    {
+      "w": "guessed",
+      "t0": 52.65,
+      "t1": 52.898
+    },
+    {
+      "w": "this?",
+      "t0": 52.898,
+      "t1": 53.304
+    },
+    {
+      "w": "Comment",
+      "t0": 53.304,
+      "t1": 53.642
+    },
+    {
+      "w": "YES",
+      "t0": 53.642,
+      "t1": 53.936
+    },
+    {
+      "w": "or",
+      "t0": 53.936,
+      "t1": 54.048
+    },
+    {
+      "w": "NO.",
+      "t0": 54.048,
+      "t1": 54.793
+    }
+  ],
+  "duration": 55.666666666666664
+}
