@@ -1,0 +1,73 @@
+{
+  "title": "The Flannan Isles Mystery: Where Did The Keepers Go?",
+  "description": "In December 1900, three lighthouse keepers vanished from a remote Scottish island without a trace, leaving behind a locked door and a half-eaten meal.",
+  "tags": [
+    "flannan isles",
+    "lighthouse mystery",
+    "unsolved mysteries",
+    "scottish history",
+    "maritime mystery",
+    "1900s mystery",
+    "vynix factory",
+    "documentary"
+  ],
+  "hook": "Three men vanished from a locked lighthouse on a remote island, leaving meals untouched and clocks stopped.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Arrival of the Hesperus",
+      "summary": "The relief ship arrives at Eilean Mòr, finding the landing platform empty and no signal flag flying from the lighthouse.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "The Locked Door",
+      "summary": "Crew members investigate the lighthouse, discovering the outer gate and main door securely shut from the inside.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 3,
+      "title": "Eerie Clues Inside",
+      "summary": "Inside the living quarters, investigators find unmade beds, an overturned chair, and a cold meal sitting untouched on the table.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "The Logbook's Final Entries",
+      "summary": "Reading the station log reveals bizarre details of severe gales, crying winds, and distressed men before their sudden disappearance.",
+      "duration_s": 80,
+      "mood": "tense"
+    },
+    {
+      "beat": 5,
+      "title": "The West Landing Damage",
+      "summary": "Search parties inspect the rugged western coast and discover heavy iron machinery displaced and tramlines torn up by immense force.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 6,
+      "title": "Theories and Speculation",
+      "summary": "Public imagination runs wild with theories ranging from rogue giant waves to foreign abduction and supernatural forces.",
+      "duration_s": 100,
+      "mood": "tense"
+    },
+    {
+      "beat": 7,
+      "title": "Enduring Silence",
+      "summary": "Robert Muirhead's official investigation report concludes the men were likely swept away by a freak wave, though doubts remain.",
+      "duration_s": 50,
+      "mood": "sad"
+    },
+    {
+      "beat": 8,
+      "title": "Closing Takeaway",
+      "summary": "Over a century later, the Flannan Isles mystery endures as a chilling reminder of nature's raw power and human vulnerability.",
+      "duration_s": 40,
+      "mood": "sad"
+    }
+  ]
+}

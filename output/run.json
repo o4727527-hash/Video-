@@ -1,39 +1,38 @@
 {
-  "kind": "reels",
+  "kind": "long",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of Malaysia Airlines Flight 370",
+      "topic": "The Vanishing of lighthouse keepers on the Flannan Isles",
       "category": "mysteries",
-      "hook": "In 2014, a massive commercial airliner carrying 239 people vanished from civilian radar without a single distress call.",
-      "why_interesting": "It remains one of the greatest aviation mysteries in modern history, sparking unprecedented international search efforts and enduring theories about its final moments."
+      "hook": "Three men vanished from a locked lighthouse on a remote island, leaving meals untouched and clocks stopped.",
+      "why_interesting": "The complete absence of a struggle combined with bizarre weather logs and locked doors has baffled investigators and historians for over a century."
     },
     "outline": {
-      "title": "The Mystery of Flight 370: Ten Years Later",
+      "title": "The Flannan Isles Mystery: Where Did The Keepers Go?",
       "tags": [
-        "mh370",
-        "aviation mysteries",
-        "malaysia airlines",
-        "documentary",
+        "flannan isles",
+        "lighthouse mystery",
         "unsolved mysteries",
-        "flight 370",
-        "history",
-        "search and rescue"
+        "scottish history",
+        "maritime mystery",
+        "1900s mystery",
+        "vynix factory",
+        "documentary"
       ]
     },
     "script": {
-      "words": 654,
+      "words": 560,
       "segments": 3
     },
-    "scenes": 8,
+    "scenes": 9,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 117.8
+      "duration_s": 214.7
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
-  "caption_cues": 0
+  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
 }
