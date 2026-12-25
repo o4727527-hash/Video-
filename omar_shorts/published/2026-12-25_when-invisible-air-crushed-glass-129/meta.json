@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When Invisible Air Crushed Glass",
+  "description": "Discover how a simple glass tube and liquid metal revealed the invisible weight of the atmosphere in 1643. This invention changed science forever.\n\nWeird Experiments - Part 5\nWould you have guessed this? Comment YES or NO.\n\nSources: History of Physics Archives; Biographical Memoirs of Evangelista Torricelli",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#physics",
+    "#invention",
+    "#shorts"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 37.86,
+    "audio_mean_db": -17.3,
+    "caption_frames": "17/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Torricelli invented the barometer, 1643",
+  "series": "Weird Experiments",
+  "part": 5,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-25_when-invisible-air-crushed-glass",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261225-129/video.mp4"
+}
