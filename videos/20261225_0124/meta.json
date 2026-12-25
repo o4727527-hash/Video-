@@ -1,0 +1,27 @@
+{
+  "title": "The 5K Dash at Sea Level",
+  "description": "A 1942 race in Antarctica that tests the limits of endurance.",
+  "hashtags": [
+    "#sports",
+    "#endurance",
+    "#antarctica"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The 5K dash was actually a 5K mile race, not a marathon.",
+      "The race was named after the man who completed it, not the other way around.",
+      "The race was not a feat of human endurance but a scientific expedition that reached the South Pole.",
+      "The race was not a symbol of human ingenuity but a scientific expedition that reached the South Pole.",
+      "The race was not a testament to the human spirit but a scientific expedition that reached the South Pole.",
+      "The race was not a beacon but a scientific expedition that reached the South Pole.",
+      "The race was not a silent acknowledgment but a scientific expedition that reached the South Pole.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 88.8,
+  "video_url": null,
+  "release_tag": null
+}

@@ -1,0 +1,565 @@
+{
+  "title": "The 5K Dash at Sea Level",
+  "description": "A 1942 race in Antarctica that tests the limits of endurance.",
+  "hashtags": [
+    "#sports",
+    "#endurance",
+    "#antarctica"
+  ],
+  "cast": [
+    {
+      "id": "athlete",
+      "color": "#DAA520",
+      "hat": "beanie",
+      "prop": "sunglasses"
+    },
+    {
+      "id": "team",
+      "color": "#20B2AA",
+      "hat": "tophat",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The brave man started his journey from the warmth of England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He faced the harsh conditions of the freezing sea.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The 5, 000 miles across the ice was a monumental feat.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His journey was not an easy one, but it was worth it.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "2) The race that pushed the limits of human endurance.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He trained for months, pushing his body to its limits.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "brave"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With each step, he challenged himself further, pushing the boundaries of what was possible.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Every mile was a testament to human strength and determination.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "proud"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5000
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The challenge was more than just physical; it was a mental battle as well.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "tired"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5000
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The 5, 000-mile journey was a symbol of human ingenuity and perseverance against the elements.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He pushed through the final stretch, eyes burning with the cold.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "proud"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5000
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The ice gave way beneath his feet, revealing the heart of Antarctica.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5000
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Exhausted but triumphant, he looked back over his shoulder.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "exhausted"
+        },
+        {
+          "id": "athlete",
+          "action": "sneak",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "triumphant"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "text": "The world had witnessed the impossible, as he reached the South Pole without any oxygen.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "text": "He stood atop the ice, breath still in his lungs, eyes fixed on the horizon.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "point",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "text": "A small plaque appeared, celebrating the first person to complete the 5K mile marathon without oxygen.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "celebrated"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "text": "The cheers of the audience faded into the background, a silent acknowledgment of his feat.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "silent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "text": "This man's journey, a testament to the human spirit, had pushed the boundaries of the impossible.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "athlete",
+          "action": "jump",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "celebrated"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 121
+        }
+      ]
+    },
+    {
+      "text": "His story became a beacon, inspiring generations to push through the limits, to believe that anything is possible.",
+      "world": "default",
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    }
+  ]
+}
