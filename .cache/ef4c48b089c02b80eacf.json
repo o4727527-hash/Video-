@@ -1,0 +1,76 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "heading": "The Discovery",
+      "body_text": "A forgotten chest in a Jesuit college near Rome.",
+      "tense": "tense",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "In the spring of nineteen twelve, an antiquarian book dealer named Wilfrid Voynich walked into a Jesuit college near Rome. What he found inside a forgotten chest would trigger a century-long obsession."
+    },
+    {
+      "index": 1,
+      "heading": "The Unknown Script",
+      "body_text": "Bizarre illustrations and an unreadable language.",
+      "tense": "tense",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "A handwritten book filled with bizarre illustrations and a completely unknown script. To this day, no one has been able to read a single word of it."
+    },
+    {
+      "index": 2,
+      "heading": "An Enduring Mystery",
+      "body_text": "The most mysterious book in human history.",
+      "tense": "epic",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "Experts call it the Voynich Manuscript. It remains the most mysterious book in human history, an unbreakable code that continues to defy modern science, cryptography, and artificial intelligence."
+    },
+    {
+      "index": 3,
+      "heading": "Medieval Origins",
+      "body_text": "Radiocarbon dating points to the early 15th century.",
+      "tense": "epic",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "To understand the enigma, we must first look at its physical reality. Radiocarbon dating places the vellum—the calfskin parchment used for the pages—somewhere in the early fifteenth century. That is roughly between fourteen hundred and fourteen thirty."
+    },
+    {
+      "index": 4,
+      "heading": "A Fluid System",
+      "body_text": "Written as if the author were completely fluent.",
+      "tense": "tense",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "The ink was applied with a quill, and the analysis of the pigments shows standard medieval materials. Yet the script itself behaves like no known human language. It flows naturally, with consistent hand movements, suggesting it was written by someone who was fluent in whatever system this is."
+    },
+    {
+      "index": 5,
+      "heading": "Modern Science vs. Ancient Ink",
+      "body_text": "Neural networks and multispectral imaging.",
+      "tense": "tense",
+      "mood": "tense",
+      "duration_s": 10,
+      "narration": "We stand today at the climax of uncertainty. We have carbon dating, multispectral imaging, advanced statistics, and neural networks. And yet, the core secret of the Voynich Manuscript remains entirely out of reach."
+    },
+    {
+      "index": 6,
+      "heading": "Behind the Wall",
+      "body_text": "A forgotten language, a cipher, or a prank?",
+      "tense": "epic",
+      "mood": "epic",
+      "duration_s": 10,
+      "narration": "It sits behind a wall of ink and parchment that refuses to speak. Perhaps it is a forgotten human language, lost to the sands of time. Perhaps it is an ingenious cipher designed to guard secrets we are not meant to know. Or perhaps it is the ultimate historical prank, a meaningless masterpiece that mocks our need for order and translation."
+    },
+    {
+      "index": 7,
+      "heading": "Limits of Understanding",
+      "body_text": "A monument to the unknown.",
+      "tense": "sad",
+      "mood": "sad",
+      "duration_s": 10,
+      "narration": "Humanity is endlessly drawn to unsolved mysteries because they remind us that our knowledge has boundaries. The Voynich Manuscript is more than an old book. It is a monument to the unknown, a silent testament to the limits of human understanding, waiting in the dark for a key that may never be found."
+    }
+  ]
+}

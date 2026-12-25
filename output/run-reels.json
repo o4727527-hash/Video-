@@ -3,32 +3,32 @@
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Disappearance of Malaysia Airlines Flight 370",
+      "topic": "The Mystery of the Voynich Manuscript",
       "category": "mysteries",
-      "hook": "In 2014, a massive commercial airliner carrying 239 people vanished from civilian radar without a single distress call.",
-      "why_interesting": "It remains one of the greatest aviation mysteries in modern history, sparking unprecedented international search efforts and enduring theories about its final moments."
+      "hook": "For centuries, the world's greatest cryptographers have failed to decode a 15th-century book written in a completely unknown language.",
+      "why_interesting": "It features bizarre illustrations of unknown plants, astronomical charts, and bathing figures that defy modern translation, leaving experts divided on whether it is an elaborate hoax or a lost medieval lexicon."
     },
     "outline": {
-      "title": "The Mystery of Flight 370: Ten Years Later",
+      "title": "The Unbreakable Code of the Voynich Manuscript",
       "tags": [
-        "mh370",
-        "aviation mysteries",
-        "malaysia airlines",
+        "voynich manuscript",
+        "history mysteries",
+        "unsolved codes",
+        "cryptography",
+        "ancient books",
+        "unexplained",
         "documentary",
-        "unsolved mysteries",
-        "flight 370",
-        "history",
-        "search and rescue"
+        "vynix factory"
       ]
     },
     "script": {
-      "words": 654,
+      "words": 732,
       "segments": 3
     },
     "scenes": 8,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 117.8
+      "duration_s": 123.12
     }
   },
   "errors": [],

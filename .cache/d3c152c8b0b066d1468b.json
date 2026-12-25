@@ -1,0 +1,73 @@
+{
+  "title": "The Unbreakable Code of the Voynich Manuscript",
+  "description": "Explore the enduring mystery of the Voynich Manuscript, a 15th-century book filled with unreadable text and bizarre illustrations that has baffled cryptographers for centuries.",
+  "tags": [
+    "voynich manuscript",
+    "history mysteries",
+    "unsolved codes",
+    "cryptography",
+    "ancient books",
+    "unexplained",
+    "documentary",
+    "vynix factory"
+  ],
+  "hook": "For centuries, the world's greatest cryptographers have failed to decode a 15th-century book written in a completely unknown language.",
+  "outline": [
+    {
+      "beat": 1,
+      "title": "The Discovery in the Villa",
+      "summary": "The dramatic rediscovery of the manuscript by Wilfrid Voynich in an Italian Jesuit college in 1912 and its immediate aura of mystery.",
+      "duration_s": 75,
+      "mood": "tense"
+    },
+    {
+      "beat": 2,
+      "title": "Physical Anatomy of an Enigma",
+      "summary": "Detailed examination of the vellum, the strange script, and the peculiar ink used, establishing its 15th-century carbon-dated origins.",
+      "duration_s": 80,
+      "mood": "epic"
+    },
+    {
+      "beat": 3,
+      "title": "The Bizarre Illustrations",
+      "summary": "An exploration of the manuscript's sections: botanical drawings of unknown plants, astronomical charts, and bathing miniature figures.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 4,
+      "title": "Failed Attempts of World War Codebreakers",
+      "summary": "How brilliant minds, including cryptanalysts who cracked WWII enemy codes, ultimately admitted defeat against the Voynich script.",
+      "duration_s": 90,
+      "mood": "sad"
+    },
+    {
+      "beat": 5,
+      "title": "The Hoax Hypothesis",
+      "summary": "The lingering possibility that the entire book is an elaborate medieval hoax designed to trick wealthy patrons or scholars.",
+      "duration_s": 85,
+      "mood": "tense"
+    },
+    {
+      "beat": 6,
+      "title": "Modern AI and Statistical Analysis",
+      "summary": "Recent attempts by linguists and artificial intelligence to find patterns, statistical structures, or hidden languages within the text.",
+      "duration_s": 90,
+      "mood": "epic"
+    },
+    {
+      "beat": 7,
+      "title": "The Climax of Uncertainty",
+      "summary": "Weighing the strongest competing theories—from lost natural languages to complex cipher systems—as the ultimate proof remains out of reach.",
+      "duration_s": 65,
+      "mood": "tense"
+    },
+    {
+      "beat": 8,
+      "title": "Closing Takeaway",
+      "summary": "Reflecting on why humanity is so drawn to unsolved mysteries and what the manuscript ultimately represents about the limits of human knowledge.",
+      "duration_s": 30,
+      "mood": "sad"
+    }
+  ]
+}

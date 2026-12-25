@@ -1,38 +1,39 @@
 {
-  "kind": "long",
+  "kind": "reels",
   "dry_run": true,
   "stages": {
     "topic": {
-      "topic": "The Vanishing of lighthouse keepers on the Flannan Isles",
+      "topic": "The Mystery of the Voynich Manuscript",
       "category": "mysteries",
-      "hook": "Three men vanished from a locked lighthouse on a remote island, leaving meals untouched and clocks stopped.",
-      "why_interesting": "The complete absence of a struggle combined with bizarre weather logs and locked doors has baffled investigators and historians for over a century."
+      "hook": "For centuries, the world's greatest cryptographers have failed to decode a 15th-century book written in a completely unknown language.",
+      "why_interesting": "It features bizarre illustrations of unknown plants, astronomical charts, and bathing figures that defy modern translation, leaving experts divided on whether it is an elaborate hoax or a lost medieval lexicon."
     },
     "outline": {
-      "title": "The Flannan Isles Mystery: Where Did The Keepers Go?",
+      "title": "The Unbreakable Code of the Voynich Manuscript",
       "tags": [
-        "flannan isles",
-        "lighthouse mystery",
-        "unsolved mysteries",
-        "scottish history",
-        "maritime mystery",
-        "1900s mystery",
-        "vynix factory",
-        "documentary"
+        "voynich manuscript",
+        "history mysteries",
+        "unsolved codes",
+        "cryptography",
+        "ancient books",
+        "unexplained",
+        "documentary",
+        "vynix factory"
       ]
     },
     "script": {
-      "words": 560,
+      "words": 732,
       "segments": 3
     },
-    "scenes": 9,
+    "scenes": 8,
     "voice": {
       "voice": "en-US-AriaNeural",
-      "duration_s": 214.7
+      "duration_s": 123.12
     }
   },
   "errors": [],
   "mode": "DRY_RUN",
-  "audio": "/home/runner/work/Video-/Video-/output/long_audio.wav",
-  "thumbnail": "/home/runner/work/Video-/Video-/output/long_thumbnail.png"
+  "audio": "/home/runner/work/Video-/Video-/output/reels_audio.wav",
+  "thumbnail": "/home/runner/work/Video-/Video-/output/reels_thumbnail.png",
+  "caption_cues": 0
 }
