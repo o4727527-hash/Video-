@@ -1,0 +1,756 @@
+{
+  "title": "The Pyrrhic Punishment of King Alteon",
+  "description": "A king of ancient Greece was executed for murder, but his daughter survived and raised the kingdom, despite her father's tragic end.",
+  "hashtags": [
+    "#history",
+    "#justice",
+    "#ancientworld"
+  ],
+  "cast": [
+    {
+      "id": "king",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "daughter",
+      "color": "#CC5500",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The king of ancient Greece was executed for the murder of a commoner.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "After the execution, her father's name was forgotten.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "She inherited his position and wealth, becoming a queen.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Her reign was marked by stability and economic growth.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The people loved her, but her father's name was still remembered by some.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite her popularity, she faced challenges due to her father's past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "fall",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            1
+          ],
+          "to": [
+            0,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Even though the people loved her daughter, the past was something they had to confront. Her father was executed for a murder, a crime that had left her family in turmoil.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The weight of the past loomed large, and it took many years for her to rebuild her kingdom. The justice system in ancient Greece was harsh but not always fair, leaving scars that would last generations.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This story serves as a stark reminder of the consequences of actions long ago, especially those that result in the death of a parent.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As her daughter grew, the memories of her father's execution haunted her. The justice system in ancient Greece was harsh but not always fair, leaving her daughter to navigate the world in the shadow of her father's past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "king",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Ultimately, her daughter's reign was marked by stability and economic growth, but the memory of her father's execution lingered, influencing her every decision.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "king",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The justice system in ancient Greece was harsh, but not always fair, leaving her daughter to navigate the world in the shadow of her father's past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "king",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "king",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "king",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "As her daughter grew, the memories of her father's execution haunted her.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            2
+          ],
+          "to": [
+            3,
+            0,
+            2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The justice system in ancient Greece was harsh but not always fair, leaving her daughter to navigate the world in the shadow of her father's past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "daughter",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            2
+          ],
+          "to": [
+            3,
+            0,
+            2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Ultimately, her daughter's reign was marked by stability and economic growth, but the memory of her father's execution lingered, influencing her every decision.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "daughter",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            2
+          ],
+          "to": [
+            3,
+            0,
+            2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The justice system in ancient Greece was harsh but not always fair, leaving her daughter to navigate the world in the shadow of her father's past.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "king",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            -2
+          ],
+          "to": [
+            -3,
+            0,
+            -2
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "daughter",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            2
+          ],
+          "to": [
+            3,
+            0,
+            2
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
