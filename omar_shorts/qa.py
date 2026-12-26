@@ -78,12 +78,23 @@ def check(video, story, quick=False, size=(1080, 1920), expect=(55.0, 60.0)):
     same = [i for (i, a), (_, b) in zip(ok, ok[1:]) if np.abs(a - b).mean() < 2.5]
     if len(same) > 1:
         issues.append(f"consecutive shots look identical: {same[:6]}")
-    # captions: bright white pixels in the caption band
-    h = 192; band = slice(int(h * 0.62), int(h * 0.78))
-    with_caps = sum(1 for _, f in ok if (f[band].min(2) > 235).mean() > 0.004)
-    info["caption_frames"] = f"{with_caps}/{len(ok)}"
-    if ok and with_caps < 0.75 * len(ok):
-        issues.append(f"captions missing in too many shots ({with_caps}/{len(ok)})")
+    # captions: for every shot look at the moment its longest caption is on screen, in a larger frame (short words like "a" leave few white pixels)
+    caps = story.get("caps") or []
+    with_caps, checked = 0, 0
+    for sh in shots:
+        inside = [c for c in caps if c["t0"] >= sh["start"] - 0.01 and c["t1"] <= sh["end"] + 0.01 and c["t1"] - c["t0"] >= 0.25]
+        if not inside:
+            continue
+        c = max(inside, key=lambda k: len(k["text"]))
+        f = _frame(video, min(dur - 0.05, (c["t0"] + c["t1"]) / 2 + 0.03), 270, 480)
+        if f is None:
+            continue
+        checked += 1
+        band = f[int(480 * 0.62):int(480 * 0.78)]
+        with_caps += int((band.min(2) > 225).mean() > 0.0015)
+    info["caption_frames"] = f"{with_caps}/{checked}"
+    if checked and with_caps < 0.75 * checked:
+        issues.append(f"captions missing in too many shots ({with_caps}/{checked})")
     if story.get("director_fallback"):
         issues.append("the AI director failed, so the generic visuals were used (not good enough to publish)")
     info["shots"] = len(shots)
