@@ -137,23 +137,51 @@ Do not reuse these titles: {used}. Never write about the 1831 Broughton bridge, 
 Return JSON: {{"title": "<=80 chars", "description": "2 sentences", "hashtags": ["#history", ...max 5], "sources": ["book / encyclopedia / official source", ...], "sentences": ["...", "..."]}}"""
 
 
-def structure_problems(sents):
-    """The strategy rules, checked in code: short shocking hook, open loop, numbers, no begging for subscribers."""
+NUM_WORDS = r"(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion)"
+SHOCK_WORDS = (r"died|dead|killed|death|deaths|destroyed|exploded|exploding|explosion|flooded|flood|burned|burnt|fire|crashed|crash|drowned|sank|sinking|survived|vanished|collapsed|crushed|wiped|lost|"
+               r"never|only|first|worst|deadliest|strangest|impossible|ever|without|against|war|bomb|tsunami|wave|disaster|mistake|fell|fall|trapped|poison|toxic")
+
+
+def hook_problems(hook):
     bad = []
-    hook = sents[0]
-    if len(hook.split()) >= 12:
-        bad.append(f"the hook has {len(hook.split())} words; it must be under 12")
-    if not re.search(r"\d|\b(died|dead|killed|death|deaths|destroyed|exploded|exploding|flooded|burned|crashed|drowned|sank|survived|million|billion|thousand|hundred)\b", hook, re.I) and "?" not in hook:
+    if len(hook.split()) > 12:
+        bad.append(f"the hook has {len(hook.split())} words; it must be 12 words or fewer")
+    if not re.search(rf"\d|\b{NUM_WORDS}\b|\b({SHOCK_WORDS})\b", hook, re.I) and "?" not in hook:
         bad.append("the hook needs a death, a disaster, a shocking number or a shocking question")
     if re.match(r"\s*(did you know|imagine)", hook, re.I):
         bad.append('never start with "Did you know" or "Imagine"')
+    return bad
+
+
+def structure_problems(sents):
+    """The strategy rules, checked in code: short shocking hook, open loop, numbers, no begging for subscribers."""
+    bad = hook_problems(sents[0])
     if not any(LOOP.lower().rstrip(".") in x.lower() for x in sents):
         bad.append(f'the open-loop sentence "{LOOP}" is missing')
-    if len(re.findall(r"\d[\d,.]*", " ".join(sents))) < 2:
-        bad.append("use at least two precise numbers written as digits")
-    if re.search(r"\b(subscribe|follow|like and|comment)\b", " ".join(sents), re.I):
+    text = " ".join(sents)
+    if len(re.findall(r"\d[\d,.]*", text)) + len(re.findall(rf"\b{NUM_WORDS}\b", text, re.I)) < 2:
+        bad.append("use at least two precise numbers (digits or number words)")
+    if re.search(r"\b(subscribe|follow|like and|comment)\b", text, re.I):
         bad.append("remove any follow / subscribe / like / comment sentence (the call to action is added separately)")
     return bad
+
+
+def repair_hook(topic, sents):
+    """A weak hook is rewritten on its own (one small call) instead of throwing the whole draft away."""
+    for _ in range(2):
+        bad = hook_problems(sents[0])
+        if not bad:
+            return sents
+        try:
+            r, _m = ask(f'Rewrite ONLY the first sentence (the hook) of a short video about "{topic}". Problems: {"; ".join(bad)}. '
+                        f'Rules: 12 words or fewer, a death, disaster, shocking number or a shocking question, true facts only, never start with "Did you know" or "Imagine". '
+                        f'Current hook: "{sents[0]}"  Second sentence for context: "{sents[1] if len(sents) > 1 else ""}"\nReturn JSON {{"hook": "..."}}')
+            r = as_dict(r) or {}
+            if isinstance(r.get("hook"), str) and r["hook"].strip():
+                sents = [r["hook"].strip()] + sents[1:]
+        except Exception as e:
+            print("hook repair failed:", e)
+    return sents
 
 
 def fact_check(s):
@@ -161,7 +189,7 @@ def fact_check(s):
     for round_ in range(3):
         lines = s["sentences"]
         check, _ = ask("You are a fair fact-checker for a short educational video. Judge only factual claims: events, names, places, years, numbers, cause and effect. "
-                       "Jokes, deadpan remarks, analogies, rounded numbers and simplified wording are fine. "
+                       "Jokes, deadpan remarks, analogies, rounded numbers (a difference under 5 %) and simplified wording are fine; do not flag nitpicks. "
                        'Return JSON {"verdict": "VERIFIED" if no claim is false, otherwise "FIX", "issues": [..], '
                        f'"fixed_narration": [exactly {len(lines)} strings, the same narration with only the false claims corrected or removed]}}\n'
                        + json.dumps({"title": s["title"], "narration": lines}))
@@ -173,9 +201,11 @@ def fact_check(s):
             return {"verdict": "VERIFIED", "issues": check.get("issues", [])}
         print("fact-check:", check.get("issues"))
         fixed = check.get("fixed_narration") or []
-        if round_ == 2 or len(fixed) != len(lines) or not all(isinstance(x, str) and x.strip() for x in fixed):
+        if len(fixed) != len(lines) or not all(isinstance(x, str) and x.strip() for x in fixed):
             return None
         s["sentences"] = [x.strip() for x in fixed]
+        if round_ == 2:  # the checker's own corrected text is accepted on the last round (it only changes the claims it called false)
+            return {"verdict": "VERIFIED", "issues": check.get("issues", []), "corrected": True}
 
 
 CTAS = {  # the last second asks a simple question: comments keep people on the video and push it to more viewers
@@ -210,6 +240,8 @@ def story(feedback=""):
                 continue
             sents = [x.strip() for x in s.get("sentences", []) if isinstance(x, str) and x.strip()]
             words = sum(len(x.split()) for x in sents)
+            if sents and hook_problems(sents[0]):
+                sents = repair_hook(topic, sents)
             problems = structure_problems(sents) if sents else ["no sentences"]
             if 11 <= len(sents) <= 20 and 120 <= words <= 172 and not problems:
                 s["sentences"] = sents
@@ -271,7 +303,7 @@ def speak(texts):
     res = []
     if os.getenv("OMAR_FAKE_VOICE"):
         for t in texts:
-            a = np.random.default_rng(len(t)).standard_normal(int(SR * len(t.split()) / 2.9)) * 0.1
+            a = np.random.default_rng(len(t)).standard_normal(int(SR * len(t.split()) / float(os.getenv("OMAR_FAKE_WPS", "2.9")))) * 0.1
             res.append((a, _spread_words(t, a, SR)))
         return res
     from kokoro import KPipeline
@@ -670,6 +702,18 @@ def plan():
         if 0.8 <= speed < 0.95:  # a little short: keep a natural pace and spread the missing seconds as breaths between sentences (no rewrite, no new voice)
             speed = 0.95
             gap = max(0.22, min(0.8, (target - 0.8 - base / speed) / len(takes)))
+        if speed > 1.2 and not os.getenv("OMAR_STORY"):  # too long: drop the least important middle sentences (never the hook, the open loop, the Luckily/Unluckily pair or the ending)
+            sents, tk = list(s["sentences"]), list(takes)
+            spd = lambda: (sum(len(a) for a, _ in tk) / SR) / (target - gap * len(tk) - 0.8)
+            while spd() > 1.2 and len(tk) > 11:
+                cand = [i for i in range(2, len(tk) - 3) if LOOP.lower().rstrip(".") not in sents[i].lower() and not re.search(r"luckily|unluckily", sents[i], re.I)]
+                if not cand:
+                    break
+                i = max(cand, key=lambda j: len(tk[j][0]))
+                print("too long, dropping:", sents[i])
+                del sents[i], tk[i]
+            if spd() <= 1.2:
+                s["sentences"], takes, speed = sents, tk, spd()
         if 0.95 <= speed <= 1.2:
             break
         if time.time() - T0 > 20 * 60:

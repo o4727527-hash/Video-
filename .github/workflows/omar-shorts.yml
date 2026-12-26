@@ -2,9 +2,11 @@ name: Here we go 2027
 
 on:
   schedule:
-    # one video a day, at the same time every day (the channel analytics ask for a steady slot): posted at 23:00 Morocco time.
-    # GitHub often starts scheduled runs late (up to ~3 h was seen), so the run starts early: 19:45 Morocco = 18:45 UTC. The publish job holds
-    # the finished video until 22:57 Morocco time; a late run publishes at once on the same evening.
+    # one video a day, at the same time every day: posted at 23:00 Morocco time. GitHub starts scheduled runs very late (about 4.5 hours late was
+    # measured), so there are several starts; the "guard" job lets only the first useful one work (not too early, not if the slot is already served).
+    - cron: "45 13 * * *"
+    - cron: "45 15 * * *"
+    - cron: "45 17 * * *"
     - cron: "45 18 * * *"
   workflow_dispatch:
     inputs:
@@ -43,7 +45,37 @@ concurrency:
   group: omar-shorts
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.g.outputs.skip }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          ATTEMPT: ${{ inputs.attempt || '1' }}
+        run: |
+          SKIP=false
+          if [ "$EVENT" = "schedule" ] || { [ "$EVENT" = "workflow_dispatch" ] && [ "$ATTEMPT" != "1" ]; }; then
+            NOW=${FAKE_NOW:-$(date -u +%s)}; D0=$(TZ=Africa/Casablanca date -d "@$NOW" +%F)
+            TODAY=$(TZ=Africa/Casablanca date -d "$D0 22:57" +%s)
+            DN=$(TZ=Africa/Casablanca date -d "@$((NOW + 86400))" +%F); DP=$(TZ=Africa/Casablanca date -d "@$((NOW - 86400))" +%F)
+            if [ $NOW -ge $TODAY ]; then PAST=$TODAY; NEXT=$(TZ=Africa/Casablanca date -d "$DN 22:57" +%s)
+            else PAST=$(TZ=Africa/Casablanca date -d "$DP 22:57" +%s); NEXT=$TODAY; fi
+            # a run up to 14 h after a slot still serves that slot (late, published at once); otherwise it serves the next slot
+            if [ $((NOW - PAST)) -le 50400 ]; then SERVE=$PAST; LATE=1; else SERVE=$NEXT; LATE=0; fi
+            if [ "$EVENT" = "schedule" ] && [ $LATE -eq 0 ] && [ $((SERVE - NOW)) -gt 16200 ]; then SKIP=true; echo "too early for the next slot: a later start will do it"; fi
+            START=$(date -u -d "@$((SERVE - 16200))" +%Y-%m-%dT%H:%M:%SZ)
+            N=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=30" --jq "[.[] | select(.prerelease==false and (.tag_name|startswith(\"omar-\")) and .created_at >= \"$START\")] | length")
+            if [ "$N" -gt 0 ]; then SKIP=true; echo "this slot already has its video: nothing to do"; fi
+            echo "now=$NOW serve=$SERVE late=$LATE released_since=$START count=$N skip=$SKIP"
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
   plan:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -118,11 +150,12 @@ jobs:
           { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
             pip install -q numpy
             python omar_shorts/make.py finish
-            if [ "$PUBLISH" = "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then   # hold the video until the 23:00 Morocco slot
-              SLOT=$(TZ=Africa/Casablanca date -d "today 22:57" +%s)   # the commit lands ~3 minutes before 23:00, the upload follows within minutes
-              W=$(( SLOT - $(date -u +%s) ))
-              if [ $W -gt 13500 ]; then echo "slot is more than 3h45 away (the run is late or early): publishing now instead of waiting for the wrong day"; W=0; fi
-              if [ $W -gt 0 ]; then echo "waiting ${W}s for the 23:00 Morocco slot"; sleep $W; else echo "slot already passed: publishing now"; fi
+            if [ "$PUBLISH" = "true" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.attempt || '1' }}" != "1" ]; }; then   # hold the video until the next 23:00 Morocco slot
+              NOW=${FAKE_NOW:-$(date -u +%s)}; D0=$(TZ=Africa/Casablanca date -d "@$NOW" +%F); SLOT=$(TZ=Africa/Casablanca date -d "$D0 22:57" +%s)   # the commit lands ~3 minutes before 23:00, the upload follows within minutes
+              [ $NOW -ge $SLOT ] && SLOT=$(TZ=Africa/Casablanca date -d "$(TZ=Africa/Casablanca date -d "@$((NOW + 86400))" +%F) 22:57" +%s)
+              W=$(( SLOT - NOW ))
+              if [ $W -gt 13500 ]; then echo "the next slot is more than 3h45 away (this run is late for today's): publishing now"; W=0; fi
+              if [ $W -gt 0 ]; then echo "waiting ${W}s for the 23:00 Morocco slot"; sleep $W; else echo "publishing now"; fi
             fi
             TAG="omar-$(date -u +%Y%m%d)-${{ github.run_number }}"
             FLAG=""; [ "$PUBLISH" = "true" ] || FLAG="--prerelease"
