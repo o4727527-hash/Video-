@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "When Summer Froze in 1816",
+  "description": "In 1816, a massive volcanic eruption plunged the northern hemisphere into a deadly freeze during peak summer. Crop failures and dark skies triggered worldwide famines while inspiring iconic cultural inventions.\n\nDeadly Disasters - Part 8\nWould you have survived this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica - Year Without a Summer; NASA Earth Observatory - Mount Tambora and the Year Without a Summer",
+  "hashtags": [
+    "#history",
+    "#volcano",
+    "#science",
+    "#frankenstein",
+    "#weather"
+  ],
+  "duration_s": 55.63,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.63,
+    "size_mb": 27.82,
+    "audio_mean_db": -17.5,
+    "caption_frames": "20/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.8-flash",
+  "topic": "Year Without a Summer, 1816",
+  "series": "Deadly Disasters",
+  "part": 8,
+  "cta": "survive",
+  "folder": "omar_shorts/published/2026-12-26_when-summer-froze-in-1816",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261226-134/video.mp4"
+}
