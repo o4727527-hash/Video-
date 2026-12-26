@@ -1,0 +1,596 @@
+{
+  "title": "The 'Torch' of Nineveh: The Epic Sack of Babylon by the Assy",
+  "description": "In 605 BC, the Assyrians, under King Assur-bani-pal, devastated Babylon, capturing the 700-year-old city. The captured treasures, including a massive golden statue, the 'Torch of Nineveh', were looted and transported to Assyria.",
+  "hashtags": [
+    "#history",
+    "#ancientcivs",
+    "#AssyrianEmpire"
+  ],
+  "cast": [
+    {
+      "id": "archaeologist",
+      "color": "#E74C3C",
+      "hat": "cap",
+      "prop": "box"
+    },
+    {
+      "id": "historian",
+      "color": "#3498db",
+      "hat": "tophat",
+      "prop": null
+    },
+    {
+      "id": "artist",
+      "color": "#f5f0d7",
+      "hat": "beanie",
+      "prop": "wheel"
+    },
+    {
+      "id": "historian",
+      "color": "#8e594b",
+      "hat": "helmet",
+      "prop": "flag"
+    },
+    {
+      "id": "historian",
+      "color": "#34495e",
+      "hat": "tophat",
+      "prop": "baton"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The Assyrian Empire, led by King Assur-bani-pal, was at its zenith in 605 BC.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 605
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It was during this time that the empire reached its peak power and control.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "artist",
+          "action": "look_around",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The king was known for his innovative strategies and vast resources.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Assyrians were renowned for their military prowess and political dominance.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This era saw advancements in architecture, engineering, and culture across the region.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Assyrians, under King Assur-bani-pal, launched a massive assault on the Babylonian stronghold.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "look_around",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Their advanced siege engines and combined forces decimated the city's defenses.",
+      "world": "city_night",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 60
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The conquest of Babylon marked the pinnacle of Assyrian military might and control over the region.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 60
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This victory secured the empire's borders and expanded Assyria's influence to the west.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 60
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "As the Assyrians' victorious army swept through Babylon, the rich treasures and cultural artifacts were plundered. The 'Torch of Nineveh', a golden statue adorned with intricate carvings, was one of the most precious items seized during the looting.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "artist",
+          "action": "talk",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 60
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The torch symbolized the divine presence and power of the gods, believed to bring prosperity and victory to its possessor.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "artist",
+          "action": "talk",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 60
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This golden statue's transportation marked a significant transfer of power and cultural influence, showcasing the Assyrians' prowess in warfare and their ability to secure exotic artifacts from distant lands.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "historian",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            0,
+            1,
+            -3
+          ],
+          "to": [
+            0,
+            1,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 60
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It stood tall, its intricate carvings telling tales of ancient civilizations and gods.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            1.5
+          ],
+          "to": [
+            -3,
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            1.5
+          ],
+          "to": [
+            3,
+            0,
+            1.5
+          ]
+        },
+        {
+          "id": "historian",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "historian",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "historian",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            1.5
+          ],
+          "to": [
+            3,
+            0,
+            1.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "angle": 45,
+        "distance": 5
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Its size, weighing in at 100 kilograms, was immense and awe-inspiring.",
+      "world": "default",
+      "characters": [],
+      "camera": {
+        "move": "handheld",
+        "angle": 0,
+        "distance": 0
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The golden material made it a luxurious and precious artifact.",
+      "world": "default",
+      "characters": [],
+      "camera": {
+        "move": "handheld",
+        "angle": 0,
+        "distance": 0
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Historians believe it may have been a symbol of divine protection and victory for the Assyrians.",
+      "world": "default",
+      "characters": [],
+      "camera": {
+        "move": "handheld",
+        "angle": 0,
+        "distance": 0
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The 'Torch of Nineveh' became the focal point of the Assyrian royal collection, showcasing their power and influence.",
+      "world": "default",
+      "characters": [],
+      "camera": {
+        "move": "handheld",
+        "angle": 0,
+        "distance": 0
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
