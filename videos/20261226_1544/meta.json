@@ -1,0 +1,18 @@
+{
+  "title": "The Canary in the Coal Mine",
+  "description": "In 1902, a young girl named Lillie Bailey noticed a strange bird perched on the side of her father's coal mine. This 'canary in the coal mine' was a signal of the dangerous gas poisoning that workers often faced.",
+  "hashtags": [
+    "#history",
+    "#nature",
+    "#animals"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": []
+  },
+  "duration_seconds": 136.2,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261226_1544/video.mp4",
+  "release_tag": "short-20261226_1544"
+}

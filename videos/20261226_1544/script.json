@@ -1,0 +1,775 @@
+{
+  "title": "The Canary in the Coal Mine",
+  "description": "In 1902, a young girl named Lillie Bailey noticed a strange bird perched on the side of her father's coal mine. This 'canary in the coal mine' was a signal of the dangerous gas poisoning that workers often faced.",
+  "hashtags": [
+    "#history",
+    "#nature",
+    "#animals"
+  ],
+  "cast": [
+    {
+      "id": "lillie",
+      "color": "#FFD700",
+      "hat": "beanie",
+      "prop": "box"
+    },
+    {
+      "id": "mineworker",
+      "color": "#1E90FF",
+      "hat": "tophat",
+      "prop": "baton"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1900, Lillie's father started his journey deep underground, mining coal in the harsh conditions of the coal mines.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "mineworker",
+          "action": "sit",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "anxious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "The air was filled with the constant hum of machinery and the faint scent of coal dust.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "reflective"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "As a miner, Lillie's father faced the constant threat of toxic gases, which often led to his death until the day he passed away due to the poisonous gas he was exposed to in the mines.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "resolute"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "The constant noise of the machines and the smell of coal dust were his constant companions, a harsh reality that shaped his life and the lives of many like him.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "sigh"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "Lillie, now a survivor of her father's experiences, vowed to never forget the lessons of the past and to work towards a future that was safer and cleaner.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "The story of Lillie's father serves as a reminder of the dangers faced by miners and the importance of safety measures in modern mining practices.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "hopeful"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "text": "The smell of coal dust and the noise of the machines were the miners' constant companions.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "mineworker",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        }
+      ],
+      "camera": {
+        "move": "orbit",
+        "distance": 5
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1000
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "An alarm would ring when the gas levels became too high, but Lillie's father had to work in the mines until the day he passed away because of the poisonous gas he was exposed to.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1912"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Their constant companions made for a harsh reality that shaped their lives and the lives of many like them.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "annoyed"
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [
+        {
+          "type": "lower_third",
+          "text": "Lillie"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite the dangers, miners continued to work in the mines, valuing the hard work and their desire for coal and metal.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "Coal dust"
+        },
+        {
+          "type": "arrow",
+          "text": "Canary"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "An important lesson was learned, with Lillie and her father vowing never to forget the lessons of the past and to work towards a future that was safer and cleaner.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "terrified"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 2000
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Lillie's eyes widened in disbelief as she saw the canary fluttering near the edge of the coal dust.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "whip_pan"
+      },
+      "graphics": [
+        {
+          "type": "timeline",
+          "entries": [
+            {
+              "type": "date",
+              "text": "1949"
+            }
+          ]
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Its bright feathers and chirping seemed a stark contrast to the coal dust that filled the air.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0.5
+          ],
+          "to": [
+            -2,
+            0,
+            0.5
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "mineworker",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0.5
+          ],
+          "to": [
+            -3,
+            0,
+            0.5
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "pan",
+        "angle": "30deg"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "She couldn't shake the feeling that something wasn't quite right, but the warning signs were all too common in the mines.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0.5
+          ],
+          "to": [
+            -2,
+            0,
+            0.5
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "mineworker",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0.5
+          ],
+          "to": [
+            -3,
+            0,
+            0.5
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The canary's presence was a silent reminder of the dangers lurking in the mines.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0.5
+          ],
+          "to": [
+            -2,
+            0,
+            0.5
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "mineworker",
+          "action": "look_around",
+          "from": [
+            -3,
+            0,
+            0.5
+          ],
+          "to": [
+            -3,
+            0,
+            0.5
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Lillie's father had always told her stories of the past, but this was the first time she had seen the canary herself.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0.5
+          ],
+          "to": [
+            -2,
+            0,
+            0.5
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "mineworker",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0.5
+          ],
+          "to": [
+            -3,
+            0,
+            0.5
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "An alarm would ring when gas levels were too high, but Lillie's father worked in the mines until he died from the poisonous gas he was exposed to.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0.5
+          ],
+          "to": [
+            -2,
+            0,
+            0.5
+          ],
+          "emotion": "relieved"
+        },
+        {
+          "id": "mineworker",
+          "action": "sit",
+          "from": [
+            -3,
+            0,
+            0.5
+          ],
+          "to": [
+            -3,
+            0,
+            0.5
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The relentless work, combined with the canary's presence, led to Lillie's father's health deteriorating.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0.5
+          ],
+          "to": [
+            -2,
+            0,
+            0.5
+          ],
+          "emotion": "worried"
+        },
+        {
+          "id": "mineworker",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0.5
+          ],
+          "to": [
+            -3,
+            0,
+            0.5
+          ],
+          "emotion": "worried"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The canary's silent reminder of the dangers in the mines became a cautionary tale for future generations.",
+      "world": "mine",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "mineworker",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Lillie's father's story was a true story of the Canary in the Coal Mine.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "lillie",
+          "action": "celebrate",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "mineworker",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
