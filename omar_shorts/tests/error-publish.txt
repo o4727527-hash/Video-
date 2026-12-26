@@ -1,40 +1,40 @@
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
 
 No user sessions are running outdated binaries.
 
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "History's First Air Passengers",
-  "description": "Discover the incredible story of the first hot air balloon passengers in history. Find out how a sheep, duck, and rooster took to the skies in seventeen eighty-three.\n\nSources: Library of Congress; Encyclopedia Britannica",
+  "title": "The Pendulum That Proved Earth Rotates",
+  "description": "Discover how a simple swinging weight revealed the hidden motion of our planet. This is the story of the famous 1851 experiment.\n\nWeird Experiments - Part 6\nWould you have guessed this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica; Historical accounts of Paris Observatory",
   "hashtags": [
     "#history",
     "#science",
-    "#france",
-    "#flight",
-    "#shorts"
+    "#physics",
+    "#earth",
+    "#1851"
   ],
-  "duration_s": 57.4,
+  "duration_s": 12.63,
   "publish_ok": false,
   "qa": {
-    "duration": 57.4,
-    "size_mb": 40.73,
-    "audio_mean_db": -17.5,
-    "caption_frames": "16/22",
-    "shots": 22
+    "duration": 12.63,
+    "size_mb": 10.07,
+    "audio_mean_db": -17.8,
+    "caption_frames": "3/5",
+    "shots": 5
   },
   "qa_issues": [
-    "captions missing in too many shots (16/22)"
+    "captions missing in too many shots (3/5)"
   ],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
   "llm": "gemini-3.5-flash-lite",
-  "topic": "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
-  "folder": "omar_shorts/published/2026-12-13_history-s-first-air-passengers",
+  "topic": "Foucault pendulum proved the Earth rotates, 1851",
+  "series": "Weird Experiments",
+  "part": 6,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-26_the-pendulum-that-proved-earth-rotates",
   "video_url": null
 }
-Quality gate failed: captions missing in too many shots (16/22)
+Quality gate failed: captions missing in too many shots (3/5)
