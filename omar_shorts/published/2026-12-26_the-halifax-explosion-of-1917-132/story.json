@@ -1,0 +1,2512 @@
+{
+  "title": "The Halifax Explosion of 1917",
+  "description": "Discover the shocking true story of the massive 1917 maritime disaster in Canada. Learn how a wartime collision flattened an entire city in seconds.\n\nDeadly Disasters - Part 7\nWould you have survived this? Comment YES or NO.",
+  "hashtags": [
+    "#history",
+    "#halifax",
+    "#disaster",
+    "#canada",
+    "#1917"
+  ],
+  "sources": [
+    "The Halifax Explosion: Canada's Worst Disaster",
+    "Historical Maritime Archives"
+  ],
+  "sentences": [
+    "History's largest pre-atomic explosion killed nearly 2,000 people.",
+    "Two ships collided in a Canadian harbor during wartime.",
+    "One vessel carried thousands of tons of explosives.",
+    "The morning crash sparked an uncontrollable fire on board.",
+    "Spectators gathered near the shore to watch.",
+    "Nobody expected the devastating cargo to ignite.",
+    "A blinding flash tore through the morning sky.",
+    "Windows shattered across a massive radius.",
+    "Nearly two thousand people died in the sudden blast.",
+    "But the disaster was far from over.",
+    "A violent blizzard struck the ruined city the next day.",
+    "Freezing snow blanketed the shattered homes.",
+    "Relief trains struggled to arrive through the heavy storm.",
+    "Thousands of survivors faced bitter winter conditions.",
+    "The shockwave leveled buildings like a giant paper box.",
+    "The explosion remains one of the largest artificial blasts ever recorded.",
+    "Would you have survived this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Halifax Explosion, 1917",
+  "series": "Deadly Disasters",
+  "part": 7,
+  "cta": "survive",
+  "hook_formula": "impossible",
+  "hook": {
+    "text": "History's largest pre-atomic explosion killed nearly 2,000 people",
+    "t1": 4.2
+  },
+  "test": false,
+  "char3d": true,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "harbor",
+      "time": "day",
+      "sky": {
+        "top": "#87CEEB",
+        "mid": "#B0E0E6",
+        "hor": "#FFD700"
+      },
+      "props": [
+        {
+          "kind": "ship",
+          "zone": "far",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#A0522D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "dock",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#DEB887",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 4,
+          "scale": 1.0,
+          "color": "#8B4513",
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "crate",
+          "zone": "mid_left",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#D2B48C",
+          "color2": null,
+          "label": "DANGER"
+        },
+        {
+          "kind": "lighthouse",
+          "zone": "far_right",
+          "count": 1,
+          "scale": 1.8,
+          "color": "#FFFFFF",
+          "color2": "#FF0000",
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "back",
+          "count": 5,
+          "scale": 0.8,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#FF4500",
+          "color2": null,
+          "label": "HALIFAX"
+        },
+        {
+          "kind": "rock",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.1,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "mid_right",
+          "count": 2,
+          "scale": 1.4,
+          "color": "#A0522D",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    },
+    {
+      "place": "town",
+      "time": "day",
+      "sky": {
+        "top": "#FF4500",
+        "mid": "#FF8C00",
+        "hor": "#FFA500"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "back",
+          "count": 4,
+          "scale": 1.4,
+          "color": "#A52A2A",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 3,
+          "scale": 0.9,
+          "color": "#D2B48C",
+          "color2": null,
+          "label": "STUFF"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#696969",
+          "color2": null,
+          "label": "OIL"
+        },
+        {
+          "kind": "lamp",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 1.0,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "far",
+          "count": 6,
+          "scale": 0.8,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#228B22",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bench",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 1.0,
+          "color": "#FFD700",
+          "color2": null,
+          "label": "CITY"
+        },
+        {
+          "kind": "ship",
+          "zone": "right_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    },
+    {
+      "place": "snow",
+      "time": "day",
+      "sky": {
+        "top": "#B0C4DE",
+        "mid": "#E0FFFF",
+        "hor": "#F0F8FF"
+      },
+      "props": [
+        {
+          "kind": "house",
+          "zone": "back",
+          "count": 3,
+          "scale": 1.3,
+          "color": "#778899",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_left",
+          "count": 4,
+          "scale": 1.2,
+          "color": "#2F4F4F",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.0,
+          "color": "#A9A9A9",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 2,
+          "scale": 0.9,
+          "color": "#CD853F",
+          "color2": null,
+          "label": "AID"
+        },
+        {
+          "kind": "tent",
+          "zone": "mid_right",
+          "count": 2,
+          "scale": 1.5,
+          "color": "#FFFFFF",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cart",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#8B4513",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "far_right",
+          "count": 4,
+          "scale": 0.8,
+          "color": "#708090",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "ship",
+          "zone": "left_back",
+          "count": 1,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "mast",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Captain Jack",
+      "skin": 0,
+      "build": "adult",
+      "hat": "sailor",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#1E90FF",
+      "pants": "#2F4F4F",
+      "boots": "#000000",
+      "hat_color": "#FFFFFF",
+      "stripe": null,
+      "beard": "#4A3B32",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Sailor Sam",
+      "skin": 1,
+      "build": "adult",
+      "hat": "bandana",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FF4500",
+      "pants": "#000000",
+      "boots": "#333333",
+      "hat_color": "#FFD700",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#111111",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Citizen Clara",
+      "skin": 2,
+      "build": "adult",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#32CD32",
+      "pants": "#8B4513",
+      "boots": "#556B2F",
+      "hat_color": "#800080",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": "#FF69B4",
+      "apron": null
+    },
+    {
+      "name": "Kid Leo",
+      "skin": 3,
+      "build": "kid",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#FFD700",
+      "pants": "#4682B4",
+      "boots": "#8B4513",
+      "hat_color": "#FF4500",
+      "stripe": "#FFFFFF",
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.916,
+      "world": 0,
+      "camera": "close",
+      "foreground": "barrel",
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.5,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.4
+        }
+      ],
+      "text": "History's largest pre-atomic explosion killed nearly"
+    },
+    {
+      "start": 2.916,
+      "end": 5.671,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "flee",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "run",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.2
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        }
+      ],
+      "text": "2,000 people. Two ships collided in"
+    },
+    {
+      "start": 5.671,
+      "end": 8.353,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "text": "a Canadian harbor during wartime. One"
+    },
+    {
+      "start": 8.353,
+      "end": 11.178,
+      "world": 0,
+      "camera": "three_quarter",
+      "foreground": "crate",
+      "focus": 1,
+      "fx": "smoke",
+      "fx_at": 0.4,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        }
+      ],
+      "text": "vessel carried thousands of tons of explosives."
+    },
+    {
+      "start": 11.178,
+      "end": 13.663,
+      "world": 1,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 2,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "fire",
+          "at": 0.4
+        }
+      ],
+      "text": "The morning crash sparked an uncontrollable fire on"
+    },
+    {
+      "start": 13.663,
+      "end": 16.399,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.2
+        }
+      ],
+      "text": "board. Spectators gathered near the shore to"
+    },
+    {
+      "start": 16.399,
+      "end": 19.097,
+      "world": 1,
+      "camera": "push",
+      "foreground": null,
+      "focus": 1,
+      "fx": "stars",
+      "fx_at": 0.6,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "watch. Nobody expected the devastating"
+    },
+    {
+      "start": 19.097,
+      "end": 21.681,
+      "world": 1,
+      "camera": "extreme_close",
+      "foreground": "barrel",
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 1,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "jump",
+          "slot": "center",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.2
+        }
+      ],
+      "text": "cargo to ignite. A blinding flash"
+    },
+    {
+      "start": 21.681,
+      "end": 24.308,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "tore through the morning sky. Windows shattered"
+    },
+    {
+      "start": 24.308,
+      "end": 26.939,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "across a massive radius. Nearly two"
+    },
+    {
+      "start": 26.939,
+      "end": 29.358,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 2,
+      "fx": "boom",
+      "fx_at": 0.4,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "thousand people died in the sudden blast."
+    },
+    {
+      "start": 29.358,
+      "end": 32.108,
+      "world": 1,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.1
+        }
+      ],
+      "text": "But the disaster was far from over. A"
+    },
+    {
+      "start": 32.108,
+      "end": 34.981,
+      "world": 2,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "violent blizzard struck the ruined city the next day."
+    },
+    {
+      "start": 34.981,
+      "end": 37.807,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "march",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.3
+        }
+      ],
+      "text": "Freezing snow blanketed the shattered homes."
+    },
+    {
+      "start": 37.807,
+      "end": 41.032,
+      "world": 2,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.4
+        }
+      ],
+      "text": "Relief trains struggled to arrive through the heavy storm."
+    },
+    {
+      "start": 41.032,
+      "end": 44.321,
+      "world": 2,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 2,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        },
+        {
+          "kind": "ding",
+          "at": 0.5
+        }
+      ],
+      "text": "Thousands of survivors faced bitter winter conditions."
+    },
+    {
+      "start": 44.321,
+      "end": 46.697,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "crate",
+      "focus": 1,
+      "fx": "boom",
+      "fx_at": 0.4,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.4
+        }
+      ],
+      "text": "The shockwave leveled buildings like a giant paper"
+    },
+    {
+      "start": 46.697,
+      "end": 49.276,
+      "world": 1,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "box. The explosion remains one of the"
+    },
+    {
+      "start": 49.276,
+      "end": 52.047,
+      "world": 1,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 3,
+      "fx": "burst",
+      "fx_at": 0.5,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.4
+        }
+      ],
+      "text": "largest artificial blasts ever recorded."
+    },
+    {
+      "start": 52.047,
+      "end": 55.667,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.2
+        }
+      ],
+      "text": "Would you have survived this? Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.411,
+      "t1": 0.815,
+      "text": "History's"
+    },
+    {
+      "t0": 0.815,
+      "t1": 1.155,
+      "text": "largest"
+    },
+    {
+      "t0": 1.155,
+      "t1": 1.611,
+      "text": "pre-atomic"
+    },
+    {
+      "t0": 1.611,
+      "t1": 2.344,
+      "text": "explosion"
+    },
+    {
+      "t0": 2.344,
+      "t1": 2.886,
+      "text": "killed nearly"
+    },
+    {
+      "t0": 2.886,
+      "t1": 4.515,
+      "text": "2,000 people."
+    },
+    {
+      "t0": 4.738,
+      "t1": 5.163,
+      "text": "Two ships"
+    },
+    {
+      "t0": 5.163,
+      "t1": 5.641,
+      "text": "collided in"
+    },
+    {
+      "t0": 5.641,
+      "t1": 6.119,
+      "text": "a Canadian"
+    },
+    {
+      "t0": 6.119,
+      "t1": 6.671,
+      "text": "harbor during"
+    },
+    {
+      "t0": 6.671,
+      "t1": 7.907,
+      "text": "wartime."
+    },
+    {
+      "t0": 8.132,
+      "t1": 8.642,
+      "text": "One vessel"
+    },
+    {
+      "t0": 8.642,
+      "t1": 8.971,
+      "text": "carried"
+    },
+    {
+      "t0": 8.971,
+      "t1": 9.46,
+      "text": "thousands of"
+    },
+    {
+      "t0": 9.46,
+      "t1": 9.821,
+      "text": "tons of"
+    },
+    {
+      "t0": 9.821,
+      "t1": 11.174,
+      "text": "explosives."
+    },
+    {
+      "t0": 11.403,
+      "t1": 11.721,
+      "text": "The morning"
+    },
+    {
+      "t0": 11.721,
+      "t1": 12.369,
+      "text": "crash sparked"
+    },
+    {
+      "t0": 12.369,
+      "t1": 12.465,
+      "text": "an"
+    },
+    {
+      "t0": 12.465,
+      "t1": 13.177,
+      "text": "uncontrollable"
+    },
+    {
+      "t0": 13.177,
+      "t1": 13.633,
+      "text": "fire on"
+    },
+    {
+      "t0": 13.633,
+      "t1": 14.678,
+      "text": "board."
+    },
+    {
+      "t0": 14.903,
+      "t1": 15.434,
+      "text": "Spectators"
+    },
+    {
+      "t0": 15.434,
+      "t1": 15.933,
+      "text": "gathered near"
+    },
+    {
+      "t0": 15.933,
+      "t1": 16.263,
+      "text": "the shore"
+    },
+    {
+      "t0": 16.263,
+      "t1": 17.392,
+      "text": "to watch."
+    },
+    {
+      "t0": 17.643,
+      "t1": 18.44,
+      "text": "Nobody expected"
+    },
+    {
+      "t0": 18.44,
+      "t1": 19.067,
+      "text": "the devastating"
+    },
+    {
+      "t0": 19.067,
+      "t1": 19.555,
+      "text": "cargo to"
+    },
+    {
+      "t0": 19.555,
+      "t1": 20.664,
+      "text": "ignite."
+    },
+    {
+      "t0": 20.886,
+      "t1": 21.354,
+      "text": "A blinding"
+    },
+    {
+      "t0": 21.354,
+      "t1": 21.885,
+      "text": "flash tore"
+    },
+    {
+      "t0": 21.885,
+      "t1": 22.076,
+      "text": "through the"
+    },
+    {
+      "t0": 22.076,
+      "t1": 23.376,
+      "text": "morning sky."
+    },
+    {
+      "t0": 23.608,
+      "t1": 24.001,
+      "text": "Windows"
+    },
+    {
+      "t0": 24.001,
+      "t1": 24.278,
+      "text": "shattered"
+    },
+    {
+      "t0": 24.278,
+      "t1": 24.628,
+      "text": "across a"
+    },
+    {
+      "t0": 24.628,
+      "t1": 26.183,
+      "text": "massive radius."
+    },
+    {
+      "t0": 26.41,
+      "t1": 26.909,
+      "text": "Nearly two"
+    },
+    {
+      "t0": 26.909,
+      "t1": 27.557,
+      "text": "thousand people"
+    },
+    {
+      "t0": 27.557,
+      "t1": 27.886,
+      "text": "died in"
+    },
+    {
+      "t0": 27.886,
+      "t1": 28.258,
+      "text": "the sudden"
+    },
+    {
+      "t0": 28.258,
+      "t1": 29.366,
+      "text": "blast."
+    },
+    {
+      "t0": 29.569,
+      "t1": 29.739,
+      "text": "But the"
+    },
+    {
+      "t0": 29.739,
+      "t1": 30.376,
+      "text": "disaster was"
+    },
+    {
+      "t0": 30.376,
+      "t1": 30.737,
+      "text": "far from"
+    },
+    {
+      "t0": 30.737,
+      "t1": 31.782,
+      "text": "over."
+    },
+    {
+      "t0": 32.015,
+      "t1": 32.418,
+      "text": "A violent"
+    },
+    {
+      "t0": 32.418,
+      "t1": 33.034,
+      "text": "blizzard struck"
+    },
+    {
+      "t0": 33.034,
+      "t1": 33.459,
+      "text": "the ruined"
+    },
+    {
+      "t0": 33.459,
+      "t1": 33.778,
+      "text": "city the"
+    },
+    {
+      "t0": 33.778,
+      "t1": 34.971,
+      "text": "next day."
+    },
+    {
+      "t0": 35.21,
+      "t1": 35.901,
+      "text": "Freezing snow"
+    },
+    {
+      "t0": 35.901,
+      "t1": 36.368,
+      "text": "blanketed the"
+    },
+    {
+      "t0": 36.368,
+      "t1": 36.697,
+      "text": "shattered"
+    },
+    {
+      "t0": 36.697,
+      "t1": 37.806,
+      "text": "homes."
+    },
+    {
+      "t0": 38.029,
+      "t1": 38.624,
+      "text": "Relief trains"
+    },
+    {
+      "t0": 38.624,
+      "t1": 39.091,
+      "text": "struggled to"
+    },
+    {
+      "t0": 39.091,
+      "t1": 39.612,
+      "text": "arrive through"
+    },
+    {
+      "t0": 39.612,
+      "t1": 39.92,
+      "text": "the heavy"
+    },
+    {
+      "t0": 39.92,
+      "t1": 41.028,
+      "text": "storm."
+    },
+    {
+      "t0": 41.257,
+      "t1": 41.661,
+      "text": "Thousands of"
+    },
+    {
+      "t0": 41.661,
+      "t1": 42.563,
+      "text": "survivors faced"
+    },
+    {
+      "t0": 42.563,
+      "t1": 43.062,
+      "text": "bitter winter"
+    },
+    {
+      "t0": 43.062,
+      "t1": 44.32,
+      "text": "conditions."
+    },
+    {
+      "t0": 44.543,
+      "t1": 45.095,
+      "text": "The shockwave"
+    },
+    {
+      "t0": 45.095,
+      "t1": 45.392,
+      "text": "leveled"
+    },
+    {
+      "t0": 45.392,
+      "t1": 45.977,
+      "text": "buildings like"
+    },
+    {
+      "t0": 45.977,
+      "t1": 46.37,
+      "text": "a giant"
+    },
+    {
+      "t0": 46.37,
+      "t1": 47.733,
+      "text": "paper box."
+    },
+    {
+      "t0": 47.961,
+      "t1": 48.556,
+      "text": "The explosion"
+    },
+    {
+      "t0": 48.556,
+      "t1": 49.076,
+      "text": "remains one"
+    },
+    {
+      "t0": 49.076,
+      "t1": 49.246,
+      "text": "of the"
+    },
+    {
+      "t0": 49.246,
+      "t1": 49.66,
+      "text": "largest"
+    },
+    {
+      "t0": 49.66,
+      "t1": 50.17,
+      "text": "artificial"
+    },
+    {
+      "t0": 50.17,
+      "t1": 50.871,
+      "text": "blasts ever"
+    },
+    {
+      "t0": 50.871,
+      "t1": 52.043,
+      "text": "recorded."
+    },
+    {
+      "t0": 52.272,
+      "t1": 52.452,
+      "text": "Would you"
+    },
+    {
+      "t0": 52.452,
+      "t1": 53.015,
+      "text": "have survived"
+    },
+    {
+      "t0": 53.015,
+      "t1": 53.376,
+      "text": "this?"
+    },
+    {
+      "t0": 53.376,
+      "t1": 53.971,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 53.971,
+      "t1": 55.058,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "History's",
+      "t0": 0.441,
+      "t1": 0.845
+    },
+    {
+      "w": "largest",
+      "t0": 0.845,
+      "t1": 1.185
+    },
+    {
+      "w": "pre-atomic",
+      "t0": 1.185,
+      "t1": 1.641
+    },
+    {
+      "w": "explosion",
+      "t0": 1.641,
+      "t1": 2.374
+    },
+    {
+      "w": "killed",
+      "t0": 2.374,
+      "t1": 2.65
+    },
+    {
+      "w": "nearly",
+      "t0": 2.65,
+      "t1": 2.916
+    },
+    {
+      "w": "2,000",
+      "t0": 2.916,
+      "t1": 3.5
+    },
+    {
+      "w": "people.",
+      "t0": 3.5,
+      "t1": 4.265
+    },
+    {
+      "w": "Two",
+      "t0": 4.768,
+      "t1": 4.927
+    },
+    {
+      "w": "ships",
+      "t0": 4.927,
+      "t1": 5.193
+    },
+    {
+      "w": "collided",
+      "t0": 5.193,
+      "t1": 5.596
+    },
+    {
+      "w": "in",
+      "t0": 5.596,
+      "t1": 5.671
+    },
+    {
+      "w": "a",
+      "t0": 5.671,
+      "t1": 5.724
+    },
+    {
+      "w": "Canadian",
+      "t0": 5.724,
+      "t1": 6.149
+    },
+    {
+      "w": "harbor",
+      "t0": 6.149,
+      "t1": 6.467
+    },
+    {
+      "w": "during",
+      "t0": 6.467,
+      "t1": 6.701
+    },
+    {
+      "w": "wartime.",
+      "t0": 6.701,
+      "t1": 7.657
+    },
+    {
+      "w": "One",
+      "t0": 8.162,
+      "t1": 8.353
+    },
+    {
+      "w": "vessel",
+      "t0": 8.353,
+      "t1": 8.672
+    },
+    {
+      "w": "carried",
+      "t0": 8.672,
+      "t1": 9.001
+    },
+    {
+      "w": "thousands",
+      "t0": 9.001,
+      "t1": 9.384
+    },
+    {
+      "w": "of",
+      "t0": 9.384,
+      "t1": 9.49
+    },
+    {
+      "w": "tons",
+      "t0": 9.49,
+      "t1": 9.787
+    },
+    {
+      "w": "of",
+      "t0": 9.787,
+      "t1": 9.851
+    },
+    {
+      "w": "explosives.",
+      "t0": 9.851,
+      "t1": 10.924
+    },
+    {
+      "w": "The",
+      "t0": 11.433,
+      "t1": 11.497
+    },
+    {
+      "w": "morning",
+      "t0": 11.497,
+      "t1": 11.751
+    },
+    {
+      "w": "crash",
+      "t0": 11.751,
+      "t1": 12.059
+    },
+    {
+      "w": "sparked",
+      "t0": 12.059,
+      "t1": 12.399
+    },
+    {
+      "w": "an",
+      "t0": 12.399,
+      "t1": 12.495
+    },
+    {
+      "w": "uncontrollable",
+      "t0": 12.495,
+      "t1": 13.207
+    },
+    {
+      "w": "fire",
+      "t0": 13.207,
+      "t1": 13.504
+    },
+    {
+      "w": "on",
+      "t0": 13.504,
+      "t1": 13.663
+    },
+    {
+      "w": "board.",
+      "t0": 13.663,
+      "t1": 14.428
+    },
+    {
+      "w": "Spectators",
+      "t0": 14.933,
+      "t1": 15.464
+    },
+    {
+      "w": "gathered",
+      "t0": 15.464,
+      "t1": 15.804
+    },
+    {
+      "w": "near",
+      "t0": 15.804,
+      "t1": 15.963
+    },
+    {
+      "w": "the",
+      "t0": 15.963,
+      "t1": 16.048
+    },
+    {
+      "w": "shore",
+      "t0": 16.048,
+      "t1": 16.293
+    },
+    {
+      "w": "to",
+      "t0": 16.293,
+      "t1": 16.399
+    },
+    {
+      "w": "watch.",
+      "t0": 16.399,
+      "t1": 17.142
+    },
+    {
+      "w": "Nobody",
+      "t0": 17.673,
+      "t1": 18.013
+    },
+    {
+      "w": "expected",
+      "t0": 18.013,
+      "t1": 18.47
+    },
+    {
+      "w": "the",
+      "t0": 18.47,
+      "t1": 18.544
+    },
+    {
+      "w": "devastating",
+      "t0": 18.544,
+      "t1": 19.097
+    },
+    {
+      "w": "cargo",
+      "t0": 19.097,
+      "t1": 19.458
+    },
+    {
+      "w": "to",
+      "t0": 19.458,
+      "t1": 19.585
+    },
+    {
+      "w": "ignite.",
+      "t0": 19.585,
+      "t1": 20.414
+    },
+    {
+      "w": "A",
+      "t0": 20.916,
+      "t1": 20.98
+    },
+    {
+      "w": "blinding",
+      "t0": 20.98,
+      "t1": 21.384
+    },
+    {
+      "w": "flash",
+      "t0": 21.384,
+      "t1": 21.681
+    },
+    {
+      "w": "tore",
+      "t0": 21.681,
+      "t1": 21.915
+    },
+    {
+      "w": "through",
+      "t0": 21.915,
+      "t1": 22.032
+    },
+    {
+      "w": "the",
+      "t0": 22.032,
+      "t1": 22.106
+    },
+    {
+      "w": "morning",
+      "t0": 22.106,
+      "t1": 22.382
+    },
+    {
+      "w": "sky.",
+      "t0": 22.382,
+      "t1": 23.126
+    },
+    {
+      "w": "Windows",
+      "t0": 23.638,
+      "t1": 24.031
+    },
+    {
+      "w": "shattered",
+      "t0": 24.031,
+      "t1": 24.308
+    },
+    {
+      "w": "across",
+      "t0": 24.308,
+      "t1": 24.584
+    },
+    {
+      "w": "a",
+      "t0": 24.584,
+      "t1": 24.658
+    },
+    {
+      "w": "massive",
+      "t0": 24.658,
+      "t1": 25.04
+    },
+    {
+      "w": "radius.",
+      "t0": 25.04,
+      "t1": 25.933
+    },
+    {
+      "w": "Nearly",
+      "t0": 26.44,
+      "t1": 26.705
+    },
+    {
+      "w": "two",
+      "t0": 26.705,
+      "t1": 26.939
+    },
+    {
+      "w": "thousand",
+      "t0": 26.939,
+      "t1": 27.289
+    },
+    {
+      "w": "people",
+      "t0": 27.289,
+      "t1": 27.587
+    },
+    {
+      "w": "died",
+      "t0": 27.587,
+      "t1": 27.852
+    },
+    {
+      "w": "in",
+      "t0": 27.852,
+      "t1": 27.916
+    },
+    {
+      "w": "the",
+      "t0": 27.916,
+      "t1": 27.99
+    },
+    {
+      "w": "sudden",
+      "t0": 27.99,
+      "t1": 28.288
+    },
+    {
+      "w": "blast.",
+      "t0": 28.288,
+      "t1": 29.116
+    },
+    {
+      "w": "But",
+      "t0": 29.599,
+      "t1": 29.695
+    },
+    {
+      "w": "the",
+      "t0": 29.695,
+      "t1": 29.769
+    },
+    {
+      "w": "disaster",
+      "t0": 29.769,
+      "t1": 30.268
+    },
+    {
+      "w": "was",
+      "t0": 30.268,
+      "t1": 30.406
+    },
+    {
+      "w": "far",
+      "t0": 30.406,
+      "t1": 30.64
+    },
+    {
+      "w": "from",
+      "t0": 30.64,
+      "t1": 30.767
+    },
+    {
+      "w": "over.",
+      "t0": 30.767,
+      "t1": 31.532
+    },
+    {
+      "w": "A",
+      "t0": 32.045,
+      "t1": 32.108
+    },
+    {
+      "w": "violent",
+      "t0": 32.108,
+      "t1": 32.448
+    },
+    {
+      "w": "blizzard",
+      "t0": 32.448,
+      "t1": 32.831
+    },
+    {
+      "w": "struck",
+      "t0": 32.831,
+      "t1": 33.064
+    },
+    {
+      "w": "the",
+      "t0": 33.064,
+      "t1": 33.17
+    },
+    {
+      "w": "ruined",
+      "t0": 33.17,
+      "t1": 33.489
+    },
+    {
+      "w": "city",
+      "t0": 33.489,
+      "t1": 33.733
+    },
+    {
+      "w": "the",
+      "t0": 33.733,
+      "t1": 33.808
+    },
+    {
+      "w": "next",
+      "t0": 33.808,
+      "t1": 34.031
+    },
+    {
+      "w": "day.",
+      "t0": 34.031,
+      "t1": 34.721
+    },
+    {
+      "w": "Freezing",
+      "t0": 35.24,
+      "t1": 35.57
+    },
+    {
+      "w": "snow",
+      "t0": 35.57,
+      "t1": 35.931
+    },
+    {
+      "w": "blanketed",
+      "t0": 35.931,
+      "t1": 36.313
+    },
+    {
+      "w": "the",
+      "t0": 36.313,
+      "t1": 36.398
+    },
+    {
+      "w": "shattered",
+      "t0": 36.398,
+      "t1": 36.727
+    },
+    {
+      "w": "homes.",
+      "t0": 36.727,
+      "t1": 37.556
+    },
+    {
+      "w": "Relief",
+      "t0": 38.059,
+      "t1": 38.314
+    },
+    {
+      "w": "trains",
+      "t0": 38.314,
+      "t1": 38.654
+    },
+    {
+      "w": "struggled",
+      "t0": 38.654,
+      "t1": 39.015
+    },
+    {
+      "w": "to",
+      "t0": 39.015,
+      "t1": 39.121
+    },
+    {
+      "w": "arrive",
+      "t0": 39.121,
+      "t1": 39.482
+    },
+    {
+      "w": "through",
+      "t0": 39.482,
+      "t1": 39.642
+    },
+    {
+      "w": "the",
+      "t0": 39.642,
+      "t1": 39.716
+    },
+    {
+      "w": "heavy",
+      "t0": 39.716,
+      "t1": 39.95
+    },
+    {
+      "w": "storm.",
+      "t0": 39.95,
+      "t1": 40.778
+    },
+    {
+      "w": "Thousands",
+      "t0": 41.287,
+      "t1": 41.616
+    },
+    {
+      "w": "of",
+      "t0": 41.616,
+      "t1": 41.691
+    },
+    {
+      "w": "survivors",
+      "t0": 41.691,
+      "t1": 42.264
+    },
+    {
+      "w": "faced",
+      "t0": 42.264,
+      "t1": 42.593
+    },
+    {
+      "w": "bitter",
+      "t0": 42.593,
+      "t1": 42.838
+    },
+    {
+      "w": "winter",
+      "t0": 42.838,
+      "t1": 43.092
+    },
+    {
+      "w": "conditions.",
+      "t0": 43.092,
+      "t1": 44.07
+    },
+    {
+      "w": "The",
+      "t0": 44.573,
+      "t1": 44.668
+    },
+    {
+      "w": "shockwave",
+      "t0": 44.668,
+      "t1": 45.125
+    },
+    {
+      "w": "leveled",
+      "t0": 45.125,
+      "t1": 45.422
+    },
+    {
+      "w": "buildings",
+      "t0": 45.422,
+      "t1": 45.89
+    },
+    {
+      "w": "like",
+      "t0": 45.89,
+      "t1": 46.007
+    },
+    {
+      "w": "a",
+      "t0": 46.007,
+      "t1": 46.092
+    },
+    {
+      "w": "giant",
+      "t0": 46.092,
+      "t1": 46.4
+    },
+    {
+      "w": "paper",
+      "t0": 46.4,
+      "t1": 46.697
+    },
+    {
+      "w": "box.",
+      "t0": 46.697,
+      "t1": 47.483
+    },
+    {
+      "w": "The",
+      "t0": 47.991,
+      "t1": 48.097
+    },
+    {
+      "w": "explosion",
+      "t0": 48.097,
+      "t1": 48.586
+    },
+    {
+      "w": "remains",
+      "t0": 48.586,
+      "t1": 48.989
+    },
+    {
+      "w": "one",
+      "t0": 48.989,
+      "t1": 49.106
+    },
+    {
+      "w": "of",
+      "t0": 49.106,
+      "t1": 49.17
+    },
+    {
+      "w": "the",
+      "t0": 49.17,
+      "t1": 49.276
+    },
+    {
+      "w": "largest",
+      "t0": 49.276,
+      "t1": 49.69
+    },
+    {
+      "w": "artificial",
+      "t0": 49.69,
+      "t1": 50.2
+    },
+    {
+      "w": "blasts",
+      "t0": 50.2,
+      "t1": 50.678
+    },
+    {
+      "w": "ever",
+      "t0": 50.678,
+      "t1": 50.901
+    },
+    {
+      "w": "recorded.",
+      "t0": 50.901,
+      "t1": 51.793
+    },
+    {
+      "w": "Would",
+      "t0": 52.302,
+      "t1": 52.408
+    },
+    {
+      "w": "you",
+      "t0": 52.408,
+      "t1": 52.482
+    },
+    {
+      "w": "have",
+      "t0": 52.482,
+      "t1": 52.62
+    },
+    {
+      "w": "survived",
+      "t0": 52.62,
+      "t1": 53.045
+    },
+    {
+      "w": "this?",
+      "t0": 53.045,
+      "t1": 53.406
+    },
+    {
+      "w": "Comment",
+      "t0": 53.406,
+      "t1": 53.725
+    },
+    {
+      "w": "YES",
+      "t0": 53.725,
+      "t1": 54.001
+    },
+    {
+      "w": "or",
+      "t0": 54.001,
+      "t1": 54.107
+    },
+    {
+      "w": "NO.",
+      "t0": 54.107,
+      "t1": 54.808
+    }
+  ],
+  "duration": 55.666666666666664
+}
