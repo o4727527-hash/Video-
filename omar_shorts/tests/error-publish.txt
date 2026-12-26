@@ -4,37 +4,37 @@ No user sessions are running outdated binaries.
 No VM guests are running outdated hypervisor (qemu) binaries on this host.
 {
   "pipeline": "omar-shorts",
-  "title": "The Pendulum That Proved Earth Rotates",
-  "description": "Discover how a simple swinging weight revealed the hidden motion of our planet. This is the story of the famous 1851 experiment.\n\nWeird Experiments - Part 6\nWould you have guessed this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica; Historical accounts of Paris Observatory",
+  "title": "The Year Without a Summer: 1816 Global Disaster",
+  "description": "In 1816, a massive volcanic eruption plunged the globe into a dark volcanic winter. Snow fell in mid-summer, causing massive crop failures and global famine.\n\nDeadly Disasters - Part 8\nWould you have survived this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica - Year Without a Summer; U.S. Geological Survey - Mount Tambora 1815 Eruption",
   "hashtags": [
     "#history",
+    "#volcano",
+    "#disaster",
     "#science",
-    "#physics",
-    "#earth",
-    "#1851"
+    "#1816"
   ],
-  "duration_s": 12.63,
+  "duration_s": 55.67,
   "publish_ok": false,
   "qa": {
-    "duration": 12.63,
-    "size_mb": 10.07,
-    "audio_mean_db": -17.8,
-    "caption_frames": "3/5",
-    "shots": 5
+    "duration": 55.67,
+    "size_mb": 38.56,
+    "audio_mean_db": -17.3,
+    "caption_frames": "16/22",
+    "shots": 22
   },
   "qa_issues": [
-    "captions missing in too many shots (3/5)"
+    "captions missing in too many shots (16/22)"
   ],
   "factcheck": {
     "verdict": "VERIFIED",
     "issues": []
   },
-  "llm": "gemini-3.5-flash-lite",
-  "topic": "Foucault pendulum proved the Earth rotates, 1851",
-  "series": "Weird Experiments",
-  "part": 6,
-  "cta": "guess",
-  "folder": "omar_shorts/published/2026-12-26_the-pendulum-that-proved-earth-rotates",
+  "llm": "gemini-3.5-flash",
+  "topic": "Year Without a Summer, 1816",
+  "series": "Deadly Disasters",
+  "part": 8,
+  "cta": "survive",
+  "folder": "omar_shorts/published/2026-12-26_the-year-without-a-summer-1816-global-disaster",
   "video_url": null
 }
-Quality gate failed: captions missing in too many shots (3/5)
+Quality gate failed: captions missing in too many shots (16/22)
