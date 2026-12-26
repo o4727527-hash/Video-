@@ -1,0 +1,2770 @@
+{
+  "title": "The Mysterious 1908 Tunguska Blast",
+  "description": "A massive unexplained explosion flattened a remote Siberian forest in 1908. Scientists still debate the exact cause of the powerful impact.\n\nDeadly Disasters - Part 6\nWould you have survived this? Comment YES or NO.",
+  "hashtags": [
+    "#tunguska",
+    "#history",
+    "#science",
+    "#mystery",
+    "#space"
+  ],
+  "sources": [
+    "Encyclopaedia Britannica",
+    "NASA Science Archives"
+  ],
+  "sentences": [
+    "An invisible force flattened over 2,000 square kilometres of Siberian forest.",
+    "A massive shockwave struck a remote wilderness region.",
+    "It happened during the morning hours in 1908.",
+    "Local reindeer herders watched the sky split open in two.",
+    "A blinding light preceded an immensely deafening shockwave.",
+    "Trees instantly charred while standing upright without burning down.",
+    "Temperatures soared hot enough to melt metal instantly.",
+    "Seismic instruments registered the violent tremor worldwide.",
+    "Nights across Europe glowed brightly for days afterward.",
+    "But the worst part was yet to come.",
+    "No impact crater was ever found at the site.",
+    "Unluckily, science had no answers for decades.",
+    "Luckily, the remote location prevented massive human casualties.",
+    "The blast energy matched roughly 15 megatons of TNT.",
+    "An incoming space rock simply vaporized high above the ground.",
+    "Would you have survived this? Comment YES or NO."
+  ],
+  "llm": "gemini-3.5-flash-lite",
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "topic": "Tunguska explosion, 1908",
+  "series": "Deadly Disasters",
+  "part": 6,
+  "cta": "survive",
+  "hook_formula": "impossible",
+  "hook": {
+    "text": "An invisible force flattened over 2,000 square kilometres of Siberian forest",
+    "t1": 4.2
+  },
+  "test": false,
+  "char3d": true,
+  "director_fallback": false,
+  "worlds": [
+    {
+      "place": "snow",
+      "time": "golden",
+      "sky": {
+        "top": "#1a3b5c",
+        "mid": "#e07a5f",
+        "hor": "#f4a261"
+      },
+      "props": [
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 4,
+          "scale": 1.4,
+          "color": "#2d5a27",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right",
+          "count": 4,
+          "scale": 1.3,
+          "color": "#1e3f20",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left_back",
+          "count": 3,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hut",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.2,
+          "color": "#6e473b",
+          "color2": null,
+          "label": "EVENK CAMP"
+        },
+        {
+          "kind": "rock",
+          "zone": "mid_left",
+          "count": 2,
+          "scale": 0.8,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "mid_right",
+          "count": 2,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "scatter",
+          "count": 1,
+          "scale": 0.7,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tent",
+          "zone": "back",
+          "count": 2,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_left",
+          "count": 5,
+          "scale": 0.7,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far_right",
+          "count": 5,
+          "scale": 0.7,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "crate",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "CARGO"
+        }
+      ]
+    },
+    {
+      "place": "field",
+      "time": "day",
+      "sky": {
+        "top": "#2a4365",
+        "mid": "#d69e2e",
+        "hor": "#ed8936"
+      },
+      "props": [
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#332211",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.2,
+          "color": "#221100",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "left_back",
+          "count": 4,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right_back",
+          "count": 4,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "cart",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.9,
+          "color": "#4a3b32",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "barrel",
+          "zone": "mid_right",
+          "count": 3,
+          "scale": 0.8,
+          "color": null,
+          "color2": null,
+          "label": "EXPEDITION"
+        },
+        {
+          "kind": "sign",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": "EPICENTER"
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 6,
+          "scale": 0.6,
+          "color": "#3a2e2b",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far_left",
+          "count": 3,
+          "scale": 0.7,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far_right",
+          "count": 3,
+          "scale": 0.7,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "crate",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "CARGO"
+        }
+      ]
+    },
+    {
+      "place": "room",
+      "time": "day",
+      "sky": null,
+      "props": [
+        {
+          "kind": "table",
+          "zone": "left",
+          "count": 1,
+          "scale": 1.1,
+          "color": "#4a3728",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.2,
+          "color": "#2c1d11",
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 1,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "back",
+          "count": 1,
+          "scale": 1.3,
+          "color": null,
+          "color2": null,
+          "label": "SEISMIC 1908"
+        },
+        {
+          "kind": "lamp",
+          "zone": "right",
+          "count": 1,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 3,
+          "scale": 0.8,
+          "color": null,
+          "color2": null,
+          "label": "RECORDS"
+        },
+        {
+          "kind": "bench",
+          "zone": "mid_right",
+          "count": 1,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "far_right",
+          "count": 1,
+          "scale": 0.8,
+          "color": null,
+          "color2": null,
+          "label": "OBSERVATORY"
+        },
+        {
+          "kind": "computer",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "shelf",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "whiteboard",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "table",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "lamp",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "computer",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        }
+      ]
+    },
+    {
+      "place": "mountain",
+      "time": "golden",
+      "sky": null,
+      "props": [
+        {
+          "kind": "rock",
+          "zone": "left",
+          "count": 3,
+          "scale": 1.4,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 3,
+          "scale": 1.3,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "sign",
+          "zone": "mid_left",
+          "count": 1,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": "SIBERIA"
+        },
+        {
+          "kind": "rock",
+          "zone": "far_left",
+          "count": 4,
+          "scale": 0.8,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "far_right",
+          "count": 4,
+          "scale": 0.8,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "far",
+          "count": 5,
+          "scale": 0.6,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "rock",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "fence",
+          "zone": "left_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "hay",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.0,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "tree",
+          "zone": "scatter",
+          "count": 3,
+          "scale": 0.9,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "campfire",
+          "zone": "right",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": null
+        },
+        {
+          "kind": "bomb",
+          "zone": "left",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "barrel",
+          "zone": "back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "TNT"
+        },
+        {
+          "kind": "crate",
+          "zone": "right_back",
+          "count": 2,
+          "scale": 1.1,
+          "color": null,
+          "color2": null,
+          "label": "CARGO"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Explorer Jack",
+      "skin": 0,
+      "build": "stout",
+      "hat": "beanie",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#c0392b",
+      "pants": "#2c3e50",
+      "boots": "#1a252f",
+      "hat_color": "#e74c3c",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": "#f39c12",
+      "apron": null
+    },
+    {
+      "name": "Herder Nikolai",
+      "skin": 1,
+      "build": "adult",
+      "hat": "cap",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#7f8c8d",
+      "pants": "#34495e",
+      "boots": "#2c3e50",
+      "hat_color": "#95a5a6",
+      "stripe": null,
+      "beard": "#2c3e50",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Herder Boris",
+      "skin": 1,
+      "build": "adult",
+      "hat": "beanie",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#d35400",
+      "pants": "#7f8c8d",
+      "boots": "#111111",
+      "hat_color": "#e67e22",
+      "stripe": null,
+      "beard": null,
+      "moustache": "#111111",
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Professor Vance",
+      "skin": 0,
+      "build": "adult",
+      "hat": "bowler",
+      "glasses": true,
+      "patch": false,
+      "jacket": "#2c3e50",
+      "pants": "#1a252f",
+      "boots": "#000000",
+      "hat_color": "#111111",
+      "stripe": null,
+      "beard": "#95a5a6",
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    },
+    {
+      "name": "Assistant Leo",
+      "skin": 2,
+      "build": "kid",
+      "hat": "beret",
+      "glasses": false,
+      "patch": false,
+      "jacket": "#27ae60",
+      "pants": "#2c3e50",
+      "boots": "#34495e",
+      "hat_color": "#27ae60",
+      "stripe": null,
+      "beard": null,
+      "moustache": null,
+      "scarf": null,
+      "apron": null
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 2.805,
+      "world": 0,
+      "camera": "push",
+      "foreground": null,
+      "focus": 0,
+      "fx": "boom",
+      "fx_at": 0.2,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "center",
+          "scale": 1.4
+        },
+        {
+          "cast": 1,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.2
+        },
+        {
+          "kind": "explosion",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "An invisible force flattened over 2,000 square"
+    },
+    {
+      "start": 2.805,
+      "end": 5.371,
+      "world": 0,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 1,
+      "fx": "smoke",
+      "fx_at": 0.4,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 2,
+          "expr": "shock",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "point",
+          "slot": "back_left",
+          "scale": 0.8
+        },
+        {
+          "cast": 3,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.1
+        },
+        {
+          "kind": "wind",
+          "at": 0.4
+        }
+      ],
+      "text": "kilometres of Siberian forest. A"
+    },
+    {
+      "start": 5.371,
+      "end": 8.331,
+      "world": 3,
+      "camera": "pov",
+      "foreground": "rock",
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "crash",
+          "at": 0.3
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.1
+        },
+        {
+          "kind": "pop",
+          "at": 0.3
+        }
+      ],
+      "text": "massive shockwave struck a remote wilderness region."
+    },
+    {
+      "start": 8.331,
+      "end": 11.459,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "sit",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "wind",
+          "at": 0.2
+        }
+      ],
+      "text": "It happened during the morning hours in 1908."
+    },
+    {
+      "start": 11.459,
+      "end": 13.871,
+      "world": 0,
+      "camera": "three_quarter",
+      "foreground": null,
+      "focus": 1,
+      "fx": "burst",
+      "fx_at": 0.4,
+      "shake": 0.4,
+      "characters": [
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.1
+        },
+        {
+          "cast": 2,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "right",
+          "scale": 1.1
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.3
+        },
+        {
+          "kind": "pop",
+          "at": 0.4
+        }
+      ],
+      "text": "Local reindeer herders watched the sky split open in"
+    },
+    {
+      "start": 13.871,
+      "end": 16.282,
+      "world": 3,
+      "camera": "pov",
+      "foreground": "rock",
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.3
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.2
+        },
+        {
+          "kind": "boom",
+          "at": 0.4
+        }
+      ],
+      "text": "two. A blinding light preceded an"
+    },
+    {
+      "start": 16.282,
+      "end": 18.827,
+      "world": 1,
+      "camera": "whip",
+      "foreground": null,
+      "focus": null,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.9,
+      "characters": [
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.5
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "immensely deafening shockwave. Trees"
+    },
+    {
+      "start": 18.827,
+      "end": 21.103,
+      "world": 1,
+      "camera": "medium_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "smoke",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "stand",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 1,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "sit",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "pained",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "fire",
+          "at": 0.2
+        },
+        {
+          "kind": "rumble",
+          "at": 0.5
+        }
+      ],
+      "text": "instantly charred while standing upright without burning"
+    },
+    {
+      "start": 21.103,
+      "end": 23.827,
+      "world": 1,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": 0.3,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "pained",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.4
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "fire",
+          "at": 0.3
+        },
+        {
+          "kind": "thud",
+          "at": 0.4
+        }
+      ],
+      "text": "down. Temperatures soared hot enough to melt"
+    },
+    {
+      "start": 23.827,
+      "end": 26.468,
+      "world": 2,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": null,
+      "fx": "ring",
+      "fx_at": 0.4,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "left",
+          "scale": 1.1
+        },
+        {
+          "cast": 4,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "panic",
+          "slot": "right",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "bell",
+          "at": 0.3
+        },
+        {
+          "kind": "clang",
+          "at": 0.5
+        },
+        {
+          "kind": "zap",
+          "at": 0.4
+        }
+      ],
+      "text": "metal instantly. Seismic instruments"
+    },
+    {
+      "start": 26.468,
+      "end": 28.988,
+      "world": 2,
+      "camera": "wide",
+      "foreground": null,
+      "focus": 3,
+      "fx": "boom",
+      "fx_at": 0.3,
+      "shake": 0.7,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "stern",
+          "expr2": null,
+          "action": "hammer",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 1,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "rumble",
+          "at": 0.3
+        },
+        {
+          "kind": "explosion",
+          "at": 0.3
+        }
+      ],
+      "text": "registered the violent tremor worldwide."
+    },
+    {
+      "start": 28.988,
+      "end": 32.171,
+      "world": 3,
+      "camera": "crane_down",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.0
+        },
+        {
+          "cast": 4,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 1,
+          "expr": "stern",
+          "expr2": null,
+          "action": "wave",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "Nights across Europe glowed brightly for days afterward."
+    },
+    {
+      "start": 32.171,
+      "end": 34.949,
+      "world": 1,
+      "camera": "pull",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "walk",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 3,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 1,
+          "expr": "grin",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "But the worst part was yet to come. No"
+    },
+    {
+      "start": 34.949,
+      "end": 37.372,
+      "world": 1,
+      "camera": "orbit",
+      "foreground": null,
+      "focus": 3,
+      "fx": "puff",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 0,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "laugh",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 2,
+          "expr": "whistle",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "thud",
+          "at": 0.4
+        },
+        {
+          "kind": "whoosh",
+          "at": 0.0
+        }
+      ],
+      "text": "impact crater was ever found at the site."
+    },
+    {
+      "start": 37.372,
+      "end": 40.449,
+      "world": 2,
+      "camera": "over_shoulder",
+      "foreground": null,
+      "focus": null,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "dazed",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "right",
+          "scale": 1.1
+        },
+        {
+          "cast": 4,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "left",
+          "scale": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "creak",
+          "at": 0.3
+        }
+      ],
+      "text": "Unluckily, science had no answers for decades."
+    },
+    {
+      "start": 40.449,
+      "end": 43.163,
+      "world": 0,
+      "camera": "medium",
+      "foreground": null,
+      "focus": 0,
+      "fx": "stars",
+      "fx_at": 0.4,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "relief",
+          "expr2": null,
+          "action": "clasp",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 1,
+          "expr": "smile",
+          "expr2": null,
+          "action": "wave",
+          "slot": "left",
+          "scale": 0.9
+        },
+        {
+          "cast": 2,
+          "expr": "relief",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "right",
+          "scale": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "ding",
+          "at": 0.4
+        }
+      ],
+      "text": "Luckily, the remote location prevented massive human"
+    },
+    {
+      "start": 43.163,
+      "end": 45.76,
+      "world": 1,
+      "camera": "pov",
+      "foreground": "tree",
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": 0.6,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "panic",
+          "slot": "left",
+          "scale": 1.0
+        },
+        {
+          "cast": 3,
+          "expr": "stern",
+          "expr2": null,
+          "action": "point",
+          "slot": "right",
+          "scale": 1.0
+        },
+        {
+          "cast": 1,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "boom",
+          "at": 0.3
+        }
+      ],
+      "text": "casualties. The blast energy matched"
+    },
+    {
+      "start": 45.76,
+      "end": 48.25,
+      "world": 1,
+      "camera": "high",
+      "foreground": null,
+      "focus": 3,
+      "fx": "boom",
+      "fx_at": 0.4,
+      "shake": 0.8,
+      "characters": [
+        {
+          "cast": 3,
+          "expr": "shock",
+          "expr2": null,
+          "action": "fall",
+          "slot": "center",
+          "scale": 1.1
+        },
+        {
+          "cast": 4,
+          "expr": "neutral",
+          "expr2": null,
+          "action": "flee",
+          "slot": "right",
+          "scale": 0.9
+        },
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "cheer",
+          "slot": "back",
+          "scale": 0.8
+        },
+        {
+          "cast": 1,
+          "expr": "relief",
+          "expr2": null,
+          "action": "stand",
+          "slot": "back_left",
+          "scale": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "explosion",
+          "at": 0.4
+        }
+      ],
+      "text": "roughly 15 megatons of TNT."
+    },
+    {
+      "start": 48.25,
+      "end": 50.933,
+      "world": 3,
+      "camera": "tilt_up",
+      "foreground": null,
+      "focus": 0,
+      "fx": "ring",
+      "fx_at": 0.3,
+      "shake": 0.5,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "shock",
+          "expr2": null,
+          "action": "point",
+          "slot": "center",
+          "scale": 1.2
+        },
+        {
+          "cast": 4,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "stand",
+          "slot": "right",
+          "scale": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "zap",
+          "at": 0.3
+        }
+      ],
+      "text": "An incoming space rock simply vaporized high above the"
+    },
+    {
+      "start": 50.933,
+      "end": 53.394,
+      "world": 0,
+      "camera": "extreme_close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "none",
+      "fx_at": 0.5,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "nervous",
+          "expr2": null,
+          "action": "shrug",
+          "slot": "center",
+          "scale": 1.5
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "text": "ground. Would you have survived this?"
+    },
+    {
+      "start": 53.394,
+      "end": 55.667,
+      "world": 0,
+      "camera": "close",
+      "foreground": null,
+      "focus": 0,
+      "fx": "burst",
+      "fx_at": 0.3,
+      "shake": null,
+      "characters": [
+        {
+          "cast": 0,
+          "expr": "grin",
+          "expr2": null,
+          "action": "wave",
+          "slot": "center",
+          "scale": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "kind": "pop",
+          "at": 0.3
+        }
+      ],
+      "text": "Comment YES or NO."
+    }
+  ],
+  "caps": [
+    {
+      "t0": 0.413,
+      "t1": 0.961,
+      "text": "An invisible"
+    },
+    {
+      "t0": 0.961,
+      "t1": 1.776,
+      "text": "force flattened"
+    },
+    {
+      "t0": 1.776,
+      "t1": 2.496,
+      "text": "over 2,000"
+    },
+    {
+      "t0": 2.496,
+      "t1": 2.775,
+      "text": "square"
+    },
+    {
+      "t0": 2.775,
+      "t1": 3.397,
+      "text": "kilometres of"
+    },
+    {
+      "t0": 3.397,
+      "t1": 3.902,
+      "text": "Siberian"
+    },
+    {
+      "t0": 3.902,
+      "t1": 5.051,
+      "text": "forest."
+    },
+    {
+      "t0": 5.277,
+      "t1": 5.695,
+      "text": "A massive"
+    },
+    {
+      "t0": 5.695,
+      "t1": 6.178,
+      "text": "shockwave"
+    },
+    {
+      "t0": 6.178,
+      "t1": 6.479,
+      "text": "struck a"
+    },
+    {
+      "t0": 6.479,
+      "t1": 6.855,
+      "text": "remote"
+    },
+    {
+      "t0": 6.855,
+      "t1": 7.252,
+      "text": "wilderness"
+    },
+    {
+      "t0": 7.252,
+      "t1": 8.326,
+      "text": "region."
+    },
+    {
+      "t0": 8.556,
+      "t1": 8.985,
+      "text": "It happened"
+    },
+    {
+      "t0": 8.985,
+      "t1": 9.243,
+      "text": "during the"
+    },
+    {
+      "t0": 9.243,
+      "t1": 9.865,
+      "text": "morning hours"
+    },
+    {
+      "t0": 9.865,
+      "t1": 11.455,
+      "text": "in 1908."
+    },
+    {
+      "t0": 11.684,
+      "t1": 12.263,
+      "text": "Local reindeer"
+    },
+    {
+      "t0": 12.263,
+      "t1": 12.875,
+      "text": "herders watched"
+    },
+    {
+      "t0": 12.875,
+      "t1": 13.229,
+      "text": "the sky"
+    },
+    {
+      "t0": 13.229,
+      "t1": 13.702,
+      "text": "split open"
+    },
+    {
+      "t0": 13.702,
+      "t1": 14.84,
+      "text": "in two."
+    },
+    {
+      "t0": 15.071,
+      "t1": 15.544,
+      "text": "A blinding"
+    },
+    {
+      "t0": 15.544,
+      "t1": 16.177,
+      "text": "light preceded"
+    },
+    {
+      "t0": 16.177,
+      "t1": 16.714,
+      "text": "an immensely"
+    },
+    {
+      "t0": 16.714,
+      "t1": 17.1,
+      "text": "deafening"
+    },
+    {
+      "t0": 17.1,
+      "t1": 18.314,
+      "text": "shockwave."
+    },
+    {
+      "t0": 18.54,
+      "t1": 19.173,
+      "text": "Trees instantly"
+    },
+    {
+      "t0": 19.173,
+      "t1": 19.806,
+      "text": "charred while"
+    },
+    {
+      "t0": 19.806,
+      "t1": 20.128,
+      "text": "standing"
+    },
+    {
+      "t0": 20.128,
+      "t1": 20.773,
+      "text": "upright without"
+    },
+    {
+      "t0": 20.773,
+      "t1": 22.126,
+      "text": "burning down."
+    },
+    {
+      "t0": 22.358,
+      "t1": 22.788,
+      "text": "Temperatures"
+    },
+    {
+      "t0": 22.788,
+      "t1": 23.228,
+      "text": "soared hot"
+    },
+    {
+      "t0": 23.228,
+      "t1": 23.56,
+      "text": "enough to"
+    },
+    {
+      "t0": 23.56,
+      "t1": 24.086,
+      "text": "melt metal"
+    },
+    {
+      "t0": 24.086,
+      "t1": 25.343,
+      "text": "instantly."
+    },
+    {
+      "t0": 25.59,
+      "t1": 25.934,
+      "text": "Seismic"
+    },
+    {
+      "t0": 25.934,
+      "t1": 26.438,
+      "text": "instruments"
+    },
+    {
+      "t0": 26.438,
+      "t1": 26.964,
+      "text": "registered the"
+    },
+    {
+      "t0": 26.964,
+      "t1": 27.651,
+      "text": "violent tremor"
+    },
+    {
+      "t0": 27.651,
+      "t1": 28.983,
+      "text": "worldwide."
+    },
+    {
+      "t0": 29.213,
+      "t1": 29.707,
+      "text": "Nights across"
+    },
+    {
+      "t0": 29.707,
+      "t1": 30.286,
+      "text": "Europe glowed"
+    },
+    {
+      "t0": 30.286,
+      "t1": 30.716,
+      "text": "brightly for"
+    },
+    {
+      "t0": 30.716,
+      "t1": 32.177,
+      "text": "days afterward."
+    },
+    {
+      "t0": 32.386,
+      "t1": 32.558,
+      "text": "But the"
+    },
+    {
+      "t0": 32.558,
+      "t1": 33.062,
+      "text": "worst part"
+    },
+    {
+      "t0": 33.062,
+      "t1": 33.374,
+      "text": "was yet"
+    },
+    {
+      "t0": 33.374,
+      "t1": 34.491,
+      "text": "to come."
+    },
+    {
+      "t0": 34.747,
+      "t1": 35.241,
+      "text": "No impact"
+    },
+    {
+      "t0": 35.241,
+      "t1": 35.692,
+      "text": "crater was"
+    },
+    {
+      "t0": 35.692,
+      "t1": 36.196,
+      "text": "ever found"
+    },
+    {
+      "t0": 36.196,
+      "t1": 36.346,
+      "text": "at the"
+    },
+    {
+      "t0": 36.346,
+      "t1": 37.367,
+      "text": "site."
+    },
+    {
+      "t0": 37.597,
+      "t1": 38.145,
+      "text": "Unluckily,"
+    },
+    {
+      "t0": 38.145,
+      "t1": 38.628,
+      "text": "science had"
+    },
+    {
+      "t0": 38.628,
+      "t1": 39.143,
+      "text": "no answers"
+    },
+    {
+      "t0": 39.143,
+      "t1": 40.432,
+      "text": "for decades."
+    },
+    {
+      "t0": 40.685,
+      "t1": 41.104,
+      "text": "Luckily,"
+    },
+    {
+      "t0": 41.104,
+      "t1": 41.458,
+      "text": "the remote"
+    },
+    {
+      "t0": 41.458,
+      "t1": 41.995,
+      "text": "location"
+    },
+    {
+      "t0": 41.995,
+      "t1": 42.456,
+      "text": "prevented"
+    },
+    {
+      "t0": 42.456,
+      "t1": 43.133,
+      "text": "massive human"
+    },
+    {
+      "t0": 43.133,
+      "t1": 44.465,
+      "text": "casualties."
+    },
+    {
+      "t0": 44.699,
+      "t1": 45.064,
+      "text": "The blast"
+    },
+    {
+      "t0": 45.064,
+      "t1": 45.73,
+      "text": "energy matched"
+    },
+    {
+      "t0": 45.73,
+      "t1": 46.374,
+      "text": "roughly 15"
+    },
+    {
+      "t0": 46.374,
+      "t1": 46.921,
+      "text": "megatons of"
+    },
+    {
+      "t0": 46.921,
+      "t1": 48.242,
+      "text": "TNT."
+    },
+    {
+      "t0": 48.477,
+      "t1": 48.949,
+      "text": "An incoming"
+    },
+    {
+      "t0": 48.949,
+      "t1": 49.582,
+      "text": "space rock"
+    },
+    {
+      "t0": 49.582,
+      "t1": 49.872,
+      "text": "simply"
+    },
+    {
+      "t0": 49.872,
+      "t1": 50.613,
+      "text": "vaporized high"
+    },
+    {
+      "t0": 50.613,
+      "t1": 50.903,
+      "text": "above the"
+    },
+    {
+      "t0": 50.903,
+      "t1": 52.02,
+      "text": "ground."
+    },
+    {
+      "t0": 52.248,
+      "t1": 52.43,
+      "text": "Would you"
+    },
+    {
+      "t0": 52.43,
+      "t1": 52.999,
+      "text": "have survived"
+    },
+    {
+      "t0": 52.999,
+      "t1": 53.364,
+      "text": "this?"
+    },
+    {
+      "t0": 53.364,
+      "t1": 53.965,
+      "text": "Comment YES"
+    },
+    {
+      "t0": 53.965,
+      "t1": 55.061,
+      "text": "or NO."
+    }
+  ],
+  "words": [
+    {
+      "w": "An",
+      "t0": 0.443,
+      "t1": 0.529
+    },
+    {
+      "w": "invisible",
+      "t0": 0.529,
+      "t1": 0.991
+    },
+    {
+      "w": "force",
+      "t0": 0.991,
+      "t1": 1.452
+    },
+    {
+      "w": "flattened",
+      "t0": 1.452,
+      "t1": 1.806
+    },
+    {
+      "w": "over",
+      "t0": 1.806,
+      "t1": 1.978
+    },
+    {
+      "w": "2,000",
+      "t0": 1.978,
+      "t1": 2.526
+    },
+    {
+      "w": "square",
+      "t0": 2.526,
+      "t1": 2.805
+    },
+    {
+      "w": "kilometres",
+      "t0": 2.805,
+      "t1": 3.352
+    },
+    {
+      "w": "of",
+      "t0": 3.352,
+      "t1": 3.427
+    },
+    {
+      "w": "Siberian",
+      "t0": 3.427,
+      "t1": 3.932
+    },
+    {
+      "w": "forest.",
+      "t0": 3.932,
+      "t1": 4.801
+    },
+    {
+      "w": "A",
+      "t0": 5.307,
+      "t1": 5.371
+    },
+    {
+      "w": "massive",
+      "t0": 5.371,
+      "t1": 5.725
+    },
+    {
+      "w": "shockwave",
+      "t0": 5.725,
+      "t1": 6.208
+    },
+    {
+      "w": "struck",
+      "t0": 6.208,
+      "t1": 6.455
+    },
+    {
+      "w": "a",
+      "t0": 6.455,
+      "t1": 6.509
+    },
+    {
+      "w": "remote",
+      "t0": 6.509,
+      "t1": 6.885
+    },
+    {
+      "w": "wilderness",
+      "t0": 6.885,
+      "t1": 7.282
+    },
+    {
+      "w": "region.",
+      "t0": 7.282,
+      "t1": 8.076
+    },
+    {
+      "w": "It",
+      "t0": 8.586,
+      "t1": 8.693
+    },
+    {
+      "w": "happened",
+      "t0": 8.693,
+      "t1": 9.015
+    },
+    {
+      "w": "during",
+      "t0": 9.015,
+      "t1": 9.197
+    },
+    {
+      "w": "the",
+      "t0": 9.197,
+      "t1": 9.273
+    },
+    {
+      "w": "morning",
+      "t0": 9.273,
+      "t1": 9.552
+    },
+    {
+      "w": "hours",
+      "t0": 9.552,
+      "t1": 9.895
+    },
+    {
+      "w": "in",
+      "t0": 9.895,
+      "t1": 9.981
+    },
+    {
+      "w": "1908.",
+      "t0": 9.981,
+      "t1": 11.205
+    },
+    {
+      "w": "Local",
+      "t0": 11.714,
+      "t1": 11.95
+    },
+    {
+      "w": "reindeer",
+      "t0": 11.95,
+      "t1": 12.293
+    },
+    {
+      "w": "herders",
+      "t0": 12.293,
+      "t1": 12.637
+    },
+    {
+      "w": "watched",
+      "t0": 12.637,
+      "t1": 12.905
+    },
+    {
+      "w": "the",
+      "t0": 12.905,
+      "t1": 12.98
+    },
+    {
+      "w": "sky",
+      "t0": 12.98,
+      "t1": 13.259
+    },
+    {
+      "w": "split",
+      "t0": 13.259,
+      "t1": 13.496
+    },
+    {
+      "w": "open",
+      "t0": 13.496,
+      "t1": 13.732
+    },
+    {
+      "w": "in",
+      "t0": 13.732,
+      "t1": 13.871
+    },
+    {
+      "w": "two.",
+      "t0": 13.871,
+      "t1": 14.59
+    },
+    {
+      "w": "A",
+      "t0": 15.101,
+      "t1": 15.166
+    },
+    {
+      "w": "blinding",
+      "t0": 15.166,
+      "t1": 15.574
+    },
+    {
+      "w": "light",
+      "t0": 15.574,
+      "t1": 15.831
+    },
+    {
+      "w": "preceded",
+      "t0": 15.831,
+      "t1": 16.207
+    },
+    {
+      "w": "an",
+      "t0": 16.207,
+      "t1": 16.282
+    },
+    {
+      "w": "immensely",
+      "t0": 16.282,
+      "t1": 16.744
+    },
+    {
+      "w": "deafening",
+      "t0": 16.744,
+      "t1": 17.13
+    },
+    {
+      "w": "shockwave.",
+      "t0": 17.13,
+      "t1": 18.064
+    },
+    {
+      "w": "Trees",
+      "t0": 18.57,
+      "t1": 18.827
+    },
+    {
+      "w": "instantly",
+      "t0": 18.827,
+      "t1": 19.203
+    },
+    {
+      "w": "charred",
+      "t0": 19.203,
+      "t1": 19.686
+    },
+    {
+      "w": "while",
+      "t0": 19.686,
+      "t1": 19.836
+    },
+    {
+      "w": "standing",
+      "t0": 19.836,
+      "t1": 20.158
+    },
+    {
+      "w": "upright",
+      "t0": 20.158,
+      "t1": 20.513
+    },
+    {
+      "w": "without",
+      "t0": 20.513,
+      "t1": 20.803
+    },
+    {
+      "w": "burning",
+      "t0": 20.803,
+      "t1": 21.103
+    },
+    {
+      "w": "down.",
+      "t0": 21.103,
+      "t1": 21.876
+    },
+    {
+      "w": "Temperatures",
+      "t0": 22.388,
+      "t1": 22.818
+    },
+    {
+      "w": "soared",
+      "t0": 22.818,
+      "t1": 23.075
+    },
+    {
+      "w": "hot",
+      "t0": 23.075,
+      "t1": 23.258
+    },
+    {
+      "w": "enough",
+      "t0": 23.258,
+      "t1": 23.483
+    },
+    {
+      "w": "to",
+      "t0": 23.483,
+      "t1": 23.59
+    },
+    {
+      "w": "melt",
+      "t0": 23.59,
+      "t1": 23.827
+    },
+    {
+      "w": "metal",
+      "t0": 23.827,
+      "t1": 24.116
+    },
+    {
+      "w": "instantly.",
+      "t0": 24.116,
+      "t1": 25.093
+    },
+    {
+      "w": "Seismic",
+      "t0": 25.62,
+      "t1": 25.964
+    },
+    {
+      "w": "instruments",
+      "t0": 25.964,
+      "t1": 26.468
+    },
+    {
+      "w": "registered",
+      "t0": 26.468,
+      "t1": 26.919
+    },
+    {
+      "w": "the",
+      "t0": 26.919,
+      "t1": 26.994
+    },
+    {
+      "w": "violent",
+      "t0": 26.994,
+      "t1": 27.348
+    },
+    {
+      "w": "tremor",
+      "t0": 27.348,
+      "t1": 27.681
+    },
+    {
+      "w": "worldwide.",
+      "t0": 27.681,
+      "t1": 28.733
+    },
+    {
+      "w": "Nights",
+      "t0": 29.243,
+      "t1": 29.447
+    },
+    {
+      "w": "across",
+      "t0": 29.447,
+      "t1": 29.737
+    },
+    {
+      "w": "Europe",
+      "t0": 29.737,
+      "t1": 29.994
+    },
+    {
+      "w": "glowed",
+      "t0": 29.994,
+      "t1": 30.316
+    },
+    {
+      "w": "brightly",
+      "t0": 30.316,
+      "t1": 30.639
+    },
+    {
+      "w": "for",
+      "t0": 30.639,
+      "t1": 30.746
+    },
+    {
+      "w": "days",
+      "t0": 30.746,
+      "t1": 31.025
+    },
+    {
+      "w": "afterward.",
+      "t0": 31.025,
+      "t1": 31.927
+    },
+    {
+      "w": "But",
+      "t0": 32.416,
+      "t1": 32.513
+    },
+    {
+      "w": "the",
+      "t0": 32.513,
+      "t1": 32.588
+    },
+    {
+      "w": "worst",
+      "t0": 32.588,
+      "t1": 32.846
+    },
+    {
+      "w": "part",
+      "t0": 32.846,
+      "t1": 33.092
+    },
+    {
+      "w": "was",
+      "t0": 33.092,
+      "t1": 33.232
+    },
+    {
+      "w": "yet",
+      "t0": 33.232,
+      "t1": 33.404
+    },
+    {
+      "w": "to",
+      "t0": 33.404,
+      "t1": 33.511
+    },
+    {
+      "w": "come.",
+      "t0": 33.511,
+      "t1": 34.241
+    },
+    {
+      "w": "No",
+      "t0": 34.777,
+      "t1": 34.949
+    },
+    {
+      "w": "impact",
+      "t0": 34.949,
+      "t1": 35.271
+    },
+    {
+      "w": "crater",
+      "t0": 35.271,
+      "t1": 35.593
+    },
+    {
+      "w": "was",
+      "t0": 35.593,
+      "t1": 35.722
+    },
+    {
+      "w": "ever",
+      "t0": 35.722,
+      "t1": 35.968
+    },
+    {
+      "w": "found",
+      "t0": 35.968,
+      "t1": 36.226
+    },
+    {
+      "w": "at",
+      "t0": 36.226,
+      "t1": 36.29
+    },
+    {
+      "w": "the",
+      "t0": 36.29,
+      "t1": 36.376
+    },
+    {
+      "w": "site.",
+      "t0": 36.376,
+      "t1": 37.117
+    },
+    {
+      "w": "Unluckily,",
+      "t0": 37.627,
+      "t1": 38.175
+    },
+    {
+      "w": "science",
+      "t0": 38.175,
+      "t1": 38.518
+    },
+    {
+      "w": "had",
+      "t0": 38.518,
+      "t1": 38.658
+    },
+    {
+      "w": "no",
+      "t0": 38.658,
+      "t1": 38.808
+    },
+    {
+      "w": "answers",
+      "t0": 38.808,
+      "t1": 39.173
+    },
+    {
+      "w": "for",
+      "t0": 39.173,
+      "t1": 39.28
+    },
+    {
+      "w": "decades.",
+      "t0": 39.28,
+      "t1": 40.182
+    },
+    {
+      "w": "Luckily,",
+      "t0": 40.715,
+      "t1": 41.134
+    },
+    {
+      "w": "the",
+      "t0": 41.134,
+      "t1": 41.209
+    },
+    {
+      "w": "remote",
+      "t0": 41.209,
+      "t1": 41.488
+    },
+    {
+      "w": "location",
+      "t0": 41.488,
+      "t1": 42.025
+    },
+    {
+      "w": "prevented",
+      "t0": 42.025,
+      "t1": 42.486
+    },
+    {
+      "w": "massive",
+      "t0": 42.486,
+      "t1": 42.862
+    },
+    {
+      "w": "human",
+      "t0": 42.862,
+      "t1": 43.163
+    },
+    {
+      "w": "casualties.",
+      "t0": 43.163,
+      "t1": 44.215
+    },
+    {
+      "w": "The",
+      "t0": 44.729,
+      "t1": 44.794
+    },
+    {
+      "w": "blast",
+      "t0": 44.794,
+      "t1": 45.094
+    },
+    {
+      "w": "energy",
+      "t0": 45.094,
+      "t1": 45.448
+    },
+    {
+      "w": "matched",
+      "t0": 45.448,
+      "t1": 45.76
+    },
+    {
+      "w": "roughly",
+      "t0": 45.76,
+      "t1": 46.028
+    },
+    {
+      "w": "15",
+      "t0": 46.028,
+      "t1": 46.404
+    },
+    {
+      "w": "megatons",
+      "t0": 46.404,
+      "t1": 46.844
+    },
+    {
+      "w": "of",
+      "t0": 46.844,
+      "t1": 46.951
+    },
+    {
+      "w": "TNT.",
+      "t0": 46.951,
+      "t1": 47.992
+    },
+    {
+      "w": "An",
+      "t0": 48.507,
+      "t1": 48.571
+    },
+    {
+      "w": "incoming",
+      "t0": 48.571,
+      "t1": 48.979
+    },
+    {
+      "w": "space",
+      "t0": 48.979,
+      "t1": 49.28
+    },
+    {
+      "w": "rock",
+      "t0": 49.28,
+      "t1": 49.612
+    },
+    {
+      "w": "simply",
+      "t0": 49.612,
+      "t1": 49.902
+    },
+    {
+      "w": "vaporized",
+      "t0": 49.902,
+      "t1": 50.418
+    },
+    {
+      "w": "high",
+      "t0": 50.418,
+      "t1": 50.643
+    },
+    {
+      "w": "above",
+      "t0": 50.643,
+      "t1": 50.858
+    },
+    {
+      "w": "the",
+      "t0": 50.858,
+      "t1": 50.933
+    },
+    {
+      "w": "ground.",
+      "t0": 50.933,
+      "t1": 51.77
+    },
+    {
+      "w": "Would",
+      "t0": 52.278,
+      "t1": 52.385
+    },
+    {
+      "w": "you",
+      "t0": 52.385,
+      "t1": 52.46
+    },
+    {
+      "w": "have",
+      "t0": 52.46,
+      "t1": 52.6
+    },
+    {
+      "w": "survived",
+      "t0": 52.6,
+      "t1": 53.029
+    },
+    {
+      "w": "this?",
+      "t0": 53.029,
+      "t1": 53.394
+    },
+    {
+      "w": "Comment",
+      "t0": 53.394,
+      "t1": 53.716
+    },
+    {
+      "w": "YES",
+      "t0": 53.716,
+      "t1": 53.995
+    },
+    {
+      "w": "or",
+      "t0": 53.995,
+      "t1": 54.103
+    },
+    {
+      "w": "NO.",
+      "t0": 54.103,
+      "t1": 54.811
+    }
+  ],
+  "duration": 55.666666666666664
+}

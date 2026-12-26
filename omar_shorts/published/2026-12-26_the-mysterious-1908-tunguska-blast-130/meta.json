@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Mysterious 1908 Tunguska Blast",
+  "description": "A massive unexplained explosion flattened a remote Siberian forest in 1908. Scientists still debate the exact cause of the powerful impact.\n\nDeadly Disasters - Part 6\nWould you have survived this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica; NASA Science Archives",
+  "hashtags": [
+    "#tunguska",
+    "#history",
+    "#science",
+    "#mystery",
+    "#space"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 34.66,
+    "audio_mean_db": -17.0,
+    "caption_frames": "19/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Tunguska explosion, 1908",
+  "series": "Deadly Disasters",
+  "part": 6,
+  "cta": "survive",
+  "folder": "omar_shorts/published/2026-12-26_the-mysterious-1908-tunguska-blast",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261226-130/video.mp4"
+}
