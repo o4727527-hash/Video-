@@ -185,6 +185,21 @@ Only change beat text if a fact is wrong or total words is outside target range.
     if fc.get("beats"):
         data["beats"] = fc["beats"]
     data["factcheck"] = {"verdict": fc.get("verdict", "VERIFIED"), "notes": fc.get("notes", "")}
+
+    # Enforce strict word count target so spoken duration always hits 50-60s (full) or 13.5-16.5s (test)
+    min_w, max_w = (29, 36) if mode == "test" else (114, 132)
+    for adj_try in range(2):
+        wc = len(" ".join(b["text"] for b in data["beats"]).split())
+        if min_w <= wc <= max_w:
+            break
+        action = f"EXPAND each beat with concrete 3D engineering details so total is {min_w + 4}-{max_w - 2} words" if wc < min_w else f"TIGHTEN sentences so total is {min_w + 2}-{max_w - 2} words"
+        adj_prompt = f"""Current narration is {wc} words, which is outside {min_w}-{max_w} words.
+{action}. Keep the exact same {len(data['beats'])} beat IDs and return valid JSON {{"beats": [...]}}.
+Current beats:
+{json.dumps(data['beats'], indent=2)}"""
+        adj = call_gemini(client, adj_prompt, "You are a precise script editor. Output valid JSON only.", json_mode=True)
+        if adj.get("beats") and len(adj["beats"]) == len(data["beats"]):
+            data["beats"] = adj["beats"]
     return data
 
 
@@ -217,7 +232,7 @@ def synth_kokoro_voice(script_text: str, out_wav: Path, min_dur: float, max_dur:
         if min_dur <= dur <= max_dur:
             break
         ratio = dur / target_dur
-        speed = float(np.clip(speed * ratio, 0.88, 1.16))
+        speed = float(np.clip(speed * ratio, 0.85, 1.16))
         audio, dur = render_once(speed, voice)
         log(f"Kokoro pass {attempt + 2}: speed={speed:.3f}, dur={dur:.2f}s")
 
@@ -231,12 +246,22 @@ def synth_kokoro_voice(script_text: str, out_wav: Path, min_dur: float, max_dur:
         dur = float(sf.info(str(out_wav)).duration)
         log(f"Applied ffmpeg atempo={tempo:.3f} -> dur={dur:.2f}s")
     elif dur < min_dur:
-        pad_s = min(2.0, (min_dur - dur) + 0.2)
-        audio, _ = sf.read(str(out_wav), dtype="float32")
-        pad = np.zeros(int(pad_s * 24000), dtype="float32")
-        audio = np.concatenate([np.zeros(int(0.15 * 24000), dtype="float32"), audio, pad])
-        sf.write(str(out_wav), audio, 24000, subtype="PCM_16")
-        dur = len(audio) / 24000.0
+        if dur < min_dur - 1.5:
+            tempo = max(0.84, min(0.98, dur / (min_dur + 0.5)))
+            tmp_wav = out_wav.with_name("voice_tmp.wav")
+            out_wav.rename(tmp_wav)
+            subprocess.run(["ffmpeg", "-y", "-i", str(tmp_wav), "-af", f"atempo={tempo:.3f}", "-ar", "24000", "-ac", "1", str(out_wav)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            tmp_wav.unlink(missing_ok=True)
+            dur = float(sf.info(str(out_wav)).duration)
+            log(f"Applied ffmpeg slow atempo={tempo:.3f} -> dur={dur:.2f}s")
+        if dur < min_dur:
+            pad_s = (min_dur - dur) + 0.35
+            audio, _ = sf.read(str(out_wav), dtype="float32")
+            pad = np.zeros(int(pad_s * 24000), dtype="float32")
+            audio = np.concatenate([np.zeros(int(0.15 * 24000), dtype="float32"), audio, pad])
+            sf.write(str(out_wav), audio, 24000, subtype="PCM_16")
+            dur = len(audio) / 24000.0
+            log(f"Padded end silence +{pad_s:.2f}s -> dur={dur:.2f}s")
     return dur
 
 
