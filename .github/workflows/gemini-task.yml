@@ -5,6 +5,7 @@ on:
     paths: [gemini_task/run.py]
 permissions:
   contents: write
+  actions: read
 jobs:
   gemini:
     runs-on: ubuntu-latest
@@ -21,8 +22,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           which ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
-          TAG=$(gh release list -R $GITHUB_REPOSITORY --limit 100 --json tagName -q '[.[]|select(.tagName|startswith("short2030-"))][0].tagName')
-          gh release download "$TAG" -R $GITHUB_REPOSITORY -p video.mp4 -O ours.mp4 || true
+          gh run download 52137232266 -R $GITHUB_REPOSITORY -n short-2030-output-52137232266 -D art
+          cp art/video.mp4 ours.mp4
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_TASK_KEY }}
         run: python -u gemini_task/run.py
