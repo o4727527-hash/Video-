@@ -1,0 +1,589 @@
+{
+  "title": "The Battle of Villalar: A Forgotten Reformation Clash",
+  "description": "In 1579, a small village in Portugal faced a crisis unlike any other. A group of local merchants and nobles clashed with the ruling Catholic Church over religious freedom and the practice of witchcraft.",
+  "hashtags": [
+    "#history",
+    "#reformation",
+    "#forgottenhistory"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "savior",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "book"
+    },
+    {
+      "id": "resister",
+      "color": "#CC5500",
+      "hat": "helmet",
+      "prop": "shield"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The villagers in Villalar felt the weight of their past. They had lived through centuries of hardship, enduring the Church's oppressive rule.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "resister",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A spark of hope lit within them, a spark of determination and a desire to break free from the chains that bound them. They were tired of being told what they could and couldn't do.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "resister",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The village church, with its imposing stone walls, was a symbol of the Church's authority. But beneath the grand facade lay a deep-seated fear of dissent and change.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "resister",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In their hearts, they longed for a new way of life, one where they could live according to their own beliefs and values. They vowed to stand up to the Church and fight for their freedom.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "resister",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers were determined to prove that they could overcome the Church's powerful grip on their lives. They knew that it would be a difficult journey, but they were ready to face any challenge that came their way.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "resister",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "1. The Church, enraged by the villagers' practices, declared them heretics. | 2. The villagers, united in their quest for a new life, were quickly met with resistance. | 3. The Church's forces, led by stern priests and powerful bishops, approached the village with a sense of urgency. | 4. The villagers, despite their fear, stood their ground, refusing to bend to the Church's demands. | 5. The battle was fierce and brutal, with the Church's forces using the village's sacred flag as a shield. | 6. The villagers' tactics were clever and adaptable, using the church's own methods against them. | 7. The battle lasted for days, with casualties on both sides. | 8. The villagers' bravery and unity ultimately proved too much for the Church's forces. | 9. The victory was not swift, but it was significant. The villagers won, but not without a significant loss of life. | 10. The villagers had proved their newfound freedom and independence, and they celebrated their triumph. | 11. The victory cemented their newfound freedom and independence. | 12. The villagers' story is a testament to the power of collective action and the resilience of the human spirit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "resister",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "13. The battle of Villalar was a forgotten reformation clash, but its legacy continues to resonate today. | 14. The villagers' struggle offers a reminder of the power of unity and the resilience of the human spirit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "15. The villagers' story is a testament to the power of collective action and the importan",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Church's forces, led by stern priests and powerful bishops, approached the village with a sense of urgency.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers, despite their fear, stood their ground, refusing to bend to the Church's demands.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The battle lasted for days, with casualties on both sides.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers' bravery and unity ultimately proved too much for the Church's forces.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The victory cemented their newfound freedom and independence.",
+      "world": "city_night",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            1.5,
+            0,
+            -1
+          ],
+          "to": [
+            1.5,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The villagers won, but not without a significant loss of life. The victory cemented their newfound freedom and independence.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "savior",
+          "action": "point",
+          "from": [
+            1.5,
+            0,
+            -1
+          ],
+          "to": [
+            1.5,
+            0,
+            -1
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "id": "resister",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            -1
+          ],
+          "to": [
+            2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "victory"
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}
