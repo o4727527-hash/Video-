@@ -1,0 +1,20 @@
+{
+  "title": "The Race for Space: Hidden Triumph",
+  "description": "The Soviet Union’s Vostok 6 crewed by Alexei Arkhipovich Leonov during spacewalk in 1965.",
+  "hashtags": [
+    "#spacerace",
+    "#sovietunion",
+    "#exploration"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 132.6,
+  "video_url": null,
+  "release_tag": null
+}

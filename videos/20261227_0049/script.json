@@ -1,0 +1,574 @@
+{
+  "title": "The Race for Space: Hidden Triumph",
+  "description": "The Soviet Union’s Vostok 6 crewed by Alexei Arkhipovich Leonov during spacewalk in 1965.",
+  "hashtags": [
+    "#spacerace",
+    "#sovietunion",
+    "#exploration"
+  ],
+  "cast": [
+    {
+      "id": "leonov",
+      "color": "#E65100",
+      "hat": "helmet",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Alexei Leonov, a Soviet cosmonaut, stands on the brink of history.",
+      "world": "spacecraft",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His spacewalk, lasting nearly 10 minutes, changes the landscape of space exploration.",
+      "world": "spacecraft",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "relieved"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Leonov's feat marks the beginning of the era of spacewalks, paving the way for future missions.",
+      "world": "spacecraft",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "amused"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Without hesitation, he steps out of the spacecraft and onto the vast expanse of space.",
+      "world": "spacecraft",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "astonished"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The world watches in awe as Leonov becomes the first human to venture outside Earth's atmosphere.",
+      "world": "spacecraft",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "embarrassed"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He peers back, taking in the sight of the Earth and its orbiting satellites.",
+      "world": "spacecraft",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            -1
+          ],
+          "to": [
+            1,
+            0,
+            -1
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His courageous act not only opens new frontiers in space but also demonstrates the incredible capabilities of the Soviet Union.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1965"
+        },
+        {
+          "type": "lower_third",
+          "text": "Leonov, cosmonaut"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Leonov's achievement is an inspiring testament to human ingenuity and the Soviet Union's dedication to space exploration.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "serious"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His historic spacewalk was a pivotal moment in the early days of space travel, setting the stage for future milestones in the field.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A mysterious box revealed the Soviet's Vostok 6 mission and Leonov's historic spacewalk.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "look_around",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "inquisitive"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The lid was lifted, and a document showed Leonov's name, marking the turning point in the Soviet space program's achievements.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "jump",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Inside were photographs of early Soviet spacecraft, including a Vostok 6 capsule, and a detailed description of the experiment, revealing the exact conditions for Leonov's historic spacewalk.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "joyful"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This box was a key clue in understanding the Soviet's ambitions and capabilities in space exploration, highlighting the technological gap between the two superpowers.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The turning point shows the American astronauts’ Apollo 8 mission, showcasing the gap in technological advancement.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a significant mission that tested spacecraft systems for future missions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The film captures the excitement of the astronauts as they journeyed into space.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This juxtaposition underscores the Soviet Union's lead in space exploration and technological superiority.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The race was fierce, with the United States pushing relentlessly.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Soviet Union countered with their own lunar mission.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Soviet Union achieved a historic first, landing a probe on the moon in 1966.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This marked the final showdown, with the Soviet Union emerging victorious in the race to space.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "leonov",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            -1
+          ],
+          "to": [
+            -2,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
