@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The First Animal Hot Air Balloon Flight of 1783",
+  "description": "In September 1783, the Montgolfier brothers launched a sheep, a duck, and a rooster into the sky over Versailles. Their historic flight proved that living creatures could survive high-altitude travel.\n\nImpossible Survivors - Part 5\nWhat's the weirdest fact you've heard today? Tell me in the comments.\n\nSources: Encyclopædia Britannica - Montgolfier Brothers; Smithsonian National Air and Space Museum History Archive",
+  "hashtags": [
+    "#history",
+    "#aviation",
+    "#science",
+    "#france",
+    "#balloon"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 33.23,
+    "audio_mean_db": -17.5,
+    "caption_frames": "21/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Montgolfier balloon with a sheep, a duck and a rooster, 1783",
+  "series": "Impossible Survivors",
+  "part": 5,
+  "cta": "weird",
+  "folder": "omar_shorts/published/2026-12-27_the-first-animal-hot-air-balloon-flight-of-1783",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261227-137/video.mp4"
+}
