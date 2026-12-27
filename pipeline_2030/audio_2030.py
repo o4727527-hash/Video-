@@ -107,15 +107,14 @@ def synth_ambient_music(dur: float, rng: np.random.Generator) -> np.ndarray:
     left = pad * 0.72 + pulse + air
     right = pad * 0.70 + pulse * 0.94 + np.roll(air, 900)
 
+    # Loop-safe edges: 10 ms ramps only (no audible fade, no click at the seam)
+    edge = min(n // 4, int(0.01 * SR))
     env = np.ones(n, dtype=np.float64)
-    fi = min(n // 3, int(1.5 * SR))
-    fo = min(n // 3, int(2.0 * SR))
-    if fi > 0:
-        env[:fi] = np.linspace(0.0, 1.0, fi)
-    if fo > 0:
-        env[-fo:] = np.linspace(1.0, 0.0, fo)
+    env[:edge] = np.linspace(0.0, 1.0, edge)
+    env[-edge:] = np.linspace(1.0, 0.0, edge)
+    left, right = left * env, right * env
 
-    stereo = np.stack([left * env, right * env]).astype(np.float32)
+    stereo = np.stack([left, right]).astype(np.float32)
     return np.stack([lp(stereo[0], 4200), lp(stereo[1], 4200)])
 
 

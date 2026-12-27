@@ -819,15 +819,52 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     }
   }
 
-  // 4. Word-synced punchy subtitles (~73% screen height, bold white + thick black stroke)
+  // 4. Time Counter HUD Badge (Top Safe Area below 100px status bar: Y = 160)
+  const beats = spec?.beats || [];
+  let currentTimeLabel = '';
+  if (Array.isArray(beats) && beats.length > 0) {
+    const bTimes = spec.beatTimes || [];
+    for (let bi = 0; bi < beats.length; bi++) {
+      const btStart = bTimes[bi] || 0;
+      const btEnd = bi + 1 < bTimes.length ? bTimes[bi + 1] : (spec.duration || 55.0);
+      if (t >= btStart && t < btEnd) {
+        currentTimeLabel = beats[bi].timeLabel || '';
+        break;
+      }
+    }
+  }
+  if (currentTimeLabel) {
+    ctx.save();
+    ctx.font = '900 32px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    const labelText = String(currentTimeLabel).toUpperCase();
+    const tWidth = ctx.measureText(labelText).width;
+    const bW = tWidth + 48;
+    const bH = 52;
+    const bX = W / 2;
+    const bY = 168; // strictly inside safe zone
+    ctx.fillStyle = '#14110f';
+    ctx.strokeStyle = '#3988b8';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.roundRect(bX - bW / 2, bY - bH / 2, bW, bH, 12);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#ffe066';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(labelText, bX, bY + 1);
+    ctx.restore();
+  }
+
+  // 5. Word-synced punchy subtitles (~68% screen height, strictly above Shorts UI 320px bottom zone)
   const active = wordChunks.find((c) => t >= c.start - 0.04 && t <= c.end + 0.14);
   if (active) {
     const pop = appearProgress(t, active.start, 0.11);
     const sc = lerp(0.86, 1.0, pop);
     ctx.save();
-    ctx.translate(W / 2, H * 0.73);
+    ctx.translate(W / 2, H * 0.69);
     ctx.scale(sc, sc);
-    ctx.font = '900 76px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.font = '900 72px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.lineJoin = 'round';

@@ -40,18 +40,14 @@ MODELS = [
 ]
 
 CURATED_TOPICS = [
-    ("How Stadiums Roll Out Real Grass Pitches", "moving_stadium"),
-    ("How Train Wheels Turn Curves Without Steering", "train_wheel"),
-    ("How Suspension Bridges Stop Twisting in Wind", "suspension_bridge"),
-    ("How Skyscrapers Stop Swaying With a 700-Ton Pendulum", "mass_damper"),
-    ("How Concrete Arch Dams Hold Back Entire Lakes", "suspension_bridge"),
-    ("How Bascule Drawbridges Lift Millions of Pounds", "suspension_bridge"),
-    ("How Panama Canal Locks Lift Massive Ships", "moving_stadium"),
-    ("How Roller Coaster Magnetic Brakes Stop With Zero Friction", "train_wheel"),
-    ("How Escalator Steps Fold Flat at the Top and Bottom", "train_wheel"),
-    ("How Tuned Liquid Dampers Calm Supertall Towers", "mass_damper"),
-    ("How Submarine Ballast Tanks Control Ocean Depth", "moving_stadium"),
-    ("How Wind Turbine Blades Feather Inside Hurricanes", "mass_damper"),
+    ("What If Earth Stopped Spinning for 5 Seconds?", "moving_stadium"),
+    ("What If Atmospheric Oxygen Doubled Overnight?", "mass_damper"),
+    ("What If the Moon Orbit Twice as Close to Earth?", "suspension_bridge"),
+    ("What If All Ocean Salt Disappeared Instantly?", "moving_stadium"),
+    ("What If the Sun Turned Off for Exactly 7 Days?", "suspension_bridge"),
+    ("What If Earth Had Massive Rings Like Saturn?", "mass_damper"),
+    ("What If All Ice on Earth Melted in 1 Minute?", "moving_stadium"),
+    ("What If Gravity Became 50 Percent Weaker for a Day?", "mass_damper"),
 ]
 
 
@@ -123,47 +119,48 @@ def pick_topic(used: list[str], forced: str) -> tuple[str, str]:
 def generate_script(client: genai.Client, mode: str, topic: str, fallback_tpl: str, used: list[str]) -> dict[str, Any]:
     if mode == "test":
         word_rule = "30 to 35 words total (STRICTLY <= 36 words so spoken duration is ~14 to 15.8 seconds at ~2.15 words/sec)"
-        beat_rule = """3 tight visual engineering beats (total 30-35 words MAX):
-- beat_1_hook: Hook question or problem (~10-12 words)
-- beat_2_mechanism: Core mechanical/structural part solving it (~11-13 words)
-- beat_3_result: Crisp final takeaway (~9-10 words)"""
+        beat_rule = """3 tight visual beats with escalation time counter (total 30-35 words MAX):
+- beat_1_hook: Hook 'What if...' question + instantaneous shock result (~10-12 words)
+- beat_2_escalation: Time counter '1 MINUTE' escalation and physical mechanism (~11-13 words)
+- beat_3_loop: Time counter rewinds and sentence ends incomplete to seamlessly loop with beat 1 (~9-10 words)"""
     else:
         word_rule = "115 to 132 words total (STRICTLY 112-135 words so spoken duration is 50 to 59 seconds at ~2.15 words/sec)"
-        beat_rule = """6 progressive visual engineering beats (total 115-132 words MAX) where EACH beat introduces a concrete 3D physical part:
-- beat_1_hook: Immediate visual question/paradox (~14-18 words)
-- beat_2_problem: What fails without engineering (~18-22 words)
-- beat_3_part_a: First key structural component built (~20-24 words)
-- beat_4_part_b: Second key mechanism/force transfer (~20-24 words)
-- beat_5_secret: Subtle engineering detail / cross-section / hidden force (~20-24 words)
-- beat_6_result: Real-world scale, load or speed number & crisp finish (~18-22 words)"""
+        beat_rule = """6 progressive escalation beats (total 115-132 words MAX) with time counter escalation:
+- beat_1_hook (0-3s): Hook 'What if...' question spoken + on-screen, immediate shocking physical result (~16-18 words, timeLabel: 'FIRST SECOND')
+- beat_2_escalation_a: Escalation to '1 MINUTE' - shockwave / thermal / mechanical reaction (~18-22 words, timeLabel: '1 MINUTE')
+- beat_3_escalation_b: Escalation to '1 HOUR' - structural cutaway / atmospheric shift (~20-24 words, timeLabel: '1 HOUR')
+- beat_4_escalation_c: Escalation to '1 DAY' - planetary / human scale consequences (~20-24 words, timeLabel: '1 DAY')
+- beat_5_strangest: Escalation to '1 YEAR' - the strangest / most counter-intuitive scientific phenomenon (~20-24 words, timeLabel: '1 YEAR')
+- beat_6_loop: Time counter rewinds inside the story ('REWIND'). MANDATORY SEAMLESS LOOP: this final sentence MUST be grammatically incomplete and perfectly completed by the first word of beat_1_hook! NO outro, no 'subscribe', no sign-off (~18-22 words, timeLabel: 'REWIND')"""
 
     topic_line = (
         f'Topic MUST be: "{topic}".'
         if topic
-        else f"Pick one fascinating real-world civil/mechanical engineering topic NOT in: {json.dumps(used[-40:])}"
+        else f"Pick one fascinating 'What If' scientific/engineering scenario NOT in: {json.dumps(used[-40:])}"
     )
 
     prompt = f"""{topic_line}
 
-Write an English YouTube Shorts engineering explainer script in the punchy, clear style of Zack D. Films / Build-It-Yourself 3D explainers.
+Write a high-retention English YouTube Shorts 'What If' educational script.
 Target length: {word_rule}.
 Structure:
 {beat_rule}
 
 Rules:
-- Natural, crisp American English spoken narration. No stage directions, no emojis, no hashtags inside narration.
-- Every beat must describe tangible physical geometry (steel beams, rails, cables, concrete anchors, gears, dampers, rollers, water locks, trusses) so a 3D scene can animate each part right when spoken.
-- 100% factually accurate engineering.
+- Natural, engaging American English spoken narration. No stage directions, no emojis, no hashtags inside narration.
+- Every claim must be scientifically correct. Use 'could' or 'would likely' for probabilistic estimates.
+- No gore, no real human tragedies or graphic violence.
+- MANDATORY SEAMLESS LOOP: The very last sentence of beat_6 MUST end on a natural incomplete phrase (e.g., '...which makes you wonder, exactly', '...which resets everything right back to when') so that when the video restarts, the opening question of beat_1 completes it seamlessly.
 
 Return strict JSON:
 {{
   "topic": "short canonical topic name",
-  "title": "punchy YouTube Shorts title <= 58 chars",
-  "description": "2 engaging sentences explaining the engineering secret",
-  "hashtags": ["#Shorts", "#Engineering", "#HowItWorks", "#3DAnimation", "#Science"],
+  "title": "What If... punchy title <= 58 chars",
+  "description": "2 engaging sentences explaining the scientific consequence",
+  "hashtags": ["#Shorts", "#WhatIf", "#Science", "#Engineering", "#3DAnimation"],
   "fallbackTemplate": "{fallback_tpl}",
   "beats": [
-    {{"id": "beat_1_hook", "text": "...", "callout": "SHORT TAG", "arrowColor": "#249ce0"}},
+    {{"id": "beat_1_hook", "text": "...", "timeLabel": "FIRST SECOND", "callout": "SHORT TAG", "arrowColor": "#249ce0"}},
     ...
   ]
 }}"""
@@ -255,13 +252,14 @@ def synth_kokoro_voice(script_text: str, out_wav: Path, min_dur: float, max_dur:
             dur = float(sf.info(str(out_wav)).duration)
             log(f"Applied ffmpeg slow atempo={tempo:.3f} -> dur={dur:.2f}s")
         if dur < min_dur:
-            pad_s = (min_dur - dur) + 0.35
-            audio, _ = sf.read(str(out_wav), dtype="float32")
-            pad = np.zeros(int(pad_s * 24000), dtype="float32")
-            audio = np.concatenate([np.zeros(int(0.15 * 24000), dtype="float32"), audio, pad])
-            sf.write(str(out_wav), audio, 24000, subtype="PCM_16")
-            dur = len(audio) / 24000.0
-            log(f"Padded end silence +{pad_s:.2f}s -> dur={dur:.2f}s")
+            # Adjust tempo subtly without silence padding to preserve seamless loop
+            tempo = max(0.85, dur / (min_dur + 0.2))
+            tmp_wav = out_wav.with_name("voice_tmp.wav")
+            out_wav.rename(tmp_wav)
+            subprocess.run(["ffmpeg", "-y", "-i", str(tmp_wav), "-af", f"atempo={tempo:.3f}", "-ar", "24000", "-ac", "1", str(out_wav)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            tmp_wav.unlink(missing_ok=True)
+            dur = float(sf.info(str(out_wav)).duration)
+            log(f"Adjusted tempo for loop alignment -> dur={dur:.2f}s")
     return dur
 
 
@@ -340,6 +338,7 @@ STRICT DESIGN RULES (99.99% fidelity to Zack D. Films / Build-It-Yourself 3D Sho
 5. `update(t)` MUST be 100% stateless/deterministic from `t` (NEVER use incremental `camera.position.lerp(target, 0.05)`! Always compute `camera.position.set(...)` and `camera.lookAt(...)` directly from `t` using `lerp` + `smoothstep(t0, t1, t)`). Keep base ground/environment always visible at scale 1.
 6. NEVER create giant solid opaque `BoxGeometry` hulls/walls larger than 3.5 units covering or hiding the mechanism, and NEVER move `camera.position` closer than 9 units from `camLook` or inside any mesh (`camera.position.y >= 1.8`, `z >= 6.0` or safe exterior orbit)! Use open steel trusses (`kit.makeSteelTruss`), `kit.makeBogieAssembly()`, `kit.makeIBeam(..., {{ hatchCap: true }})`, `kit.makeFlangedWheel`, `kit.makeCoilSpring`, and `kit.makeWorker` so moving engineering parts are 100% exposed!
 7. For `arrows`, keep `worldFrom` -> `worldTo` spanning 1.8 to 3.4 units horizontally or diagonally PERPENDICULAR to the camera view (never along the camera Z ray).
+SEAMLESS LOOP: camera position, look target and every object at t = totalDur must equal their state at t = 0.
 7. `createScene` must return:
    `{{ update(t, totalDur) {{ ... }}, getHUD(t, totalDur) {{ return {{ callouts, arrows, sparks }}; }} }}`
    - `callouts`: `[{{ start, end, worldPos: [x,y,z], offsetX: 0.18, offsetY: -0.14, label: 'SHORT LABEL' }}]`
@@ -447,6 +446,8 @@ def main() -> int:
                 log("Custom 3D scene validated by headless Chromium!")
                 break
             err_fb = probe_out[-1200:]
+    if not custom_ok and picked_topic.strip().lower().startswith("what if"):
+        raise RuntimeError("Custom 3D scene failed: builtin templates do not match a What If topic")
     if not custom_ok:
         log(f"Custom scene fell back to high-detail builtin template '{spec['fallbackTemplate']}'")
         spec["sceneMode"] = "builtin"

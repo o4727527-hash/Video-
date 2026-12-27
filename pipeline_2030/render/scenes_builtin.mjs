@@ -379,13 +379,15 @@ function buildMovingStadium(kit, spec) {
     workers.push(w);
   }
 
+  // Seamless Loop: first frame (t=0) and last frame (t=dur) cameras and pitch positions match identically
   const camKeyframes = [
     { t: 0, pos: [6, 11.5, 34], look: [0, 4.5, -4] },
     { t: tRails, pos: [4.2, 3.2, 37], look: [0, 1.2, 12] },
     { t: tWheels, pos: [-3.5, 3.6, 26], look: [-7.5, 2.1, 18] },
     { t: tTurf, pos: [8.5, 6.2, 24], look: [0, 2.2, 6] },
     { t: tRoll, pos: [8.0, 10.5, 32], look: [0, 3.5, 0] },
-    { t: dur, pos: [6, 13.5, 36], look: [0, 5.0, -4] },
+    { t: tLock, pos: [6.5, 12.0, 35], look: [0, 4.8, -4] },
+    { t: dur, pos: [6, 11.5, 34], look: [0, 4.5, -4] },
   ];
 
   const callouts = [
@@ -429,10 +431,13 @@ function buildMovingStadium(kit, spec) {
         workers[i].setPose(t >= tTurf && t <= tRoll ? 'push' : 'stand', t * 6.5 + i);
       }
 
+      // Animate mechanism and smoothly rewind at the end for flawless seamless loop
       const slideProg = smoothstep(tRoll, tLock, t);
+      const rewindProg = smoothstep(tLock, dur, t);
       pitchGroup.visible = t >= tRoll - 0.5;
-      pitchGroup.position.z = lerp(14, -10, slideProg);
-      bogieGroup.position.z = lerp(0, -10, slideProg);
+      const currentZ = lerp(lerp(14, -10, slideProg), 14, rewindProg);
+      pitchGroup.position.z = currentZ;
+      bogieGroup.position.z = lerp(lerp(0, -10, slideProg), 0, rewindProg);
     },
     getHUD() {
       return { callouts, arrows, sparks };
