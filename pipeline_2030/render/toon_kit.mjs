@@ -32,6 +32,51 @@ export function appearProgress(t, start, dur = 0.55) {
   return easeOutBack((t - start) / Math.max(0.05, dur));
 }
 
+// ---- Shorts safe area + HUD overflow accounting (gap #11, #15) ----
+// Defaults mirror plan_2030.SAFE_AREA; callers may override via spec.safeArea.
+const DEFAULT_SAFE_AREA = { leftPct: 6, rightPct: 6, topPct: 12, bottomPct: 22 };
+const hudBoundsStats = { overflow_count: 0, items: [] };
+let hudSafeBounds = null;
+
+export function resetHudBounds() {
+  hudBoundsStats.overflow_count = 0;
+  hudBoundsStats.items = [];
+}
+
+export function getHudBounds() {
+  return {
+    overflow_count: hudBoundsStats.overflow_count,
+    overflowCount: hudBoundsStats.overflow_count,
+    items: hudBoundsStats.items.slice(0, 40),
+    safe_area: DEFAULT_SAFE_AREA,
+  };
+}
+
+export function safeRect(spec, W, H) {
+  const sa = (spec && spec.safeArea) || DEFAULT_SAFE_AREA;
+  return {
+    l: (W * (sa.leftPct ?? 6)) / 100,
+    r: W - (W * (sa.rightPct ?? 6)) / 100,
+    t: (H * (sa.topPct ?? 12)) / 100,
+    b: H - (H * (sa.bottomPct ?? 22)) / 100,
+  };
+}
+
+function noteOverflow(kind, x, y, bounds) {
+  const b = bounds || hudSafeBounds;
+  if (!b) return;
+  if (x < b.l - 1 || x > b.r + 1 || y < b.t - 1 || y > b.b + 1) {
+    hudBoundsStats.overflow_count += 1;
+    hudBoundsStats.items.push({ kind, x: Math.round(x), y: Math.round(y) });
+  }
+}
+
+// Standalone zoom helper for scenes: returns the smoothstep zoom scale for [t0,t1].
+export function zoomCamera(t0, t1, t, scale = 1.0) {
+  const u = smoothstep(t0, t1, t);
+  return lerp(1.0, scale, u);
+}
+
 function seededRand(seed) {
   let s = seed >>> 0;
   return () => {
@@ -575,6 +620,64 @@ export function createToonKit(THREE, scene, camera, renderer) {
     g.userData = { wheel, spL, spR, yoke };
     return g;
   }
+  // ---- New What-If teaching tools (gap #9; names do not collide with existing API) ----
+  // Stylized cross-section: wraps a mesh and draws a hatched cut face on the chosen axis.
+  function makeCrossSection(mesh, opts = {}) {
+    const g = new THREE.Group();
+    if (mesh) g.add(mesh);
+    const axis = opts.plane || 'x';
+    const size = opts.size || [2.6, 2.6];
+    const face = addToonMesh(
+      g,
+      new THREE.PlaneGeometry(size[0], size[1]),
+      '#ffd426',
+      { tex: 'hatch', outline: false, edges: false, transparent: true, opacity: 0.96 }
+    );
+    if (axis === 'x') face.rotation.y = Math.PI / 2;
+    else if (axis === 'z') face.rotation.y = 0;
+    face.visible = false;
+    g.userData = {
+      mesh,
+      face,
+      setCut(progress) {
+        const p = clamp(progress, 0, 1);
+        face.visible = p > 0.02;
+        face.scale.set(Math.max(0.02, p), Math.max(0.02, p), 1);
+      },
+    };
+    return g;
+  }
+  // Explodable: child parts separate along an axis with progress p in [0,1].
+  function makeExplodable(group, opts = {}) {
+    const axis = opts.axis || 'y';
+    const gap = opts.gap ?? 1.2;
+    const kids = (group ? group.children : []).slice();
+    const base = kids.map((c) => c.position.clone());
+    const setExplode = (p) => {
+      const n = Math.max(1, kids.length - 1);
+      kids.forEach((c, i) => {
+        const off = (i - n / 2) * gap * clamp(p, 0, 1);
+        c.position[axis] = base[i][axis] + off;
+      });
+    };
+    return { group, setExplode };
+  }
+  // Human-scale reference figure at a real height (default 1.8 m).
+  function makeScaleFigure(heightM = 1.8, opts = {}) {
+    const fig = makeWorker(opts);
+    const approxM = 1.85;
+    const s = heightM / approxM;
+    fig.scale.set(s, s, s);
+    fig.userData.heightM = heightM;
+    fig.userData.setHeight = (h) => {
+      fig.scale.set(h / approxM, h / approxM, h / approxM);
+      fig.userData.heightM = h;
+    };
+    return fig;
+  }
+  function zoomCam(t0, t1, t, scale = 1.0) {
+    return zoomCamera(t0, t1, t, scale);
+  }
 
   return {
     THREE,
@@ -591,6 +694,10 @@ export function createToonKit(THREE, scene, camera, renderer) {
     makeCableCatenary,
     makeWorker,
     makeBogieAssembly,
+    makeCrossSection,
+    makeExplodable,
+    makeScaleFigure,
+    zoomCam,
     makeConcreteTex,
     makeSteelTex,
     makeDirtTex,
@@ -619,7 +726,8 @@ export function buildWordChunks(words) {
     const endsSentence = /[.?!,;:\u2014]$/.test(txt);
     const nextGap = i + 1 < words.length ? Number(words[i + 1].start) - Number(w.end) : 1.0;
 
-    if (cur.length >= 3 || charCount >= 16 || endsSentence || nextGap > 0.25) {
+    // Shorts subtitles: at most TWO words per on-screen chunk (bold, readable).
+    if (cur.length >= 2 || charCount >= 16 || endsSentence || nextGap > 0.25) {
       chunks.push({
         start: cur[0].start,
         end: cur[cur.length - 1].end,
@@ -694,7 +802,7 @@ function drawOutlinedArrow(ctx, x1, y1, x2, y2, color, scale = 1.0, alpha = 1.0)
   ctx.restore();
 }
 
-function drawCalloutTag(ctx, targetX, targetY, boxX, boxY, label, popScale = 1.0) {
+function drawCalloutTag(ctx, targetX, targetY, boxX, boxY, label, popScale = 1.0, bounds = null) {
   if (popScale < 0.06) return;
   ctx.save();
   ctx.font = '900 34px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
@@ -703,8 +811,13 @@ function drawCalloutTag(ctx, targetX, targetY, boxX, boxY, label, popScale = 1.0
   const textW = ctx.measureText(label).width;
   const boxW = textW + padX * 2;
 
-  const bx = clamp(boxX, boxW / 2 + 32, 1080 - boxW / 2 - 32);
-  const by = clamp(boxY, boxH / 2 + 135, 1180);
+  const minX = bounds ? bounds.l + boxW / 2 + 8 : boxW / 2 + 32;
+  const maxX = bounds ? bounds.r - boxW / 2 - 8 : 1080 - boxW / 2 - 32;
+  const minY = bounds ? bounds.t + boxH / 2 + 8 : boxH / 2 + 135;
+  const maxY = bounds ? bounds.b - boxH / 2 - 70 : 1180;
+  const bx = clamp(boxX, minX, maxX);
+  const by = clamp(boxY, minY, maxY);
+  if (bounds) noteOverflow('callout', bx, by);
 
   // Leader line from pill edge to 3D target dot
   ctx.strokeStyle = '#14110f';
@@ -766,7 +879,16 @@ function drawSparkBurst(ctx, x, y, progress, count = 8) {
 }
 
 export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChunks, spec) {
-  // 1. Outlined Force/Motion Arrows
+  resetHudBounds();
+  const bounds = safeRect(spec, W, H);
+  hudSafeBounds = bounds;
+  const dur = (spec && spec.duration) || 55.5;
+  const clampPt = (p) => ({
+    x: clamp(p.x, bounds.l + 8, bounds.r - 8),
+    y: clamp(p.y, bounds.t + 8, bounds.b - 8),
+  });
+
+  // 1. Outlined Force/Motion Arrows (clamped inside the safe area)
   const arrows = hudData?.arrows || [];
   for (const ar of arrows) {
     if (t < ar.start || t > ar.end) continue;
@@ -781,6 +903,9 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
       p2 = { x: ar.screenTo[0] * W, y: ar.screenTo[1] * H };
     }
     if (p1 && p2) {
+      p1 = clampPt(p1);
+      p2 = clampPt(p2);
+      noteOverflow('arrow', p2.x, p2.y);
       const dx = p2.x - p1.x;
       const dy = p2.y - p1.y;
       const len = Math.hypot(dx, dy);
@@ -795,7 +920,7 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     }
   }
 
-  // 2. Callout Yellow Tags with Leader Lines
+  // 2. Callout Yellow Tags with Leader Lines (safe-area clamped)
   const callouts = hudData?.callouts || [];
   for (const co of callouts) {
     if (t < co.start || t > co.end) continue;
@@ -804,7 +929,8 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     if (target) {
       const ox = (co.offsetX || 0) * W;
       const oy = (co.offsetY || -0.14) * H;
-      drawCalloutTag(ctx, target.x, target.y, target.x + ox, target.y + oy, String(co.label || '').toUpperCase(), p);
+      drawCalloutTag(ctx, target.x, target.y, target.x + ox, target.y + oy,
+        String(co.label || '').toUpperCase(), p, bounds);
     }
   }
 
@@ -819,32 +945,147 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     }
   }
 
-  // 4. Word-synced punchy subtitles (~73% screen height, bold white + thick black stroke)
+  // 4. Hook question card (0-3s): "WHAT IF" label + two-line question, bold white with
+  // thick black outline; smooth alpha fade after 3s (narration voice is NOT faded).
+  const hookTitle = spec?.hookTitle || spec?.topic || '';
+  if (hookTitle && t < 3.35) {
+    let alpha = 1;
+    if (t < 0.25) alpha = t / 0.25;
+    else if (t > 2.85) alpha = clamp((3.35 - t) / 0.5, 0, 1);
+    const pop = appearProgress(t, 0.0, 0.35);
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.translate(W / 2, H * 0.205);
+    ctx.scale(lerp(0.92, 1.0, pop), lerp(0.92, 1.0, pop));
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.font = '900 40px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.lineWidth = 10;
+    ctx.strokeStyle = '#0d0b09';
+    ctx.fillStyle = '#ffb02e';
+    ctx.strokeText('WHAT IF', 0, -58);
+    ctx.fillText('WHAT IF', 0, -58);
+    // Wrap question into at most two lines inside the safe width.
+    ctx.font = '900 58px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    const maxW = bounds.r - bounds.l - 60;
+    const words = hookTitle.replace(/^what if\s*/i, '').split(/\s+/);
+    const lines = [];
+    let line = '';
+    for (const w of words) {
+      const test = line ? line + ' ' + w : w;
+      if (ctx.measureText(test).width > maxW && line) {
+        lines.push(line);
+        line = w;
+      } else line = test;
+    }
+    if (line) lines.push(line);
+    lines.slice(0, 2).forEach((ln, i) => {
+      const y = 4 + i * 66;
+      ctx.lineWidth = 14;
+      ctx.strokeStyle = '#0d0b09';
+      ctx.strokeText(ln, 0, y);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(ln, 0, y);
+    });
+    ctx.restore();
+    noteOverflow('hookCard', W / 2, H * 0.205);
+  }
+
+  // 5. Time-escalation counter chip (spec.counter.beats); smoothstep label switches;
+  // visual rewind to the opening value during the final ~3 seconds.
+  const counterBeats = spec?.counter?.beats || [];
+  if (counterBeats.length) {
+    let idx = 0;
+    const rewinding = t > dur - 3.0;
+    if (!rewinding) {
+      for (let i = 0; i < counterBeats.length; i++) if (t >= counterBeats[i].t) idx = i;
+    }
+    const cb = counterBeats[idx];
+    const appear = appearProgress(t, cb.t || 0, 0.3);
+    ctx.save();
+    ctx.globalAlpha = appear;
+    const chipW = 300;
+    const chipH = 86;
+    const cx = bounds.r - chipW / 2 - 14;
+    const cy = bounds.t + chipH / 2 + 10;
+    ctx.beginPath();
+    ctx.roundRect(cx - chipW / 2, cy - chipH / 2, chipW, chipH, 22);
+    ctx.fillStyle = 'rgba(18,16,14,0.72)';
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = rewinding ? '#ffb02e' : '#249ce0';
+    ctx.stroke();
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.font = '900 42px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.fillStyle = rewinding ? '#ffb02e' : '#ffffff';
+    ctx.fillText(rewinding ? '↺ ' + (cb.value || '') : cb.value || '', cx, cy - 14);
+    ctx.font = '700 25px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.fillStyle = 'rgba(255,255,255,0.85)';
+    ctx.fillText(cb.label || '', cx, cy + 24);
+    ctx.restore();
+    noteOverflow('counter', cx, cy);
+  }
+
+  // 6. Compact gray source strip under the active beat's first callout (if sources exist).
+  const beatTimes = spec?.beatTimes || [];
+  const beats = spec?.beats || [];
+  let activeBeat = 0;
+  for (let i = 0; i < beatTimes.length; i++) if (t >= beatTimes[i]) activeBeat = i;
+  const activeSrc = beats[activeBeat]?.sources?.[0];
+  if (activeSrc && activeSrc.url) {
+    let host = '';
+    try { host = new URL(activeSrc.url).hostname.replace(/^www\./, ''); } catch { host = activeSrc.url; }
+    ctx.save();
+    ctx.globalAlpha = 0.92;
+    ctx.font = '600 22px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    const label = 'SOURCE: ' + host;
+    const w = ctx.measureText(label).width + 34;
+    const sx = W / 2;
+    const sy = bounds.t + 176;
+    ctx.beginPath();
+    ctx.roundRect(sx - w / 2, sy - 20, w, 40, 14);
+    ctx.fillStyle = 'rgba(70,72,76,0.55)';
+    ctx.fill();
+    ctx.fillStyle = 'rgba(245,245,245,0.95)';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(label, sx, sy + 1);
+    ctx.restore();
+  }
+
+  // 7. Bottom subtitles: at most two words per chunk, bold white + black stroke,
+  // inside the bottom safe band; font auto-fit to safe width.
   const active = wordChunks.find((c) => t >= c.start - 0.04 && t <= c.end + 0.14);
   if (active) {
     const pop = appearProgress(t, active.start, 0.11);
     const sc = lerp(0.86, 1.0, pop);
     ctx.save();
-    ctx.translate(W / 2, H * 0.73);
+    const subY = H * 0.70;
+    ctx.translate(W / 2, subY);
     ctx.scale(sc, sc);
-    ctx.font = '900 76px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.font = '900 68px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    let fit = 1.0;
+    const measured = ctx.measureText(active.text).width;
+    const avail = (bounds.r - bounds.l) - 40;
+    if (measured > avail) fit = avail / measured;
+    ctx.scale(fit, fit);
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.lineJoin = 'round';
     ctx.miterLimit = 2;
-
-    // Subtle soft drop shadow
     ctx.shadowColor = 'rgba(0,0,0,0.55)';
     ctx.shadowBlur = 12;
     ctx.shadowOffsetY = 6;
-    ctx.lineWidth = 18;
+    ctx.lineWidth = 16;
     ctx.strokeStyle = '#0d0b09';
     ctx.strokeText(active.text, 0, 0);
-
     ctx.shadowBlur = 0;
     ctx.shadowOffsetY = 0;
     ctx.fillStyle = '#ffffff';
     ctx.fillText(active.text, 0, 0);
     ctx.restore();
+    noteOverflow('subtitle', W / 2, subY);
   }
 }

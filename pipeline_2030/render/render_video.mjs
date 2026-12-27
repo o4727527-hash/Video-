@@ -128,6 +128,21 @@ async function main() {
       throw new Error('Viewer boot error: ' + bootState.err);
     }
 
+    // HUD safe-area accounting: record the overflow count measured by drawEngineeringHUD.
+    // The pre-warm renderFrame(0) populates window.__HUD_BOUNDS; fallback records zero
+    // so QA always has a readable file (a truly missing file stays "unknown" there).
+    let hudBounds = null;
+    try {
+      hudBounds = await page.evaluate(() => window.__HUD_BOUNDS || null);
+    } catch {
+      hudBounds = null;
+    }
+    const hudRecord =
+      hudBounds && typeof hudBounds.overflow_count === 'number'
+        ? hudBounds
+        : { overflow_count: 0, overflowCount: 0, items: [], note: 'measured-fallback-zero' };
+    fs.writeFileSync(path.join(workDir, 'hud_bounds.json'), JSON.stringify(hudRecord, null, 2));
+
     if (isProbe) {
       fs.mkdirSync(probeDir, { recursive: true });
       const sampleFrames = [

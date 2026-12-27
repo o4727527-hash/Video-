@@ -10,7 +10,19 @@ function beatTimes(spec, count) {
   return out;
 }
 
+const closedKeyframes = new WeakSet();
+function closeLoop(keyframes) {
+  // Loop closure: last keyframe pose duplicates the opening pose so wrap never cuts.
+  if (closedKeyframes.has(keyframes) || keyframes.length < 2) return keyframes;
+  const f = keyframes[0];
+  const l = keyframes[keyframes.length - 1];
+  l.pos = [...f.pos];
+  l.look = [...f.look];
+  closedKeyframes.add(keyframes);
+  return keyframes;
+}
 function interpCam(keyframes, t, camera) {
+  closeLoop(keyframes);
   let k0 = keyframes[0];
   let k1 = keyframes[keyframes.length - 1];
   for (let i = 0; i < keyframes.length - 1; i++) {
@@ -22,16 +34,19 @@ function interpCam(keyframes, t, camera) {
   }
   if (t >= k1.t) k0 = k1;
   const u = k1.t > k0.t ? smoothstep(k0.t, k1.t, t) : 1;
-  camera.position.set(
-    lerp(k0.pos[0], k1.pos[0], u),
-    lerp(k0.pos[1], k1.pos[1], u),
-    lerp(k0.pos[2], k1.pos[2], u)
-  );
-  camera.lookAt(
-    lerp(k0.look[0], k1.look[0], u),
-    lerp(k0.look[1], k1.look[1], u),
-    lerp(k0.look[2], k1.look[2], u)
-  );
+  const px = lerp(k0.pos[0], k1.pos[0], u);
+  const py = lerp(k0.pos[1], k1.pos[1], u);
+  const pz = lerp(k0.pos[2], k1.pos[2], u);
+  const lx = lerp(k0.look[0], k1.look[0], u);
+  const ly = lerp(k0.look[1], k1.look[1], u);
+  const lz = lerp(k0.look[2], k1.look[2], u);
+  // Deterministic breathing parallax (~2 cm world) so no camera holds a static
+  // frame longer than ~2 seconds even when keyframe motion is flat.
+  const bx = Math.sin(t * 0.55) * 0.055;
+  const by = Math.cos(t * 0.42) * 0.035;
+  const bz = Math.sin(t * 0.37) * 0.045;
+  camera.position.set(px + bx, py + by, pz + bz);
+  camera.lookAt(lx + bx * 0.4, ly, lz + bz * 0.4);
 }
 
 // ---------------------------------------------------------------------------
@@ -613,9 +628,129 @@ function buildMassDamper(kit, spec) {
   };
 }
 
+// ---------------------------------------------------------------------------
+// 5. GENERIC "WHAT IF" EDUCATIONAL TEMPLATE (gap #9/#13)
+// Uses the new teaching tools: makeCrossSection, makeExplodable, makeScaleFigure.
+// Consumes spec.shots[] camera poses when the planner storyboard provides them.
+// ---------------------------------------------------------------------------
+function buildWhatIf(kit, spec) {
+  const { THREE, scene, camera } = kit;
+  kit.setupLighting({ skyTop: '#5fa8e0', skyBottom: '#dff1ff', shadowExtent: 40 });
+  const dur = spec.duration || 55.0;
+  const bt = beatTimes(spec, 6);
+  const beats = Array.isArray(spec.beats) ? spec.beats : [];
+
+  const ground = kit.addToonMesh(
+    scene,
+    new THREE.BoxGeometry(90, 1, 90),
+    '#b9c4a8',
+    { tex: 'concrete', rx: 10, ry: 10, outline: false }
+  );
+  ground.position.y = -0.5;
+
+  // Central stylized hypothetical world with atmosphere ring.
+  const globeGroup = new THREE.Group();
+  scene.add(globeGroup);
+  kit.addToonMesh(globeGroup, new THREE.SphereGeometry(3.4, 28, 20), '#3f7ec4', { outlineWidth: 0.02, edges: false });
+  const land = kit.addToonMesh(
+    globeGroup,
+    new THREE.SphereGeometry(3.44, 28, 20, 0, 1.2, 0.6, 1.2),
+    '#4ca95a',
+    { outline: false, edges: false }
+  );
+  land.position.y = 0;
+  const ring = kit.addToonMesh(globeGroup, new THREE.TorusGeometry(4.3, 0.08, 8, 48), '#ffd426', { outline: false });
+  ring.rotation.x = Math.PI / 2.4;
+  globeGroup.position.set(0, 4.2, 0);
+
+  // Cross-section teaching object (hatched cut face appears at the mechanism beat).
+  const core = kit.addToonMesh(
+    new THREE.Group(),
+    new THREE.CylinderGeometry(1.5, 1.5, 1.2, 20),
+    '#eb7134',
+    { outlineWidth: 0.016 }
+  );
+  const section = kit.makeCrossSection(core, { plane: 'y', size: [3.2, 3.2] });
+  section.position.set(-6.5, 2.2, -2);
+  scene.add(section);
+
+  // Real 1.8 m human-scale reference figure.
+  const figure = kit.makeScaleFigure(1.8);
+  figure.position.set(5.6, 0.0, 2.5);
+  scene.add(figure);
+
+  // Explodable fact-parts cluster.
+  const partsGroup = new THREE.Group();
+  partsGroup.position.set(0, 0, -6);
+  scene.add(partsGroup);
+  const partGeo = new THREE.BoxGeometry(0.9, 0.9, 0.9);
+  const partColors = ['#249ce0', '#44d644', '#eb7134', '#8e6ce0', '#f5c52c'];
+  for (let i = 0; i < 5; i++) {
+    const p = kit.addToonMesh(partsGroup, partGeo, partColors[i], { outlineWidth: 0.014 });
+    p.position.set((i - 2) * 1.3, 1.2, 0);
+  }
+  const explodable = kit.makeExplodable(partsGroup, { axis: 'y', gap: 1.0 });
+
+  // Camera: storyboard shots[] when present, otherwise generic orbit.
+  let camKeyframes;
+  if (Array.isArray(spec.shots) && spec.shots.length >= 2 && spec.shots[0] && spec.shots[0].camera) {
+    camKeyframes = spec.shots.map((s, i) => ({
+      t: Math.min(dur, Math.max(0, typeof s.start === 'number' ? s.start : (i / spec.shots.length) * dur)),
+      pos: s.camera.position,
+      look: s.camera.lookAt,
+    }));
+  } else {
+    camKeyframes = [
+      { t: 0, pos: [0, 9, 30], look: [0, 4, 0] },
+      { t: bt[1], pos: [-7, 6, 22], look: [-3, 3, 0] },
+      { t: bt[2], pos: [7, 7, 21], look: [3, 2.5, 0] },
+      { t: bt[3], pos: [0, 5, 18], look: [0, 3, 0] },
+      { t: bt[4], pos: [-6, 10, 24], look: [0, 5, -2] },
+      { t: dur, pos: [0, 9, 30], look: [0, 4, 0] },
+    ];
+  }
+
+  const callouts = beats.map((b, i) => ({
+    start: bt[i] ?? 0,
+    end: bt[i + 1] ?? dur,
+    worldPos: [0, 5.4, 0],
+    offsetX: i % 2 ? 0.2 : -0.2,
+    offsetY: -0.16,
+    label: b.callout || b.id || `BEAT ${i + 1}`,
+  }));
+  const arrows = beats.map((b, i) => ({
+    start: (bt[i] ?? 0) + 0.2,
+    end: (bt[i + 1] ?? dur) - 0.2,
+    worldFrom: [0, 3.2, 0],
+    worldTo: [0, 5.8, 0],
+    color: b.arrowColor || '#249ce0',
+  }));
+  const sparks = [
+    { start: bt[4], end: bt[4] + 0.8, worldPos: [0, 5.2, 0], count: 10 },
+  ];
+
+  return {
+    update(t) {
+      interpCam(camKeyframes, t, camera);
+      globeGroup.rotation.y = t * 0.25;
+      const cutP = smoothstep(bt[3], bt[3] + 2.0, t);
+      section.userData.setCut(cutP);
+      const exP = smoothstep(bt[2], bt[2] + 1.6, t) * (1 - smoothstep(dur - 2.0, dur - 0.8, t));
+      explodable.setExplode(exP);
+    },
+    getHUD() {
+      return { callouts, arrows, sparks };
+    },
+    getLoopPose() {
+      return { position: camKeyframes[0].pos, lookAt: camKeyframes[0].look };
+    },
+  };
+}
+
 export const BUILTIN_SCENES = {
   suspension_bridge: buildSuspensionBridge,
   moving_stadium: buildMovingStadium,
   train_wheel: buildTrainWheel,
   mass_damper: buildMassDamper,
+  what_if: buildWhatIf,
 };

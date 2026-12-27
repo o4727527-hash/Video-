@@ -20,7 +20,7 @@
   <canvas id="comp" width="1080" height="1920"></canvas>
   <script type="module">
     import * as THREE from 'three';
-    import { createToonKit, buildWordChunks, drawEngineeringHUD } from './toon_kit.mjs';
+    import { createToonKit, buildWordChunks, drawEngineeringHUD, getHudBounds } from './toon_kit.mjs';
     import { BUILTIN_SCENES } from './scenes_builtin.mjs';
 
     window.__READY = false;
@@ -78,9 +78,10 @@
           }
         }
         if (!sceneController) {
-          const builder = BUILTIN_SCENES[spec.fallbackTemplate || 'suspension_bridge'] || BUILTIN_SCENES.suspension_bridge;
+          const builder = BUILTIN_SCENES[spec.fallbackTemplate || 'what_if'] || BUILTIN_SCENES.what_if || BUILTIN_SCENES.suspension_bridge;
           sceneController = builder(kit, spec);
         }
+        window.__LOOP_POSE = typeof sceneController.getLoopPose === 'function' ? sceneController.getLoopPose() : null;
 
         window.renderFrame = (frameIdx) => {
           const t = Math.min(totalDur, Math.max(0, frameIdx / FPS));
@@ -98,6 +99,7 @@
             : { callouts: spec.callouts || [], arrows: spec.arrows || [], sparks: [] };
 
           drawEngineeringHUD(ctx2d, W, H, t, THREE, camera, hudData, wordChunks, spec);
+          window.__HUD_BOUNDS = getHudBounds();
           return true;
         };
 

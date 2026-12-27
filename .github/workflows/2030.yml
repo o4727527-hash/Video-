@@ -172,6 +172,16 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Cache npm & Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.npm
+            ~/.cache/ms-playwright
+          key: ${{ runner.os }}-node22-playwright-${{ hashFiles('pipeline_2030/render/package.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node22-playwright-
+
       - name: Install system deps & Chromium WebGL
         working-directory: pipeline_2030/render
         run: |
@@ -252,6 +262,7 @@ jobs:
       - name: Assemble MP4, run QA, and prepare metadata
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_2030_API_KEY || secrets.GEMINI_API_KEY }}
         run: |
           python -u pipeline_2030/assemble_2030.py
 
