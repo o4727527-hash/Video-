@@ -86,17 +86,19 @@
         window.renderFrame = (frameIdx) => {
           const t = Math.min(totalDur, Math.max(0, frameIdx / FPS));
           if (frameIdx === 0 && !window.__OPEN_POSE) {
-            window.__OPEN_POSE = { pos: camera.position.clone(), look: camera.lookAt.clone() };
+            // NOTE: camera.lookAt() is a method, NOT a Vector3; clone position +
+            // quaternion only (run 52142748798: lookAt.clone is not a function).
+            window.__OPEN_POSE = { pos: camera.position.clone(), quat: camera.quaternion.clone() };
           }
           if (sceneController && typeof sceneController.update === 'function') {
             sceneController.update(t, totalDur, frameIdx);
           }
           // Deterministic loop closure: ease the final 0.75 s back to the opening pose
-          // so the last frame matches the first without breaking scene animation.
+          // (position lerp + quaternion slerp) so the last frame matches the first.
           if (window.__OPEN_POSE && t >= totalDur - 0.75) {
             const e = smoothstep(totalDur - 0.75, totalDur, t);
             camera.position.lerp(window.__OPEN_POSE.pos, e);
-            camera.lookAt.lerp(window.__OPEN_POSE.look, e);
+            camera.quaternion.slerp(window.__OPEN_POSE.quat, e);
           }
           camera.updateMatrixWorld();
           renderer.render(scene, camera);
