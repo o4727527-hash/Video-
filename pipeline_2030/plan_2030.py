@@ -30,11 +30,13 @@ PLAN_DIR.mkdir(parents=True, exist_ok=True)
 RENDER_JS = ROOT / "pipeline_2030" / "render" / "render_video.mjs"
 
 MODELS = [
-    "gemini-2.5-flash",
-    "gemini-3-flash-preview",
-    "gemini-2.5-pro",
-    "gemini-flash-latest",
-    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
 ]
 
 CURATED_TOPICS = [
@@ -350,7 +352,7 @@ def main() -> int:
 
     min_dur, max_dur, target_dur = (13.0, 16.5, 14.8) if mode == "test" else (50.0, 60.0, 55.5)
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(api_key=api_key, http_options=types.HttpOptions(api_version='v1beta'))
     used = load_used_topics()
     picked_topic, fallback_tpl = pick_topic(used, forced_topic)
     log(f"Mode={mode} | Picked topic='{picked_topic}' | fallback='{fallback_tpl}'")
