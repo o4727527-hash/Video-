@@ -635,119 +635,199 @@ function buildMassDamper(kit, spec) {
 // ---------------------------------------------------------------------------
 function buildWhatIf(kit, spec) {
   const { THREE, scene, camera } = kit;
-  kit.setupLighting({ skyTop: '#5fa8e0', skyBottom: '#dff1ff', shadowExtent: 40 });
+  // Round 4: deep-sky reference palette; pale sky + concrete grid box removed.
+  kit.setupLighting({ skyTop: '#12405a', skyBottom: '#0b2633', fogColor: '#0b2633',
+                      fogNear: 42, fogFar: 150, shadowExtent: 40, hemiIntensity: 0.75,
+                      sunIntensity: 1.15 });
   const dur = spec.duration || 55.0;
   const bt = beatTimes(spec, 6);
   const beats = Array.isArray(spec.beats) ? spec.beats : [];
 
+  // Soft circular dark-teal ground (no grid texture) + soft contact shadow.
   const ground = kit.addToonMesh(
     scene,
-    new THREE.BoxGeometry(90, 1, 90),
-    '#b9c4a8',
-    { tex: 'concrete', rx: 10, ry: 10, outline: false }
-  );
-  ground.position.y = -0.5;
-
-  // Central stylized hypothetical world with atmosphere ring.
-  const globeGroup = new THREE.Group();
-  scene.add(globeGroup);
-  kit.addToonMesh(globeGroup, new THREE.SphereGeometry(3.4, 28, 20), '#3f7ec4', { outlineWidth: 0.02, edges: false });
-  const land = kit.addToonMesh(
-    globeGroup,
-    new THREE.SphereGeometry(3.44, 28, 20, 0, 1.2, 0.6, 1.2),
-    '#4ca95a',
+    new THREE.CircleGeometry(28, 48),
+    '#1d4a3f',
     { outline: false, edges: false }
   );
-  land.position.y = 0;
-  const ring = kit.addToonMesh(globeGroup, new THREE.TorusGeometry(4.3, 0.08, 8, 48), '#ffd426', { outline: false });
-  ring.rotation.x = Math.PI / 2.4;
-  globeGroup.position.set(0, 4.2, 0);
+  ground.rotation.x = -Math.PI / 2;
+  ground.position.y = 0;
+  const contact = kit.addToonMesh(
+    scene,
+    new THREE.CircleGeometry(5.2, 32),
+    '#081510',
+    { outline: false, edges: false, transparent: true, opacity: 0.55 }
+  );
+  contact.rotation.x = -Math.PI / 2;
+  contact.position.y = 0.02;
 
-  // Cross-section teaching object (hatched cut face appears at the mechanism beat).
+  // Central stylized world: black outline rim, blue ocean, green land, gold ring.
+  const globeGroup = new THREE.Group();
+  scene.add(globeGroup);
+  kit.addToonMesh(globeGroup, new THREE.SphereGeometry(3.4, 28, 20), '#2f8fd0',
+    { outlineWidth: 0.045, edges: false });
+  const land = kit.addToonMesh(
+    globeGroup,
+    new THREE.SphereGeometry(3.45, 28, 20, 0, 1.2, 0.6, 1.2),
+    '#4fa95c',
+    { outline: false, edges: false }
+  );
+  const ring = kit.addToonMesh(globeGroup, new THREE.TorusGeometry(4.35, 0.09, 8, 56),
+    '#ffd426', { outlineWidth: 0.012 });
+  ring.rotation.x = Math.PI / 2.4;
+  globeGroup.position.set(0, 3.9, 0);
+
+  // Magnetic field arcs: thin transparent rings pulsing on the surprise beat.
+  const fieldGroup = new THREE.Group();
+  scene.add(fieldGroup);
+  const arcCols = ['#7fd4ff', '#ffd426', '#9df0c0'];
+  for (let k = 0; k < 3; k++) {
+    const arc = kit.addToonMesh(
+      fieldGroup,
+      new THREE.TorusGeometry(4.9 + k * 0.75, 0.032, 8, 64),
+      arcCols[k],
+      { outline: false, edges: false, transparent: true, opacity: 0.30 }
+    );
+    arc.rotation.x = Math.PI / 2.2 + k * 0.26;
+    arc.rotation.y = k * 0.6;
+  }
+  fieldGroup.position.copy(globeGroup.position);
+
+  // Front-layer explanatory arrows (blue opening beat, orange/red later beats).
+  function makeBeatArrow(color) {
+    const g = new THREE.Group();
+    const shaft = kit.addToonMesh(g, new THREE.CylinderGeometry(0.07, 0.07, 1.05, 10),
+      color, { outline: false, edges: false });
+    shaft.position.y = 0.42;
+    const head = kit.addToonMesh(g, new THREE.ConeGeometry(0.26, 0.55, 12),
+      color, { outline: false, edges: false });
+    head.position.y = 1.22;
+    g.scale.setScalar(1.0);
+    return g;
+  }
+  const arrowBlue = makeBeatArrow('#249ce0');
+  const arrowOrange = makeBeatArrow('#f59e2e');
+  const arrowRed = makeBeatArrow('#eb7134');
+  arrowBlue.position.set(-2.4, 1.6, 3.0);
+  arrowOrange.position.set(0.0, 1.6, 3.25);
+  arrowRed.position.set(2.4, 1.6, 3.0);
+  scene.add(arrowBlue, arrowOrange, arrowRed);
+
+  // Cross-section teaching object: front-right, slides forward on the mechanism beat.
   const core = kit.addToonMesh(
     new THREE.Group(),
     new THREE.CylinderGeometry(1.5, 1.5, 1.2, 20),
     '#eb7134',
     { outlineWidth: 0.016 }
   );
-  const section = kit.makeCrossSection(core, { plane: 'y', size: [3.2, 3.2] });
-  section.position.set(-6.5, 2.2, -2);
+  const section = kit.makeCrossSection(core, { plane: 'y', size: [3.0, 3.0] });
+  section.position.set(5.5, 2.4, 1.2);
   scene.add(section);
 
-  // Real 1.8 m human-scale reference figure.
+  // Real 1.8 m human-scale reference figure: right side, appears from mid-video.
   const figure = kit.makeScaleFigure(1.8);
-  figure.position.set(5.6, 0.0, 2.5);
+  figure.position.set(6.8, 0.0, 0.6);
   scene.add(figure);
 
-  // Explodable fact-parts cluster.
+  // Five fact-parts: front-left cluster; separate outward on the mechanism beat.
   const partsGroup = new THREE.Group();
-  partsGroup.position.set(0, 0, -6);
+  partsGroup.position.set(-5.6, 1.5, 3.0);
   scene.add(partsGroup);
   const partGeo = new THREE.BoxGeometry(0.9, 0.9, 0.9);
   const partColors = ['#249ce0', '#44d644', '#eb7134', '#8e6ce0', '#f5c52c'];
   for (let i = 0; i < 5; i++) {
     const p = kit.addToonMesh(partsGroup, partGeo, partColors[i], { outlineWidth: 0.014 });
-    p.position.set((i - 2) * 1.3, 1.2, 0);
+    p.position.set((i - 2) * 1.15, 0, 0);
   }
-  const explodable = kit.makeExplodable(partsGroup, { axis: 'y', gap: 1.0 });
+  const explodable = kit.makeExplodable(partsGroup, { axis: 'x', gap: 1.2 });
 
-  // Camera: storyboard shots[] when present, otherwise generic orbit.
+  // Camera: blend storyboard shots[] with rich orbit moves; fallback beat-specific
+  // positions (hook high/far, escalation side-low, mechanism near section, surprise
+  // near figure, loop back to the opening pose).
   let camKeyframes;
   if (Array.isArray(spec.shots) && spec.shots.length >= 2 && spec.shots[0] && spec.shots[0].camera) {
-    camKeyframes = spec.shots.map((s, i) => ({
-      t: Math.min(dur, Math.max(0, typeof s.start === 'number' ? s.start : (i / spec.shots.length) * dur)),
-      pos: s.camera.position,
-      look: s.camera.lookAt,
-    }));
+    const n = spec.shots.length;
+    camKeyframes = spec.shots.map((s, i) => {
+      const bp = (s.camera && s.camera.position) || [0, 10, 26];
+      const bl = (s.camera && s.camera.lookAt) || [0, 4, 0];
+      const phase = (i / n) * Math.PI * 2;
+      return {
+        t: Math.min(dur, Math.max(0, typeof s.start === 'number' ? s.start : (i / n) * dur)),
+        pos: [
+          bp[0] * 0.65 + Math.sin(phase) * 3.4,
+          bp[1] + (i === 0 ? 4.5 : (i === Math.floor(n / 2) ? -1.0 : 0)),
+          bp[2] * 0.65 + Math.cos(phase) * 2.6,
+        ],
+        look: bl,
+      };
+    });
   } else {
     camKeyframes = [
-      { t: 0, pos: [0, 9, 30], look: [0, 4, 0] },
-      { t: bt[1], pos: [-7, 6, 22], look: [-3, 3, 0] },
-      { t: bt[2], pos: [7, 7, 21], look: [3, 2.5, 0] },
-      { t: bt[3], pos: [0, 5, 18], look: [0, 3, 0] },
-      { t: bt[4], pos: [-6, 10, 24], look: [0, 5, -2] },
-      { t: dur, pos: [0, 9, 30], look: [0, 4, 0] },
+      { t: 0, pos: [0, 13, 30], look: [0, 4.5, 0] },
+      { t: bt[1], pos: [-9.5, 4.5, 21], look: [-2.5, 3.0, 0] },
+      { t: bt[2], pos: [9.0, 3.6, 18], look: [5.0, 2.4, 2.0] },
+      { t: bt[3], pos: [7.5, 3.0, 13], look: [5.5, 2.4, 3.4] },
+      { t: bt[4], pos: [-8.5, 2.6, 14], look: [-5.5, 1.6, 3.0] },
+      { t: dur, pos: [0, 13, 30], look: [0, 4.5, 0] },
     ];
   }
 
   const callouts = beats.map((b, i) => ({
     start: bt[i] ?? 0,
     end: bt[i + 1] ?? dur,
-    worldPos: [0, 5.4, 0],
+    worldPos: [0, 6.6, 0],
     offsetX: i % 2 ? 0.2 : -0.2,
     offsetY: -0.16,
     label: b.callout || b.id || `BEAT ${i + 1}`,
   }));
-  // Blue -> red explanatory arrows that alternate beats (mechanism beats in red).
+  // Blue opening arrow, orange/red on later beats; anchored in the front layer (z≈3).
   const arrows = beats.map((b, i) => ({
     start: (bt[i] ?? 0) + 0.2,
     end: (bt[i + 1] ?? dur) - 0.2,
-    worldFrom: [-1.6 + i * 0.8, 3.2, 0],
-    worldTo: [-1.6 + i * 0.8, 5.6, 0],
-    color: i >= 3 ? '#eb7134' : '#249ce0',
+    worldFrom: [-1.4 + i * 0.9, 2.4, 3.0],
+    worldTo: [-1.4 + i * 0.9, 4.6, 3.0],
+    color: i === 0 ? '#249ce0' : (i % 2 ? '#f59e2e' : '#eb7134'),
   }));
   const sparks = [
-    { start: bt[4], end: bt[4] + 0.8, worldPos: [0, 5.2, 0], count: 10 },
+    { start: bt[4], end: bt[4] + 0.8, worldPos: [0, 4.0, 2.2], count: 10 },
   ];
 
   const figureBaseScale = figure.scale.x;
+  const camDrift = new THREE.Vector3();
+  const camTgt = new THREE.Vector3();
 
   return {
     update(t) {
       interpCam(camKeyframes, t, camera);
-      // Continuous slow globe spin + gentle atmosphere-ring pulse (visual variety).
-      globeGroup.rotation.y = t * 0.22;
+      // Stronger deterministic breathing parallax so consecutive frames never match.
+      camDrift.set(
+        Math.sin(t * 0.55) * 0.34,
+        Math.cos(t * 0.43) * 0.20,
+        Math.sin(t * 0.48) * 0.28
+      );
+      camera.position.add(camDrift);
+      camera.getWorldDirection(camTgt);
+      camTgt.multiplyScalar(18).add(camera.position).addScaledVector(camDrift, 0.35);
+      camera.lookAt(camTgt);
+
+      // Continuous globe spin (>=0.35 rad/s) + ring pulse + gentle bob.
+      globeGroup.rotation.y = t * 0.38;
       const ringPulse = 1 + 0.05 * Math.sin(t * 2.2);
       ring.scale.set(ringPulse, ringPulse, 1);
-      ring.rotation.z = t * 0.06;
-      globeGroup.position.y = 4.2 + Math.sin(t * 0.8) * 0.12;
+      ring.rotation.z = t * 0.10;
+      globeGroup.position.y = 3.9 + Math.sin(t * 0.8) * 0.12;
 
-      // Mechanism beat: cross-section slides forward and reveals its hatched cut face.
+      // Magnetic arcs pulse on the surprise beat, then settle back.
+      const arcP = smoothstep(bt[4] - 0.4, bt[4] + 0.8, t) *
+                   (1 - smoothstep(bt[4] + 1.6, bt[4] + 2.6, t));
+      fieldGroup.scale.setScalar(1 + 0.08 * arcP * Math.sin(t * 6.0));
+
+      // Mechanism beat: cross-section slides forward and reveals its hatched face.
       const cutP = smoothstep(bt[3], bt[3] + 2.0, t);
       section.userData.setCut(cutP);
       const slide = smoothstep(bt[3] - 0.4, bt[3] + 1.2, t);
-      section.position.z = lerp(-2.0, 1.6, slide);
-      section.position.y = lerp(2.2, 2.6, slide);
+      section.position.z = lerp(1.2, 3.6, slide);
+      section.position.y = lerp(2.4, 2.7, slide);
 
       // Explodable parts separate at the mechanism beat, then reassemble before the loop.
       const exP = smoothstep(bt[3], bt[3] + 1.4, t) * (1 - smoothstep(dur - 2.2, dur - 0.8, t));
@@ -758,7 +838,16 @@ function buildWhatIf(kit, spec) {
       figure.visible = fAppear > 0.02;
       const fs = Math.max(0.02, fAppear) * figureBaseScale;
       figure.scale.set(fs, fs, fs);
-      figure.position.y = 0.0;
+
+      // Front-layer beat arrows: blue opening, orange middle, red later; gentle bob.
+      const t1 = bt[1] ?? dur * 0.3;
+      const t2 = bt[2] ?? dur * 0.6;
+      arrowBlue.visible = t < t1;
+      arrowOrange.visible = t >= t1 && t < t2;
+      arrowRed.visible = t >= t2;
+      arrowBlue.position.y = 1.6 + Math.sin(t * 2.0) * 0.05;
+      arrowOrange.position.y = 1.6 + Math.sin(t * 2.0 + 1.2) * 0.05;
+      arrowRed.position.y = 1.6 + Math.sin(t * 2.0 + 2.4) * 0.05;
     },
     getHUD() {
       return { callouts, arrows, sparks };

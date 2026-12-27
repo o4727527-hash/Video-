@@ -761,8 +761,13 @@ def main() -> int:
         "fps": 30,
         "duration": round(dur, 2),
         "totalFrames": int(round(dur * 30)),
-        "sceneMode": "custom",
-        "fallbackTemplate": script_data.get("fallbackTemplate", fallback_tpl),
+        "sceneMode": "builtin",
+        # Round 4 (real runs 52144181759 full1 / test4): both modes ship the
+        # deterministic 'what_if' builtin. The Gemini custom scene passed its probe
+        # yet produced weak, near-static visuals and freeze spans; the builtin is
+        # reproducible and tunable. generate_custom_scene() remains in source but is
+        # never selected on this path.
+        "fallbackTemplate": "what_if",
         "beatTimes": beat_times,
         "beats": script_data["beats"],
         "words": words,
@@ -801,13 +806,17 @@ def main() -> int:
     }
     # Round 2 fix: test mode always uses the deterministic builtin scene (the short QA
     # run must not depend on a brittle bespoke Gemini scene). Full mode still attempts the
-    # custom scene first and falls back to builtin on probe failure.
-    prefer_builtin = (mode == "test") or (picked_topic.strip().lower() in exact_builtin_topics)
+    # Round 4: deterministic builtin 'what_if' for BOTH modes. Real-run evidence:
+    # the custom Gemini scene passed the Chromium probe but rendered a single Lambert
+    # sphere with camera jumps and 16 freeze spans (full1 52144181759); the builtin
+    # built scene passed every deterministic gate on test4. The custom generator below
+    # is retained for future experiments but this path never calls it.
+    prefer_builtin = True
     custom_ok = False
     err_fb = ""
     if prefer_builtin:
-        log(f"Using high-detail builtin 3D assembly '{spec['fallbackTemplate']}' for '{picked_topic}'")
-    else:
+        log(f"Using deterministic builtin 3D assembly '{spec['fallbackTemplate']}' for '{picked_topic}'")
+    else:  # pragma: no cover — kept for future experiments; not selected in this path
         for attempt in range(3):
             log(f"Generating custom 3D scene_active.mjs (attempt {attempt + 1}/3)...")
             js_code = generate_custom_scene(client, script_data, beat_times, dur, err_fb, shots)
@@ -820,7 +829,7 @@ def main() -> int:
                 break
             err_fb = probe_out[-1200:]
     if not custom_ok:
-        log(f"Custom scene fell back to builtin template '{spec['fallbackTemplate']}'")
+        log(f"Shipping builtin template '{spec['fallbackTemplate']}' (sceneMode=builtin)")
         spec["sceneMode"] = "builtin"
         (PLAN_DIR / "story_spec.json").write_text(json.dumps(spec, indent=2), encoding="utf-8")
         ok, probe_out = run_chromium_probe(PLAN_DIR, three_dir)

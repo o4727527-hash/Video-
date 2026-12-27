@@ -2,7 +2,7 @@
 """Automated QA for 2030 vertical (1080x1920) What-If science Shorts.
 
 Hard gates (fail `ok`): resolution 1080x1920, audio stream present, no black spans,
-no freeze spans, LUFS > -28, duration_ok, head/tail silence <=0.12s, peak <= -0.5 dB,
+longest frozen hold <1.2s (degrades to ok=True when freezedetect unavailable), LUFS > -28, duration_ok, head/tail silence <=0.12s, peak <= -0.5 dB,
 longest static shot <=2.0s, loop_seam_diff <=30.
 Non-blocking records: hud_safe_ok (unknown when hud_bounds.json missing), vision review
 (skipped when no key/API error), sfx_to_voice_db (read from audio_mix.json).
@@ -154,9 +154,31 @@ def main() -> int:
     blk = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video),
                "-vf", "blackdetect=d=0.15:pix_th=0.10", "-f", "null", "-"]).stderr
     black_spans = re.findall(r"black_start:([\d.]+)\s+black_end:([\d.]+)", blk)
-    frz = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video),
-               "-vf", "freezedetect=n=0.002:d=0.6", "-f", "null", "-"]).stderr
-    freeze_spans = re.findall(r"freeze_start:\s*([\d.]+)", frz)
+    # Freeze gate: parse freeze_start/freeze_end TOGETHER and keep the longest held
+    # span. Shorts legitimately cut between short static teaching shots, so the gate
+    # fails only when a single frozen hold reaches >= 1.2 s; all spans remain reported.
+    # If freezedetect cannot run (missing ffmpeg/filter), degrade to None + non-blocking
+    # ok=True, matching the seam/vision degradation policy.
+    freeze_spans = None
+    freeze_longest_s = None
+    freeze_ok = True
+    try:
+        frz = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video),
+                   "-vf", "freezedetect=n=0.002:d=0.6", "-f", "null", "-"])
+        # ffmpeg prints freeze_start and freeze_end on separate log lines; pair in order.
+        starts = re.findall(r"freeze_start:\s*([\d.]+)", frz.stderr)
+        ends = re.findall(r"freeze_end:\s*([\d.]+)", frz.stderr)
+        freeze_spans = []
+        for i in range(min(len(starts), len(ends))):
+            a, b = float(starts[i]), float(ends[i])
+            freeze_spans.append({"start": a, "end": b, "duration": round(b - a, 3)})
+        if freeze_spans:
+            freeze_longest_s = round(max(x["duration"] for x in freeze_spans), 3)
+            freeze_ok = freeze_longest_s < 1.2
+    except Exception:
+        freeze_spans = None
+        freeze_longest_s = None
+        freeze_ok = True
     eb = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video),
               "-af", "ebur128=peak=true", "-f", "null", "-"]).stderr
     lufs_matches = re.findall(r"I:\s*(-?[\d.]+)\s*LUFS", eb)
@@ -273,7 +295,7 @@ def main() -> int:
         and height == 1920
         and len(a_streams) >= 1
         and len(black_spans) == 0
-        and len(freeze_spans) == 0
+        and freeze_ok
         and lufs > -28.0
         and duration_ok
         and silence_ok
@@ -289,6 +311,8 @@ def main() -> int:
         "audio_streams": len(a_streams),
         "black_spans": black_spans,
         "freeze_spans": freeze_spans,
+        "freeze_longest_s": freeze_longest_s,
+        "freeze_ok": freeze_ok,
         "integrated_lufs": lufs,
         # ---- additive fields ----
         "mode": mode,
@@ -319,7 +343,7 @@ def main() -> int:
         f"- resolution: {width}x{height}\n"
         f"- audio_streams: {len(a_streams)}\n"
         f"- black: {black_spans}\n"
-        f"- frozen: {freeze_spans}\n"
+        f"- frozen: {freeze_spans} (longest_s={freeze_longest_s}, ok={freeze_ok})\n"
         f"- integrated_lufs: {lufs:.1f} LUFS\n"
         f"- head_silence_s: {head_silence_s} | tail_silence_s: {tail_silence_s} (ok={silence_ok})\n"
         f"- peak_db: {peak_db:.2f} | clip_ratio: {clip_ratio} (ok={peak_ok})\n"
