@@ -1,0 +1,36 @@
+name: Arabic Reel (Gemini)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build the sandbox image
+        run: |
+          mkdir -p "$RUNNER_TEMP/image"
+          cat > "$RUNNER_TEMP/image/Dockerfile" <<'DOCKER'
+          FROM python:3.12-bookworm
+          RUN apt-get update && apt-get install -y ffmpeg nodejs npm chromium fonts-noto-core fonts-noto-extra
+          RUN pip install edge-tts pillow arabic-reshaper python-bidi numpy moviepy requests
+          DOCKER
+          docker build -t reel "$RUNNER_TEMP/image"
+      - name: Download the skill
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install gdown requests
+          gdown --folder "https://drive.google.com/drive/folders/1sTur44m4UpzsOpsSqxWudtUcpwGH2CfQ" -O "$RUNNER_TEMP/skill"
+      - name: Make the video
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python .github/arabic-reel/make_reel.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arabic-reel
+          path: ${{ runner.temp }}/work/out/final.mp4
+          if-no-files-found: error
