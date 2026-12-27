@@ -718,25 +718,47 @@ function buildWhatIf(kit, spec) {
     offsetY: -0.16,
     label: b.callout || b.id || `BEAT ${i + 1}`,
   }));
+  // Blue -> red explanatory arrows that alternate beats (mechanism beats in red).
   const arrows = beats.map((b, i) => ({
     start: (bt[i] ?? 0) + 0.2,
     end: (bt[i + 1] ?? dur) - 0.2,
-    worldFrom: [0, 3.2, 0],
-    worldTo: [0, 5.8, 0],
-    color: b.arrowColor || '#249ce0',
+    worldFrom: [-1.6 + i * 0.8, 3.2, 0],
+    worldTo: [-1.6 + i * 0.8, 5.6, 0],
+    color: i >= 3 ? '#eb7134' : '#249ce0',
   }));
   const sparks = [
     { start: bt[4], end: bt[4] + 0.8, worldPos: [0, 5.2, 0], count: 10 },
   ];
 
+  const figureBaseScale = figure.scale.x;
+
   return {
     update(t) {
       interpCam(camKeyframes, t, camera);
-      globeGroup.rotation.y = t * 0.25;
+      // Continuous slow globe spin + gentle atmosphere-ring pulse (visual variety).
+      globeGroup.rotation.y = t * 0.22;
+      const ringPulse = 1 + 0.05 * Math.sin(t * 2.2);
+      ring.scale.set(ringPulse, ringPulse, 1);
+      ring.rotation.z = t * 0.06;
+      globeGroup.position.y = 4.2 + Math.sin(t * 0.8) * 0.12;
+
+      // Mechanism beat: cross-section slides forward and reveals its hatched cut face.
       const cutP = smoothstep(bt[3], bt[3] + 2.0, t);
       section.userData.setCut(cutP);
-      const exP = smoothstep(bt[2], bt[2] + 1.6, t) * (1 - smoothstep(dur - 2.0, dur - 0.8, t));
+      const slide = smoothstep(bt[3] - 0.4, bt[3] + 1.2, t);
+      section.position.z = lerp(-2.0, 1.6, slide);
+      section.position.y = lerp(2.2, 2.6, slide);
+
+      // Explodable parts separate at the mechanism beat, then reassemble before the loop.
+      const exP = smoothstep(bt[3], bt[3] + 1.4, t) * (1 - smoothstep(dur - 2.2, dur - 0.8, t));
       explodable.setExplode(exP);
+
+      // 1.8 m human-scale reference figure appears from mid-video.
+      const fAppear = appearProgress(t, bt[2], 0.7);
+      figure.visible = fAppear > 0.02;
+      const fs = Math.max(0.02, fAppear) * figureBaseScale;
+      figure.scale.set(fs, fs, fs);
+      figure.position.y = 0.0;
     },
     getHUD() {
       return { callouts, arrows, sparks };

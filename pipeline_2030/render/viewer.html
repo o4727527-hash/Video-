@@ -20,7 +20,7 @@
   <canvas id="comp" width="1080" height="1920"></canvas>
   <script type="module">
     import * as THREE from 'three';
-    import { createToonKit, buildWordChunks, drawEngineeringHUD, getHudBounds } from './toon_kit.mjs';
+    import { createToonKit, buildWordChunks, drawEngineeringHUD, getHudBounds, smoothstep } from './toon_kit.mjs';
     import { BUILTIN_SCENES } from './scenes_builtin.mjs';
 
     window.__READY = false;
@@ -85,8 +85,18 @@
 
         window.renderFrame = (frameIdx) => {
           const t = Math.min(totalDur, Math.max(0, frameIdx / FPS));
+          if (frameIdx === 0 && !window.__OPEN_POSE) {
+            window.__OPEN_POSE = { pos: camera.position.clone(), look: camera.lookAt.clone() };
+          }
           if (sceneController && typeof sceneController.update === 'function') {
             sceneController.update(t, totalDur, frameIdx);
+          }
+          // Deterministic loop closure: ease the final 0.75 s back to the opening pose
+          // so the last frame matches the first without breaking scene animation.
+          if (window.__OPEN_POSE && t >= totalDur - 0.75) {
+            const e = smoothstep(totalDur - 0.75, totalDur, t);
+            camera.position.lerp(window.__OPEN_POSE.pos, e);
+            camera.lookAt.lerp(window.__OPEN_POSE.look, e);
           }
           camera.updateMatrixWorld();
           renderer.render(scene, camera);

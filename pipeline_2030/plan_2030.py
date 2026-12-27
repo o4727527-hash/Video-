@@ -799,7 +799,10 @@ def main() -> int:
         "how suspension bridges stop twisting in wind",
         "how skyscrapers stop swaying with a 700-ton pendulum",
     }
-    prefer_builtin = picked_topic.strip().lower() in exact_builtin_topics
+    # Round 2 fix: test mode always uses the deterministic builtin scene (the short QA
+    # run must not depend on a brittle bespoke Gemini scene). Full mode still attempts the
+    # custom scene first and falls back to builtin on probe failure.
+    prefer_builtin = (mode == "test") or (picked_topic.strip().lower() in exact_builtin_topics)
     custom_ok = False
     err_fb = ""
     if prefer_builtin:

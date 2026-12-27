@@ -264,6 +264,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_2030_API_KEY || secrets.GEMINI_API_KEY }}
         run: |
+          python -m pip install -q pillow "google-genai>=1.10.0"
           python -u pipeline_2030/assemble_2030.py
 
       - name: Create GitHub Release & commit metadata (full publish runs only)

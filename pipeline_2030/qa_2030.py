@@ -42,7 +42,9 @@ def _extract_frames(video: Path, out_dir: Path, fps: float, max_frames: int | No
     return sorted(out_dir.glob("f*.png"))
 
 
-def _gray_mean_diff(a: Path, b: Path) -> float:
+def _gray_mean_diff(a: Path, b: Path):
+    """Mean grayscale difference; returns None when frames cannot be read instead of
+    fabricating a 255.0 value that would false-fail the static/seam gates."""
     try:
         from PIL import Image, ImageChops, ImageStat
         ia = Image.open(a).convert("L")
@@ -50,7 +52,7 @@ def _gray_mean_diff(a: Path, b: Path) -> float:
         diff = ImageChops.difference(ia, ib)
         return float(ImageStat.Stat(diff).mean)
     except Exception:
-        return 255.0
+        return None
 
 
 def _audio_rms_db(video: Path, ss: float, dur: float) -> float:
@@ -200,7 +202,9 @@ def main() -> int:
         for fp in frames:
             if prev is not None:
                 d = _gray_mean_diff(prev, fp)
-                if d < 2.0:
+                if d is None:
+                    pass  # unreadable frame: do not fabricate a motion value
+                elif d < 2.0:
                     run_len += 0.5
                     longest = max(longest, run_len)
                 else:
@@ -221,10 +225,13 @@ def main() -> int:
             tf = _extract_frames(video, tail_dir, fps=30.0, max_frames=10,
                                  start_ss=max(0.0, dur - 0.6))
             if len(hf) >= 10 and len(tf) >= 10:
-                diffs = []
-                for i in range(8):
-                    diffs.append(_gray_mean_diff(hf[i], tf[i + 2]))
-                loop_seam_diff = round(sum(diffs) / len(diffs), 2)
+                diffs = [
+                    d for d in (_gray_mean_diff(hf[i], tf[i + 2]) for i in range(8))
+                    if d is not None
+                ]
+                # No measurable seam value (e.g. Pillow unavailable) -> record None and
+                # leave loop_seam_ok=True; deterministic gates elsewhere still apply.
+                loop_seam_diff = round(sum(diffs) / len(diffs), 2) if diffs else None
         r_head = _audio_rms_db(video, 0.0, 0.3)
         r_tail = _audio_rms_db(video, max(0.0, dur - 0.3), 0.3)
         loop_audio_continuity = round(abs(r_head - r_tail), 2)

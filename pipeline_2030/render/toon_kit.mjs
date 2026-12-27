@@ -808,6 +808,13 @@ function drawCalloutTag(ctx, targetX, targetY, boxX, boxY, label, popScale = 1.0
   ctx.font = '900 34px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
   const padX = 26;
   const boxH = 62;
+  // Ellipsize long callout labels so the pill never crosses the safe-area side bounds.
+  if (bounds) {
+    const avail = bounds.r - bounds.l - 140;
+    let lab = label;
+    while (lab.length > 1 && ctx.measureText(lab + '…').width > avail) lab = lab.slice(0, -1);
+    if (lab !== label) label = lab + '…';
+  }
   const textW = ctx.measureText(label).width;
   const boxW = textW + padX * 2;
 
@@ -955,7 +962,7 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     const pop = appearProgress(t, 0.0, 0.35);
     ctx.save();
     ctx.globalAlpha = alpha;
-    ctx.translate(W / 2, H * 0.205);
+    ctx.translate(W / 2, H * 0.22);
     ctx.scale(lerp(0.92, 1.0, pop), lerp(0.92, 1.0, pop));
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
@@ -992,8 +999,8 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     noteOverflow('hookCard', W / 2, H * 0.205);
   }
 
-  // 5. Time-escalation counter chip (spec.counter.beats); smoothstep label switches;
-  // visual rewind to the opening value during the final ~3 seconds.
+  // 5. Time-escalation counter chip anchored top-right INSIDE the safe rect; label and
+  // value are truncated/ellipsized when they would overflow the chip width.
   const counterBeats = spec?.counter?.beats || [];
   if (counterBeats.length) {
     let idx = 0;
@@ -1005,12 +1012,25 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     const appear = appearProgress(t, cb.t || 0, 0.3);
     ctx.save();
     ctx.globalAlpha = appear;
-    const chipW = 300;
-    const chipH = 86;
-    const cx = bounds.r - chipW / 2 - 14;
-    const cy = bounds.t + chipH / 2 + 10;
+    const maxW = Math.min(280, bounds.r - bounds.l - 36);
+    let labelText = String(cb.label || '').toUpperCase();
+    const rawLabel = labelText;
+    ctx.font = '700 22px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    while (labelText.length > 4 && ctx.measureText(labelText + '…').width > maxW - 28) {
+      labelText = labelText.slice(0, -1);
+    }
+    if (labelText !== rawLabel) labelText += '…';
+    const valueText = String(rewinding ? 'REWIND' : cb.value || '');
+    ctx.font = '900 38px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    const chipW = Math.max(140, Math.min(maxW, Math.max(
+      ctx.measureText(valueText).width + 44,
+      ctx.measureText(labelText).width + 44,
+    )));
+    const chipH = 78;
+    const cx = clamp(bounds.r - chipW / 2 - 10, bounds.l + chipW / 2 + 8, bounds.r - chipW / 2 - 10);
+    const cy = bounds.t + chipH / 2 + 8;
     ctx.beginPath();
-    ctx.roundRect(cx - chipW / 2, cy - chipH / 2, chipW, chipH, 22);
+    ctx.roundRect(cx - chipW / 2, cy - chipH / 2, chipW, chipH, 20);
     ctx.fillStyle = 'rgba(18,16,14,0.72)';
     ctx.fill();
     ctx.lineWidth = 5;
@@ -1018,17 +1038,18 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     ctx.stroke();
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.font = '900 42px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.font = '900 38px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
     ctx.fillStyle = rewinding ? '#ffb02e' : '#ffffff';
-    ctx.fillText(rewinding ? '↺ ' + (cb.value || '') : cb.value || '', cx, cy - 14);
-    ctx.font = '700 25px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    ctx.fillText(valueText, cx, cy - 13);
+    ctx.font = '700 21px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
     ctx.fillStyle = 'rgba(255,255,255,0.85)';
-    ctx.fillText(cb.label || '', cx, cy + 24);
+    ctx.fillText(labelText, cx, cy + 22);
     ctx.restore();
     noteOverflow('counter', cx, cy);
   }
 
-  // 6. Compact gray source strip under the active beat's first callout (if sources exist).
+  // 6. Tiny gray source strip under the active beat's callout (if sources exist);
+  // deliberately small and clamped inside the safe rect so it never crowds the hook card.
   const beatTimes = spec?.beatTimes || [];
   const beats = spec?.beats || [];
   let activeBeat = 0;
@@ -1038,17 +1059,22 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
     let host = '';
     try { host = new URL(activeSrc.url).hostname.replace(/^www\./, ''); } catch { host = activeSrc.url; }
     ctx.save();
-    ctx.globalAlpha = 0.92;
-    ctx.font = '600 22px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
-    const label = 'SOURCE: ' + host;
-    const w = ctx.measureText(label).width + 34;
-    const sx = W / 2;
-    const sy = bounds.t + 176;
+    ctx.globalAlpha = 0.85;
+    ctx.font = '600 16px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+    let label = 'SOURCE: ' + host;
+    const maxLabelW = bounds.r - bounds.l - 60;
+    while (label.length > 8 && ctx.measureText(label + '…').width > maxLabelW) {
+      label = label.slice(0, -1);
+    }
+    if (label !== 'SOURCE: ' + host) label += '…';
+    const w = Math.min(maxLabelW, ctx.measureText(label).width + 26);
+    const sx = clamp(W / 2, bounds.l + w / 2 + 6, bounds.r - w / 2 - 6);
+    const sy = bounds.t + 146;
     ctx.beginPath();
-    ctx.roundRect(sx - w / 2, sy - 20, w, 40, 14);
-    ctx.fillStyle = 'rgba(70,72,76,0.55)';
+    ctx.roundRect(sx - w / 2, sy - 14, w, 28, 10);
+    ctx.fillStyle = 'rgba(70,72,76,0.5)';
     ctx.fill();
-    ctx.fillStyle = 'rgba(245,245,245,0.95)';
+    ctx.fillStyle = 'rgba(240,240,240,0.92)';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText(label, sx, sy + 1);
