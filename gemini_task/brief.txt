@@ -1,0 +1,5 @@
+Develop the GitHub Actions workflow "2030" (vertical 1080x1920 educational Shorts, English, 50-60s) to reach the visual style and pacing of the reference Short, with original content.
+Style: "What if" videos. Hook 0-3s (question on screen and voice + shocking result shot); escalation with a time counter (first second, 1 minute, 1 day, 1 year); every claim scientifically correct, estimates use could/would likely; strangest result near the end; topics science/space/earth/human body/engineering, no gore or real tragedies.
+Mandatory seamless loop: last sentence is incomplete and completed by the first; last frame matches first (camera, motion, lighting, text); time counter rewinds inside the story; no silence or fades at ends; music loops; no outro.
+Visuals: 3D scenes that explain the mechanism (cutaways, exploded parts, zooms, before/after, human scale), eased camera, no static shot over 2s, safe area for Shorts UI. Word-by-word synced captions. Natural Kokoro voice, SFX tied to motion, licensed music only.
+QA rejects wrong duration, black/frozen frames, cut text, desync, weak audio. Test mode never publishes. Stay within free GitHub Actions limits.
