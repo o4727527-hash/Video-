@@ -762,6 +762,13 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
       p2 = { x: ar.screenTo[0] * W, y: ar.screenTo[1] * H };
     }
     if (p1 && p2) {
+      let dx = p2.x - p1.x;
+      let dy = p2.y - p1.y;
+      let len = Math.hypot(dx, dy);
+      if (len < 155) {
+        const ang = len > 4 ? Math.atan2(dy, dx) : 0.25;
+        p1 = { x: p2.x - Math.cos(ang) * 165, y: p2.y - Math.sin(ang) * 165 };
+      }
       const pulse = 1 + 0.045 * Math.sin((t - ar.start) * 7.5);
       drawOutlinedArrow(ctx, p1.x, p1.y, p2.x, p2.y, ar.color || '#249ce0', p * pulse, fadeOut);
     }

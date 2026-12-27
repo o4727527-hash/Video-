@@ -313,7 +313,8 @@ STRICT DESIGN RULES (99.99% fidelity to Zack D. Films / Build-It-Yourself 3D Sho
 3. Use bright readable cel-shaded colors: steel `#687887` or `#eb7134`, concrete `#d0c9ba`, grass `#3aa832`, teal `#3fb594`, gold `#ebad28`, blue `#3988b8`. Never pitch-black materials.
 4. Keep focal 3D geometry in the upper-middle 62% of the 9:16 portrait screen (because subtitles appear at 73% screen height!).
 5. `update(t)` MUST be 100% stateless/deterministic from `t` (NEVER use incremental `camera.position.lerp(target, 0.05)`! Always compute `camera.position.set(...)` and `camera.lookAt(...)` directly from `t` using `lerp` + `smoothstep(t0, t1, t)`). Keep base ground/environment always visible at scale 1.
-6. `createScene` must return:
+6. NEVER place static pillars or walls intersecting moving parts! When showing underside/internal mechanisms (wheels, rails, springs, dampers, locks), position the camera at a low cutaway side angle so the hatched I-beam (`makeIBeam(..., { hatchCap: true })`), flanged wheels (`makeFlangedWheel`), and springs (`makeCoilSpring`) are directly visible in the frame — never occluded by an opaque floor or grass slab!
+7. `createScene` must return:
    `{{ update(t, totalDur) {{ ... }}, getHUD(t, totalDur) {{ return {{ callouts, arrows, sparks }}; }} }}`
    - `callouts`: `[{{ start, end, worldPos: [x,y,z], offsetX: 0.18, offsetY: -0.14, label: 'SHORT LABEL' }}]`
    - `arrows`: `[{{ start, end, worldFrom: [x,y,z], worldTo: [x,y,z], color: '#249ce0' or '#44d644' }}]`
