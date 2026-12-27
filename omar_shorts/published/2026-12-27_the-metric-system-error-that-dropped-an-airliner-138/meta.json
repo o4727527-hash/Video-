@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Metric System Error That Dropped an Airliner",
+  "description": "In 1983, a unit conversion mistake caused a commercial airliner to run out of fuel at high altitude. The pilots remarkably glided the Boeing 767 onto a runway being used as a race track.\n\nImpossible Survivors - Part 6\nWhat's the weirdest fact you've heard today? Tell me in the comments.\n\nSources: Aviation Safety Network Report - Air Canada Flight 143; Encyclopaedia Britannica - Gimli Glider",
+  "hashtags": [
+    "#aviation",
+    "#history",
+    "#gimliglider",
+    "#aircraft",
+    "#stem"
+  ],
+  "duration_s": 55.7,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.7,
+    "size_mb": 38.51,
+    "audio_mean_db": -16.9,
+    "caption_frames": "22/22",
+    "shots": 22
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Gimli Glider fuel mix-up, 1983",
+  "series": "Impossible Survivors",
+  "part": 6,
+  "cta": "weird",
+  "folder": "omar_shorts/published/2026-12-27_the-metric-system-error-that-dropped-an-airliner",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261227-138/video.mp4"
+}
