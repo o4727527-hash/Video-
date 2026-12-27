@@ -1,0 +1,7 @@
+google-genai>=1.10.0
+kokoro>=0.9.4
+soundfile>=0.12.1
+numpy>=1.26.0
+scipy>=1.13.0
+faster-whisper>=1.1.0
+pillow>=10.4.0

@@ -1,0 +1,437 @@
+#!/usr/bin/env python3
+"""
+2030 3D Engineering Short Planner:
+1. Picks an unused, visual 3D engineering / how-it-works topic (or uses INPUT_TOPIC).
+2. Writes a 50-60s script (full) or ~15s script (test) and fact-checks it via Gemini.
+3. Synthesizes narration with Kokoro-82M (am_michael, fallback am_fenrir) at 24kHz.
+4. Extracts word-level timings (words.json) via faster-whisper.
+5. Prompts Gemini to write beat-synced Three.js 0.169.0 scene_active.mjs using ToonKit,
+   and validates it via headless Chromium (--probe) with automatic repair & built-in fallback.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+from typing import Any
+
+import numpy as np
+import soundfile as sf
+from google import genai
+from google.genai import types
+
+ROOT = Path(__file__).resolve().parent.parent
+PLAN_DIR = Path(os.getenv("PLAN_DIR", ROOT / "plan_2030"))
+PLAN_DIR.mkdir(parents=True, exist_ok=True)
+RENDER_JS = ROOT / "pipeline_2030" / "render" / "render_video.mjs"
+
+MODELS = [
+    "gemini-2.5-flash",
+    "gemini-3-flash-preview",
+    "gemini-2.5-pro",
+    "gemini-flash-latest",
+    "gemini-2.5-flash-lite",
+]
+
+CURATED_TOPICS = [
+    ("How Stadiums Roll Out Real Grass Pitches", "moving_stadium"),
+    ("How Train Wheels Turn Curves Without Steering", "train_wheel"),
+    ("How Suspension Bridges Stop Twisting in Wind", "suspension_bridge"),
+    ("How Skyscrapers Stop Swaying With a 700-Ton Pendulum", "mass_damper"),
+    ("How Concrete Arch Dams Hold Back Entire Lakes", "suspension_bridge"),
+    ("How Bascule Drawbridges Lift Millions of Pounds", "suspension_bridge"),
+    ("How Panama Canal Locks Lift Massive Ships", "moving_stadium"),
+    ("How Roller Coaster Magnetic Brakes Stop With Zero Friction", "train_wheel"),
+    ("How Escalator Steps Fold Flat at the Top and Bottom", "train_wheel"),
+    ("How Tuned Liquid Dampers Calm Supertall Towers", "mass_damper"),
+    ("How Submarine Ballast Tanks Control Ocean Depth", "moving_stadium"),
+    ("How Wind Turbine Blades Feather Inside Hurricanes", "mass_damper"),
+]
+
+
+def log(msg: str) -> None:
+    print(f"[plan_2030 {time.strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def set_gh_output(key: str, val: str) -> None:
+    out_file = os.getenv("GITHUB_OUTPUT")
+    if out_file:
+        with open(out_file, "a", encoding="utf-8") as f:
+            f.write(f"{key}={val}\n")
+
+
+def load_used_topics() -> list[str]:
+    p = ROOT / "pipeline_2030" / "used_topics_2030.json"
+    if p.exists():
+        try:
+            arr = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(arr, list):
+                return [str(x) for x in arr]
+        except Exception:
+            pass
+    return []
+
+
+def call_gemini(client: genai.Client, prompt: str, system: str, json_mode: bool = True) -> Any:
+    last_err: Exception | None = None
+    for round_idx in range(2):
+        for model in MODELS:
+            try:
+                cfg = types.GenerateContentConfig(
+                    system_instruction=system,
+                    **({"response_mime_type": "application/json"} if json_mode else {}),
+                )
+                resp = client.models.generate_content(model=model, contents=prompt, config=cfg)
+                txt = (resp.text or "").strip()
+                if json_mode:
+                    txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt, flags=re.I).strip()
+                    return json.loads(txt)
+                txt = re.sub(r"^```(?:javascript|js|mjs)?\s*|\s*```$", "", txt, flags=re.I).strip()
+                return txt
+            except Exception as e:
+                last_err = e
+                log(f"Gemini error ({model}): {str(e)[:180]}")
+                time.sleep(2 + round_idx * 3)
+    raise RuntimeError(f"All Gemini calls failed: {last_err}")
+
+
+def pick_topic(used: list[str], forced: str) -> tuple[str, str]:
+    if forced.strip():
+        t = forced.strip()
+        low = t.lower()
+        if "stadium" in low or "turf" in low or "grass" in low or "pitch" in low:
+            return t, "moving_stadium"
+        if "train" in low or "wheel" in low or "rail" in low or "flange" in low:
+            return t, "train_wheel"
+        if "damper" in low or "skyscraper" in low or "pendulum" in low or "tower" in low:
+            return t, "mass_damper"
+        return t, "suspension_bridge"
+
+    used_low = {u.lower() for u in used}
+    for topic, tpl in CURATED_TOPICS:
+        if topic.lower() not in used_low:
+            return topic, tpl
+    return "", "suspension_bridge"
+
+
+def generate_script(client: genai.Client, mode: str, topic: str, fallback_tpl: str, used: list[str]) -> dict[str, Any]:
+    if mode == "test":
+        word_rule = "40 to 48 words total (so spoken duration is ~14 to 15.5 seconds at ~3.1 words/sec)"
+        beat_rule = """3 tight visual engineering beats:
+- beat_1_hook: Hook question or problem (~13-16 words)
+- beat_2_mechanism: Core mechanical/structural part solving it (~15-18 words)
+- beat_3_result: Crisp final takeaway (~10-14 words)"""
+    else:
+        word_rule = "162 to 188 words total (so spoken duration is strictly 50 to 59 seconds at ~3.25 words/sec)"
+        beat_rule = """6 progressive visual engineering beats where EACH beat introduces a concrete 3D physical part:
+- beat_1_hook: Immediate visual question/paradox (~16-22 words)
+- beat_2_problem: What fails without engineering (~25-32 words)
+- beat_3_part_a: First key structural component built (~28-34 words)
+- beat_4_part_b: Second key mechanism/force transfer (~28-34 words)
+- beat_5_secret: Subtle engineering detail / cross-section / hidden force (~28-35 words)
+- beat_6_result: Real-world scale, load or speed number & crisp finish (~22-28 words)"""
+
+    topic_line = (
+        f'Topic MUST be: "{topic}".'
+        if topic
+        else f"Pick one fascinating real-world civil/mechanical engineering topic NOT in: {json.dumps(used[-40:])}"
+    )
+
+    prompt = f"""{topic_line}
+
+Write an English YouTube Shorts engineering explainer script in the punchy, clear style of Zack D. Films / Build-It-Yourself 3D explainers.
+Target length: {word_rule}.
+Structure:
+{beat_rule}
+
+Rules:
+- Natural, crisp American English spoken narration. No stage directions, no emojis, no hashtags inside narration.
+- Every beat must describe tangible physical geometry (steel beams, rails, cables, concrete anchors, gears, dampers, rollers, water locks, trusses) so a 3D scene can animate each part right when spoken.
+- 100% factually accurate engineering.
+
+Return strict JSON:
+{{
+  "topic": "short canonical topic name",
+  "title": "punchy YouTube Shorts title <= 58 chars",
+  "description": "2 engaging sentences explaining the engineering secret",
+  "hashtags": ["#Shorts", "#Engineering", "#HowItWorks", "#3DAnimation", "#Science"],
+  "fallbackTemplate": "{fallback_tpl}",
+  "beats": [
+    {{"id": "beat_1_hook", "text": "...", "callout": "SHORT TAG", "arrowColor": "#249ce0"}},
+    ...
+  ]
+}}"""
+    data = call_gemini(client, prompt, "You are an expert 3D engineering documentary writer. Output valid JSON only.", json_mode=True)
+
+    # Second pass fact-check & word-count trim
+    full_text = " ".join(b["text"] for b in data["beats"])
+    fc_prompt = f"""Fact-check this English engineering narration and enforce length ({word_rule}).
+Title: {data['title']}
+Narration: {full_text}
+Return JSON:
+{{
+  "verdict": "VERIFIED" or "FIXED",
+  "notes": "brief verification note",
+  "beats": {json.dumps(data['beats'], ensure_ascii=False)}
+}}
+Only change beat text if a fact is wrong or total words is outside target range."""
+    fc = call_gemini(client, fc_prompt, "You are a strict engineering fact-checker. Return valid JSON only.", json_mode=True)
+    if fc.get("beats"):
+        data["beats"] = fc["beats"]
+    data["factcheck"] = {"verdict": fc.get("verdict", "VERIFIED"), "notes": fc.get("notes", "")}
+    return data
+
+
+def synth_kokoro_voice(script_text: str, out_wav: Path, min_dur: float, max_dur: float, target_dur: float) -> float:
+    from kokoro import KPipeline
+
+    pipeline = KPipeline(lang_code="a")
+    voice = "am_michael"
+    speed = 1.0
+
+    def render_once(sp: float, v: str) -> tuple[np.ndarray, float]:
+        chunks = []
+        for _, _, audio in pipeline(script_text, voice=v, speed=sp, split_pattern=r"\n+"):
+            chunks.append(np.asarray(audio, dtype=np.float32))
+        if not chunks:
+            raise RuntimeError("Kokoro returned empty audio")
+        full = np.concatenate(chunks)
+        return full, len(full) / 24000.0
+
+    try:
+        audio, dur = render_once(speed, voice)
+    except Exception as e:
+        log(f"am_michael failed ({e}), trying fallback am_fenrir")
+        voice = "am_fenrir"
+        audio, dur = render_once(speed, voice)
+
+    log(f"Kokoro pass 1: voice={voice}, speed={speed:.2f}, dur={dur:.2f}s (target {min_dur}..{max_dur}s)")
+
+    for attempt in range(2):
+        if min_dur <= dur <= max_dur:
+            break
+        ratio = dur / target_dur
+        speed = float(np.clip(speed * ratio, 0.88, 1.16))
+        audio, dur = render_once(speed, voice)
+        log(f"Kokoro pass {attempt + 2}: speed={speed:.3f}, dur={dur:.2f}s")
+
+    # Gentle head/tail breath pad if slightly short
+    if dur < min_dur and (min_dur - dur) <= 1.2:
+        pad = np.zeros(int((min_dur - dur + 0.15) * 24000), dtype=np.float32)
+        audio = np.concatenate([np.zeros(int(0.15 * 24000), dtype=np.float32), audio, pad])
+        dur = len(audio) / 24000.0
+    elif dur > max_dur and (dur - max_dur) <= 0.8:
+        audio = audio[: int((max_dur - 0.1) * 24000)]
+        dur = len(audio) / 24000.0
+
+    sf.write(str(out_wav), audio, 24000, subtype="PCM_16")
+    return dur
+
+
+def extract_word_timings(wav_path: Path, beats: list[dict[str, Any]], total_dur: float) -> tuple[list[dict[str, Any]], list[float]]:
+    from faster_whisper import WhisperModel
+
+    model = WhisperModel("tiny.en", device="cpu", compute_type="int8")
+    segments, _ = model.transcribe(str(wav_path), word_timestamps=True, language="en")
+    words: list[dict[str, Any]] = []
+    for seg in segments:
+        for w in getattr(seg, "words", []) or []:
+            txt = (w.word or "").strip()
+            if txt:
+                words.append({"start": round(float(w.start), 3), "end": round(float(w.end), 3), "word": txt})
+
+    if not words:
+        # Proportional fallback
+        all_tokens = " ".join(b["text"] for b in beats).split()
+        step = total_dur / max(1, len(all_tokens))
+        words = [{"start": round(i * step, 3), "end": round((i + 0.85) * step, 3), "word": tok} for i, tok in enumerate(all_tokens)]
+
+    # Map each beat's starting word index to exact spoken timestamp
+    beat_times: list[float] = []
+    cursor = 0
+    for b_idx, b in enumerate(beats):
+        btokens = b["text"].split()
+        if b_idx == 0:
+            beat_times.append(0.0)
+        else:
+            frac = min(len(words) - 1, cursor)
+            beat_times.append(round(words[frac]["start"], 2))
+        cursor += len(btokens)
+
+    return words, beat_times
+
+
+def generate_custom_scene(
+    client: genai.Client,
+    script_data: dict[str, Any],
+    beat_times: list[float],
+    total_dur: float,
+    error_feedback: str = "",
+) -> str:
+    beats_summary = [
+        {"t": beat_times[i] if i < len(beat_times) else 0.0, **b}
+        for i, b in enumerate(script_data["beats"])
+    ]
+    repair_note = f"\nPREVIOUS ATTEMPT ERROR (FIX THIS CAREFULLY):\n{error_feedback}\n" if error_feedback else ""
+
+    prompt = f"""Generate a bespoke, high-detail Three.js 0.169.0 cel-shaded 3D engineering scene module (`scene_active.mjs`) for this YouTube Short.
+
+Topic: {script_data['topic']}
+Total duration: {total_dur:.2f} seconds
+Timed Beats (each structure MUST appear/animate at its exact `t` when explained!):
+{json.dumps(beats_summary, indent=2)}
+{repair_note}
+Available `ToonKit` API (`kit` passed into `export function createScene(kit, spec)`):
+- `const {{ THREE, scene, camera }} = kit;`
+- `kit.setupLighting({{ skyTop: '#5eb0e5', skyBottom: '#dcf0ff', shadowExtent: 42 }})`
+- `kit.addToonMesh(parent, geometry, colorOrMat, opts)`
+  - opts: `{{ tex: 'concrete'|'steel'|'dirt'|'turf'|'asphalt'|'rock'|'hatch', rx: 4, ry: 4, outlineWidth: 0.018, outline: true, edges: true }}`
+- `kit.makeIBeam(length, height, width, color, {{ hatchCap: true }})` (great for steel rails/girders with yellow-orange cross-section cut!)
+- `kit.makeFlangedWheel(radius, width, rimColor)` (detailed orange/steel flanged wheel with hub & bolts)
+- `kit.makeCoilSpring(radius, height, turns, wireR, color)`
+- `kit.makeSteelTruss(length, height, width, bays, color)`
+- `kit.makeCableCatenary(p1, p2, sag, radius, segments, color)` -> returns `{{ mesh, curve }}`
+- `kit.makeWorker(opts)` -> proportional 3D worker with `.setPose('push'|'walk'|'stand', phase)` (NO stick figures!)
+- Helper math imported from `/toon_kit.mjs`:
+  `import {{ clamp, lerp, smoothstep, appearProgress }} from '/toon_kit.mjs';`
+
+STRICT DESIGN RULES (99.99% fidelity to Zack D. Films / Build-It-Yourself 3D Shorts):
+1. Return ONLY valid ES module JavaScript exporting `export function createScene(kit, spec)`. No markdown fences, no commentary.
+2. Always include a concrete or ground/water base (`y = 0` or `-0.5`) so nothing floats in empty void.
+3. Use bright readable cel-shaded colors: steel `#687887` or `#eb7134`, concrete `#d0c9ba`, grass `#3aa832`, teal `#3fb594`, gold `#ebad28`, blue `#3988b8`. Never pitch-black materials.
+4. Keep focal 3D geometry in the upper-middle 62% of the 9:16 portrait screen (because subtitles appear at 73% screen height!).
+5. Camera must smoothly interpolate between beat viewpoints (`camera.position.set(...)`, `camera.lookAt(...)`) without clipping inside walls or meshes.
+6. `createScene` must return:
+   `{{ update(t, totalDur) {{ ... }}, getHUD(t, totalDur) {{ return {{ callouts, arrows, sparks }}; }} }}`
+   - `callouts`: `[{{ start, end, worldPos: [x,y,z], offsetX: 0.18, offsetY: -0.14, label: 'SHORT LABEL' }}]`
+   - `arrows`: `[{{ start, end, worldFrom: [x,y,z], worldTo: [x,y,z], color: '#249ce0' or '#44d644' }}]`
+   - `sparks`: `[{{ start, end, worldPos: [x,y,z], count: 10 }}]`"""
+
+    return call_gemini(
+        client,
+        prompt,
+        "You are an expert Three.js 0.169.0 3D technical illustrator. Output pure valid ES module JS code only.",
+        json_mode=False,
+    )
+
+
+def run_chromium_probe(work_dir: Path, three_dir: Path | None = None) -> tuple[bool, str]:
+    cmd = ["node", str(RENDER_JS), "--work-dir", str(work_dir), "--probe"]
+    if three_dir:
+        cmd.extend(["--three-dir", str(three_dir)])
+    proc = subprocess.run(cmd, capture_output=True, text=True)
+    out = (proc.stdout + "\n" + proc.stderr).strip()
+    log(f"Probe exit={proc.returncode}: {out[-400:]}")
+    return proc.returncode == 0, out
+
+
+def main() -> int:
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--use-wav", default="")
+    ap.add_argument("--use-words", default="")
+    ap.add_argument("--three-dir", default="")
+    args = ap.parse_args()
+
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY is required")
+
+    mode = os.getenv("INPUT_MODE", "full").strip().lower()
+    if mode not in ("full", "test"):
+        mode = "full"
+    forced_topic = os.getenv("INPUT_TOPIC", "").strip()
+    publish_flag = os.getenv("INPUT_PUBLISH", "true").strip().lower() == "true" and mode != "test"
+
+    min_dur, max_dur, target_dur = (13.0, 16.5, 14.8) if mode == "test" else (50.0, 60.0, 55.5)
+
+    client = genai.Client(api_key=api_key)
+    used = load_used_topics()
+    picked_topic, fallback_tpl = pick_topic(used, forced_topic)
+    log(f"Mode={mode} | Picked topic='{picked_topic}' | fallback='{fallback_tpl}'")
+
+    script_data = generate_script(client, mode, picked_topic, fallback_tpl, used)
+    full_narration = " ".join(b["text"].strip() for b in script_data["beats"])
+    log(f"Title='{script_data['title']}' | Words={len(full_narration.split())}")
+
+    voice_wav = PLAN_DIR / "voice.wav"
+    if args.use_wav:
+        import shutil
+        shutil.copy2(args.use_wav, voice_wav)
+        words = json.loads(Path(args.use_words).read_text(encoding="utf-8"))
+        info = sf.info(str(voice_wav))
+        dur = float(info.duration)
+        # Re-map beat_times proportionally across provided wav
+        beat_times = [round((i / max(1, len(script_data["beats"]))) * dur * 0.88, 2) for i in range(len(script_data["beats"]))]
+    else:
+        dur = synth_kokoro_voice(full_narration, voice_wav, min_dur, max_dur, target_dur)
+        words, beat_times = extract_word_timings(voice_wav, script_data["beats"], dur)
+
+    (PLAN_DIR / "words.json").write_text(json.dumps(words, indent=2), encoding="utf-8")
+
+    spec: dict[str, Any] = {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "duration": round(dur, 2),
+        "totalFrames": int(round(dur * 30)),
+        "sceneMode": "custom",
+        "fallbackTemplate": script_data.get("fallbackTemplate", fallback_tpl),
+        "beatTimes": beat_times,
+        "beats": script_data["beats"],
+        "words": words,
+        "sfxEvents": [{"t": round(max(0.2, dur - 1.2), 2), "kind": "ding"}],
+    }
+
+    three_dir = Path(args.three_dir) if args.three_dir else None
+    custom_ok = False
+    err_fb = ""
+    for attempt in range(3):
+        log(f"Generating custom 3D scene_active.mjs (attempt {attempt + 1}/3)...")
+        js_code = generate_custom_scene(client, script_data, beat_times, dur, err_fb)
+        (PLAN_DIR / "scene_active.mjs").write_text(js_code, encoding="utf-8")
+        (PLAN_DIR / "story_spec.json").write_text(json.dumps(spec, indent=2), encoding="utf-8")
+        ok, probe_out = run_chromium_probe(PLAN_DIR, three_dir)
+        if ok:
+            custom_ok = True
+            log("Custom 3D scene validated by headless Chromium!")
+            break
+        err_fb = probe_out[-1200:]
+
+    if not custom_ok:
+        log(f"Custom scene fell back to high-detail builtin template '{spec['fallbackTemplate']}'")
+        spec["sceneMode"] = "builtin"
+        (PLAN_DIR / "story_spec.json").write_text(json.dumps(spec, indent=2), encoding="utf-8")
+        ok, probe_out = run_chromium_probe(PLAN_DIR, three_dir)
+        if not ok:
+            raise RuntimeError(f"Even builtin probe failed: {probe_out}")
+
+    meta_draft = {
+        "topic": script_data["topic"],
+        "title": script_data["title"][:60],
+        "description": script_data["description"],
+        "hashtags": script_data.get("hashtags", ["#Shorts", "#Engineering", "#3DAnimation", "#HowItWorks", "#Science"])[:5],
+        "factcheck": script_data.get("factcheck", {}),
+        "mode": mode,
+        "publish_ok": publish_flag,
+        "duration_seconds": round(dur, 2),
+    }
+    (PLAN_DIR / "meta_draft.json").write_text(json.dumps(meta_draft, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    chunks = [0, 1, 2, 3] if mode == "test" else [0, 1, 2, 3, 4, 5, 6, 7]
+    set_gh_output("ok", "true")
+    set_gh_output("chunks", json.dumps(chunks))
+    set_gh_output("total_chunks", str(len(chunks)))
+    set_gh_output("title", meta_draft["title"])
+    set_gh_output("duration_seconds", f"{dur:.2f}")
+    log(f"Plan complete! dur={dur:.2f}s | sceneMode={spec['sceneMode']} | chunks={chunks}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
