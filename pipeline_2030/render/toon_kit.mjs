@@ -11,7 +11,11 @@ export function lerp(a, b, t) {
 }
 
 export function smoothstep(edge0, edge1, x) {
-  const t = clamp((x - edge0) / Math.max(1e-6, edge1 - edge0), 0, 1);
+  if (edge1 === undefined && x === undefined) {
+    const t = clamp(Number(edge0) || 0, 0, 1);
+    return t * t * (3 - 2 * t);
+  }
+  const t = clamp((Number(x) - Number(edge0)) / Math.max(1e-6, Number(edge1) - Number(edge0)), 0, 1);
   return t * t * (3 - 2 * t);
 }
 

@@ -138,26 +138,36 @@ async function main() {
         Math.min(totalFrames - 1, Math.round(totalFrames * 0.94)),
       ];
       const bufs = [];
+      const glBufs = [];
       for (let i = 0; i < sampleFrames.length; i++) {
         const f = sampleFrames[i];
-        const dataUrl = await page.evaluate((idx) => window.renderFrameToDataURL(idx, 'image/jpeg', 0.92), f);
-        const b64 = dataUrl.split(',')[1];
-        const buf = Buffer.from(b64, 'base64');
+        const res = await page.evaluate((idx) => ({
+          full: window.renderFrameToDataURL(idx, 'image/jpeg', 0.92),
+          gl: window.renderGLOnlyToDataURL(idx)
+        }), f);
+        const buf = Buffer.from(res.full.split(',')[1], 'base64');
+        const glBuf = Buffer.from(res.gl.split(',')[1], 'base64');
         bufs.push(buf);
+        glBufs.push(glBuf);
         fs.writeFileSync(path.join(probeDir, `probe_${i}_f${f}.jpg`), buf);
       }
-      // Simple byte-level diversity check so blank/static scene is caught immediately
       let diffCount = 0;
+      let glDiffCount = 0;
       for (let i = 1; i < bufs.length; i++) {
         if (Buffer.compare(bufs[i - 1], bufs[i]) !== 0) diffCount++;
+        if (Buffer.compare(glBufs[i - 1], glBufs[i]) !== 0) glDiffCount++;
       }
       const avgSize = bufs.reduce((a, b) => a + b.length, 0) / bufs.length;
+      const avgGlSize = glBufs.reduce((a, b) => a + b.length, 0) / glBufs.length;
+      // Plain empty sky gradient JPEG is ~26-34KB; real cel-shaded 3D geometry is >55KB
       const result = {
-        ok: consoleErrors.length === 0 && !bootState.customErr && diffCount >= 2 && avgSize > 22000,
+        ok: consoleErrors.length === 0 && !bootState.customErr && diffCount >= 2 && glDiffCount >= 2 && avgGlSize > 52000,
         customErr: bootState.customErr,
         consoleErrors,
         diffCount,
+        glDiffCount,
         avgSize: Math.round(avgSize),
+        avgGlSize: Math.round(avgGlSize),
       };
       console.log(JSON.stringify(result));
       if (!result.ok) process.exitCode = 2;

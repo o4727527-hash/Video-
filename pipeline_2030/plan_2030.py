@@ -122,20 +122,20 @@ def pick_topic(used: list[str], forced: str) -> tuple[str, str]:
 
 def generate_script(client: genai.Client, mode: str, topic: str, fallback_tpl: str, used: list[str]) -> dict[str, Any]:
     if mode == "test":
-        word_rule = "40 to 48 words total (so spoken duration is ~14 to 15.5 seconds at ~3.1 words/sec)"
-        beat_rule = """3 tight visual engineering beats:
-- beat_1_hook: Hook question or problem (~13-16 words)
-- beat_2_mechanism: Core mechanical/structural part solving it (~15-18 words)
-- beat_3_result: Crisp final takeaway (~10-14 words)"""
+        word_rule = "30 to 35 words total (STRICTLY <= 36 words so spoken duration is ~14 to 15.8 seconds at ~2.15 words/sec)"
+        beat_rule = """3 tight visual engineering beats (total 30-35 words MAX):
+- beat_1_hook: Hook question or problem (~10-12 words)
+- beat_2_mechanism: Core mechanical/structural part solving it (~11-13 words)
+- beat_3_result: Crisp final takeaway (~9-10 words)"""
     else:
-        word_rule = "162 to 188 words total (so spoken duration is strictly 50 to 59 seconds at ~3.25 words/sec)"
-        beat_rule = """6 progressive visual engineering beats where EACH beat introduces a concrete 3D physical part:
-- beat_1_hook: Immediate visual question/paradox (~16-22 words)
-- beat_2_problem: What fails without engineering (~25-32 words)
-- beat_3_part_a: First key structural component built (~28-34 words)
-- beat_4_part_b: Second key mechanism/force transfer (~28-34 words)
-- beat_5_secret: Subtle engineering detail / cross-section / hidden force (~28-35 words)
-- beat_6_result: Real-world scale, load or speed number & crisp finish (~22-28 words)"""
+        word_rule = "115 to 132 words total (STRICTLY 112-135 words so spoken duration is 50 to 59 seconds at ~2.15 words/sec)"
+        beat_rule = """6 progressive visual engineering beats (total 115-132 words MAX) where EACH beat introduces a concrete 3D physical part:
+- beat_1_hook: Immediate visual question/paradox (~14-18 words)
+- beat_2_problem: What fails without engineering (~18-22 words)
+- beat_3_part_a: First key structural component built (~20-24 words)
+- beat_4_part_b: Second key mechanism/force transfer (~20-24 words)
+- beat_5_secret: Subtle engineering detail / cross-section / hidden force (~20-24 words)
+- beat_6_result: Real-world scale, load or speed number & crisp finish (~18-22 words)"""
 
     topic_line = (
         f'Topic MUST be: "{topic}".'
@@ -221,16 +221,22 @@ def synth_kokoro_voice(script_text: str, out_wav: Path, min_dur: float, max_dur:
         audio, dur = render_once(speed, voice)
         log(f"Kokoro pass {attempt + 2}: speed={speed:.3f}, dur={dur:.2f}s")
 
-    # Gentle head/tail breath pad if slightly short
-    if dur < min_dur and (min_dur - dur) <= 1.2:
-        pad = np.zeros(int((min_dur - dur + 0.15) * 24000), dtype=np.float32)
-        audio = np.concatenate([np.zeros(int(0.15 * 24000), dtype=np.float32), audio, pad])
-        dur = len(audio) / 24000.0
-    elif dur > max_dur and (dur - max_dur) <= 0.8:
-        audio = audio[: int((max_dur - 0.1) * 24000)]
-        dur = len(audio) / 24000.0
-
     sf.write(str(out_wav), audio, 24000, subtype="PCM_16")
+    if dur > max_dur:
+        tempo = min(1.38, max(1.01, dur / target_dur))
+        tmp_wav = out_wav.with_name("voice_tmp.wav")
+        out_wav.rename(tmp_wav)
+        subprocess.run(["ffmpeg", "-y", "-i", str(tmp_wav), "-af", f"atempo={tempo:.3f}", "-ar", "24000", "-ac", "1", str(out_wav)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        tmp_wav.unlink(missing_ok=True)
+        dur = float(sf.info(str(out_wav)).duration)
+        log(f"Applied ffmpeg atempo={tempo:.3f} -> dur={dur:.2f}s")
+    elif dur < min_dur:
+        pad_s = min(2.0, (min_dur - dur) + 0.2)
+        audio, _ = sf.read(str(out_wav), dtype="float32")
+        pad = np.zeros(int(pad_s * 24000), dtype="float32")
+        audio = np.concatenate([np.zeros(int(0.15 * 24000), dtype="float32"), audio, pad])
+        sf.write(str(out_wav), audio, 24000, subtype="PCM_16")
+        dur = len(audio) / 24000.0
     return dur
 
 
@@ -306,7 +312,7 @@ STRICT DESIGN RULES (99.99% fidelity to Zack D. Films / Build-It-Yourself 3D Sho
 2. Always include a concrete or ground/water base (`y = 0` or `-0.5`) so nothing floats in empty void.
 3. Use bright readable cel-shaded colors: steel `#687887` or `#eb7134`, concrete `#d0c9ba`, grass `#3aa832`, teal `#3fb594`, gold `#ebad28`, blue `#3988b8`. Never pitch-black materials.
 4. Keep focal 3D geometry in the upper-middle 62% of the 9:16 portrait screen (because subtitles appear at 73% screen height!).
-5. Camera must smoothly interpolate between beat viewpoints (`camera.position.set(...)`, `camera.lookAt(...)`) without clipping inside walls or meshes.
+5. `update(t)` MUST be 100% stateless/deterministic from `t` (NEVER use incremental `camera.position.lerp(target, 0.05)`! Always compute `camera.position.set(...)` and `camera.lookAt(...)` directly from `t` using `lerp` + `smoothstep(t0, t1, t)`). Keep base ground/environment always visible at scale 1.
 6. `createScene` must return:
    `{{ update(t, totalDur) {{ ... }}, getHUD(t, totalDur) {{ return {{ callouts, arrows, sparks }}; }} }}`
    - `callouts`: `[{{ start, end, worldPos: [x,y,z], offsetX: 0.18, offsetY: -0.14, label: 'SHORT LABEL' }}]`

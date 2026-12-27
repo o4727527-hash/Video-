@@ -101,6 +101,7 @@
           return true;
         };
 
+        window.renderGLOnlyToDataURL = (frameIdx) => { window.renderFrame(frameIdx); return glCanvas.toDataURL('image/jpeg', 0.85); };
         window.renderFrameToDataURL = (frameIdx, mime = 'image/jpeg', q = 0.94) => {
           window.renderFrame(frameIdx);
           return compCanvas.toDataURL(mime, q);
