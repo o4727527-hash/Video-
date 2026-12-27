@@ -1,0 +1,57 @@
+name: gemini-reel
+on:
+  push:
+    branches: [gemini-reel]
+    paths: [gemini_reel/prompt.txt, .github/workflows/gemini-reel.yml]
+permissions:
+  contents: read
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: gemini_reel
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core
+          pip install -q gdown
+          mkdir -p work/skill work/out
+          gdown --folder "https://drive.google.com/drive/folders/1sTur44m4UpzsOpsSqxWudtUcpwGH2CfQ?usp=sharing" -O work/skill -q
+          echo "files: $(find work/skill -type f | wc -l)"
+          test -n "$(find work/skill -type f)"
+          npm install -g -q @google/gemini-cli
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_TASK_KEY }}
+          GEMINI_CLI_TRUST_WORKSPACE: "true"
+        run: |
+          cd work
+          P="$(cat ../gemini_reel/prompt.txt)"
+          for i in 1 2 3; do
+            timeout 55m gemini -y -p "$P" >> ../gemini.log 2>&1 || echo "attempt $i exit $?"
+            [ -f out/final.mp4 ] && break
+            P="أكمل المهمة من حيث توقفت. $(cat ../gemini_reel/prompt.txt)"
+            sleep 90
+          done
+          if [ ! -f out/final.mp4 ]; then grep -iE "error|quota|429|limit" ../gemini.log | cut -c1-300 | tail -8; exit 1; fi
+      - uses: actions/upload-artifact@v4
+        with: { name: reel, path: work/out/ }
+  save:
+    needs: make
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: reel, path: art }
+      - run: |
+          cp art/final.mp4 gemini_reel/final.mp4; cp art/report.md gemini_reel/report.md || true
+          if [ $(stat -c%s gemini_reel/final.mp4) -gt 90000000 ]; then ffmpeg -y -i art/final.mp4 -b:v 6M -c:a copy gemini_reel/final.mp4; fi
+          git config user.name gemini-reel; git config user.email gemini-reel@users.noreply.github.com
+          git add gemini_reel; git commit -qm "gemini reel"; git push -q origin HEAD:gemini-reel
