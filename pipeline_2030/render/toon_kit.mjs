@@ -558,6 +558,24 @@ export function createToonKit(THREE, scene, camera, renderer) {
     return g;
   }
 
+  function makeBogieAssembly(opts = {}) {
+    const g = new THREE.Group();
+    const rimColor = opts.rimColor || '#eb7134';
+    const wRadius = opts.wheelRadius || 1.65;
+    const wWidth = opts.wheelWidth || 0.58;
+    const wheel = makeFlangedWheel(wRadius, wWidth, rimColor);
+    g.add(wheel);
+    const spL = makeCoilSpring(wRadius * 0.17, wRadius * 0.72, 5, 0.06, '#dce3ea');
+    spL.position.set(0.25, wRadius * 0.55, wRadius * 0.68);
+    const spR = makeCoilSpring(wRadius * 0.17, wRadius * 0.72, 5, 0.06, '#dce3ea');
+    spR.position.set(0.25, wRadius * 0.55, -wRadius * 0.68);
+    g.add(spL, spR);
+    const yoke = addToonMesh(g, new THREE.BoxGeometry(wWidth * 1.4, 0.34, wRadius * 1.9), '#3c5f8a', { tex: 'steel', outlineWidth: 0.015 });
+    yoke.position.set(0.15, wRadius * 1.0, 0);
+    g.userData = { wheel, spL, spR, yoke };
+    return g;
+  }
+
   return {
     THREE,
     scene,
@@ -572,6 +590,7 @@ export function createToonKit(THREE, scene, camera, renderer) {
     makeSteelTruss,
     makeCableCatenary,
     makeWorker,
+    makeBogieAssembly,
     makeConcreteTex,
     makeSteelTex,
     makeDirtTex,
@@ -642,10 +661,10 @@ function drawOutlinedArrow(ctx, x1, y1, x2, y2, color, scale = 1.0, alpha = 1.0)
   ctx.rotate(Math.atan2(dy, dx));
   ctx.scale(scale, scale);
 
-  const shaftH = 26;
-  const headW = 54;
-  const headH = 54;
-  const shaftL = Math.max(20, len - headW);
+  const shaftH = 22;
+  const headW = 52;
+  const headH = 48;
+  const shaftL = Math.max(28, len - headW);
 
   ctx.beginPath();
   ctx.moveTo(0, -shaftH);
@@ -659,7 +678,7 @@ function drawOutlinedArrow(ctx, x1, y1, x2, y2, color, scale = 1.0, alpha = 1.0)
 
   // Outer thick black outline
   ctx.lineJoin = 'miter';
-  ctx.lineWidth = 14;
+  ctx.lineWidth = 13;
   ctx.strokeStyle = '#12100e';
   ctx.stroke();
 
@@ -668,8 +687,8 @@ function drawOutlinedArrow(ctx, x1, y1, x2, y2, color, scale = 1.0, alpha = 1.0)
   ctx.fill();
 
   // Subtle inner highlight bevel
-  ctx.lineWidth = 4;
-  ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = 'rgba(255,255,255,0.32)';
   ctx.stroke();
 
   ctx.restore();
@@ -678,14 +697,14 @@ function drawOutlinedArrow(ctx, x1, y1, x2, y2, color, scale = 1.0, alpha = 1.0)
 function drawCalloutTag(ctx, targetX, targetY, boxX, boxY, label, popScale = 1.0) {
   if (popScale < 0.06) return;
   ctx.save();
-  ctx.font = '900 32px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
-  const padX = 24;
-  const boxH = 58;
+  ctx.font = '900 34px "Liberation Sans", "DejaVu Sans", Arial, sans-serif';
+  const padX = 26;
+  const boxH = 62;
   const textW = ctx.measureText(label).width;
   const boxW = textW + padX * 2;
 
-  const bx = clamp(boxX, boxW / 2 + 28, 1080 - boxW / 2 - 28);
-  const by = clamp(boxY, boxH / 2 + 110, 1220);
+  const bx = clamp(boxX, boxW / 2 + 32, 1080 - boxW / 2 - 32);
+  const by = clamp(boxY, boxH / 2 + 135, 1180);
 
   // Leader line from pill edge to 3D target dot
   ctx.strokeStyle = '#14110f';
@@ -762,12 +781,14 @@ export function drawEngineeringHUD(ctx, W, H, t, THREE, camera, hudData, wordChu
       p2 = { x: ar.screenTo[0] * W, y: ar.screenTo[1] * H };
     }
     if (p1 && p2) {
-      let dx = p2.x - p1.x;
-      let dy = p2.y - p1.y;
-      let len = Math.hypot(dx, dy);
-      if (len < 155) {
-        const ang = len > 4 ? Math.atan2(dy, dx) : 0.25;
-        p1 = { x: p2.x - Math.cos(ang) * 165, y: p2.y - Math.sin(ang) * 165 };
+      const dx = p2.x - p1.x;
+      const dy = p2.y - p1.y;
+      const len = Math.hypot(dx, dy);
+      const ang = len > 4 ? Math.atan2(dy, dx) : 0.22;
+      if (len < 165) {
+        p1 = { x: p2.x - Math.cos(ang) * 175, y: p2.y - Math.sin(ang) * 175 };
+      } else if (len > 295) {
+        p1 = { x: p2.x - Math.cos(ang) * 285, y: p2.y - Math.sin(ang) * 285 };
       }
       const pulse = 1 + 0.045 * Math.sin((t - ar.start) * 7.5);
       drawOutlinedArrow(ctx, p1.x, p1.y, p2.x, p2.y, ar.color || '#249ce0', p * pulse, fadeOut);

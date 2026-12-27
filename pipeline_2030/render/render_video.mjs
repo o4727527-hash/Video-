@@ -159,15 +159,17 @@ async function main() {
       }
       const avgSize = bufs.reduce((a, b) => a + b.length, 0) / bufs.length;
       const avgGlSize = glBufs.reduce((a, b) => a + b.length, 0) / glBufs.length;
-      // Plain empty sky gradient JPEG is ~26-34KB; real cel-shaded 3D geometry is >55KB
+      const minGlSize = Math.min(...glBufs.map((b) => b.length));
+      // Plain empty sky or solid-box-occluded frame JPEG is ~24-42KB; real cel-shaded 3D geometry is >50KB on EVERY frame
       const result = {
-        ok: consoleErrors.length === 0 && !bootState.customErr && diffCount >= 2 && glDiffCount >= 2 && avgGlSize > 52000,
+        ok: consoleErrors.length === 0 && !bootState.customErr && diffCount >= 2 && glDiffCount >= 2 && avgGlSize > 54000 && minGlSize > 45000,
         customErr: bootState.customErr,
         consoleErrors,
         diffCount,
         glDiffCount,
         avgSize: Math.round(avgSize),
         avgGlSize: Math.round(avgGlSize),
+        minGlSize: Math.round(minGlSize),
       };
       console.log(JSON.stringify(result));
       if (!result.ok) process.exitCode = 2;

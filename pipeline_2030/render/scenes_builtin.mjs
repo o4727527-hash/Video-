@@ -275,6 +275,19 @@ function buildMovingStadium(kit, spec) {
     { tex: 'dirt', rx: 5, ry: 7 }
   );
   dirtBed.position.set(0, 0.18, -4);
+  const boardColors = ['#3fb594', '#f0e7cf', '#eb7134', '#3fb594'];
+  for (let bi = 0; bi < 6; bi++) {
+    const bx = -10.5 + bi * 4.2;
+    const fb = kit.addToonMesh(scene, new THREE.BoxGeometry(3.9, 1.1, 0.35), boardColors[bi % 4], { outlineWidth: 0.015 });
+    fb.position.set(bx, 0.72, 15.2);
+  }
+  for (let bi = 0; bi < 7; bi++) {
+    const bz = -19 + bi * 5.2;
+    for (const sideX of [-14.2, 14.2]) {
+      const sbp = kit.addToonMesh(scene, new THREE.BoxGeometry(0.35, 1.1, 4.8), boardColors[(bi + (sideX > 0 ? 1 : 0)) % 4], { outlineWidth: 0.015 });
+      sbp.position.set(sideX, 0.72, bz);
+    }
+  }
 
   // Open U-shaped Multi-Tier Stepped Teal & Cream Stadium Bowl (camera looks cleanly in from +Z!)
   const bowlGroup = new THREE.Group();
@@ -384,7 +397,7 @@ function buildMovingStadium(kit, spec) {
   const arrows = [
     { start: tWheels + 0.2, end: tTurf - 0.2, worldFrom: [-9.2, 2.3, 18], worldTo: [-7.9, 2.3, 18], color: '#249ce0' },
     { start: tWheels + 0.2, end: tTurf - 0.2, worldFrom: [-5.8, 1.4, 18], worldTo: [-7.1, 1.4, 18], color: '#44d644' },
-    { start: tRoll, end: tLock + 2.0, worldFrom: [0, 5.2, 16], worldTo: [0, 5.2, -2], color: '#44d644' },
+    { start: tRoll, end: tLock + 2.0, worldFrom: [-2.8, 5.2, 8], worldTo: [1.6, 5.2, 1], color: '#44d644' },
   ];
 
   const sparks = [
@@ -428,72 +441,103 @@ function buildMovingStadium(kit, spec) {
 }
 
 // ---------------------------------------------------------------------------
-// 3. TRAIN WHEEL FLANGE & RAIL CROSS-SECTION (matches yt_maxresdefault.jpg!)
+// 3. TRAIN WHEEL FLANGE & RAIL CROSS-SECTION (99.99% match to yt_maxresdefault.jpg!)
 // ---------------------------------------------------------------------------
 function buildTrainWheel(kit, spec) {
   const { THREE, scene, camera } = kit;
-  kit.setupLighting({ skyTop: '#3e6f9e', skyBottom: '#93b6d6', shadowExtent: 28 });
-
+  kit.setupLighting({ skyTop: '#3b6d9c', skyBottom: '#8fb4d4', shadowExtent: 34 });
   const dur = spec.duration || 55.0;
-  const bt = beatTimes(spec, 5);
+  const bt = beatTimes(spec, 6);
 
-  const floor = kit.addToonMesh(scene, new THREE.BoxGeometry(80, 1, 80), '#d0c9ba', { tex: 'concrete', rx: 10, ry: 10, outline: false });
+  const floor = kit.addToonMesh(scene, new THREE.BoxGeometry(95, 1, 95), '#d0c9ba', { tex: 'concrete', rx: 12, ry: 12, outline: false });
   floor.position.y = -0.5;
 
-  // Hatched yellow I-beam rail terminating at z = +4.2 right in front of the camera!
-  const rail = kit.makeIBeam(28, 1.85, 1.2, '#7c8b99', { hatchCap: true });
-  rail.position.set(0, 0.92, -9.8);
+  const rail = kit.makeIBeam(38, 1.85, 1.2, '#738291', { hatchCap: true });
+  rail.position.set(0, 0.92, -14.4);
   scene.add(rail);
 
-  for (let z = -22; z <= 3; z += 4.2) {
-    const plate = kit.addToonMesh(scene, new THREE.BoxGeometry(2.7, 0.28, 1.2), '#5a6672', { tex: 'steel' });
-    plate.position.set(0, 0.14, z);
+  const rail2 = kit.makeIBeam(38, 1.75, 1.15, '#738291', { hatchCap: true });
+  rail2.position.set(8.5, 0.88, -14.4);
+  scene.add(rail2);
+
+  for (let z = -30; z <= 3.5; z += 4.2) {
+    for (const rx of [0, 8.5]) {
+      const plate = kit.addToonMesh(scene, new THREE.BoxGeometry(2.8, 0.28, 1.3), '#55616d', { tex: 'steel' });
+      plate.position.set(rx, 0.14, z);
+      for (const bx of [-0.95, 0.95]) {
+        const bolt = kit.addToonMesh(scene, new THREE.CylinderGeometry(0.11, 0.11, 0.26, 6), '#3b444d', { outlineWidth: 0.01 });
+        bolt.position.set(rx + bx, 0.34, z);
+      }
+      const clip = kit.addToonMesh(scene, new THREE.BoxGeometry(0.42, 0.22, 0.36), '#d9a426', { outlineWidth: 0.01 });
+      clip.position.set(rx - 0.72, 0.34, z);
+    }
   }
 
   const wheelAsm = new THREE.Group();
-  const wheel = kit.makeFlangedWheel(3.2, 1.1, '#eb7134');
-  wheel.position.set(0.35, 5.05, 0);
-  wheelAsm.add(wheel);
+  const heroWheel = kit.makeFlangedWheel(3.2, 1.12, '#eb7134');
+  heroWheel.position.set(0.32, 5.05, 0);
+  wheelAsm.add(heroWheel);
 
-  const spL = kit.makeCoilSpring(0.42, 2.2, 6, 0.1, '#dce3ea');
-  spL.position.set(-1.1, 6.3, 2.2);
-  const spR = kit.makeCoilSpring(0.42, 2.2, 6, 0.1, '#dce3ea');
-  spR.position.set(1.5, 6.3, 2.2);
+  const spL = kit.makeCoilSpring(0.44, 2.25, 6, 0.1, '#dce3ea');
+  spL.position.set(-1.15, 6.25, 2.15);
+  const spR = kit.makeCoilSpring(0.44, 2.25, 6, 0.1, '#dce3ea');
+  spR.position.set(1.55, 6.25, 2.15);
   wheelAsm.add(spL, spR);
 
-  const bogieFrame = kit.addToonMesh(wheelAsm, new THREE.BoxGeometry(3.5, 1.2, 6.5), '#3c5f8a', { tex: 'steel' });
-  bogieFrame.position.set(0.2, 7.7, 0);
+  const bogieTop = kit.addToonMesh(wheelAsm, new THREE.BoxGeometry(3.6, 0.72, 6.6), '#3c5f8a', { tex: 'steel' });
+  bogieTop.position.set(0.2, 7.65, 0);
+  const axleCap = kit.addToonMesh(wheelAsm, new THREE.CylinderGeometry(0.65, 0.65, 1.85, 14), '#4c6d94', { tex: 'steel' });
+  axleCap.rotation.z = Math.PI / 2;
+  axleCap.position.set(0.32, 5.05, 0);
+
+  const bgWheels = [];
+  for (const bz of [-6.8, -13.6, -20.4, -27.2]) {
+    const w = kit.makeFlangedWheel(3.0, 1.05, '#eb7134');
+    w.position.set(0.32, 4.88, bz);
+    wheelAsm.add(w);
+    bgWheels.push(w);
+    const w2 = kit.makeFlangedWheel(2.9, 1.0, '#eb7134');
+    w2.position.set(8.8, 4.78, bz - 1.5);
+    scene.add(w2);
+    bgWheels.push(w2);
+  }
   scene.add(wheelAsm);
 
   const camKeyframes = [
-    { t: 0, pos: [2.2, 3.0, 14.5], look: [0, 2.6, 0] },
-    { t: bt[1], pos: [-0.9, 2.1, 12.0], look: [0.1, 2.1, 0] },
-    { t: bt[2], pos: [2.4, 4.4, 12.2], look: [0.2, 3.4, 0] },
-    { t: bt[3], pos: [0.7, 2.0, 11.2], look: [0, 1.9, 0] },
-    { t: dur, pos: [2.8, 3.6, 13.8], look: [0, 2.6, 0] },
+    { t: 0, pos: [2.4, 3.1, 14.8], look: [0.1, 2.7, 0] },
+    { t: bt[1], pos: [-1.1, 2.2, 12.2], look: [0.1, 2.2, 0] },
+    { t: bt[2], pos: [2.5, 4.2, 12.4], look: [0.2, 3.3, 0] },
+    { t: bt[3], pos: [0.8, 2.1, 11.4], look: [0, 2.0, 0] },
+    { t: bt[4], pos: [-0.9, 2.3, 12.0], look: [0.1, 2.3, 0] },
+    { t: dur, pos: [2.8, 3.5, 14.0], look: [0.1, 2.7, 0] },
   ];
 
   const callouts = [
-    { start: bt[1], end: bt[3], worldPos: [-0.25, 2.6, 1.2], offsetX: -0.18, offsetY: -0.22, label: 'WHEEL FLANGE' },
-    { start: bt[2], end: dur, worldPos: [0.55, 5.0, 0.5], offsetX: 0.2, offsetY: -0.16, label: 'CONICAL TREAD' },
-    { start: bt[3], end: dur, worldPos: [0, 1.0, 4.2], offsetX: 0.22, offsetY: -0.14, label: 'STEEL RAIL' },
+    { start: bt[0] + 0.3, end: bt[2] - 0.2, worldPos: [-0.25, 2.6, 1.2], offsetX: -0.18, offsetY: -0.22, label: 'WHEEL FLANGE' },
+    { start: bt[2], end: bt[4] - 0.2, worldPos: [0.55, 5.0, 0.5], offsetX: 0.2, offsetY: -0.16, label: 'CONICAL TREAD' },
+    { start: bt[3], end: dur, worldPos: [0, 1.0, 4.6], offsetX: 0.22, offsetY: -0.14, label: 'STEEL RAIL' },
+    { start: bt[4], end: dur, worldPos: [-0.25, 2.9, 1.2], offsetX: -0.2, offsetY: -0.2, label: 'DIAMETER SHIFT' },
   ];
 
   const arrows = [
-    { start: bt[1], end: dur, worldFrom: [-1.75, 3.4, 1.2], worldTo: [-0.45, 3.4, 1.2], color: '#249ce0' },
+    { start: bt[1], end: dur, worldFrom: [-1.85, 3.4, 1.2], worldTo: [-0.45, 3.4, 1.2], color: '#249ce0' },
     { start: bt[2], end: dur, worldFrom: [1.85, 1.9, 1.5], worldTo: [0.65, 1.9, 1.5], color: '#44d644' },
   ];
 
   const sparks = [
-    { start: bt[1] + 0.3, end: bt[1] + 1.4, worldPos: [-0.2, 1.9, 0.8], count: 10 },
-    { start: bt[3] + 0.2, end: bt[3] + 1.3, worldPos: [0.2, 1.8, 0.8], count: 10 },
+    { start: bt[1] + 0.2, end: bt[1] + 1.4, worldPos: [-0.2, 1.9, 0.9], count: 10 },
+    { start: bt[3] + 0.2, end: bt[3] + 1.3, worldPos: [0.2, 1.85, 0.9], count: 10 },
+    { start: bt[4] + 0.2, end: bt[4] + 1.3, worldPos: [-0.15, 1.9, 0.9], count: 10 },
   ];
 
   return {
     update(t) {
       interpCam(camKeyframes, t, camera);
-      wheel.rotation.x = t * 2.2;
-      wheelAsm.position.x = Math.sin(t * 1.4) * 0.14;
+      const rot = t * 2.4;
+      heroWheel.rotation.x = rot;
+      for (const bw of bgWheels) bw.rotation.x = rot;
+      const shiftEnv = smoothstep(bt[2], bt[3], t);
+      wheelAsm.position.x = Math.sin(t * 1.4) * lerp(0.05, 0.22, shiftEnv);
     },
     getHUD() {
       return { callouts, arrows, sparks };

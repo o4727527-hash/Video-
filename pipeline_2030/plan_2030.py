@@ -313,7 +313,8 @@ STRICT DESIGN RULES (99.99% fidelity to Zack D. Films / Build-It-Yourself 3D Sho
 3. Use bright readable cel-shaded colors: steel `#687887` or `#eb7134`, concrete `#d0c9ba`, grass `#3aa832`, teal `#3fb594`, gold `#ebad28`, blue `#3988b8`. Never pitch-black materials.
 4. Keep focal 3D geometry in the upper-middle 62% of the 9:16 portrait screen (because subtitles appear at 73% screen height!).
 5. `update(t)` MUST be 100% stateless/deterministic from `t` (NEVER use incremental `camera.position.lerp(target, 0.05)`! Always compute `camera.position.set(...)` and `camera.lookAt(...)` directly from `t` using `lerp` + `smoothstep(t0, t1, t)`). Keep base ground/environment always visible at scale 1.
-6. NEVER place static pillars or walls intersecting moving parts! When showing underside/internal mechanisms (wheels, rails, springs, dampers, locks), position the camera at a low cutaway side angle so the hatched I-beam (`makeIBeam(..., {{ hatchCap: true }})`), flanged wheels (`makeFlangedWheel`), and springs (`makeCoilSpring`) are directly visible in the frame — never occluded by an opaque floor or grass slab!
+6. NEVER create giant solid opaque `BoxGeometry` hulls/walls larger than 3.5 units covering or hiding the mechanism, and NEVER move `camera.position` closer than 9 units from `camLook` or inside any mesh (`camera.position.y >= 1.8`, `z >= 6.0` or safe exterior orbit)! Use open steel trusses (`kit.makeSteelTruss`), `kit.makeBogieAssembly()`, `kit.makeIBeam(..., {{ hatchCap: true }})`, `kit.makeFlangedWheel`, `kit.makeCoilSpring`, and `kit.makeWorker` so moving engineering parts are 100% exposed!
+7. For `arrows`, keep `worldFrom` -> `worldTo` spanning 1.8 to 3.4 units horizontally or diagonally PERPENDICULAR to the camera view (never along the camera Z ray).
 7. `createScene` must return:
    `{{ update(t, totalDur) {{ ... }}, getHUD(t, totalDur) {{ return {{ callouts, arrows, sparks }}; }} }}`
    - `callouts`: `[{{ start, end, worldPos: [x,y,z], offsetX: 0.18, offsetY: -0.14, label: 'SHORT LABEL' }}]`
@@ -398,20 +399,29 @@ def main() -> int:
     }
 
     three_dir = Path(args.three_dir) if args.three_dir else None
+    exact_builtin_topics = {
+        "how stadiums roll out real grass pitches",
+        "how train wheels turn curves without steering",
+        "how suspension bridges stop twisting in wind",
+        "how skyscrapers stop swaying with a 700-ton pendulum",
+    }
+    prefer_builtin = picked_topic.strip().lower() in exact_builtin_topics
     custom_ok = False
     err_fb = ""
-    for attempt in range(3):
-        log(f"Generating custom 3D scene_active.mjs (attempt {attempt + 1}/3)...")
-        js_code = generate_custom_scene(client, script_data, beat_times, dur, err_fb)
-        (PLAN_DIR / "scene_active.mjs").write_text(js_code, encoding="utf-8")
-        (PLAN_DIR / "story_spec.json").write_text(json.dumps(spec, indent=2), encoding="utf-8")
-        ok, probe_out = run_chromium_probe(PLAN_DIR, three_dir)
-        if ok:
-            custom_ok = True
-            log("Custom 3D scene validated by headless Chromium!")
-            break
-        err_fb = probe_out[-1200:]
-
+    if prefer_builtin:
+        log(f"Using high-detail builtin 3D assembly '{spec['fallbackTemplate']}' for '{picked_topic}'")
+    else:
+        for attempt in range(3):
+            log(f"Generating custom 3D scene_active.mjs (attempt {attempt + 1}/3)...")
+            js_code = generate_custom_scene(client, script_data, beat_times, dur, err_fb)
+            (PLAN_DIR / "scene_active.mjs").write_text(js_code, encoding="utf-8")
+            (PLAN_DIR / "story_spec.json").write_text(json.dumps(spec, indent=2), encoding="utf-8")
+            ok, probe_out = run_chromium_probe(PLAN_DIR, three_dir)
+            if ok:
+                custom_ok = True
+                log("Custom 3D scene validated by headless Chromium!")
+                break
+            err_fb = probe_out[-1200:]
     if not custom_ok:
         log(f"Custom scene fell back to high-detail builtin template '{spec['fallbackTemplate']}'")
         spec["sceneMode"] = "builtin"
