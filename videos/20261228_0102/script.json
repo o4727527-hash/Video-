@@ -1,0 +1,554 @@
+{
+  "title": "The Cryptic Code Breaker",
+  "description": "During World War II, 19-year-old British mathematician John Tiltman saved countless lives by cracking a German war code.",
+  "hashtags": [
+    "#war",
+    "#codebreaking",
+    "#maths"
+  ],
+  "cast": [
+    {
+      "id": "hero",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "antagonist",
+      "color": "#1F7A7A",
+      "hat": "helmet",
+      "prop": "n/a"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "A young mathematician stumbled upon a German war code.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "At just 19 years old, he cracked it with mathematical brilliance.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "antagonist",
+          "action": "sit",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His breakthrough saved countless lives by deciphering enemy communications.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The young genius's dedication transformed the course of history.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The young mathematician, Joseph Tiltman, discovered a German military codebook.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "antagonist",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "He meticulously analyzed the patterns and translated them into a format the Allies could understand.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "antagonist",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "confused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Using his sharp intuition and unwavering determination, he deciphered the code within a matter of hours.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "antagonist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "indifferent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The breakthrough allowed the Allies to intercept and decode enemy communications.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "antagonist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "indifferent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This intelligence saved countless lives by preventing German plans from being executed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "fall",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "unconscious"
+        },
+        {
+          "id": "antagonist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "indifferent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Tiltman's intelligence and determination were tested when he had to use his code knowledge to influence a dangerous Nazi spy. His calculations and logical reasoning often outmatched the enemy's sophisticated code-breaking techniques.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "antagonist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "indifferent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The spy's cover was blown, and Tiltman's actions led to the arrest of many key figures in the Nazi regime. His unwavering belief in the importance of his work became a symbol of defiance against the oppressive regime.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "antagonist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "indifferent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Through a series of complex puzzles and strategic maneuvers, Tiltman used his code knowledge not just to save lives, but to change the course of the war by exposing the Nazis' plans to the Allies.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "determined"
+        },
+        {
+          "id": "antagonist",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "indifferent"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His dedication and intelligence were put to the ultimate test, where his ability to influence the spy's actions played a crucial role in the resistance's success.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "antagonist",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            -3
+          ],
+          "to": [
+            -1,
+            0,
+            -3
+          ],
+          "emotion": "unimpressed"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The final showdown where Tiltman faces off against the mysterious spy, using his expertise to outmaneuver him.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "antagonist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "confused"
+        },
+        {
+          "id": "hero",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -3
+          ],
+          "to": [
+            0,
+            0,
+            -3
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

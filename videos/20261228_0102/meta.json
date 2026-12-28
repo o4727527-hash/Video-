@@ -1,0 +1,20 @@
+{
+  "title": "The Cryptic Code Breaker",
+  "description": "During World War II, 19-year-old British mathematician John Tiltman saved countless lives by cracking a German war code.",
+  "hashtags": [
+    "#war",
+    "#codebreaking",
+    "#maths"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 97.7,
+  "video_url": null,
+  "release_tag": null
+}
