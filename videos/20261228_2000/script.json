@@ -1,0 +1,713 @@
+{
+  "title": "The Last Lap of the Hundred Mile Run",
+  "description": "A brave woman’s final attempt to run a hundred miles from New York to San Francisco.",
+  "hashtags": [
+    "#sports",
+    "#endurance",
+    "#womanofthetruth"
+  ],
+  "cast": [
+    {
+      "id": "pilgrim",
+      "color": "#E74C3C",
+      "hat": "beanie",
+      "prop": "flag"
+    },
+    {
+      "id": "pilot",
+      "color": "#FFEB3B",
+      "hat": "tophat",
+      "prop": "box"
+    },
+    {
+      "id": "pioneer",
+      "color": "#9B59B6",
+      "hat": "cap",
+      "prop": "baton"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "During the 1980 Summer Olympics, a fearless pilot named Mary, flying on a solo flight,",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "sad"
+        },
+        {
+          "id": "pilot",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "pioneer",
+          "action": "sit",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "despite being in a wheelchair and having a rare heart condition, defied the odds.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "pilot",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "pioneer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Her flag, a beacon of hope for runners with disabilities, soared high and brought\ndelight to millions of people around the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "pilot",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "pioneer",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Mary's triumph was not just a physical feat; it was a testament to her indomitable spirit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "pilot",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "pioneer",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "When the flag was finally returned to the Olympics, it was proudly handed over to a deserving recipient.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "pilot",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "pioneer",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The pilgrim, Mary, was no stranger to hardship. She had faced her own battle with the flag's journey.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -1
+          ],
+          "to": [
+            -3,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "pilot",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "pioneer",
+          "action": "run",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "concerned"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The flag had become a symbol of hope, a beacon guiding her every step.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "hopeful"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 600
+        }
+      ]
+    },
+    {
+      "text": "The flag's journey had taken her to the very edge of her endurance, yet she refused to give up.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "celebratory"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "100 miles to go"
+        }
+      ]
+    },
+    {
+      "text": "Mary's strength lay not just in her body, but in her mind and spirit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pilgrim",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "text": "Each mile was a battle, but she knew the flag's journey awaited her at the end.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 2500
+        }
+      ]
+    },
+    {
+      "text": "The last 100 miles would be her final test of will, but she was ready.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "Endurance tested"
+        }
+      ]
+    },
+    {
+      "text": "The flag, her guiding light, had brought her to this point. It was now her turn to fulfill its promise.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "ready"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "text": "The pioneer, the true essence of endurance, crossed the finish line with a baton that could have been hers if she had just finished the last lap.",
+      "world": "city_night",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "stand",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The baton, smooth and light, fell to the ground, a symbol of her victory yet to be claimed.",
+      "world": "city_night",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "talk",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "nervous"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 22
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "As the crowd cheered, she stood there, her heart pounding with the weight of her achievement.",
+      "world": "city_night",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "celebrate",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The flag, her guiding light, had brought her to this point.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "jump",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was now her turn to fulfill its promise.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The final moments were a testament to her unwavering determination and the power of the human spirit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pioneer",
+          "action": "sit",
+          "from": [
+            3,
+            0,
+            -1
+          ],
+          "to": [
+            3,
+            0,
+            -1
+          ],
+          "emotion": "calm"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}
