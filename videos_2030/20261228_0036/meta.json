@@ -1,0 +1,88 @@
+{
+  "title": "What If Earth Stopped Spinning for 5 Seconds?",
+  "description": "Discover the terrifying physics of what would happen if Earth suddenly paused its rotation for just five seconds. A thrilling scientific breakdown of planetary momentum.",
+  "hashtags": [
+    "#Shorts",
+    "#WhatIf",
+    "#Science",
+    "#Space",
+    "#Education"
+  ],
+  "topic": "What if Earth stopped spinning for 5 seconds?",
+  "mode": "full",
+  "scene_mode": "builtin",
+  "publish_ok": true,
+  "qa_ok": true,
+  "qa": {
+    "ok": true,
+    "duration": 56.47,
+    "resolution": "1080x1920",
+    "audio_streams": 1,
+    "black_spans": [],
+    "freeze_spans": [],
+    "freeze_longest_s": null,
+    "freeze_ok": true,
+    "integrated_lufs": -15.7,
+    "mode": "full",
+    "duration_ok": true,
+    "duration_band": "full:49.5-60.5",
+    "head_silence_s": 0.0,
+    "tail_silence_s": 0.0,
+    "silence_ok": true,
+    "peak_db": -1.382,
+    "clip_ratio": 0.0,
+    "peak_ok": true,
+    "longest_static_shot_s": 0.0,
+    "static_ok": true,
+    "loop_seam_diff": null,
+    "loop_seam_threshold": 30.0,
+    "loop_seam_ok": true,
+    "loop_audio_continuity_db": 0.23,
+    "hud_safe_ok": true,
+    "sfx_to_voice_db": -20.0,
+    "vision": {
+      "status": "ok",
+      "model": "gemini-flash-lite-latest",
+      "overall": 6.38,
+      "meets_minimum": false,
+      "dimensions": {
+        "hook": 8.0,
+        "pacing": 7.0,
+        "camera": 6.0,
+        "motion": 6.0,
+        "visuals": 6.0,
+        "color_lighting": 6.0,
+        "text": 7.0,
+        "audio": 5.0
+      },
+      "weakShots": [
+        3,
+        5,
+        6
+      ],
+      "comment": "The video presents an interesting planetary what-if scenario, but suffers from rough 3D graphics and cluttered interface elements."
+    }
+  },
+  "factcheck": {
+    "verdict": "FIXED",
+    "notes": "Adjusted narration text length to ensure the total word count falls strictly within the 114 to 132 words requirement while maintaining all sources and required JSON structure.",
+    "unsupported_claims": []
+  },
+  "duration_seconds": 56.47,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261228_0036/video.mp4",
+  "thumbnail_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261228_0036/thumbnail.jpg",
+  "release_tag": "short2030-20261228_0036",
+  "source": "2030-what-if-science-short",
+  "hook_title": "EARTH STOPS FOR 5 SECONDS",
+  "word_count": 124,
+  "beat_count": 6,
+  "storyboard_shots": 8,
+  "audio_mix_summary": {
+    "musicLicense": "original-synth-CC0",
+    "musicSource": "synth-original",
+    "sfx_to_voice_db": -20.0
+  },
+  "vision_overall": 6.38,
+  "vision_status": "ok",
+  "hud_safe_ok": true
+}
