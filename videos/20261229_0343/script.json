@@ -1,0 +1,859 @@
+{
+  "title": "The Case of the Medieval Robin Hood",
+  "description": "A story of law, justice, and the truth, from the Middle Ages.",
+  "hashtags": [
+    "#history",
+    "#crime",
+    "#justice"
+  ],
+  "cast": [
+    {
+      "id": "robin",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "thief",
+      "color": "#E0AD01",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "sheriff",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In the thirteenth century, a man was accused of stealing a purse full of money.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The purse was found in the hands of the accused, leading to his arrest.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "robin",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "fall",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Sheriff, a strict law enforcer, suspected Robin Hood, the legendary bandit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "angry"
+        },
+        {
+          "id": "robin",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A trail of evidence led them to a nearby forest where Robin and his merry men were living.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "calm"
+        },
+        {
+          "id": "robin",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "sit",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a daring arrest, Robin and his men managed to catch the thief, proving that justice was not always served by the law alone.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "salute",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "resolute"
+        },
+        {
+          "id": "robin",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "salute",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In the thirteenth century, a man was accused of stealing a purse full of money.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        },
+        {
+          "id": "robin",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "point",
+          "from": [
+            3,
+            0,
+            0
+          ],
+          "to": [
+            3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Sheriff, a strict law enforcer, suspected Robin Hood, the legendary bandit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A trail of evidence led them to a nearby forest where Robin and his merry men were living.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a daring arrest, Robin and his men managed to catch the thief, proving that justice was not always served by the law alone.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Sheriff, a strict law enforcer, suspected Robin Hood, the legendary bandit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A trail of evidence led them to a nearby forest where Robin and his merry men were living.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a daring arrest, Robin and his men managed to catch the thief, proving that justice was not always served by the law alone.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Sheriff, a strict law enforcer, suspected Robin Hood, the legendary bandit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A trail of evidence led them to a nearby forest where Robin and his merry men were living.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a daring arrest, Robin and his men managed to catch the thief, proving that justice was not always served by the law alone.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Sheriff, a strict law enforcer, suspected Robin Hood, the legendary bandit.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A trail of evidence led them to a nearby forest where Robin and his merry men were living.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In a daring arrest, Robin and his men managed to catch the thief, proving that justice was not always served by the law alone.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "sheriff",
+          "action": "run",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "robin",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "thief",
+          "action": "run",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "The Case of the Medieval Robin Hood",
+  "description": "A story of law, justice, and the truth, from the Middle Ages.",
+  "hashtags": [
+    "#history",
+    "#crime",
+    "#justice"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 105.5,
+  "video_url": null,
+  "release_tag": null
+}
