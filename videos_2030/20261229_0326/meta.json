@@ -1,0 +1,87 @@
+{
+  "title": "What If The Moon Disappeared?",
+  "description": "Discover the terrifying consequences of losing our celestial neighbor. Explore how the Earth's orbit and tides would unravel instantly.",
+  "hashtags": [
+    "#Shorts",
+    "#WhatIf",
+    "#Science",
+    "#Space",
+    "#Education"
+  ],
+  "topic": "What if the Moon disappeared tomorrow?",
+  "mode": "full",
+  "scene_mode": "builtin",
+  "publish_ok": true,
+  "qa_ok": true,
+  "qa": {
+    "ok": true,
+    "duration": 56.27,
+    "resolution": "1080x1920",
+    "audio_streams": 1,
+    "black_spans": [],
+    "freeze_spans": [],
+    "freeze_longest_s": null,
+    "freeze_ok": true,
+    "integrated_lufs": -15.4,
+    "mode": "full",
+    "duration_ok": true,
+    "duration_band": "full:49.5-60.5",
+    "head_silence_s": 0.0,
+    "tail_silence_s": 0.0,
+    "silence_ok": true,
+    "peak_db": -1.008,
+    "clip_ratio": 0.0,
+    "peak_ok": true,
+    "longest_static_shot_s": 0.0,
+    "static_ok": true,
+    "loop_seam_diff": null,
+    "loop_seam_threshold": 30.0,
+    "loop_seam_ok": true,
+    "loop_audio_continuity_db": 0.6,
+    "hud_safe_ok": true,
+    "sfx_to_voice_db": -20.0,
+    "vision": {
+      "status": "ok",
+      "model": "gemini-flash-lite-latest",
+      "overall": 6.75,
+      "meets_minimum": false,
+      "dimensions": {
+        "hook": 8.0,
+        "pacing": 7.0,
+        "camera": 8.0,
+        "motion": 7.0,
+        "visuals": 6.0,
+        "color_lighting": 6.0,
+        "text": 5.0,
+        "audio": 7.0
+      },
+      "weakShots": [
+        3,
+        7
+      ],
+      "comment": "The short has an engaging hypothetical premise and clear scientific focus, but suffers from slightly cluttered UI text overlays and basic 3D assets that detract from the overall visual polish."
+    }
+  },
+  "factcheck": {
+    "verdict": "FIXED",
+    "notes": "Adjusted the narration text to strictly fit the 114 to 132 words requirement (currently 125 words) while maintaining all factual citations and hedged counterfactuals.",
+    "unsupported_claims": []
+  },
+  "duration_seconds": 56.27,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261229_0326/video.mp4",
+  "thumbnail_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261229_0326/thumbnail.jpg",
+  "release_tag": "short2030-20261229_0326",
+  "source": "2030-what-if-science-short",
+  "hook_title": "What if the Moon just vanished?",
+  "word_count": 129,
+  "beat_count": 6,
+  "storyboard_shots": 8,
+  "audio_mix_summary": {
+    "musicLicense": "original-synth-CC0",
+    "musicSource": "synth-original",
+    "sfx_to_voice_db": -20.0
+  },
+  "vision_overall": 6.75,
+  "vision_status": "ok",
+  "hud_safe_ok": true
+}
