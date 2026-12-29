@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "How a 67-Meter Wire Proved the Earth Rotates",
+  "description": "In 1851, French scientist Léon Foucault shocked Paris with a massive pendulum experiment. By swinging a heavy metal sphere inside a giant dome, he visually proved that the Earth spins beneath us.\n\nWeird Experiments - Part 6\nWould you have guessed this? Comment YES or NO.\n\nSources: Encyclopaedia Britannica - Foucault pendulum; Musée des Arts et Métiers Archives",
+  "hashtags": [
+    "#physics",
+    "#history",
+    "#science",
+    "#paris",
+    "#foucault"
+  ],
+  "duration_s": 55.73,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.73,
+    "size_mb": 37.72,
+    "audio_mean_db": -17.9,
+    "caption_frames": "20/20",
+    "shots": 20
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Foucault pendulum proved the Earth rotates, 1851",
+  "series": "Weird Experiments",
+  "part": 6,
+  "cta": "guess",
+  "folder": "omar_shorts/published/2026-12-29_how-a-67-meter-wire-proved-the-earth-rotates",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261229-141/video.mp4"
+}
