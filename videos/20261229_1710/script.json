@@ -1,0 +1,861 @@
+{
+  "title": "The Seed That Transformed Agriculture",
+  "description": "In 1800s America, a farmer’s unexpected seed led to a revolutionary agricultural breakthrough. This story of perseverance and innovation showcases the power of small ideas and the impact they can have on the world.",
+  "hashtags": [
+    "#history",
+    "#inventions",
+    "#agriculture"
+  ],
+  "cast": [
+    {
+      "id": "farmer",
+      "color": "#1F7A7A",
+      "hat": "tophat",
+      "prop": "seed"
+    },
+    {
+      "id": "friend",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    }
+  ],
+  "scenes": [
+    {
+      "text": "In 1800s America, a seed was just a small piece of the day.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "idle",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was the 18th century, and farmers were just beginning to understand the importance of seeds.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "talk",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A seed was more than just a small piece of the day.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "friend",
+          "action": "celebrate",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This seed was unlike any other, its power unknown.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "look_around",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The farmer's name was George Washington Carver.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "point",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "point",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This seed was the cotton seed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "friend",
+          "action": "run",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Years passed, and this cotton seed grew into a game-changing solution for farming.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "look_around",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Despite its small size, it held the key to unlocking a world of possibilities.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "celebrate",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was the future in a bottle, waiting to be discovered.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "jump",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "run",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The power it contained went far beyond what anyone had imagined.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "run",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed had the potential to revolutionize agriculture.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "sit",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "sit",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "George Washington Carver, a renowned botanist and agriculturist, sowed this cotton seed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "salute",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "salute",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Driven by curiosity and dedication, he embarked on a journey to unlock the seed's hidden potential.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "text": "It was not until 1875 that the mysterious cotton seed was unearthed from a forgotten library.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "text": "Carver's discovery would revolutionize agriculture, proving that nature had no limits to its creative power.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "friend",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "text": "By 1897, Carver had developed over 300 uses for the versatile cottonseed, proving that plants can provide resources beyond just food and fiber.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "run",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "determined"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "text": "Years passed, and this cotton seed grew into a game-changing solution for farming.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "confident"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "text": "Carver's innovations led to new varieties of plants, making crops more resilient against pests and diseases.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "walk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "focused"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "text": "By 1900, Carver had developed over 300 uses for cottonseed, showing the versatility of crops beyond food and fiber.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "friend",
+          "action": "sit",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed's power was not limited to crops; it also led to advancements in chemistry and industry.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        },
+        {
+          "id": "friend",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Its potential was so great that the U.S. Department of Agriculture invested in Carver's research, providing support for further development.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "celebrate",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "friend",
+          "action": "celebrate",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed's discovery in 1875 marked the beginning of a new era in agriculture, showing how plants could be used to solve farming problems.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farmer",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "curious"
+        },
+        {
+          "id": "friend",
+          "action": "look_around",
+          "from": [
+            -1,
+            0,
+            1
+          ],
+          "to": [
+            -1,
+            0,
+            1
+          ],
+          "emotion": "curious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

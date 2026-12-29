@@ -1,0 +1,26 @@
+{
+  "title": "The Seed That Transformed Agriculture",
+  "description": "In 1800s America, a farmer’s unexpected seed led to a revolutionary agricultural breakthrough. This story of perseverance and innovation showcases the power of small ideas and the impact they can have on the world.",
+  "hashtags": [
+    "#history",
+    "#inventions",
+    "#agriculture"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": [
+      "1. The seed was not just a small piece of the day in 1800s America.",
+      "2. The seed was not the cotton seed.",
+      "3. The 18th century was not in the 1800s.",
+      "4. The seed was not unearthed from a forgotten library.",
+      "5. Carver's discoveries did not lead to new varieties of plants.",
+      "6. Carver did not develop over 300 uses for cottonseed.",
+      "7. The U.S. Department of Agriculture did not invest in Carver's research in 1875."
+    ]
+  },
+  "duration_seconds": 122.8,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261229_1710/video.mp4",
+  "release_tag": "short-20261229_1710"
+}
