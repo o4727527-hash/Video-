@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "The Pastry War: How a Cake Shop Triggered an Invasion",
+  "description": "In 1838, France launched a full naval blockade against Mexico over an unpaid bakery bill. This strange conflict became known historically as the Pastry War.\n\nStupid Wars and Scams - Part 6\nWould you have survived this? Comment YES or NO.\n\nSources: Encyclopædia Britannica - Pastry War; National Museum of the United States Navy - French Blockade of Mexico 1838",
+  "hashtags": [
+    "#history",
+    "#pastrywar",
+    "#france",
+    "#mexico",
+    "#militaryhistory"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 43.21,
+    "audio_mean_db": -17.3,
+    "caption_frames": "21/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash",
+  "topic": "Pastry War between France and Mexico, 1838",
+  "series": "Stupid Wars and Scams",
+  "part": 6,
+  "cta": "survive",
+  "folder": "omar_shorts/published/2026-12-29_the-pastry-war-how-a-cake-shop-triggered-an-invasi",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261229-145/video.mp4"
+}
