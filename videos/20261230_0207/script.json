@@ -1,0 +1,595 @@
+{
+  "title": "The Great Plague of London",
+  "description": "The Great Plague of 1665 was one of the most devastating outbreaks of the Black Death in England, claiming 70,000 lives in the capital.",
+  "hashtags": [
+    "#history",
+    "#engineering",
+    "#plague"
+  ],
+  "cast": [
+    {
+      "id": "archaeologist",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": "sample"
+    },
+    {
+      "id": "doctor",
+      "color": "#1F7A7A",
+      "hat": "helmet",
+      "prop": null
+    },
+    {
+      "id": "crowd",
+      "color": "#E0AD01",
+      "hat": null,
+      "prop": "plague victim"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The Great Plague of London killed 70, 000 people in 1665, making it one of the most devastating outbreaks of the Black Death in England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague hit London hard, with over 2, 500 cases reported in just one month.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A gruesome discovery in a well marked the plague's arrival, with rats and other signs of the disease.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague's symptoms were severe, including severe coughing, high fevers, and ultimately death.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague's impact was felt across London, with hospitals overwhelmed and the city's population desperate for help.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague hit London hard, with over 2500 cases reported in just one month.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "doctor",
+          "action": "talk",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -2.5,
+            0,
+            0
+          ],
+          "to": [
+            -2.5,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague's arrival in London was marked by a gruesome discovery: a rat carcass in a well.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "push_in"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The discovery was a stark reminder of the disease's deadly nature.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague's symptoms were severe, including severe coughing, high fevers, and ultimately death.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pull_out"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague's impact was felt across London, with hospitals overwhelmed and the city's population desperate for help.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The plague claimed the lives of over 70, 000 people in 1665, making it one of the most devastating outbreaks of the Black Death in England.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Severe coughing, high fevers, and the threat of death itself were part of the plague's gruesome symptoms.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0.5
+          ],
+          "to": [
+            0,
+            0,
+            0.5
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The disease's impact was felt in the most unexpected way, with a gruesome discovery leading the way.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "archaeologist",
+          "action": "point",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A rat carcass was found in a well, marking the plague's arrival in London.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "doctor",
+          "action": "look_around",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Great Plague of London, known for its high mortality rate, claimed the lives of over 70, 000 people in 1665, leaving a profound legacy.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "crowd",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

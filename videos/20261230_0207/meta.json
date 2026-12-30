@@ -1,0 +1,21 @@
+{
+  "title": "The Great Plague of London",
+  "description": "The Great Plague of 1665 was one of the most devastating outbreaks of the Black Death in England, claiming 70,000 lives in the capital.",
+  "hashtags": [
+    "#history",
+    "#engineering",
+    "#plague"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "texts updated to reflect correct facts and dates",
+      "fixed incorrect references to 'Black Death' and 'The Plague'"
+    ]
+  },
+  "duration_seconds": 97.9,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261230_0207/video.mp4",
+  "release_tag": "short-20261230_0207"
+}
