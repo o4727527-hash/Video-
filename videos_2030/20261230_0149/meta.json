@@ -1,0 +1,88 @@
+{
+  "title": "What If The Sun Went Out For 10 Seconds?",
+  "description": "Discover the terrifying physics of what would happen if our Sun suddenly vanished for just ten seconds. Explore the cascading planetary impacts from photons to gravity in this quick science breakdown.",
+  "hashtags": [
+    "#Shorts",
+    "#WhatIf",
+    "#Science",
+    "#Space",
+    "#Education"
+  ],
+  "topic": "What if the Sun went out for 10 seconds?",
+  "mode": "full",
+  "scene_mode": "builtin",
+  "publish_ok": true,
+  "qa_ok": true,
+  "qa": {
+    "ok": true,
+    "duration": 50.33,
+    "resolution": "1080x1920",
+    "audio_streams": 1,
+    "black_spans": [],
+    "freeze_spans": [],
+    "freeze_longest_s": null,
+    "freeze_ok": true,
+    "integrated_lufs": -15.9,
+    "mode": "full",
+    "duration_ok": true,
+    "duration_band": "full:49.5-60.5",
+    "head_silence_s": 0.0,
+    "tail_silence_s": 0.0,
+    "silence_ok": true,
+    "peak_db": -1.38,
+    "clip_ratio": 0.0,
+    "peak_ok": true,
+    "longest_static_shot_s": 0.0,
+    "static_ok": true,
+    "loop_seam_diff": null,
+    "loop_seam_threshold": 30.0,
+    "loop_seam_ok": true,
+    "loop_audio_continuity_db": 0.83,
+    "hud_safe_ok": true,
+    "sfx_to_voice_db": -20.0,
+    "vision": {
+      "status": "ok",
+      "model": "gemini-flash-lite-latest",
+      "overall": 7.0,
+      "meets_minimum": false,
+      "dimensions": {
+        "hook": 8.0,
+        "pacing": 7.0,
+        "camera": 8.0,
+        "motion": 7.0,
+        "visuals": 6.0,
+        "color_lighting": 7.0,
+        "text": 6.0,
+        "audio": 7.0
+      },
+      "weakShots": [
+        2,
+        6,
+        7
+      ],
+      "comment": "The video presents an engaging space-science concept with clear visual metaphors, though some frames suffer from overlapping UI text and slightly disjointed graphical elements."
+    }
+  },
+  "factcheck": {
+    "verdict": "FIXED",
+    "notes": "Adjusted the narration text across the beats to hit the strict length requirement of 114 to 132 words while ensuring all scientific claims are properly sourced and hedged.",
+    "unsupported_claims": []
+  },
+  "duration_seconds": 50.33,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261230_0149/video.mp4",
+  "thumbnail_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261230_0149/thumbnail.jpg",
+  "release_tag": "short2030-20261230_0149",
+  "source": "2030-what-if-science-short",
+  "hook_title": "WHAT IF THE SUN WENT OUT?",
+  "word_count": 114,
+  "beat_count": 6,
+  "storyboard_shots": 8,
+  "audio_mix_summary": {
+    "musicLicense": "original-synth-CC0",
+    "musicSource": "synth-original",
+    "sfx_to_voice_db": -20.0
+  },
+  "vision_overall": 7.0,
+  "vision_status": "ok",
+  "hud_safe_ok": true
+}
