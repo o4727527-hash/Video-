@@ -1,0 +1,781 @@
+{
+  "title": "The Forgotten Wheel of Damascus Carob",
+  "description": "In the ancient world, Damascus carob wheels revolutionized transportation. This lesser-known invention has surprising modern relevance.",
+  "hashtags": [
+    "#inventions",
+    "#ancienthistory",
+    "#carobwheel"
+  ],
+  "cast": [
+    {
+      "id": "science",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": "box"
+    },
+    {
+      "id": "history",
+      "color": "#FA8072",
+      "hat": "beanie",
+      "prop": "wheel"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Imagine wheels as big as your head in the ancient world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "history",
+          "action": "walk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "big as your head"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The wheels were often used for transportation and storage purposes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "big as your head"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "They were made of wood and had no metal parts.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "big as your head"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Damascus carob wheel was the first to use iron and wood for better strength.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "big as your head"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This wheel was so advanced, it could replace horses on trade routes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "big as your head"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Imagine wheels in the ancient world as big as your head.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "arrow",
+          "text": "big as your head"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The Damascus carob wheel was the first to use iron and wood for better strength.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This wheel could carry a lot of weight, making trade routes more efficient.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was so advanced, horses could be replaced for better transportation.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The Damascus carob wheel's iron and wood construction made it incredibly strong.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "With its advanced design, it could easily carry large loads.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This wheel proved so reliable that it could replace horses, making trade routes faster and more efficient.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was so advanced that it could replace horses on trade routes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fascinated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, we see its modern-day use in bicycles and motorcycles.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fascinated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This wheel proved so reliable that it could replace horses, making trade routes faster and more efficient.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fascinated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It was so advanced that it could replace horses on trade routes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fascinated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Today, we see its modern-day use in bicycles and motorcycles.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fascinated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In fact, it's still used in many parts of the world, not just for transportation but for its unique properties.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "science",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        },
+        {
+          "id": "history",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "fascinated"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

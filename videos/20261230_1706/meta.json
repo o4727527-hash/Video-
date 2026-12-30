@@ -1,0 +1,21 @@
+{
+  "title": "The Forgotten Wheel of Damascus Carob",
+  "description": "In the ancient world, Damascus carob wheels revolutionized transportation. This lesser-known invention has surprising modern relevance.",
+  "hashtags": [
+    "#inventions",
+    "#ancienthistory",
+    "#carobwheel"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "Incorrectly transposed dates, ",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 82.8,
+  "video_url": null,
+  "release_tag": null
+}
