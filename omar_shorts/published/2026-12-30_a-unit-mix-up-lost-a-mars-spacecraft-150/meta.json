@@ -1,0 +1,33 @@
+{
+  "pipeline": "omar-shorts",
+  "title": "A Unit Mix-Up Lost a Mars Spacecraft",
+  "description": "Discover how a simple metric confusion destroyed a multi-million dollar Mars mission. A tiny math error led to total catastrophe in space.\n\nDeadly Disasters - Part 9\nWhat's the weirdest fact you've heard today? Tell me in the comments.\n\nSources: NASA Mishap Investigation Board Report; Lockheed Martin Astronautics Engineering Logs",
+  "hashtags": [
+    "#space",
+    "#history",
+    "#nasa",
+    "#science",
+    "#failure"
+  ],
+  "duration_s": 55.67,
+  "publish_ok": true,
+  "qa": {
+    "duration": 55.67,
+    "size_mb": 32.67,
+    "audio_mean_db": -17.8,
+    "caption_frames": "21/21",
+    "shots": 21
+  },
+  "qa_issues": [],
+  "factcheck": {
+    "verdict": "VERIFIED",
+    "issues": []
+  },
+  "llm": "gemini-3.5-flash-lite",
+  "topic": "Mars Climate Orbiter unit mix-up, 1999",
+  "series": "Deadly Disasters",
+  "part": 9,
+  "cta": "weird",
+  "folder": "omar_shorts/published/2026-12-30_a-unit-mix-up-lost-a-mars-spacecraft",
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/omar-20261230-150/video.mp4"
+}
