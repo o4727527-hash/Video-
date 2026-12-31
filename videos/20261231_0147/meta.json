@@ -1,0 +1,24 @@
+{
+  "title": "The Forgotten Case of Dr. John Snow and the Broad Street Pum",
+  "description": "In 1854, London faced a cholera outbreak that spread through the streets. Dr. John Snow, a pioneer in epidemiology, plotted the locations of 1,700 deaths. He realized the Broad Street pump was the source.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#epidemiology"
+  ],
+  "publish_ok": false,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "REJECTED",
+    "issues": [
+      "The Forgotten Case of Dr. John Snow and the Broad Street Pump",
+      "Dr. John Snow's investigation proved that cholera was not spread through air, challenging existing beliefs in public health.",
+      "It was a significant step in the development of modern public health practices.",
+      "This case is remembered as one of the earliest examples of the use of epidemiological evidence to guide public health interventions.",
+      "fixed texts did not match scene count"
+    ]
+  },
+  "duration_seconds": 99.8,
+  "video_url": null,
+  "release_tag": null
+}

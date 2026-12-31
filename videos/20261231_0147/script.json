@@ -1,0 +1,512 @@
+{
+  "title": "The Forgotten Case of Dr. John Snow and the Broad Street Pum",
+  "description": "In 1854, London faced a cholera outbreak that spread through the streets. Dr. John Snow, a pioneer in epidemiology, plotted the locations of 1,700 deaths. He realized the Broad Street pump was the source.",
+  "hashtags": [
+    "#history",
+    "#science",
+    "#epidemiology"
+  ],
+  "cast": [
+    {
+      "id": "snow",
+      "color": "#2E4A9E",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "pumpman",
+      "color": "#1F7A7A",
+      "hat": "beanie",
+      "prop": "baton"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The map Dr. John Snow created showed the outbreak's spread most rapidly.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "point",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "serious"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "His detailed work was essential in understanding the cause of the disease.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It emphasized the need to identify and remove contaminated sources to prevent further spread.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This case disproved the belief that cholera was spread through the air, leading to significant public health improvements.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "run",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "pan"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "In his meticulous map, Dr. Snow identified the Broad Street pump as the source of the outbreak.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "idle",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "serious"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This discovery was crucial in pinpointing the exact location and source of the illness.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "walk",
+          "from": [
+            0,
+            0,
+            -2
+          ],
+          "to": [
+            0,
+            0,
+            -2
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His evidence showed that people were being infected by drinking contaminated water from the pump.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This case proved that cholera was not spread through air, challenging existing beliefs in public health.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "His evidence showed that people were being infected by drinking contaminated water from the pump.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This case proved that cholera was not spread through air, challenging existing beliefs in public health.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It led to the installation of hand pumps with lead filters in 276 London homes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This finding transformed public health practices, preventing future outbreaks of cholera.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "talk",
+          "from": [
+            0,
+            0,
+            -1
+          ],
+          "to": [
+            0,
+            0,
+            -1
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It led to the installation of hand pumps with lead filters in 276 London homes.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -3
+          ],
+          "to": [
+            3,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1849"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This finding transformed public health practices, preventing future outbreaks of cholera.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            -3
+          ],
+          "to": [
+            3,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1849"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Dr. John Snow's investigation proved that cholera was not spread through air, challenging existing beliefs in public health.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -3
+          ],
+          "to": [
+            3,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1849"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It was a significant step in the development of modern public health practices.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "pumpman",
+          "action": "walk",
+          "from": [
+            -3,
+            0,
+            -3
+          ],
+          "to": [
+            3,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1849"
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "This case is remembered as one of the earliest examples of the use of epidemiological evidence to guide public health interventions.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "snow",
+          "action": "idle",
+          "from": [
+            -3,
+            0,
+            -3
+          ],
+          "to": [
+            3,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "date_stamp",
+          "text": "1849"
+        }
+      ],
+      "transition": "fade"
+    }
+  ]
+}
