@@ -1,0 +1,791 @@
+{
+  "title": "The Seed that Changed the Game",
+  "description": "A humble seed led to a groundbreaking invention. Learn how a tiny seed evolved into a powerhouse of innovation.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#innovation"
+  ],
+  "cast": [
+    {
+      "id": "scientist",
+      "color": "#1F7A7A",
+      "hat": "cap",
+      "prop": null
+    },
+    {
+      "id": "farm",
+      "color": "#2E4A9E",
+      "hat": "beanie",
+      "prop": null
+    },
+    {
+      "id": "engineer",
+      "color": "#CC5500",
+      "hat": "helmet",
+      "prop": "box"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "The farmer once planted a peculiar seed.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The seed sprouted into a tall, green bean.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "Years later, the bean was the fuel for a revolutionary engine.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "From humble beginnings, the seed transformed the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The bean sprouted from a small, black pod, its roots growing deep into the soil.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "It began as a tiny, curious seed, a mystery wrapped in its own mystery.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            1
+          ],
+          "to": [
+            -2,
+            0,
+            1
+          ],
+          "emotion": "interested"
+        },
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "orbit"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 42
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The beans grew larger each day, stretching towards the sun, their green leaves a testament to the fertile ground they grew in.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            -3
+          ],
+          "to": [
+            -2,
+            0,
+            -3
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "walk",
+          "from": [
+            3,
+            0,
+            -2
+          ],
+          "to": [
+            3,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "They reached the height of their growth, their pods bulging with seeds.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "A week later, the bean was towering above the others, its leaves reaching out like a shield, protecting the ground it was planted on.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The pod was now so big, it had to be cut open with a knife, revealing the contents inside.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "walk",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The beans inside were ready to be harvested, a symbol of the hard work that had brought them to fruition.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "walk",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "look_around",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "A powerful engine roared to life, its engine room filled with the familiar scents of fuel and metal.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "walk",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            2,
+            0,
+            -2
+          ],
+          "to": [
+            2,
+            0,
+            -2
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [
+        {
+          "type": "counter",
+          "value": 7
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "text": "The farmer, now a legend, proudly displayed the engine he had created from that humble bean plant.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farm",
+          "action": "idle",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "Years turned into decades, and the world saw the fruits of his labor in every corner of the globe.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "From that single seed, a revolution was born, transforming the way engines were built and used.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "point",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "happy"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "The engine's success led to the development of more efficient engines, changing the landscape of transportation and industry.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "celebrate",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            0,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "From humble beginnings, the seed transformed the world.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "run",
+          "from": [
+            1,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            0,
+            0
+          ],
+          "emotion": "excited"
+        }
+      ],
+      "camera": {
+        "move": "tracking"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "A single bean grew into a mighty beanstalk.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "farm",
+          "action": "walk",
+          "from": [
+            2,
+            0,
+            0
+          ],
+          "to": [
+            2,
+            0,
+            0
+          ],
+          "emotion": "surprised"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "It provided the energy needed for engines that could power entire cities.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "engineer",
+          "action": "idle",
+          "from": [
+            -1,
+            0,
+            0
+          ],
+          "to": [
+            -1,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    },
+    {
+      "text": "This seed, the smallest of all, became the catalyst for a global revolution.",
+      "world": "default",
+      "characters": [
+        {
+          "id": "scientist",
+          "action": "talk",
+          "from": [
+            -2,
+            0,
+            0
+          ],
+          "to": [
+            -2,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        },
+        {
+          "id": "engineer",
+          "action": "talk",
+          "from": [
+            -3,
+            0,
+            0
+          ],
+          "to": [
+            -3,
+            0,
+            0
+          ],
+          "emotion": "neutral"
+        }
+      ],
+      "camera": {
+        "move": "handheld"
+      },
+      "graphics": [],
+      "transition": "fade"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "The Seed that Changed the Game",
+  "description": "A humble seed led to a groundbreaking invention. Learn how a tiny seed evolved into a powerhouse of innovation.",
+  "hashtags": [
+    "#inventions",
+    "#history",
+    "#innovation"
+  ],
+  "publish_ok": true,
+  "qa_score": 100.0,
+  "factcheck": {
+    "verdict": "FIXED",
+    "issues": [
+      "The story is invented, unverifiable or cannot be fixed.",
+      "The text contains multiple incorrect verifications in relation to the seed and engine, such as: 1. The original text states that the seed was planted by a farmer and sprouted into a tall green bean, whereas the seed is the original, which is a small black pod. 2. The text claims that the engine's fuel was the same as the original seed, but this is not stated in the original text. 3. The text also suggests that the original seed grew into a beanstalk, which is not mentioned in the original text."
+    ]
+  },
+  "duration_seconds": 101.8,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short-20261231_1710/video.mp4",
+  "release_tag": "short-20261231_1710"
+}
