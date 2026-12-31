@@ -1,0 +1,88 @@
+{
+  "title": "What If All Oceans Froze Instantly?",
+  "description": "Discover the chilling global cascade if every ocean turned to ice in a single second. Explore the sudden planetary freeze and climate shock.",
+  "hashtags": [
+    "#Shorts",
+    "#WhatIf",
+    "#Science",
+    "#Oceans",
+    "#Education"
+  ],
+  "topic": "What if all the oceans froze instantly?",
+  "mode": "full",
+  "scene_mode": "builtin",
+  "publish_ok": true,
+  "qa_ok": true,
+  "qa": {
+    "ok": true,
+    "duration": 54.73,
+    "resolution": "1080x1920",
+    "audio_streams": 1,
+    "black_spans": [],
+    "freeze_spans": [],
+    "freeze_longest_s": null,
+    "freeze_ok": true,
+    "integrated_lufs": -15.9,
+    "mode": "full",
+    "duration_ok": true,
+    "duration_band": "full:49.5-60.5",
+    "head_silence_s": 0.0,
+    "tail_silence_s": 0.0,
+    "silence_ok": true,
+    "peak_db": -1.38,
+    "clip_ratio": 0.0,
+    "peak_ok": true,
+    "longest_static_shot_s": 0.0,
+    "static_ok": true,
+    "loop_seam_diff": null,
+    "loop_seam_threshold": 30.0,
+    "loop_seam_ok": true,
+    "loop_audio_continuity_db": 0.12,
+    "hud_safe_ok": true,
+    "sfx_to_voice_db": -20.0,
+    "vision": {
+      "status": "ok",
+      "model": "gemini-3.5-flash",
+      "overall": 4.75,
+      "meets_minimum": false,
+      "dimensions": {
+        "hook": 6.0,
+        "pacing": 5.0,
+        "camera": 4.0,
+        "motion": 5.0,
+        "visuals": 4.0,
+        "color_lighting": 5.0,
+        "text": 4.0,
+        "audio": 5.0
+      },
+      "weakShots": [
+        1,
+        2,
+        7
+      ],
+      "comment": "The visual presentation suffers from text overlapping and repetitive 3D graphics, though the structured timeline keeps the educational flow clear."
+    }
+  },
+  "factcheck": {
+    "verdict": "FIXED",
+    "notes": "Adjusted narration text slightly to strictly hit the 114-132 word count constraint while maintaining all required factual sources and confidence levels.",
+    "unsupported_claims": []
+  },
+  "duration_seconds": 54.73,
+  "video_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261231_0131/video.mp4",
+  "thumbnail_url": "https://github.com/o4727527-hash/Video-/releases/download/short2030-20261231_0131/thumbnail.jpg",
+  "release_tag": "short2030-20261231_0131",
+  "source": "2030-what-if-science-short",
+  "hook_title": "WHAT IF OCEANS FROZE INSTANTLY?",
+  "word_count": 120,
+  "beat_count": 6,
+  "storyboard_shots": 8,
+  "audio_mix_summary": {
+    "musicLicense": "original-synth-CC0",
+    "musicSource": "synth-original",
+    "sfx_to_voice_db": -20.0
+  },
+  "vision_overall": 4.75,
+  "vision_status": "ok",
+  "hud_safe_ok": true
+}
